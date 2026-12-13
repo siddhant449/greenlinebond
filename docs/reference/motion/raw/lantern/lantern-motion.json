@@ -1,0 +1,398 @@
+{
+  "url": "https://www.lanternhq.com/",
+  "finalUrl": "https://www.lanternhq.com/",
+  "title": "Lantern | Purchasing AI for Distributors",
+  "capturedAt": "2026-12-11T11:35:23.645Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "lantern.mp4",
+    "seconds": 63.8,
+    "frames": 322
+  },
+  "phases": {
+    "load": [
+      0,
+      8.9
+    ],
+    "scroll": [
+      8.9,
+      35.7
+    ],
+    "hover": [
+      37.3,
+      62.7
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.08,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.09,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.8,
+      "event": "window-load"
+    },
+    {
+      "t": 8.25,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.88,
+      "event": "scroll-started",
+      "pageHeight": 8772,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 14.65,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 19.33,
+      "event": "scroll-position",
+      "y": 2700
+    },
+    {
+      "t": 24.43,
+      "event": "scroll-position",
+      "y": 4050
+    },
+    {
+      "t": 27.75,
+      "event": "scroll-position",
+      "y": 5400
+    },
+    {
+      "t": 31.74,
+      "event": "scroll-position",
+      "y": 6750
+    },
+    {
+      "t": 35.67,
+      "event": "scroll-ended",
+      "y": 7872,
+      "pageHeight": 8772
+    },
+    {
+      "t": 37.35,
+      "event": "back-at-top"
+    },
+    {
+      "t": 38.43,
+      "event": "hover",
+      "target": "button: Book a demo"
+    },
+    {
+      "t": 42.05,
+      "event": "hover",
+      "target": "button: Lantern joins Affiliated Distributors"
+    },
+    {
+      "t": 45.6,
+      "event": "hover",
+      "target": "button: Book a demo"
+    },
+    {
+      "t": 49.66,
+      "event": "hover",
+      "target": "nav-link: Lantern home"
+    },
+    {
+      "t": 53.35,
+      "event": "hover",
+      "target": "nav-link: Team"
+    },
+    {
+      "t": 56.97,
+      "event": "hover",
+      "target": "nav-link: Blog"
+    },
+    {
+      "t": 60.31,
+      "event": "hover",
+      "target": "link: Lantern joins Affiliated Distributors"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 2,
+      "infinite": 1,
+      "easings": [
+        [
+          "ease",
+          1
+        ],
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "300",
+          1
+        ],
+        [
+          "64370",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 300,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "video.hero-video.ambient-video",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 64370,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.scrolling-track",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "64370",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 64370,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.scrolling-track",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 2,
+      "infinite": 2,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "72750",
+          1
+        ],
+        [
+          "86500",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 72750,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.scrolling-track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 86500,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.scrolling-track",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "smooth",
+    "scrollSnap": false,
+    "stickyElements": 2,
+    "blendModes": [
+      "darken",
+      "multiply"
+    ],
+    "viewTransitions": true,
+    "willChangeCount": 0,
+    "splitTextHint": 0
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Book a demo",
+      "changed": {
+        "a.color": "rgb(27, 25, 23) -> rgb(255, 255, 255)",
+        "a.background": "rgba(0, 0, 0, 0) -> rgb(0, 102, 157)"
+      },
+      "transition": "background-color 0.16s ease-out, border-color 0.16s ease-out, color 0.16s ease-out",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Lantern joins Affiliated Distributors",
+      "changed": {
+        "a(^2).background": "rgb(227, 245, 253) -> color(srgb 0.810078 0.936431 0.992863)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "Book a demo",
+      "changed": {
+        "a.background": "rgb(0, 102, 157) -> rgb(0, 80, 124)",
+        "a.transform": "none -> matrix(1, 0, 0, 1, 0, -2)"
+      },
+      "transition": "background 0.18s, transform 0.18s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "Lantern home",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "Team",
+      "changed": {
+        "a.color": "rgb(27, 25, 23) -> rgb(0, 102, 157)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "Blog",
+      "changed": {
+        "a.color": "rgb(27, 25, 23) -> rgb(0, 102, 157)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 7,
+      "kind": "link",
+      "text": "Lantern joins Affiliated Distributors",
+      "changed": {
+        "a(^2).background": "rgb(227, 245, 253) -> color(srgb 0.810078 0.936431 0.992863)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [],
+      "namedEasings": [
+        [
+          "ease-out",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".2s",
+          6
+        ],
+        [
+          ".18s",
+          2
+        ],
+        [
+          ".16s",
+          1
+        ],
+        [
+          ".3s",
+          1
+        ],
+        [
+          ".15s",
+          1
+        ]
+      ],
+      "animationDurations": [],
+      "keyframes": [],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "110",
+          2
+        ],
+        [
+          "210",
+          2
+        ]
+      ],
+      "staggers": [],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": []
+    }
+  }
+}

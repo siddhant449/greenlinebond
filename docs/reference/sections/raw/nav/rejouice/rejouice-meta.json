@@ -1,0 +1,247 @@
+{
+  "title": "REJOUICE® | The Growth Accelerator",
+  "description": "REJOUICE is dedicated to transforming visions into brands. From strategy to execution, performance, and ongoing support, we’re your all-in-one digital partner.",
+  "generator": null,
+  "themeColor": "#000",
+  "lang": "en",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "family": "SuisseIntl, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "SuisseIntl",
+      3668
+    ]
+  ],
+  "loadedFontFaces": [
+    "SuisseIntl 300 normal",
+    "SuisseIntl 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "Showreel",
+        "family": "SuisseIntl",
+        "weight": "300",
+        "size": "62px",
+        "lineHeight": "66.938px",
+        "letterSpacing": "-0.93px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Tomorrow’s brands, today.",
+        "family": "SuisseIntl",
+        "weight": "300",
+        "size": "20px",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Our approach.",
+        "family": "SuisseIntl",
+        "weight": "300",
+        "size": "62px",
+        "lineHeight": "66.938px",
+        "letterSpacing": "-0.93px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Do it once. Do it right.",
+        "family": "SuisseIntl",
+        "weight": "300",
+        "size": "40px",
+        "lineHeight": "45.6px",
+        "letterSpacing": "-0.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "A simple philosophy: quality over quantity.",
+        "family": "SuisseIntl",
+        "weight": "300",
+        "size": "20px",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Performance & emotion. You need both.",
+        "family": "SuisseIntl",
+        "weight": "300",
+        "size": "20px",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "The Growth Accelerator",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "-0.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Strategy, Design, Performance.",
+        "family": "SuisseIntl",
+        "weight": "300",
+        "size": "16px",
+        "lineHeight": "17.5px",
+        "letterSpacing": "-0.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Global Creative & Technology Agency.",
+        "family": "SuisseIntl",
+        "weight": "300",
+        "size": "16px",
+        "lineHeight": "17.5px",
+        "letterSpacing": "-0.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "We turn founders’ visions into remarkable brands by combining strategy, design, and perfor",
+        "family": "SuisseIntl",
+        "weight": "300",
+        "size": "62.0064px",
+        "lineHeight": "67.0032px",
+        "letterSpacing": "-1.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(255, 255, 255)",
+      2339
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1235
+    ],
+    [
+      "rgb(143, 143, 143)",
+      94
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(0, 0, 0)",
+      16787
+    ],
+    [
+      "rgb(255, 255, 255)",
+      5663
+    ],
+    [
+      "rgb(247, 247, 247)",
+      1300
+    ],
+    [
+      "rgb(16, 16, 16)",
+      1296
+    ],
+    [
+      "rgba(0, 0, 0, 0.95)",
+      1296
+    ],
+    [
+      "rgba(255, 255, 255, 0.14)",
+      333
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: Tomorrow's Brands, Today.™",
+    "H2: Showreel",
+    "H2: Tomorrow’s brands, today.",
+    "H2: Our approach.",
+    "H2: Do it once. Do it right."
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "↗ Let's talk ↗",
+    "→"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 9,
+    "svgs": 14,
+    "images": 50
+  },
+  "url": "https://rejouice.com/",
+  "finalUrl": "https://www.rejouice.com/",
+  "capturedAt": "2026-12-11T09:32:34.563Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8607,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1541,
+    3083,
+    4624,
+    6166,
+    7707
+  ],
+  "fontFiles": [
+    "https://www.rejouice.com/static/fonts/SuisseIntl-Regular.woff2",
+    "https://www.rejouice.com/static/fonts/SuisseIntl-Light.woff2"
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "title": "Zero – AI-native CRM for Startups",
+  "description": "Find leads, close deals and grow customer accounts with Zero. Bring your CRM, sales tools, customer data and AI agents together in one revenue platform.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "geist_da832ead-module__aN_Ytq__variable ibm_plex_mono_9b16c553-module__CNs76W__variable geist_mono_a3618439-module__MTUnQa__variable installbold_76c308d6-module__nnv7JW__variable geomanist_a9eeb6c3-mo",
+  "body": {
+    "background": "rgb(236, 233, 234)",
+    "color": "rgb(242, 239, 232)",
+    "family": "Geist, \"Geist Fallback\", ui-sans-serif, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Geist",
+      14613
+    ],
+    [
+      "Lexend Deca",
+      523
+    ],
+    [
+      "geomanist",
+      512
+    ],
+    [
+      "Lato",
+      353
+    ],
+    [
+      "Geist Mono",
+      203
+    ],
+    [
+      "Geist Pixel",
+      26
+    ],
+    [
+      "Inter",
+      4
+    ]
+  ],
+  "loadedFontFaces": [
+    "Geist 100 900 normal",
+    "Geist Mono 400 normal",
+    "Geist Mono 500 normal",
+    "Lato 400 normal",
+    "Lato 700 normal",
+    "Lato 900 normal",
+    "Geist Pixel 400 normal",
+    "geomanist 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Make CRM history",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "68.4px",
+        "lineHeight": "71.82px",
+        "letterSpacing": "-1.368px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Trusted by hundreds of AI native startups",
+        "family": "Geist",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "17.92px",
+        "letterSpacing": "-0.72px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      },
+      {
+        "text": "The old CRMs are stone-age tools. Ritual data entry, a religion of fields and forms. You h",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "54.72px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(56, 5, 5, 0.48)"
+      },
+      {
+        "text": "Customer stories",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "50.4px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      },
+      {
+        "text": "And everything else you need to scale your GTM today",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "48.96px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      },
+      {
+        "text": "Build on top of Zero",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "48.96px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      },
+      {
+        "text": "Natural selection is coming for your CRM",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "60px",
+        "lineHeight": "58.8px",
+        "letterSpacing": "-2.1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Zero runs the entire revenue motion",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "53.76px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      },
+      {
+        "text": "Find the right customers. Have a reason to reach out.",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "50.4px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      },
+      {
+        "text": "Walk into the next call knowing what happened on the last one.",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "50.4px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      },
+      {
+        "text": "Know how your customers are doing before you ask.",
+        "family": "geomanist",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "50.4px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Find, win and grow customers in one place. Zero replaces your CRM and the tools around it.",
+        "family": "Geist",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27.9px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(56, 5, 5, 0.68)"
+      },
+      {
+        "text": "Find AI labs and infrastructure companies that raised in the last 12 months, are hiring GT",
+        "family": "Geist",
+        "weight": "500",
+        "size": "13px",
+        "lineHeight": "20.15px",
+        "letterSpacing": "-0.156px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(18, 20, 26, 0.88)"
+      },
+      {
+        "text": "Thinking",
+        "family": "Geist",
+        "weight": "500",
+        "size": "12.5px",
+        "lineHeight": "17.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(18, 20, 26, 0.42)"
+      },
+      {
+        "text": "Done. 17 companies match, 7 scoring 82 and up. I selected those. Next I would find the con",
+        "family": "Geist",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "20.15px",
+        "letterSpacing": "-0.156px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(18, 20, 26, 0.78)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Customers",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklab(0.189133 0.0677301 0.0379068 / 0.72)"
+      },
+      {
+        "text": "Careers",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklab(0.189133 0.0677301 0.0379068 / 0.72)"
+      },
+      {
+        "text": "Pricing",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklab(0.189133 0.0677301 0.0379068 / 0.72)"
+      },
+      {
+        "text": "Log in",
+        "family": "Geist",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Product",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklab(0.189133 0.0677301 0.0379068 / 0.72)"
+      },
+      {
+        "text": "Request demo",
+        "family": "Geist",
+        "weight": "600",
+        "size": "15.2px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 0, 0)"
+      },
+      {
+        "text": "01 Prospect",
+        "family": "Geist",
+        "weight": "550",
+        "size": "13px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.13px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 20, 26)"
+      },
+      {
+        "text": "02 Close",
+        "family": "Geist",
+        "weight": "550",
+        "size": "13px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.13px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(143, 138, 134)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgba(18, 20, 26, 0.78)",
+      1749
+    ],
+    [
+      "rgb(242, 239, 232)",
+      1620
+    ],
+    [
+      "rgb(46, 0, 0)",
+      1616
+    ],
+    [
+      "rgb(32, 32, 32)",
+      1438
+    ],
+    [
+      "rgb(100, 100, 100)",
+      1430
+    ],
+    [
+      "rgb(131, 131, 131)",
+      927
+    ],
+    [
+      "rgb(107, 107, 107)",
+      816
+    ],
+    [
+      "oklab(0.547929 0.0369069 0.0195658)",
+      781
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(236, 233, 234)",
+      20140
+    ],
+    [
+      "rgb(255, 255, 255)",
+      9077
+    ],
+    [
+      "rgb(222, 215, 218)",
+      4746
+    ],
+    [
+      "rgb(249, 249, 249)",
+      3732
+    ],
+    [
+      "rgba(255, 255, 255, 0.5)",
+      2580
+    ],
+    [
+      "rgb(238, 233, 234)",
+      2181
+    ],
+    [
+      "rgb(248, 248, 248)",
+      1673
+    ],
+    [
+      "rgb(46, 4, 4)",
+      1547
+    ],
+    [
+      "rgb(240, 240, 240)",
+      1233
+    ],
+    [
+      "rgba(255, 255, 255, 0.42)",
+      883
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --void": "#010101",
+    ":root --ink": "#f2efe8",
+    ":root --ink-soft": "#f2efe8ad",
+    ":root --mist": "#1a1a1a",
+    ":root --paper": "#010101",
+    ":root --cloud": "#141414",
+    ":root --sand": "#c9b8a0",
+    ":root --sand-deep": "#b5a38b",
+    ":root --signal": "#c9b8a0",
+    ":root --signal-deep": "#b5a38b",
+    ":root --glass": "#ffffff0f",
+    ":root --glass-edge": "#ffffff1a",
+    ":root --ui-chrome": "#12141a",
+    ":root --ui-panel": "#181b22",
+    ":root --ui-line": "#ffffff14",
+    ":root --ui-muted": "#8b919a",
+    ":root --section-light": "#ece9ea",
+    ":root --brand-ink": "#2e0000",
+    ":root --section-muted": "color-mix(in oklab, var(--brand-ink) 52%, var(--section-light))",
+    ":root --product-canvas": "#e7dfe3",
+    ":root --product-well": "#c9d3e0",
+    ":root --frame-skin": "#fff"
+  },
+  "headings": [
+    "H1: Make CRM history",
+    "H2: Trusted by hundreds of AI native startups",
+    "H2: The old CRMs are stone-age tools. Ritual data entry, a religion of fields and forms. You had a good call. Now ",
+    "H2: Customer stories",
+    "H2: And everything else you need to scale your GTM today",
+    "H2: Build on top of Zero",
+    "H2: Natural selection is coming for your CRM"
+  ],
+  "navLabels": [
+    "Customers",
+    "Careers",
+    "Pricing",
+    "Log in",
+    "Start for free"
+  ],
+  "ctaLabels": [
+    "Product",
+    "Request demo",
+    "01 Prospect",
+    "02 Close",
+    "03 Grow",
+    "04 Scale",
+    "Thought for 7s",
+    "Find contacts",
+    "Rerun search",
+    "PROSPECT",
+    "CLOSE",
+    "GROW",
+    "SCALE",
+    "Properties 8",
+    "Overview",
+    "Activity"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "0x0",
+      "1425x825",
+      "42x24",
+      "123x104",
+      "403x403",
+      "403x403",
+      "12x12",
+      "168x168",
+      "1425x630",
+      "343x343",
+      "343x343",
+      "0x0",
+      "470x389",
+      "1400x68",
+      "129x90",
+      "58x60"
+    ],
+    "videos": 1,
+    "svgs": 225,
+    "images": 102
+  },
+  "url": "https://zero.inc/",
+  "finalUrl": "https://zero.inc/",
+  "capturedAt": "2026-12-11T09:25:04.322Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 13230,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    822,
+    1644,
+    2466,
+    3288,
+    4110,
+    4932,
+    5754,
+    6577,
+    7399,
+    8221,
+    9043,
+    9865,
+    10687,
+    11508,
+    12330
+  ],
+  "fontFiles": [
+    "https://zero.inc/_next/static/immutable/media/caa3a2e1cccd8315-s.p.0zr6hhvz-h9nw.woff2",
+    "https://zero.inc/_next/static/immutable/media/geomanist_bold_webfont-s.p.2od_y641daxso.woff2",
+    "https://zero.inc/_next/static/immutable/media/geomanist_medium_webfont-s.p.3fgp-b0c43gf4.woff2",
+    "https://zero.inc/_next/static/immutable/media/6306c77e7c8268e4-s.34r5yzckw0h2s.woff2",
+    "https://zero.inc/_next/static/immutable/media/345c85a432359eed-s.24jxsbewvqxgy.woff2",
+    "https://zero.inc/_next/static/immutable/media/3420fcd13c787636.3flmx9darsbw9.woff2",
+    "https://zero.inc/_next/static/immutable/media/797e433ab948586e-s.1v5bejj26fx9h.woff2",
+    "https://zero.inc/_next/static/immutable/media/8e451580e5e95631-s.0ic9f6t6i9npx.woff2",
+    "https://zero.inc/_next/static/immutable/media/9be384ea93fe3f49-s.0oq27de-d8s-p.woff2"
+  ]
+}

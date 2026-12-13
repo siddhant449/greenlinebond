@@ -1,0 +1,47 @@
+{
+ "url": "https://www.nfinitenano.com/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "Hundreds of layers",
+ "note": "117px/133 two lines, second line indented 66px and at 80% ink; over particle canvas",
+ "scrollY": 5415,
+ "elements": [
+  {
+   "tag": "h3",
+   "x": 0,
+   "y": -67,
+   "w": 1840,
+   "h": 1000,
+   "font": "400 116.875px/133.238px mainFont",
+   "ls": "-3.50625px",
+   "color": "rgb(255, 250, 246)",
+   "flex": "column",
+   "gap": "normal",
+   "pad": "42.075px 15.3333px"
+  },
+  {
+   "tag": "span",
+   "x": 15,
+   "y": 300,
+   "w": 944,
+   "h": 133,
+   "text": "Hundreds of layers",
+   "font": "400 116.875px/133.238px mainFont",
+   "ls": "-3.50625px",
+   "color": "rgb(255, 250, 246)"
+  },
+  {
+   "tag": "span",
+   "x": 81,
+   "y": 433,
+   "w": 1744,
+   "h": 133,
+   "text": "by Spatial Atomic Layer Deposition",
+   "font": "400 116.875px/133.238px mainFont",
+   "ls": "-3.50625px",
+   "color": "oklab(0.987834 0.00364953 0.00664616 / 0.8)"
+  }
+ ]
+}

@@ -1,0 +1,5671 @@
+{
+ "140629": {
+  "name": "UX Folio",
+  "tagline": "bright lime optimism over a precise, grid-lined path to a better ux career.",
+  "theme": "light",
+  "personality": "optimistic, crisp, career-focused, playful, methodical",
+  "category": [
+   "Web Apps",
+   "Design Tools"
+  ],
+  "style": [
+   "Minimal"
+  ],
+  "colors": [
+   [
+    "UX Black",
+    "#0f0f0f",
+    "Primary brand ink for the logo, hero type, and filled calls to action."
+   ],
+   [
+    "Hiring Lime",
+    "#dcfa37",
+    "Signature promotional banner colour and animated marker-style emphasis."
+   ],
+   [
+    "Signal Magenta",
+    "#e30551",
+    "Reserved status or product-interface accent; not part of the primary landing-page palette."
+   ],
+   [
+    "Paper White",
+    "#ffffff",
+    "Main page, navigation, and trust-strip surface."
+   ],
+   [
+    "Mist Blue",
+    "#f0f6fb",
+    "Very pale supporting surface for subdued product or interface areas."
+   ],
+   [
+    "Soft Canvas",
+    "#fafafa",
+    "Near-white alternate background behind quiet content areas."
+   ],
+   [
+    "Charcoal Copy",
+    "#282a2b",
+    "Secondary dark text and interface ink."
+   ],
+   [
+    "Slate Muted",
+    "#475461",
+    "Muted explanatory copy and subdued UI text."
+   ],
+   [
+    "Cool Grey",
+    "#778390",
+    "Low-emphasis labels, iconography, and inactive text."
+   ],
+   [
+    "Drafting Line",
+    "#e6eaeb",
+    "Fine grid lines, dividers, and low-contrast boundaries."
+   ],
+   [
+    "Steel Border",
+    "#d7dee1",
+    "More visible control borders and content separation."
+   ]
+  ],
+  "type": [
+   [
+    "Bricolage Grotesque",
+    "display",
+    "weights 400, 500, 600, substitute: Space Grotesk"
+   ],
+   [
+    "Inter Tight",
+    "ui",
+    "weights 400, 500, 600, 700, substitute: Inter"
+   ]
+  ],
+  "shape": "radius small controls and compact inputs 4px, primary and secondary buttons 6px, cards and portfolio preview frames 8px, larger feature containers 12px, pills, tags, and circular controls 999px / 50% \u00b7 density comfortable, base unit 4px, max width 1024px.",
+  "motion": "CSS-defined micro-interactions and utility animations provide emphasis; no third-party motion library is present.",
+  "sizes": [
+   "44px, 56px, 64px",
+   "12px, 14px, 16px, 18px"
+  ],
+  "tracking": [
+   "-0.05em to -0.03em",
+   "-0.02em to 0"
+  ],
+  "lh": [
+   "1.02\u20131.12",
+   "1.2\u20131.5"
+  ],
+  "desc": "UXfolio builds confidence through an almost editorially clean conversion page: a white field, faint drafting grid, oversized black promise, and a carefully limited acid-lime accent. The lime appears where attention must land\u2014the report strip and hand-drawn emphasis beneath \u201chired\u201d\u2014while solid black carries navigation and calls to action.\nThe system pairs expressive grotesque display typography with compact, practical UI text. Its centered hero is deliberately spare, then breaks the restraint with overlapping portfolio previews that demonstrate the product in use. Fine cool-grey rules, modest 4\u20138px rounding, and roomy 24\u201360px intervals keep the interface efficient rather than decorative. Trust logos live in a quiet white band below the visual, reinforcing the hiring outcome without competing with the primary action.",
+  "palette": [
+   [
+    "Brand",
+    "UX Black",
+    "#0f0f0f"
+   ],
+   [
+    "Brand",
+    "Hiring Lime",
+    "#dcfa37"
+   ],
+   [
+    "Accent",
+    "Signal Magenta",
+    "#e30551"
+   ],
+   [
+    "Surface",
+    "Paper White",
+    "#ffffff"
+   ],
+   [
+    "Surface",
+    "Mist Blue",
+    "#f0f6fb"
+   ],
+   [
+    "Surface",
+    "Soft Canvas",
+    "#fafafa"
+   ],
+   [
+    "Text",
+    "Charcoal Copy",
+    "#282a2b"
+   ],
+   [
+    "Text",
+    "Slate Muted",
+    "#475461"
+   ],
+   [
+    "Text",
+    "Cool Grey",
+    "#778390"
+   ],
+   [
+    "Border",
+    "Drafting Line",
+    "#e6eaeb"
+   ],
+   [
+    "Border",
+    "Steel Border",
+    "#d7dee1"
+   ]
+  ]
+ },
+ "140630": {
+  "name": "Inflight",
+  "tagline": "dark feedback software with an electric editing glow around a human, product-led demo.",
+  "theme": "dark",
+  "personality": "cinematic, focused, technical, human, polished",
+  "category": [
+   "Web Apps",
+   "Design Tools",
+   "Artificial Intelligence"
+  ],
+  "style": [
+   "Gradients",
+   "Dark"
+  ],
+  "colors": [
+   [
+    "Inflight Violet",
+    "#8B7CFF",
+    "Brand-like selection outline and subtle violet glow around the emphasized word in the hero; approximate from the visible effect."
+   ],
+   [
+    "Feedback Spectrum",
+    "#F52D80",
+    "Hot pink endpoint in the in-product sentiment slider; approximate from the demonstration image."
+   ],
+   [
+    "Signal Lime",
+    "#9CCC27",
+    "Diffuse green portion of the hero atmospheric glow; image-derived and approximate."
+   ],
+   [
+    "Signal Amber",
+    "#D7953A",
+    "Diffuse amber portion of the hero atmospheric glow; image-derived and approximate."
+   ],
+   [
+    "Near Black",
+    "#08090D",
+    "Full-page background and dominant dark field."
+   ],
+   [
+    "Overlay Charcoal",
+    "#222326",
+    "Translucent-looking feedback panels and dark video interface surfaces; approximate from the image."
+   ],
+   [
+    "Cloud White",
+    "#F7F7F8",
+    "Hero headline, primary button fill, logo, and high-emphasis UI."
+   ],
+   [
+    "Muted Silver",
+    "#B8B8C0",
+    "Hero support copy, navigation links, and low-emphasis interface labels."
+   ],
+   [
+    "Smoked Stroke",
+    "#4A4B51",
+    "Fine divisions and borders around the video frame and feedback cards; approximate from the image."
+   ]
+  ],
+  "type": [
+   [
+    "Unknown geometric sans serif",
+    "display",
+    "weights 600, 700, substitute: Inter"
+   ],
+   [
+    "Unknown geometric sans serif",
+    "ui",
+    "weights 400, 500, 600, substitute: Inter"
+   ]
+  ],
+  "shape": "radius primary button 24px (fully pill-like at its 42px height), hero demo/video frame 14px, feedback overlay cards 12px, feedback option rows 6px, play control 50% (circular), selection-outline handles 0px (square control points), navigation items 0px \u00b7 density airy, base unit 8px, max width 856px for the hero media; approximately 808px for the headline block.",
+  "motion": "No motion implementation, timing values, or reduced-motion handling was evidenced; treat the visible composition as still.",
+  "sizes": [
+   "64px, 24px, 14px",
+   "12px, 14px, 16px"
+  ],
+  "tracking": [
+   "-0.05em on display; near 0 on UI text",
+   "0 to 0.01em"
+  ],
+  "lh": [
+   "1.0\u20131.3",
+   "1.2\u20131.5"
+  ],
+  "desc": "Inflight frames prototype feedback as a focused, high-stakes workflow rather than a dense dashboard. A nearly black canvas gives the central promise and demonstration video unusual authority, while a blurred green-to-amber halo makes the hero feel active without turning the page into a multicolour interface.\nTypography is direct, broad, and sans serif: the oversized white headline is the primary visual object, with restrained navigation and supporting copy kept small and quiet. The product proof is a large rounded video surface, overlaid with translucent dark feedback panels and a crisp white play control. Surface separation comes from soft borders, frosted overlays, and glow\u2014not cards, shadows, or decorative chrome. Colour is tightly rationed to the video feedback spectrum and the selection-outline motif.",
+  "palette": [
+   [
+    "Brand",
+    "Inflight Violet",
+    "#8b7cff"
+   ],
+   [
+    "Accent",
+    "Feedback Spectrum",
+    "#f52d80"
+   ],
+   [
+    "Accent",
+    "Signal Lime",
+    "#9ccc27"
+   ],
+   [
+    "Accent",
+    "Signal Amber",
+    "#d7953a"
+   ],
+   [
+    "Surface",
+    "Near Black",
+    "#08090d"
+   ],
+   [
+    "Surface",
+    "Overlay Charcoal",
+    "#222326"
+   ],
+   [
+    "Text",
+    "Cloud White",
+    "#f7f7f8"
+   ],
+   [
+    "Text",
+    "Muted Silver",
+    "#b8b8c0"
+   ],
+   [
+    "Border",
+    "Smoked Stroke",
+    "#4a4b51"
+   ]
+  ]
+ },
+ "140631": {
+  "name": "Planes",
+  "tagline": "electric blue atmosphere frames a precise, agent-ready dark interface.",
+  "theme": "dark",
+  "personality": "cinematic, technical, luminous, precise, futuristic",
+  "category": [
+   "Development Tools",
+   "Artificial Intelligence",
+   "Catalog"
+  ],
+  "style": [
+   "Gradients",
+   "Animated",
+   "Dark"
+  ],
+  "colors": [
+   [
+    "Planes White",
+    "#fafafa",
+    "Primary brand foreground for the hero mark, headline, and light call-to-action surface."
+   ],
+   [
+    "Signal Blue",
+    "#3080ff",
+    "Saturated blue used within luminous interface accents and component states."
+   ],
+   [
+    "Aurora Blue",
+    "#173a67",
+    "Approximate image-derived navy-blue glow behind the hero mark; use only as a diffuse gradient field."
+   ],
+   [
+    "Warm Specimen",
+    "#f7e7b8",
+    "Warm cream highlight used in showcased component treatments, not as a general UI fill."
+   ],
+   [
+    "Alert Red",
+    "#fb2c36",
+    "High-contrast red reserved for alert or interactive component examples."
+   ],
+   [
+    "Obsidian",
+    "#09090b",
+    "Deepest page ground and lower-hero fade."
+   ],
+   [
+    "Graphite Panel",
+    "#18181b",
+    "Primary dark panel, button, and navigation surface."
+   ],
+   [
+    "Midnight Navy",
+    "#0f172a",
+    "Blue-black atmospheric surface supporting the hero backdrop."
+   ],
+   [
+    "Chrome White",
+    "#f4f4f5",
+    "High-emphasis text and light control foreground."
+   ],
+   [
+    "Muted Zinc",
+    "#9f9fa9",
+    "Secondary body copy, utility text, and subdued navigation labels."
+   ],
+   [
+    "Soft Zinc",
+    "#d4d4d8",
+    "Elevated secondary text and quiet icon treatment."
+   ],
+   [
+    "Hairline Zinc",
+    "#3f3f46",
+    "Low-contrast outlines around dark controls and panels."
+   ]
+  ],
+  "type": [
+   [
+    "Geist",
+    "display",
+    "weights 400, 500, 600, 700, 800, 900, substitute: Inter"
+   ],
+   [
+    "Geist Mono",
+    "mono",
+    "weights 400, 500, 600, 700, 800, 900, substitute: JetBrains Mono"
+   ]
+  ],
+  "shape": "radius inputs 6px, buttons 8px, cards 18px, feature panels 24px, large showcase frames 26px, pills and keyboard-key capsules 9999px, images and media masks 18px, nav items 6px \u00b7 density comfortable, base unit 4px, max width 1440px.",
+  "motion": "CSS keyframe motion delivers the aurora, scanline, flare, caret, pricing, and numeric details; no JavaScript animation library is detected.",
+  "sizes": [
+   "12px, 14px, 16px, 20px, 56px, 64px",
+   "10px, 11px, 12px, 14px"
+  ],
+  "tracking": [
+   "-0.055em on display copy; -0.02em to 0 on UI and body text",
+   "0\u20130.02em"
+  ],
+  "lh": [
+   "1.0\u20131.5",
+   "1.2\u20131.5"
+  ],
+  "desc": "Planes stages a developer-tool landing page as a dark, atmospheric product reveal. A near-black interface recedes behind a full-bleed navy aurora, while a sharp white geometric mark becomes the visual source of the page\u2019s blue light. Colour is deliberately scarce: white carries the primary action and headline, muted zinc supports navigation and explanatory copy, and occasional warm, red, and blue values belong to component demonstrations rather than the core hero.\nGeist gives the system an unmistakably contemporary product voice: tightly set, oversized, heavy headlines contrast with compact interface text and technical Geist Mono labels. Surfaces stay almost flat and dark, separated by faint charcoal borders rather than prominent elevation. Compact navigation, paired rectangular CTAs, small status text, and framework marks keep the large central composition grounded in implementation detail.",
+  "palette": [
+   [
+    "Brand",
+    "Planes White",
+    "#fafafa"
+   ],
+   [
+    "Brand",
+    "Signal Blue",
+    "#3080ff"
+   ],
+   [
+    "Brand",
+    "Aurora Blue",
+    "#173a67"
+   ],
+   [
+    "Accent",
+    "Warm Specimen",
+    "#f7e7b8"
+   ],
+   [
+    "Accent",
+    "Alert Red",
+    "#fb2c36"
+   ],
+   [
+    "Surface",
+    "Obsidian",
+    "#09090b"
+   ],
+   [
+    "Surface",
+    "Graphite Panel",
+    "#18181b"
+   ],
+   [
+    "Surface",
+    "Midnight Navy",
+    "#0f172a"
+   ],
+   [
+    "Text",
+    "Chrome White",
+    "#f4f4f5"
+   ],
+   [
+    "Text",
+    "Muted Zinc",
+    "#9f9fa9"
+   ],
+   [
+    "Text",
+    "Soft Zinc",
+    "#d4d4d8"
+   ],
+   [
+    "Border",
+    "Hairline Zinc",
+    "#3f3f46"
+   ]
+  ]
+ },
+ "140633": {
+  "name": "Meltkit",
+  "tagline": "midnight gradient studio where playful colour bursts through a disciplined, app-like frame.",
+  "theme": "dark",
+  "personality": "playful, technical, luminous, compact, tactile",
+  "category": [
+   "Design Tools",
+   "Catalog"
+  ],
+  "style": [
+   "Animated",
+   "Colorful",
+   "Dark"
+  ],
+  "colors": [
+   [
+    "Studio Black",
+    "#0B0B0B",
+    "Primary page background and dominant dark canvas."
+   ],
+   [
+    "Gradient Rose",
+    "#FDD4F0",
+    "Light pink stop in hero lettering and colourful generated backgrounds."
+   ],
+   [
+    "Gradient Iris",
+    "#A9B6FF",
+    "Periwinkle gradient stop used in display colour treatments."
+   ],
+   [
+    "Gradient Gold",
+    "#E7D98B",
+    "Warm yellow highlight in the hero display gradient."
+   ],
+   [
+    "Gradient Orchid",
+    "#E0ACF6",
+    "Violet highlight for expressive gradient artwork."
+   ],
+   [
+    "Gradient Sky",
+    "#B8DCFB",
+    "Cool blue stop in background artwork and display colour."
+   ],
+   [
+    "Charcoal Panel",
+    "#1F1F1F",
+    "Dark secondary controls and inset dark surfaces."
+   ],
+   [
+    "Near Black",
+    "#171717",
+    "Subtle dark surface separation on the page."
+   ],
+   [
+    "Cloud",
+    "#F4F4F4",
+    "Primary editor surface, prominent buttons and light UI panels."
+   ],
+   [
+    "Soft Silver",
+    "#EAEAEA",
+    "Muted light controls and secondary editor fills."
+   ],
+   [
+    "Ink",
+    "#111111",
+    "High-contrast text on light controls and editor surfaces."
+   ],
+   [
+    "Muted Grey",
+    "#777777",
+    "Supporting labels, low-emphasis explanatory text and icons."
+   ],
+   [
+    "Pale Border",
+    "#DEDEDE",
+    "Fine separation between light editor rows, tiles and controls."
+   ]
+  ],
+  "type": [
+   [
+    "Geist",
+    "ui",
+    "weights 100, 400, 500, 600, 700, 800, 900, substitute: Inter"
+   ],
+   [
+    "Gamja Flower",
+    "other",
+    "weights 400, substitute: Gamja Flower"
+   ]
+  ],
+  "shape": "radius small inputs, compact editor rows and utility controls 3px, standard controls and buttons var(--radius-sm) (exact resolved value not exposed), editor panels and image tiles 17px\u201320px, large preview panels and feature cards 22px, top corners of framed application previews 22px 0 0 0, purchase cta and status pills 999px, round icon buttons and play control 50% \u00b7 density comfortable, base unit 8px, max width 1080px.",
+  "motion": "Subtle interface feedback and opacity/transform reveals support the animated-product premise without a detected motion library.",
+  "sizes": [
+   "12px, 14px, 16px, 44px",
+   "12px, 14px"
+  ],
+  "tracking": [
+   "approximately -0.04em in large display text; normal to slightly tight elsewhere",
+   "normal"
+  ],
+  "lh": [
+   "1.1\u20131.5",
+   "1.1\u20131.3"
+  ],
+  "desc": "MeltKit frames a colourful background-making tool inside a nearly black product stage. The landing experience begins in a tightly centred hero, then opens into a full-width, pastel animated-looking artwork behind a crisp application preview. Saturated colour belongs primarily to gradients, presets and generated imagery; the interface itself stays quiet, pale and highly legible.\nGeist gives the product and interface a clean contemporary voice, while Gamja Flower appears as a small hand-drawn annotation accent. Large gradient-filled hero type creates the emotional hook, balanced by restrained body copy and a plain pill purchase button. Rounded panels, subtle light-grey boundaries and soft visual depth make the editor feel approachable without turning the overall system into a glossy SaaS dashboard.",
+  "palette": [
+   [
+    "Brand",
+    "Studio Black",
+    "#0b0b0b"
+   ],
+   [
+    "Brand",
+    "Gradient Rose",
+    "#fdd4f0"
+   ],
+   [
+    "Brand",
+    "Gradient Iris",
+    "#a9b6ff"
+   ],
+   [
+    "Accent",
+    "Gradient Gold",
+    "#e7d98b"
+   ],
+   [
+    "Accent",
+    "Gradient Orchid",
+    "#e0acf6"
+   ],
+   [
+    "Accent",
+    "Gradient Sky",
+    "#b8dcfb"
+   ],
+   [
+    "Surface",
+    "Charcoal Panel",
+    "#1f1f1f"
+   ],
+   [
+    "Surface",
+    "Near Black",
+    "#171717"
+   ],
+   [
+    "Surface",
+    "Cloud",
+    "#f4f4f4"
+   ],
+   [
+    "Surface",
+    "Soft Silver",
+    "#eaeaea"
+   ],
+   [
+    "Text",
+    "Ink",
+    "#111111"
+   ],
+   [
+    "Text",
+    "Muted Grey",
+    "#777777"
+   ],
+   [
+    "Border",
+    "Pale Border",
+    "#dedede"
+   ]
+  ]
+ },
+ "143600": {
+  "name": "Jana",
+  "tagline": "quiet developer minimalism in a black, finely ruled column where technical work reads with editorial clarity.",
+  "theme": "dark",
+  "personality": "restrained, technical, precise, quiet, personal",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "Paper White",
+    "#ffffff",
+    "Primary headings, active text, strong links, and high-contrast foreground details on the dark canvas."
+   ],
+   [
+    "Signal Blue",
+    "#0072f5",
+    "Active experience-timeline node and focused technical-state accent."
+   ],
+   [
+    "Project Green",
+    "#16a34a",
+    "Green project identity tile and positive-status accent."
+   ],
+   [
+    "Success Mint",
+    "#3fb950",
+    "Secondary success or code-status accent where a brighter green is needed."
+   ],
+   [
+    "Alert Red",
+    "#dc2626",
+    "Reserved error or destructive-state accent; do not use decoratively."
+   ],
+   [
+    "Ember Orange",
+    "#d97706",
+    "Reserved warning-state accent."
+   ],
+   [
+    "Violet Note",
+    "#9333ea",
+    "Occasional categorical accent for snippets or code-related metadata."
+   ],
+   [
+    "True Black",
+    "#000000",
+    "Primary page canvas; inferred from the dominant rendered background."
+   ],
+   [
+    "Ink Surface",
+    "#0a0a0a",
+    "Subtle dark surface or elevated dark-region tone."
+   ],
+   [
+    "Soft White",
+    "#fafafa",
+    "Softer high-emphasis foreground and pale UI states."
+   ],
+   [
+    "Muted Silver",
+    "#a1a1a1",
+    "Body copy, role subtitles, navigation, dates, and subdued links."
+   ],
+   [
+    "Quiet Gray",
+    "#8f8f8f",
+    "Secondary metadata and low-emphasis text."
+   ],
+   [
+    "Rule Charcoal",
+    "#242424",
+    "Dotted section dividers, timeline stems, and low-contrast boundaries."
+   ],
+   [
+    "Subtle Border",
+    "#262626",
+    "Secondary control and surface outlines."
+   ]
+  ],
+  "type": [
+   [
+    "GeistSans",
+    "body",
+    "weights 400, 500, 600, 700, substitute: Inter"
+   ],
+   [
+    "GeistMono",
+    "mono",
+    "weights 400, 500, 600, substitute: Roboto Mono"
+   ]
+  ],
+  "shape": "radius page sections and timeline rows 0px, text links and navigation items 0px, project icon tiles 12px, small controls and compact badges 6px, standard inputs or buttons when required 8px, larger media or feature panels 12px, pills 9999px \u00b7 density comfortable, base unit 4px, max width 640px.",
+  "motion": "Subtle Motion-driven rise, pop, and fade reveals with fast color feedback; reduced-motion preferences are explicitly handled.",
+  "sizes": [
+   "14px, 16px, 18px, 24px",
+   "12px, 13px, 14px"
+  ],
+  "tracking": [
+   "normal",
+   "normal"
+  ],
+  "lh": [
+   "1.4\u20131.65",
+   "1.4\u20131.5"
+  ],
+  "desc": "Jana uses a near-black personal-site shell with one narrow reading column, letting r\u00e9sum\u00e9 content, writing, and small project records carry the page. Hairline dotted rules divide the page into patient vertical chapters, while the experience timeline turns employment history into a technical diagram rather than a conventional card grid.\nColour is intentionally scarce: white establishes hierarchy, muted grays support metadata and body copy, and blue marks the active timeline state. Project marks introduce small, contained fields of periwinkle and green without changing the monochrome page. Geist Sans gives headings and prose a plainspoken, modern voice; Geist Mono is reserved for compact technical labels. Surfaces remain flat, square, and unshadowed, separated by spacing, rules, and tonal contrast.",
+  "palette": [
+   [
+    "Brand",
+    "Paper White",
+    "#ffffff"
+   ],
+   [
+    "Accent",
+    "Signal Blue",
+    "#0072f5"
+   ],
+   [
+    "Accent",
+    "Project Green",
+    "#16a34a"
+   ],
+   [
+    "Accent",
+    "Success Mint",
+    "#3fb950"
+   ],
+   [
+    "Accent",
+    "Alert Red",
+    "#dc2626"
+   ],
+   [
+    "Accent",
+    "Ember Orange",
+    "#d97706"
+   ],
+   [
+    "Accent",
+    "Violet Note",
+    "#9333ea"
+   ],
+   [
+    "Surface",
+    "True Black",
+    "#000000"
+   ],
+   [
+    "Surface",
+    "Ink Surface",
+    "#0a0a0a"
+   ],
+   [
+    "Text",
+    "Soft White",
+    "#fafafa"
+   ],
+   [
+    "Text",
+    "Muted Silver",
+    "#a1a1a1"
+   ],
+   [
+    "Text",
+    "Quiet Gray",
+    "#8f8f8f"
+   ],
+   [
+    "Border",
+    "Rule Charcoal",
+    "#242424"
+   ],
+   [
+    "Border",
+    "Subtle Border",
+    "#262626"
+   ]
+  ]
+ },
+ "143601": {
+  "name": "AskAiRank",
+  "tagline": "dark ai-search observatory where editorial type meets luminous, live-ranking telemetry.",
+  "theme": "dark",
+  "personality": "analytical, luminous, editorial, technical, confident",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "Rank Violet",
+    "#4B4FE0",
+    "Primary product identity, active states, and violet edge of the hero input glow."
+   ],
+   [
+    "Indigo Signal",
+    "#6366F1",
+    "Secondary brand highlight for focus rings, charts, and cool gradient transitions."
+   ],
+   [
+    "Orchid Beam",
+    "#7C5CFA",
+    "Purple gradient stop and selected-data emphasis."
+   ],
+   [
+    "Sky Query",
+    "#38BDF8",
+    "Blue gradient stop, chart series, and AI-platform signal accents."
+   ],
+   [
+    "Positive Mint",
+    "#4ADE80",
+    "Positive sentiment, upward change, visibility progress, and successful states."
+   ],
+   [
+    "Citation Gold",
+    "#FACC15",
+    "Citation metrics, rank highlights, and warm chart accents."
+   ],
+   [
+    "Alert Pink",
+    "#EC4899",
+    "Small contrasting gradient endpoint and negative/sentiment detail."
+   ],
+   [
+    "Night Canvas",
+    "#0E0D16",
+    "Main page background and deepest visual field."
+   ],
+   [
+    "Panel Charcoal",
+    "#17191C",
+    "Dashboard panels, floating metric cards, and navigation surfaces."
+   ],
+   [
+    "Violet Recess",
+    "#1C1840",
+    "Subtle purple-tinted selected or decorative dark surface."
+   ],
+   [
+    "Cloud White",
+    "#FEFEFE",
+    "Primary headline, primary button fill, and highest-emphasis text."
+   ],
+   [
+    "Muted Graphite",
+    "#A3A6AF",
+    "Supporting copy, secondary navigation, placeholders, and low-priority metrics."
+   ],
+   [
+    "Quiet Line",
+    "#E4E4E7",
+    "Light button text/surface contrast and bright-border reference; use sparingly on the dark UI."
+   ],
+   [
+    "Dark Divider",
+    "#15131F",
+    "Low-contrast panel outlines, nav dividers, and grid-adjacent separators."
+   ]
+  ],
+  "type": [
+   [
+    "Geist Variable",
+    "display",
+    "weights 400, 500, 600, 700, substitute: Manrope"
+   ],
+   [
+    "Inter Variable",
+    "body",
+    "weights 400, 500, 600, 700, substitute: Inter"
+   ],
+   [
+    "Geist Mono",
+    "mono",
+    "weights 400, 500, 600, substitute: IBM Plex Mono"
+   ]
+  ],
+  "shape": "radius hero domain input 9999px, primary cta inside hero input 999px, navigation sign-in button 999px, floating metric cards 16px, dashboard application frame 24px, standard dashboard cards 12px, inputs and compact controls 10px, tags, status chips, and avatars 50% or 9999px \u00b7 density comfortable, base unit 4px, max width 1180px.",
+  "motion": "CSS-driven micro-motion and hero telemetry animation; no external animation library is detected.",
+  "sizes": [
+   "16px, 18px, 20px, 24px, 32px, 48px, 64px, 72px",
+   "12px, 13px, 14px, 16px, 18px, 20px",
+   "10px, 11px, 12px, 13px"
+  ],
+  "tracking": [
+   "-0.04em to 0",
+   "-0.02em to 0.01em",
+   "0 to 0.04em"
+  ],
+  "lh": [
+   "1.0\u20131.25",
+   "1.35\u20131.6",
+   "1.2\u20131.4"
+  ],
+  "desc": "AskAiRank frames SaaS visibility measurement as a premium intelligence product. A nearly black interface, restrained chrome, fine grid backdrop, and floating evidence cards create depth without abandoning the discipline of a dashboard. Violet and electric blue provide the product signature; green, yellow, pink, and red remain reserved for scores, sentiment, and status signals.\nThe type system pairs large, high-contrast-looking Geist display composition with compact Inter interface text and Geist Mono for data-like labels. Surfaces are dark charcoal panels with quiet borders and generous 10\u201324px rounding. The hero is a centered command: oversized headline, explanatory copy, and an iridescent outlined domain field, surrounded by animated metric fragments that make the product\u2019s monitoring promise tangible.",
+  "palette": [
+   [
+    "Brand",
+    "Rank Violet",
+    "#4b4fe0"
+   ],
+   [
+    "Brand",
+    "Indigo Signal",
+    "#6366f1"
+   ],
+   [
+    "Accent",
+    "Orchid Beam",
+    "#7c5cfa"
+   ],
+   [
+    "Accent",
+    "Sky Query",
+    "#38bdf8"
+   ],
+   [
+    "Accent",
+    "Positive Mint",
+    "#4ade80"
+   ],
+   [
+    "Accent",
+    "Citation Gold",
+    "#facc15"
+   ],
+   [
+    "Accent",
+    "Alert Pink",
+    "#ec4899"
+   ],
+   [
+    "Surface",
+    "Night Canvas",
+    "#0e0d16"
+   ],
+   [
+    "Surface",
+    "Panel Charcoal",
+    "#17191c"
+   ],
+   [
+    "Surface",
+    "Violet Recess",
+    "#1c1840"
+   ],
+   [
+    "Text",
+    "Cloud White",
+    "#fefefe"
+   ],
+   [
+    "Text",
+    "Muted Graphite",
+    "#a3a6af"
+   ],
+   [
+    "Border",
+    "Quiet Line",
+    "#e4e4e7"
+   ],
+   [
+    "Border",
+    "Dark Divider",
+    "#15131f"
+   ]
+  ]
+ },
+ "143602": {
+  "name": "ToDowl",
+  "tagline": "quiet productivity software in a dark room, where coral urgency warms precise, near-black workspaces.",
+  "theme": "dark",
+  "personality": "focused, quiet, technical, warmly optimistic, polished",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "ToDowl Coral",
+    "#ff6a73",
+    "Primary brand and call-to-action fill; also begins the warm hero headline emphasis."
+   ],
+   [
+    "Hot Pink",
+    "#ff4d8d",
+    "CTA gradient endpoint and strongest warm emphasis."
+   ],
+   [
+    "Indigo Signal",
+    "#6366f1",
+    "Active tabs, checkboxes, selected interface states, and product accents."
+   ],
+   [
+    "Orange Marker",
+    "#f97316",
+    "Priority flags, project markers, and small status accents."
+   ],
+   [
+    "Success Green",
+    "#47cd89",
+    "Small positive project/status indicator."
+   ],
+   [
+    "App Blue",
+    "#3b82f6",
+    "Secondary informational indicator within the workspace."
+   ],
+   [
+    "Obsidian",
+    "#070708",
+    "Primary page ground and deepest application surface."
+   ],
+   [
+    "Charcoal Panel",
+    "#1a1a1a",
+    "Raised tabs, cards, and dark UI panel surfaces."
+   ],
+   [
+    "Hero Wine Glow",
+    "#281317",
+    "Approximate image/gradient-derived burgundy ambience behind the hero; not a declared flat CSS colour."
+   ],
+   [
+    "Paper White",
+    "#ffffff",
+    "High-emphasis headings, primary button text, and bright UI labels."
+   ],
+   [
+    "Muted Silver",
+    "#94a3b8",
+    "Secondary navigation, metadata, and subdued interface copy."
+   ],
+   [
+    "Soft Gray",
+    "#6b6b6b",
+    "Low-emphasis supporting copy and inactive UI detail."
+   ],
+   [
+    "Graphite Edge",
+    "#0e0e10",
+    "Subtle dark-on-dark dividers and app-window boundaries."
+   ],
+   [
+    "Pale Edge",
+    "#f0f0f0",
+    "Light-theme or inverted-surface border treatment."
+   ]
+  ],
+  "type": [
+   [
+    "Inter",
+    "body",
+    "weights 100, 400, 500, 600, 700, 800, 900, substitute: Inter"
+   ],
+   [
+    "Geist",
+    "ui",
+    "weights 400, 500, 600, 700, substitute: Geist"
+   ],
+   [
+    "JetBrains Mono",
+    "mono",
+    "weights 400, 500, substitute: JetBrains Mono"
+   ]
+  ],
+  "shape": "radius small controls, checkboxes, and compact inputs 5px, buttons and standard inputs 12px, cards and product-interface panels 16px, large feature or hero containers var(--radius-xl) / 16px, pills, tabs, status chips, and cta capsules 999px / var(--radius-pill), nav items 12px \u00b7 density comfortable, base unit 4px, max width 1200px.",
+  "motion": "CSS-only motion supports an animated hero workspace and responsive micro-interactions; reduced-motion handling is present.",
+  "sizes": [
+   "12px, 14px, 16px, 18px, 20px, 24px, 32px, 56px",
+   "12px, 14px, 16px, 18px",
+   "12px, 14px"
+  ],
+  "tracking": [
+   "-0.04em on large display text; normal to slight negative tracking elsewhere",
+   "-0.01em to 0",
+   "0"
+  ],
+  "lh": [
+   "1.2\u20131.6",
+   "1.25\u20131.5",
+   "1.4\u20131.5"
+  ],
+  "desc": "ToDowl frames an all-in-one productivity workspace as a calm, dark operating surface. The marketing page gives its greatest contrast to a centered, oversized Inter headline, while the product interface arrives as a large, slightly theatrical dark application window below it. A diffuse burgundy-to-violet glow is reserved for the hero atmosphere rather than repeated across every component.\nColour is functional inside the app: indigo identifies active controls and checked tasks, while orange, green, blue, and violet distinguish small project states. Rounded dark panels, hairline borders, compact iconography, and tightly measured rows make the interface feel orderly without becoming severe. Inter carries nearly all readable content; Geist can support polished UI details, and monospace appears only for code-like or metadata moments. Bright coral-to-pink gradients belong to primary calls to action and emphasized headline language.",
+  "palette": [
+   [
+    "Brand",
+    "ToDowl Coral",
+    "#ff6a73"
+   ],
+   [
+    "Brand",
+    "Hot Pink",
+    "#ff4d8d"
+   ],
+   [
+    "Accent",
+    "Indigo Signal",
+    "#6366f1"
+   ],
+   [
+    "Accent",
+    "Orange Marker",
+    "#f97316"
+   ],
+   [
+    "Accent",
+    "Success Green",
+    "#47cd89"
+   ],
+   [
+    "Accent",
+    "App Blue",
+    "#3b82f6"
+   ],
+   [
+    "Surface",
+    "Obsidian",
+    "#070708"
+   ],
+   [
+    "Surface",
+    "Charcoal Panel",
+    "#1a1a1a"
+   ],
+   [
+    "Surface",
+    "Hero Wine Glow",
+    "#281317"
+   ],
+   [
+    "Text",
+    "Paper White",
+    "#ffffff"
+   ],
+   [
+    "Text",
+    "Muted Silver",
+    "#94a3b8"
+   ],
+   [
+    "Text",
+    "Soft Gray",
+    "#6b6b6b"
+   ],
+   [
+    "Border",
+    "Graphite Edge",
+    "#0e0e10"
+   ],
+   [
+    "Border",
+    "Pale Edge",
+    "#f0f0f0"
+   ]
+  ]
+ },
+ "143603": {
+  "name": "Harish Reddy Gudi",
+  "tagline": "solitary words in a near-black field, warmed by ivory type and a single leaf-green breath.",
+  "theme": "dark",
+  "personality": "contemplative, editorial, restrained, intimate, artful",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "Solitude Green",
+    "#83AE69",
+    "Signature emphasis for the word \u201calone\u201d and its closing period; approximate from the rendered hero."
+   ],
+   [
+    "Moss Ink",
+    "#607957",
+    "Muted green used for subtle identity-mark detail; approximate from the rendered mark."
+   ],
+   [
+    "Night Room",
+    "#080A08",
+    "Dominant full-page background; approximate from the rendered flat field."
+   ],
+   [
+    "Charcoal Veil",
+    "#10130F",
+    "Slightly lifted dark tone for understated peripheral details; approximate from the rendered page."
+   ],
+   [
+    "Paper Hush",
+    "#F0F0EB",
+    "Primary headline text."
+   ],
+   [
+    "Faded Paper",
+    "#B7B7AE",
+    "Italic supporting line and low-emphasis text."
+   ],
+   [
+    "Quiet Chrome",
+    "#92958E",
+    "Small uppercase navigation text."
+   ],
+   [
+    "Ghost Line",
+    "#30352F",
+    "Hairline border on the circular monogram and lower scroll indicator."
+   ]
+  ],
+  "type": [
+   [
+    "Unknown high-contrast editorial serif",
+    "display",
+    "weights 400, substitute: Cormorant Garamond"
+   ],
+   [
+    "Unknown restrained grotesk sans",
+    "ui",
+    "weights 400, substitute: Inter"
+   ]
+  ],
+  "shape": "radius circular monogram mark 50%, buttons 0px, inputs 0px, cards 0px, images 0px, navigation items 0px \u00b7 density airy, base unit 8px, max width 1240px.",
+  "motion": "No motion system, animation library, timing value, or reduced-motion handling is evidenced.",
+  "sizes": [
+   "28px, 84px, 128px",
+   "11px"
+  ],
+  "tracking": [
+   "-0.04em to 0em",
+   "0.14em"
+  ],
+  "lh": [
+   "0.9\u20131.25",
+   "1.2"
+  ],
+  "desc": "This is a deliberately sparse personal-portfolio system built around a large editorial statement rather than a conventional content grid. A near-black canvas leaves most of the viewport empty, turning the left-aligned hero copy into the primary composition. Small, widely spaced navigation and a circular monogram sit quietly at the perimeter.\nColour is tightly rationed: warm off-white carries the main message while muted botanical green marks one emotionally loaded word and its terminal period. High-contrast serif typography gives the headline and italic subline an authored, literary voice; the navigation switches to a fine uppercase sans for restraint. Surfaces are flat and uncarded, with only faint hairline details separating the identity mark and lower scroll cue from the background.",
+  "palette": [
+   [
+    "Brand",
+    "Solitude Green",
+    "#83ae69"
+   ],
+   [
+    "Accent",
+    "Moss Ink",
+    "#607957"
+   ],
+   [
+    "Surface",
+    "Night Room",
+    "#080a08"
+   ],
+   [
+    "Surface",
+    "Charcoal Veil",
+    "#10130f"
+   ],
+   [
+    "Text",
+    "Paper Hush",
+    "#f0f0eb"
+   ],
+   [
+    "Text",
+    "Faded Paper",
+    "#b7b7ae"
+   ],
+   [
+    "Text",
+    "Quiet Chrome",
+    "#92958e"
+   ],
+   [
+    "Border",
+    "Ghost Line",
+    "#30352f"
+   ]
+  ]
+ },
+ "143604": {
+  "name": "Authier",
+  "tagline": "quiet encryption software in a near-black vault, where mint signals trust and action.",
+  "theme": "dark",
+  "personality": "secure, precise, technical, calm, approachable",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "Vault Mint",
+    "#69e6cc",
+    "Primary brand signal, highlighted hero words, primary buttons, status dots, and trusted-device confirmation."
+   ],
+   [
+    "Signal Teal",
+    "#1fd7d0",
+    "Deeper turquoise accent for key iconography and mint tonal variation."
+   ],
+   [
+    "Success Fern",
+    "#66d18b",
+    "Small success and active-state indicator within the product interface."
+   ],
+   [
+    "Danger Coral",
+    "#ef745b",
+    "Window-control detail and limited warning/error notation."
+   ],
+   [
+    "Vault Black",
+    "#070a0a",
+    "Page background and dominant dark field."
+   ],
+   [
+    "Ink Panel",
+    "#0a0f0f",
+    "Raised application regions and dark control fills."
+   ],
+   [
+    "Graphite Surface",
+    "#121919",
+    "Product-window body, cards, and layered content surfaces."
+   ],
+   [
+    "Deep Teal Surface",
+    "#0d1313",
+    "Secondary panels, button fills, and subtle surface layering."
+   ],
+   [
+    "Porcelain",
+    "#f3eee5",
+    "Brightest headline and high-emphasis UI text."
+   ],
+   [
+    "Mist",
+    "#d9e1df",
+    "Standard body copy and secondary light text."
+   ],
+   [
+    "Muted Sage",
+    "#66716f",
+    "Supporting labels, metadata, and subdued interface text."
+   ],
+   [
+    "Slate Edge",
+    "#384441",
+    "Fine borders around controls, cards, and product-window layers."
+   ]
+  ],
+  "type": [
+   [
+    "Inter",
+    "ui",
+    "weights 400, 500, 600, 700, 800, substitute: Inter"
+   ]
+  ],
+  "shape": "radius small icons and compact product controls 8px, buttons, input fields, and nav action 10px, cards and credential rows 12px, floating approval notification and application window 14px, status dots, avatars, and circular icon buttons 50%, security chip 99px \u00b7 density comfortable, base unit 4px, max width 760px.",
+  "motion": "Restrained UI transitions support gentle ambient floating in the hero product scene.",
+  "sizes": [
+   "12px, 13px, 14px, 16px, 18px, 20px, 72px"
+  ],
+  "tracking": [
+   "-0.05em on display; -0.02em to 0 on UI/body; 0.14em on eyebrow labels"
+  ],
+  "lh": [
+   "1.1\u20131.65"
+  ],
+  "desc": "Authier uses an almost-black interface to make password security feel composed rather than alarmist. A narrow editorial container holds a split hero: oversized, tightly set messaging at left and a dimensional product-window illustration at right. Fine charcoal borders, layered dark panels, and restrained glows separate surfaces without breaking the nocturnal field.\nMint is the sole active signal, appearing in the logo tile, key headline phrase, status dots, primary calls to action, and approval indicators. Inter carries every voice, from dense navigation labels to the heavy hero display. Corners are softly rounded but not playful; small UI objects sit at 8\u201312px while floating product panels use larger 12\u201314px rounding. Gentle looping float and flow animations give the vault illustration a live-system quality.",
+  "palette": [
+   [
+    "Brand",
+    "Vault Mint",
+    "#69e6cc"
+   ],
+   [
+    "Accent",
+    "Signal Teal",
+    "#1fd7d0"
+   ],
+   [
+    "Accent",
+    "Success Fern",
+    "#66d18b"
+   ],
+   [
+    "Accent",
+    "Danger Coral",
+    "#ef745b"
+   ],
+   [
+    "Surface",
+    "Vault Black",
+    "#070a0a"
+   ],
+   [
+    "Surface",
+    "Ink Panel",
+    "#0a0f0f"
+   ],
+   [
+    "Surface",
+    "Graphite Surface",
+    "#121919"
+   ],
+   [
+    "Surface",
+    "Deep Teal Surface",
+    "#0d1313"
+   ],
+   [
+    "Text",
+    "Porcelain",
+    "#f3eee5"
+   ],
+   [
+    "Text",
+    "Mist",
+    "#d9e1df"
+   ],
+   [
+    "Text",
+    "Muted Sage",
+    "#66716f"
+   ],
+   [
+    "Border",
+    "Slate Edge",
+    "#384441"
+   ]
+  ]
+ },
+ "143605": {
+  "name": "Motion Grid",
+  "tagline": "black-stage motion maker where bright template fragments orbit a bold, practical invitation.",
+  "theme": "dark",
+  "personality": "kinetic, editorial, minimal, playful, high-contrast",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "Signal Red",
+    "#ff2c2c",
+    "Occasional high-energy accent, primarily within promotional/template artwork."
+   ],
+   [
+    "Interface Blue",
+    "#3898ec",
+    "Sparse interactive/system accent."
+   ],
+   [
+    "Ink Stage",
+    "#0a0a0a",
+    "Primary page and hero background."
+   ],
+   [
+    "Carbon",
+    "#111111",
+    "Raised dark controls and subtle surface separation."
+   ],
+   [
+    "Soft White",
+    "#f8f9fb",
+    "Primary foreground, light button fill, and strongest text."
+   ],
+   [
+    "Mist",
+    "#f2f2f2",
+    "Light secondary foreground and pale UI surfaces."
+   ],
+   [
+    "Muted Grey",
+    "#999999",
+    "Supporting copy and subdued interface labels."
+   ],
+   [
+    "Graphite",
+    "#222222",
+    "Dark boundaries between controls and surfaces."
+   ],
+   [
+    "Silver Line",
+    "#cccccc",
+    "Borders on light or inverted UI treatments."
+   ]
+  ],
+  "type": [
+   [
+    "Euclidcircularb",
+    "ui",
+    "weights 400, 500, substitute: DM Sans"
+   ],
+   [
+    "Garnett",
+    "display",
+    "weights 700, substitute: Plus Jakarta Sans"
+   ],
+   [
+    "Verdana",
+    "other",
+    "weights 400, substitute: Verdana"
+   ]
+  ],
+  "shape": "radius primary and secondary cta buttons 100px, pro access pill 100px, template/image tiles 8px, standard cards and panels 16px, inputs and compact controls 10px, small tags and utility chips 20px, circular icon buttons 50% \u00b7 density comfortable, base unit 10px, max width 1200px.",
+  "motion": "Webflow Interactions drives short UI transitions and continuous, transform-led preview loops; reduced-motion handling is present.",
+  "sizes": [
+   "14px, 16px, 18px",
+   "56px, 72px",
+   "14px"
+  ],
+  "tracking": [
+   "normal",
+   "-0.04em to -0.02em",
+   "normal"
+  ],
+  "lh": [
+   "1.25\u20131.5",
+   "0.95\u20131.05",
+   "normal"
+  ],
+  "desc": "Motion Grid frames a practical browser-based animation tool as a dark exhibition space. A near-black field carries a sparse navigation bar, while small, varied template thumbnails float around a centrally anchored hero; their irregular scale and placement make the product feel active before a user starts creating.\nColour is deliberately restrained: white type and controls dominate, neutral greys provide quiet hierarchy, and occasional saturated red lives inside preview artwork rather than the interface. Euclid Circular B handles the approachable UI voice; Garnett appears only in the heavy hero statement, giving it a blunt, poster-like authority. Rounded capsule actions soften the composition, while template imagery remains mostly rectangular and visually independent of card chrome.",
+  "palette": [
+   [
+    "Brand",
+    "Signal Red",
+    "#ff2c2c"
+   ],
+   [
+    "Accent",
+    "Interface Blue",
+    "#3898ec"
+   ],
+   [
+    "Surface",
+    "Ink Stage",
+    "#0a0a0a"
+   ],
+   [
+    "Surface",
+    "Carbon",
+    "#111111"
+   ],
+   [
+    "Text",
+    "Soft White",
+    "#f8f9fb"
+   ],
+   [
+    "Text",
+    "Mist",
+    "#f2f2f2"
+   ],
+   [
+    "Text",
+    "Muted Grey",
+    "#999999"
+   ],
+   [
+    "Border",
+    "Graphite",
+    "#222222"
+   ],
+   [
+    "Border",
+    "Silver Line",
+    "#cccccc"
+   ]
+  ]
+ },
+ "143606": {
+  "name": "By Association Only",
+  "tagline": "noir luxury commerce, where editorial serif poise meets a deliberately spare digital stage.",
+  "theme": "dark",
+  "personality": "editorial, luxurious, restrained, cinematic, assured",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "Gallery Black",
+    "#1D1D1D",
+    "Primary page canvas and dominant dark surface."
+   ],
+   [
+    "Signal Blue",
+    "#3898EC",
+    "Reserved interactive/system accent present in the stylesheet; do not use as a broad decorative colour."
+   ],
+   [
+    "Acid Green",
+    "#87CC12",
+    "Rare utility accent present in the stylesheet; reserve for exceptional status or interaction moments."
+   ],
+   [
+    "Ink Black",
+    "#0F0F0F",
+    "Deepest dark surface and dark overlay tone."
+   ],
+   [
+    "Charcoal Plane",
+    "#181818",
+    "Subtle alternate dark surface."
+   ],
+   [
+    "Paper White",
+    "#EEEEEE",
+    "Primary reversed text, navigation, and serif hero copy."
+   ],
+   [
+    "Soft Silver",
+    "#CCCCCC",
+    "Secondary reversed text and reduced-emphasis UI copy."
+   ],
+   [
+    "Quiet Grey",
+    "#999999",
+    "Muted supporting text."
+   ],
+   [
+    "Graphite Rule",
+    "#333333",
+    "Low-contrast dividers and control outlines on dark surfaces."
+   ],
+   [
+    "Pale Rule",
+    "#DDDDDD",
+    "Borders when a light surface or reversed treatment is required."
+   ]
+  ],
+  "type": [
+   [
+    "itc-galliard",
+    "display",
+    "weights 400, substitute: Cormorant Garamond"
+   ],
+   [
+    "Soehne web leicht",
+    "ui",
+    "weights 200, substitute: Manrope"
+   ],
+   [
+    "Soehne web buch",
+    "body",
+    "weights 400, substitute: Manrope"
+   ]
+  ],
+  "shape": "radius inputs and small controls 2px, buttons 2px, cards 0\u20132px, pills and tag treatments 999rem, circular icon controls 50%, images and feature media 0px, occasional large rounded treatment 20px \u00b7 density airy, base unit 5px, max width 991px.",
+  "motion": "Restrained Webflow-driven interface transitions; the stylesheet exposes colour and background-colour animation, with no reduced-motion override.",
+  "sizes": [
+   "40px, 48px, 56px",
+   "14px, 16px, 18px",
+   "14px, 16px, 18px"
+  ],
+  "tracking": [
+   "-0.02em to 0em",
+   "-0.01em to 0em",
+   "-0.01em to 0em"
+  ],
+  "lh": [
+   "1.05\u20131.15",
+   "1.2\u20131.5",
+   "1.4\u20131.6"
+  ],
+  "desc": "By Association Only uses a near-black, full-bleed canvas as a gallery-like frame for luxury commerce work. The homepage creates tension between vast empty space and a tightly placed editorial statement, then releases into a cinematic street photograph. Colour is almost entirely withheld: warm off-white typography is the primary illumination, while photography supplies the only richer visual texture.\nThe typographic voice is deliberately dual: ITC Galliard gives campaign lines their high-fashion serif character, including expressive italics, while the light and book cuts of S\u00f6hne keep navigation and supporting copy clean and controlled. Surfaces remain flat, borders are quiet, and compact 2px corners avoid the friendliness of oversized rounded UI. Generous vertical intervals make every image and sentence feel selected rather than merely placed.",
+  "palette": [
+   [
+    "Brand",
+    "Gallery Black",
+    "#1d1d1d"
+   ],
+   [
+    "Accent",
+    "Signal Blue",
+    "#3898ec"
+   ],
+   [
+    "Accent",
+    "Acid Green",
+    "#87cc12"
+   ],
+   [
+    "Surface",
+    "Ink Black",
+    "#0f0f0f"
+   ],
+   [
+    "Surface",
+    "Charcoal Plane",
+    "#181818"
+   ],
+   [
+    "Text",
+    "Paper White",
+    "#eeeeee"
+   ],
+   [
+    "Text",
+    "Soft Silver",
+    "#cccccc"
+   ],
+   [
+    "Text",
+    "Quiet Grey",
+    "#999999"
+   ],
+   [
+    "Border",
+    "Graphite Rule",
+    "#333333"
+   ],
+   [
+    "Border",
+    "Pale Rule",
+    "#dddddd"
+   ]
+  ]
+ },
+ "143607": {
+  "name": "Pryzm",
+  "tagline": "black studio canvas where luminous experimental textures float around a blunt, optimistic proposition.",
+  "theme": "dark",
+  "personality": "experimental, editorial, luminous, precise, playful",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "Pryzm Black",
+    "#0A0A0A",
+    "Primary immersive canvas behind the floating visual samples."
+   ],
+   [
+    "Signal Ember",
+    "#FE6E00",
+    "Warm generated-texture accent; reserve for artwork or small studio-status moments, not persistent UI fills."
+   ],
+   [
+    "Studio Green",
+    "#00BB7F",
+    "Cool generated-texture accent seen in the visual palette."
+   ],
+   [
+    "Electric Sky",
+    "#77D4FF",
+    "Blue generated-texture accent and spectrum highlight."
+   ],
+   [
+    "Canvas Charcoal",
+    "#171717",
+    "Elevated dark surface for overlays, cookie consent, and subdued controls."
+   ],
+   [
+    "Control Graphite",
+    "#262626",
+    "Dark button and secondary control fill."
+   ],
+   [
+    "Paper White",
+    "#FAFAFA",
+    "Primary light text and light call-to-action surface."
+   ],
+   [
+    "Headline White",
+    "#FFFFFF",
+    "High-emphasis headline and key foreground text."
+   ],
+   [
+    "Quiet Gray",
+    "#A1A1A1",
+    "Secondary navigation, body copy, and low-priority metadata."
+   ],
+   [
+    "Mono Mist",
+    "#D1D5DC",
+    "Light technical captions and control text on dark backgrounds."
+   ],
+   [
+    "Hairline Gray",
+    "#404040",
+    "Subtle borders around dark pills, overlays, and secondary UI."
+   ],
+   [
+    "Pale Divider",
+    "#E5E5E5",
+    "Fine outline on light controls and light-surface boundaries."
+   ]
+  ],
+  "type": [
+   [
+    "Poppins",
+    "display",
+    "weights 500, 600, 700, substitute: Manrope"
+   ],
+   [
+    "Inter",
+    "ui",
+    "weights 400, 500, 600, 700, 800, 900, substitute: Inter"
+   ],
+   [
+    "Geist Mono",
+    "mono",
+    "weights 400, 500, 600, 700, substitute: IBM Plex Mono"
+   ]
+  ],
+  "shape": "radius texture sample images 12px, primary and secondary buttons 9999px, navigation action pills 9999px, status/beta badges 9999px, cookie-consent panel 14px, small icon or compact controls 3px, full-bleed page sections 0px \u00b7 density airy, base unit 4px, max width 2240px (140rem).",
+  "motion": "Smooth scrolling is provided by Lenis; CSS defines entrance, accordion, and dashed-flow animations with short UI transitions.",
+  "sizes": [
+   "14px, 16px, 48px",
+   "12px, 14px, 16px",
+   "10px, 11px, 12px"
+  ],
+  "tracking": [
+   "-0.04em on large display; normal elsewhere",
+   "normal",
+   "-0.02em to 0"
+  ],
+  "lh": [
+   "1.02\u20131.25",
+   "1.35\u20131.6",
+   "1.3\u20131.45"
+  ],
+  "desc": "Pryzm treats the homepage as an open black studio wall rather than a conventional product landing page. A deliberately irregular field of floating texture samples creates depth and discovery, while their compact mono captions make the spectacle feel indexed and usable. The page keeps generous dead space around the central sales message, allowing each saturated image\u2014moss green, cobalt, ember orange, and pearlescent pink\u2014to operate as a rare source of colour.\nTypography creates a useful split in voice: heavy rounded Poppins carries the direct headline, Inter handles practical interface copy, and Geist Mono labels every material like a catalogued swatch. Surfaces are almost entirely flat and near-black; pale rounded controls and fine low-contrast borders provide the only UI separation. The resulting system is sparse, dark, and image-led rather than panel-led.",
+  "palette": [
+   [
+    "Brand",
+    "Pryzm Black",
+    "#0a0a0a"
+   ],
+   [
+    "Accent",
+    "Signal Ember",
+    "#fe6e00"
+   ],
+   [
+    "Accent",
+    "Studio Green",
+    "#00bb7f"
+   ],
+   [
+    "Accent",
+    "Electric Sky",
+    "#77d4ff"
+   ],
+   [
+    "Surface",
+    "Canvas Charcoal",
+    "#171717"
+   ],
+   [
+    "Surface",
+    "Control Graphite",
+    "#262626"
+   ],
+   [
+    "Surface",
+    "Paper White",
+    "#fafafa"
+   ],
+   [
+    "Text",
+    "Headline White",
+    "#ffffff"
+   ],
+   [
+    "Text",
+    "Quiet Gray",
+    "#a1a1a1"
+   ],
+   [
+    "Text",
+    "Mono Mist",
+    "#d1d5dc"
+   ],
+   [
+    "Border",
+    "Hairline Gray",
+    "#404040"
+   ],
+   [
+    "Border",
+    "Pale Divider",
+    "#e5e5e5"
+   ]
+  ]
+ },
+ "143608": {
+  "name": "Bridge",
+  "tagline": "midnight reward engine with candy-pink controls and huge, kinetic type.",
+  "theme": "dark",
+  "personality": "playful, high-contrast, punchy, tactile, youthful",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "Bridge White",
+    "#FAFAFA",
+    "Primary logo, hero headline, icons, and high-priority text on the dark background."
+   ],
+   [
+    "App Blush",
+    "#FFC8D0",
+    "Primary app-download control fill and highlighted supporting copy."
+   ],
+   [
+    "Reward Gold",
+    "#F3CA3C",
+    "Gold reward-coin imagery and reward-oriented visual emphasis; rendered with image shading."
+   ],
+   [
+    "Signal Yellow",
+    "#FFFF00",
+    "Rare high-energy promotional accent; use only in isolated campaign moments."
+   ],
+   [
+    "Electric Blue",
+    "#0082F3",
+    "Occasional interactive or branded graphic accent, not a primary page colour."
+   ],
+   [
+    "Noise Black",
+    "#0A0A0A",
+    "Dominant full-page hero surface; approximate from the textured background image treatment."
+   ],
+   [
+    "Charcoal Tile",
+    "#222222",
+    "Square navigation/action tiles and subdued dark controls."
+   ],
+   [
+    "Soft Silver",
+    "#DDDDDD",
+    "Secondary oversized headline layers and muted light UI fills."
+   ],
+   [
+    "Graphite",
+    "#333333",
+    "Low-contrast surfaces and dark tonal type layers."
+   ],
+   [
+    "Muted Grey",
+    "#999999",
+    "De-emphasized text and tertiary icon treatment."
+   ],
+   [
+    "Pale Line",
+    "#CCCCCC",
+    "Subtle borders, dividers, and control separation on light surfaces."
+   ]
+  ],
+  "type": [
+   [
+    "Mint Grotesk v1.2",
+    "display",
+    "weights 500, 700, 800, substitute: Space Grotesk"
+   ],
+   [
+    "Verdana",
+    "body",
+    "weights 400, substitute: Verdana"
+   ],
+   [
+    "webflow-icons",
+    "other",
+    "weights 400, substitute: Material Symbols Rounded"
+   ]
+  ],
+  "shape": "radius navigation action tiles 24px, primary app-download control 24px, app-store badges 24px, cards and feature panels 24px, compact controls 20px, pills 50px, circular coin/avatar imagery 50% \u00b7 density airy, base unit 8px, max width 1440px.",
+  "motion": "GSAP, Lottie, and Webflow Interactions support a grainy, high-energy rewards presentation; no reduced-motion CSS handling is present.",
+  "sizes": [
+   "16px, 18px, 24px, 48px, 96px+",
+   "16px",
+   "16px, 20px"
+  ],
+  "tracking": [
+   "approximately -0.06em to 0em",
+   "normal",
+   "normal"
+  ],
+  "lh": [
+   "0.82\u20131.2",
+   "1.4\u20131.5",
+   "1"
+  ],
+  "desc": "Bridge frames a rewards app as an energetic black-stage campaign. A near-black, visibly grainy field gives the page physical texture, while oversized Mint Grotesk headlines dominate the composition in hard white and stacked tonal greys. The hero deliberately crops its final line, creating scale and a sense of onward movement.\nColour is tightly rationed: white carries the message, soft pink identifies app acquisition controls and supporting copy, while gold belongs to dimensional reward-coin imagery rather than flat interface chrome. Charcoal tiles organize compact navigation actions; pale borders and restrained rounded corners keep the interface legible without softening its edge. Surfaces stay mostly flat, relying on contrast, texture, image depth, and animated transitions rather than decorative shadows.",
+  "palette": [
+   [
+    "Brand",
+    "Bridge White",
+    "#fafafa"
+   ],
+   [
+    "Accent",
+    "App Blush",
+    "#ffc8d0"
+   ],
+   [
+    "Accent",
+    "Reward Gold",
+    "#f3ca3c"
+   ],
+   [
+    "Accent",
+    "Signal Yellow",
+    "#ffff00"
+   ],
+   [
+    "Accent",
+    "Electric Blue",
+    "#0082f3"
+   ],
+   [
+    "Surface",
+    "Noise Black",
+    "#0a0a0a"
+   ],
+   [
+    "Surface",
+    "Charcoal Tile",
+    "#222222"
+   ],
+   [
+    "Surface",
+    "Soft Silver",
+    "#dddddd"
+   ],
+   [
+    "Surface",
+    "Graphite",
+    "#333333"
+   ],
+   [
+    "Text",
+    "Muted Grey",
+    "#999999"
+   ],
+   [
+    "Border",
+    "Pale Line",
+    "#cccccc"
+   ]
+  ]
+ },
+ "143609": {
+  "name": "Dappled Studios",
+  "tagline": "a sun-dappled digital studio where creekside calm meets quietly capable technology.",
+  "theme": "dark",
+  "personality": "organic, witty, handcrafted, technical, warm",
+  "category": [],
+  "style": [],
+  "colors": [
+   [
+    "Creek Ink",
+    "#1c2b2e",
+    "Primary brand field and the dark foundation beneath the creek illustration."
+   ],
+   [
+    "Sunlit Ochre",
+    "#e6c890",
+    "Primary warm accent for italic emphasis, highlights, and calls to action."
+   ],
+   [
+    "Bark Gold",
+    "#a9762a",
+    "Deeper accent for iconography, hover detail, and gold-on-light contrast."
+   ],
+   [
+    "Amber Shade",
+    "#7d5518",
+    "Dark ochre for accent depth and small decorative details."
+   ],
+   [
+    "Dapple Green",
+    "#6e9a86",
+    "Muted eucalyptus highlight within the illustrated creek palette."
+   ],
+   [
+    "Paper Moss",
+    "#eef0e2",
+    "Main pale surface and high-contrast light UI background."
+   ],
+   [
+    "Moss Wash",
+    "#dfe2d0",
+    "Subtle secondary light surface."
+   ],
+   [
+    "Forest Void",
+    "#0c140b",
+    "Deepest overlay and dark illustration recess."
+   ],
+   [
+    "Cream Voice",
+    "#f3eede",
+    "Primary light text over the dark hero."
+   ],
+   [
+    "Umber Type",
+    "#140a04",
+    "Primary text on pale surfaces."
+   ],
+   [
+    "Lichen Grey",
+    "#b8c2a4",
+    "Muted copy and low-emphasis interface text."
+   ],
+   [
+    "Moss Edge",
+    "#2c3526",
+    "Quiet dark border and illustrated edge detail."
+   ]
+  ],
+  "type": [
+   [
+    "Fraunces",
+    "display",
+    "weights 400, substitute: Fraunces"
+   ],
+   [
+    "Space Grotesk",
+    "body",
+    "weights 400, substitute: Space Grotesk"
+   ],
+   [
+    "Space Mono",
+    "mono",
+    "weights 400, substitute: Space Mono"
+   ]
+  ],
+  "shape": "radius primary cta buttons 100px, pills and compact tags 100px, cards and pale content panels 18px, inputs 16px, small utility controls 12px, circular icon controls 50%, illustration and photography masks 0px \u00b7 density comfortable, base unit 8px, max width 1080px.",
+  "motion": "A CSS-keyframe motion system with short UI feedback and longer ambient illustration loops; no motion library is detected.",
+  "sizes": [
+   "52px, 64px, 72px",
+   "16px, 18px, 20px",
+   "11px, 12px, 13px"
+  ],
+  "tracking": [
+   "-0.035em to -0.02em",
+   "-0.01em to 0",
+   "0.12em to 0.16em"
+  ],
+  "lh": [
+   "0.98\u20131.05",
+   "1.4\u20131.55",
+   "1.2\u20131.4"
+  ],
+  "desc": "Dappled Studios places a precise digital practice inside an illustrated bushland world. The opening view is a full-bleed, near-dark creek scene built from layered, stippled foliage; it makes the interface feel discovered rather than laid out. Cream typography floats over the scene, while ochre punctuation supplies a warm, sunlit note without breaking the atmosphere.\nThe system balances expressive editorial display type with functional monospaced UI details and straightforward sans-serif body copy. Broad dark surfaces hold the visual field together, and pale paper panels can provide relief deeper in the page. Rounded call-to-action pills are the primary hard UI gesture. Small, purposeful animation\u2014fading, bobbing, glinting, drawing, and flowing\u2014should give illustrations and status-like components a living, crafted quality.",
+  "palette": [
+   [
+    "Brand",
+    "Creek Ink",
+    "#1c2b2e"
+   ],
+   [
+    "Accent",
+    "Sunlit Ochre",
+    "#e6c890"
+   ],
+   [
+    "Accent",
+    "Bark Gold",
+    "#a9762a"
+   ],
+   [
+    "Accent",
+    "Amber Shade",
+    "#7d5518"
+   ],
+   [
+    "Accent",
+    "Dapple Green",
+    "#6e9a86"
+   ],
+   [
+    "Surface",
+    "Paper Moss",
+    "#eef0e2"
+   ],
+   [
+    "Surface",
+    "Moss Wash",
+    "#dfe2d0"
+   ],
+   [
+    "Surface",
+    "Forest Void",
+    "#0c140b"
+   ],
+   [
+    "Text",
+    "Cream Voice",
+    "#f3eede"
+   ],
+   [
+    "Text",
+    "Umber Type",
+    "#140a04"
+   ],
+   [
+    "Text",
+    "Lichen Grey",
+    "#b8c2a4"
+   ],
+   [
+    "Border",
+    "Moss Edge",
+    "#2c3526"
+   ]
+  ]
+ },
+ "167388": {
+  "name": "MotionSites",
+  "tagline": "dark prompt gallery where iridescent AI ambition meets a fast, dense discovery grid.",
+  "theme": "dark",
+  "personality": "kinetic, futuristic, dense, iridescent, editorial",
+  "category": [
+   "Design Tools",
+   "Artificial Intelligence"
+  ],
+  "style": [
+   "Animated",
+   "Colorful",
+   "Dark"
+  ],
+  "colors": [
+   [
+    "Motion Violet",
+    "#9A5CF0",
+    "Primary brand glow and violet edge within promotional gradients."
+   ],
+   [
+    "Signal Cobalt",
+    "#1A40FF",
+    "Cool blue endpoint for iridescent promotional treatments."
+   ],
+   [
+    "Drop Orange",
+    "#FF5A43",
+    "Warm alert and fresh-drop accent."
+   ],
+   [
+    "Mint Active",
+    "#00BB7F",
+    "Positive status and occasional active-state accent."
+   ],
+   [
+    "Peach Light",
+    "#FFEED8",
+    "Warm highlight within the hero\u2019s multicolour text glow."
+   ],
+   [
+    "Ink",
+    "#111111",
+    "Primary page background."
+   ],
+   [
+    "Raised Charcoal",
+    "#202020",
+    "Filter bars, elevated controls, and subtly raised dark surfaces."
+   ],
+   [
+    "Graphite",
+    "#303030",
+    "Selected control fills and stronger surface separation."
+   ],
+   [
+    "Cloud",
+    "#F5F5F5",
+    "Primary headings, buttons, and high-emphasis UI text."
+   ],
+   [
+    "Muted Silver",
+    "#CCCCCC",
+    "Secondary body copy, labels, and navigation text."
+   ],
+   [
+    "Hairline Slate",
+    "#3B3B3B",
+    "Dark-mode borders around rails, pills, and preview cards."
+   ]
+  ],
+  "type": [
+   [
+    "Roboto Flex",
+    "display",
+    "weights 400, 500, 600, 700, 800, substitute: Roboto"
+   ],
+   [
+    "Geist",
+    "ui",
+    "weights 400, 500, 600, substitute: Inter"
+   ],
+   [
+    "Material Icons",
+    "other",
+    "weights 400, substitute: Material Symbols Rounded"
+   ]
+  ],
+  "shape": "radius thumbnail and showcase cards 16px, filter rails and rounded nav containers 16px, standard buttons and inputs 8px, small utility controls 6px, primary cta 999px, filter chips and category pills 999px, image/media corners inside cards 12px \u00b7 density compact, base unit 4px, max width 1400px.",
+  "motion": "CSS keyframe motion adds promotional energy and compact UI feedback; no JavaScript animation library is detected.",
+  "sizes": [
+   "12px, 14px, 16px, 48px",
+   "11px, 12px, 14px",
+   "16px, 20px"
+  ],
+  "tracking": [
+   "-0.05em to 0em",
+   "-0.01em to 0em",
+   "normal"
+  ],
+  "lh": [
+   "1.05\u20131.5",
+   "1.2\u20131.4",
+   "1"
+  ],
+  "desc": "MotionSites uses a near-black canvas to make website references feel like collectible moving artefacts. A generous, centered campaign hero opens the page, then gives way to a tightly packed five-column discovery grid framed by slim filter rails. The tension is between a polished, high-impact AI promise and the practical density of a design-tool catalogue.\nColour is mostly contained in preview imagery, the hero\u2019s soft violet-peach highlight, and small status accents; interface chrome stays charcoal, white, and grey. Variable sans typography is oversized and emphatic in the hero, then deliberately small and utilitarian in navigation, metadata, and filters. Rounded thumbnails, hairline dark borders, and restrained pill controls separate surfaces without making the interface feel card-heavy.",
+  "palette": [
+   [
+    "Brand",
+    "Motion Violet",
+    "#9a5cf0"
+   ],
+   [
+    "Brand",
+    "Signal Cobalt",
+    "#1a40ff"
+   ],
+   [
+    "Accent",
+    "Drop Orange",
+    "#ff5a43"
+   ],
+   [
+    "Accent",
+    "Mint Active",
+    "#00bb7f"
+   ],
+   [
+    "Accent",
+    "Peach Light",
+    "#ffeed8"
+   ],
+   [
+    "Surface",
+    "Ink",
+    "#111111"
+   ],
+   [
+    "Surface",
+    "Raised Charcoal",
+    "#202020"
+   ],
+   [
+    "Surface",
+    "Graphite",
+    "#303030"
+   ],
+   [
+    "Text",
+    "Cloud",
+    "#f5f5f5"
+   ],
+   [
+    "Text",
+    "Muted Silver",
+    "#cccccc"
+   ],
+   [
+    "Border",
+    "Hairline Slate",
+    "#3b3b3b"
+   ]
+  ]
+ },
+ "179100": {
+  "name": "Krea 3",
+  "tagline": "a cinematic ai atelier where crisp utility controls hover over an impossible editorial image.",
+  "theme": "mixed",
+  "personality": "cinematic, experimental, precise, high-contrast, playful",
+  "category": [
+   "Artificial Intelligence"
+  ],
+  "style": [
+   "Animated",
+   "Colorful"
+  ],
+  "colors": [
+   [
+    "Krea Electric Blue",
+    "#155DFC",
+    "Primary interactive brand colour for links, selected states, and product actions."
+   ],
+   [
+    "Signal Azure",
+    "#4C9EFF",
+    "Brighter blue for luminous highlights and secondary interactive emphasis."
+   ],
+   [
+    "Studio Green",
+    "#23F25D",
+    "Success, availability, or energetic product-status accent."
+   ],
+   [
+    "Orchid Signal",
+    "#D92D9D",
+    "Rare magenta accent; derived approximately from the CSS OKLCH pink token."
+   ],
+   [
+    "Ink",
+    "#0A0A0A",
+    "Primary dark application background and strongest dark surface."
+   ],
+   [
+    "Carbon",
+    "#191919",
+    "Raised dark panels, menus, and layered interface surfaces."
+   ],
+   [
+    "Cloud",
+    "#FAFAFA",
+    "Light page surface and white button fill."
+   ],
+   [
+    "Hero Mist",
+    "#AAB8CD",
+    "Approximate image-derived blue-grey atmospheric backdrop in the campaign hero."
+   ],
+   [
+    "Pure White",
+    "#FFFFFF",
+    "Hero copy, inverse labels, and highest-contrast light content."
+   ],
+   [
+    "Graphite",
+    "#111111",
+    "Primary text on light surfaces and dark label text inside white actions."
+   ],
+   [
+    "Muted Steel",
+    "#737373",
+    "Secondary explanatory copy and low-priority interface text."
+   ],
+   [
+    "Divider Grey",
+    "#303030",
+    "Subtle borders between dark controls and panels."
+   ],
+   [
+    "Light Divider",
+    "#E5E7EB",
+    "Borders and separators on pale surfaces."
+   ]
+  ],
+  "type": [
+   [
+    "Suisse Intl",
+    "display",
+    "weights 400, 450, 500, 600, 700, substitute: Inter"
+   ],
+   [
+    "Suisse Intl Mono",
+    "mono",
+    "weights 400, 700, substitute: IBM Plex Mono"
+   ],
+   [
+    "Noto Sans",
+    "other",
+    "weights 400, substitute: Noto Sans"
+   ]
+  ],
+  "shape": "radius inputs and compact controls var(--radius) (token-defined), buttons 9999px, pills, badges, and status chips 9999px, cards and raised panels var(--radius-2xl) (token-defined), large feature modules var(--radius-3xl) (token-defined), image crop 0, small technical detail 2px \u00b7 density comfortable, base unit 4px, max width 1280px.",
+  "motion": "A motion-rich interface: brisk control feedback is balanced by longer ambient orbit, shimmer, aurora, and generative effects.",
+  "sizes": [
+   "14px, 16px, 24px, 42px",
+   "11px, 12px, 14px",
+   "14px"
+  ],
+  "tracking": [
+   "-0.04em to 0",
+   "0\u20130.04em",
+   "0"
+  ],
+  "lh": [
+   "1.0\u20131.35",
+   "1.2\u20131.4",
+   "1.4"
+  ],
+  "desc": "Krea 3 pairs an editorial, full-bleed generative image with an almost invisible interface. The hero is the surface: a cool blue-grey sky, saturated wine-red clothing, and soft pink motion are allowed to carry the emotional weight while navigation recedes into the image edges. Small white pill actions establish a practical, production-oriented counterpoint to the surreal art direction.\nSuisse Intl gives the system a neutral, tightly set Swiss voice, with oversized white campaign copy anchored low on the frame. Supporting controls remain compact, rounded, and high contrast. Elsewhere, near-black surfaces, subdued greys, electric blue, and occasional vivid green support a tool-like product UI. Use dark panels and fine grey dividers to separate controls; reserve photography, gradients, and animated decorative effects for feature moments.",
+  "palette": [
+   [
+    "Brand",
+    "Krea Electric Blue",
+    "#155dfc"
+   ],
+   [
+    "Brand",
+    "Signal Azure",
+    "#4c9eff"
+   ],
+   [
+    "Accent",
+    "Studio Green",
+    "#23f25d"
+   ],
+   [
+    "Accent",
+    "Orchid Signal",
+    "#d92d9d"
+   ],
+   [
+    "Surface",
+    "Ink",
+    "#0a0a0a"
+   ],
+   [
+    "Surface",
+    "Carbon",
+    "#191919"
+   ],
+   [
+    "Surface",
+    "Cloud",
+    "#fafafa"
+   ],
+   [
+    "Surface",
+    "Hero Mist",
+    "#aab8cd"
+   ],
+   [
+    "Text",
+    "Pure White",
+    "#ffffff"
+   ],
+   [
+    "Text",
+    "Graphite",
+    "#111111"
+   ],
+   [
+    "Text",
+    "Muted Steel",
+    "#737373"
+   ],
+   [
+    "Border",
+    "Divider Grey",
+    "#303030"
+   ],
+   [
+    "Border",
+    "Light Divider",
+    "#e5e7eb"
+   ]
+  ]
+ },
+ "179101": {
+  "name": "Pendictive",
+  "tagline": "quiet editorial utility for reflective writing, set in warm paper whites and hairline charcoal.",
+  "theme": "light",
+  "personality": "calm, literary, restrained, inviting, precise",
+  "category": [
+   "Education"
+  ],
+  "style": [
+   "Minimal"
+  ],
+  "colors": [
+   [
+    "Charcoal Ink",
+    "#1A1A1A",
+    "Primary brand ink, dark buttons, headings, and high-emphasis interface icons."
+   ],
+   [
+    "Brick Signal",
+    "#C0392B",
+    "Destructive or urgent status feedback; not a homepage decorative accent."
+   ],
+   [
+    "Warm Amber",
+    "#B45309",
+    "Warning and caution state."
+   ],
+   [
+    "Link Blue",
+    "#2563EB",
+    "Interactive informational link or system state."
+   ],
+   [
+    "Paper White",
+    "#FAFAF8",
+    "Primary page and large-section surface."
+   ],
+   [
+    "Soft Stone",
+    "#F5F5F4",
+    "Subtle alternate panels, quiet controls, and low-contrast fill."
+   ],
+   [
+    "Pale Mist",
+    "#F0F0EE",
+    "Faint surface differentiation in application areas."
+   ],
+   [
+    "Slate Copy",
+    "#5A5A5A",
+    "Body copy, secondary buttons, and supporting interface text."
+   ],
+   [
+    "Quiet Grey",
+    "#A3A3A1",
+    "Captions, metadata, and low-priority labels."
+   ],
+   [
+    "Hairline",
+    "#E5E5E3",
+    "Primary low-contrast rules, outlined buttons, and input boundaries."
+   ],
+   [
+    "Soft Rule",
+    "#E5E5E5",
+    "Secondary separators and light control borders."
+   ]
+  ],
+  "type": [
+   [
+    "Inter",
+    "ui",
+    "weights 100, 200, 300, 400, 500, 600, 700, 800, 900, substitute: Inter"
+   ],
+   [
+    "Literata",
+    "body",
+    "weights 400, substitute: Literata"
+   ]
+  ],
+  "shape": "radius buttons 2px, inputs and selects 2px, cards and quiet panels 4px, small compact controls 3px, icon-only controls and avatars 50%, tag-like pills 999px, images and editorial previews 0\u20132px, navigation items 2px \u00b7 density airy, base unit 4px, max width 960px.",
+  "motion": "No motion library is present; lightweight CSS state and feedback animations use predominantly 300ms ease timing.",
+  "sizes": [
+   "12px, 14px, 16px, 18px, 24px, 56px\u201364px",
+   "16px\u201318px"
+  ],
+  "tracking": [
+   "-0.04em on large display; 0\u20130.12em on UI labels",
+   "normal"
+  ],
+  "lh": [
+   "1.2\u20131.6",
+   "1.5\u20131.7"
+  ],
+  "desc": "Pendictive treats a broad writing platform like a quiet page rather than a busy publishing product. A warm off-white field, generous open space, and a narrow centered reading measure keep the homepage contemplative. The primary charcoal is used sparingly for the logotype, display type, and decisive actions; secondary text settles into soft greys rather than competing for attention.\nTypography carries the identity. Delicate, lightweight Inter display lettering gives the hero a literary cadence, while Inter remains the functional interface voice in compact navigation, statistics, and buttons. Literata is reserved for editorial reading contexts. Surfaces are almost entirely flat, separated with pale rules and tiny corner radii. Motion stays modest: brief fades, colour changes, dropdown entrances, pulses, and small transforms support feedback without disrupting the calm.",
+  "palette": [
+   [
+    "Brand",
+    "Charcoal Ink",
+    "#1a1a1a"
+   ],
+   [
+    "Accent",
+    "Brick Signal",
+    "#c0392b"
+   ],
+   [
+    "Accent",
+    "Warm Amber",
+    "#b45309"
+   ],
+   [
+    "Accent",
+    "Link Blue",
+    "#2563eb"
+   ],
+   [
+    "Surface",
+    "Paper White",
+    "#fafaf8"
+   ],
+   [
+    "Surface",
+    "Soft Stone",
+    "#f5f5f4"
+   ],
+   [
+    "Surface",
+    "Pale Mist",
+    "#f0f0ee"
+   ],
+   [
+    "Text",
+    "Slate Copy",
+    "#5a5a5a"
+   ],
+   [
+    "Text",
+    "Quiet Grey",
+    "#a3a3a1"
+   ],
+   [
+    "Border",
+    "Hairline",
+    "#e5e5e3"
+   ],
+   [
+    "Border",
+    "Soft Rule",
+    "#e5e5e5"
+   ]
+  ]
+ },
+ "190823": {
+  "name": "Imogen",
+  "tagline": "luminous agentic intelligence in a submerged violet dreamscape.",
+  "theme": "dark",
+  "personality": "immersive, otherworldly, precise, optimistic, cinematic",
+  "category": [
+   "Productivity",
+   "Artificial Intelligence",
+   "Marketing"
+  ],
+  "style": [
+   "Gradients",
+   "Animated",
+   "Colorful"
+  ],
+  "colors": [
+   [
+    "Abyss Plum",
+    "#0A031A",
+    "Primary page backdrop and deepest edge of the full-screen experience."
+   ],
+   [
+    "Night Iris",
+    "#190C32",
+    "Dominant dark-purple brand surface behind overlays and content."
+   ],
+   [
+    "Electric Violet",
+    "#642BB4",
+    "Violet glow within the hero\u2019s image-led atmospheric gradient."
+   ],
+   [
+    "Orchid Signal",
+    "#A70E68",
+    "Magenta bloom and warm atmospheric accent in the hero art."
+   ],
+   [
+    "Cerulean Spark",
+    "#078BBC",
+    "Small cool-blue highlight within the multicolour visual treatment."
+   ],
+   [
+    "Ember Pulse",
+    "#EF6333",
+    "Rare warm-orange accent in the animated image palette."
+   ],
+   [
+    "Glass Violet",
+    "#2B2536",
+    "Dark translucent-panel base for navigation and floating controls."
+   ],
+   [
+    "Deep Aubergine",
+    "#0F0723",
+    "Secondary dark surface and gradient falloff."
+   ],
+   [
+    "Lilac Mist",
+    "#DECDF6",
+    "Primary light text and fine translucent control outlines."
+   ],
+   [
+    "Soft White",
+    "#EDEDED",
+    "High-emphasis hero heading and active control text."
+   ],
+   [
+    "Pale Ash",
+    "#E7E4EA",
+    "Secondary bright copy against the dark image field."
+   ],
+   [
+    "Iris Hairline",
+    "#3E1C78",
+    "Subtle dark-purple divider and border reinforcement."
+   ]
+  ],
+  "type": [
+   [
+    "Biotif",
+    "ui",
+    "weights 400, 500, substitute: DM Sans"
+   ],
+   [
+    "IBM Plex Serif",
+    "display",
+    "weights 400, substitute: IBM Plex Serif"
+   ]
+  ],
+  "shape": "radius primary navigation capsule 999px, buttons and cta controls var(--cta-radius) (pill-shaped), floating glass panels var(--glass-radius), small glass panel variants var(--glass-radius-sm), compact menu and language control 12px, small interface chips 10px, circular icons 50%, image and full-bleed scene 0 \u00b7 density airy, base unit 4px, max width 900px.",
+  "motion": "Smooth Lenis scrolling, a looping scroll cue, preloader sweeps, and restrained panel-state transitions animate the immersive scene.",
+  "sizes": [
+   "10px, 12px, 14px, 16px, 56px",
+   "56px"
+  ],
+  "tracking": [
+   "0 to 0.15em",
+   "-0.02em"
+  ],
+  "lh": [
+   "1.1\u20131.45",
+   "0.95\u20131.05"
+  ],
+  "desc": "Imogen frames enterprise marketing intelligence as an immersive, almost biological experience. A near-black plum field opens into saturated magenta, violet, and blue atmospheric light, with the hero creature acting as the page\u2019s central visual and emotional anchor. Colour is concentrated in the full-bleed image treatment; controls remain restrained, translucent, and pale-lined so they never compete with the scene.\nTypography creates a deliberate dual voice. Biotif carries navigation, explanatory copy, and concise functional labels with calm sans-serif clarity, while italic IBM Plex Serif lends the AI proposition an editorial, imaginative flourish. Compact glass panels, hairline borders, rounded capsules, and ample dark negative space organize the experience. Smooth transform and opacity transitions support a guided-scroll feeling rather than conventional card-heavy product marketing.",
+  "palette": [
+   [
+    "Brand",
+    "Abyss Plum",
+    "#0a031a"
+   ],
+   [
+    "Brand",
+    "Night Iris",
+    "#190c32"
+   ],
+   [
+    "Accent",
+    "Electric Violet",
+    "#642bb4"
+   ],
+   [
+    "Accent",
+    "Orchid Signal",
+    "#a70e68"
+   ],
+   [
+    "Accent",
+    "Cerulean Spark",
+    "#078bbc"
+   ],
+   [
+    "Accent",
+    "Ember Pulse",
+    "#ef6333"
+   ],
+   [
+    "Surface",
+    "Glass Violet",
+    "#2b2536"
+   ],
+   [
+    "Surface",
+    "Deep Aubergine",
+    "#0f0723"
+   ],
+   [
+    "Text",
+    "Lilac Mist",
+    "#decdf6"
+   ],
+   [
+    "Text",
+    "Soft White",
+    "#ededed"
+   ],
+   [
+    "Text",
+    "Pale Ash",
+    "#e7e4ea"
+   ],
+   [
+    "Border",
+    "Iris Hairline",
+    "#3e1c78"
+   ]
+  ]
+ },
+ "190824": {
+  "name": "Vendredi Society",
+  "tagline": "electric-lime energy cuts through a cinematic green studio world.",
+  "theme": "dark",
+  "personality": "kinetic, cinematic, acid-bright, organic, confident",
+  "category": [
+   "Agency",
+   "Portfolio"
+  ],
+  "style": [
+   "Animated",
+   "Colorful"
+  ],
+  "colors": [
+   [
+    "Society Green",
+    "#002921",
+    "Primary brand-dark surface and the dominant site backdrop."
+   ],
+   [
+    "Acid Signal",
+    "#f0ff3d",
+    "Primary high-contrast brand accent for calls to action, highlights and graphic flashes."
+   ],
+   [
+    "Vivid Orange",
+    "#ff543d",
+    "Secondary campaign accent; use sparingly beside the lime."
+   ],
+   [
+    "Fresh Green",
+    "#3dff45",
+    "Occasional saturated green accent in animated or graphic details."
+   ],
+   [
+    "Midnight Green",
+    "#001713",
+    "Deepest page surface and dark overlay layer."
+   ],
+   [
+    "Charcoal Panel",
+    "#191919",
+    "Dark floating controls, media UI and elevated panels."
+   ],
+   [
+    "Pale Mist",
+    "#e6efef",
+    "Cool light surface and subdued reversed text."
+   ],
+   [
+    "Pure White",
+    "#ffffff",
+    "Primary reversed headline and navigation text."
+   ],
+   [
+    "Muted Aqua",
+    "#c0d8d7",
+    "Secondary copy and low-emphasis text on dark green."
+   ],
+   [
+    "Deep Green Edge",
+    "#003d31",
+    "Subtle border or tonal division on green surfaces."
+   ],
+   [
+    "Smoky Grey Edge",
+    "#32373c",
+    "Low-contrast boundary for charcoal controls and panels."
+   ]
+  ],
+  "type": [
+   [
+    "Roobert",
+    "ui",
+    "weights 300, 400, 500, substitute: DM Sans"
+   ],
+   [
+    "Orbikular",
+    "display",
+    "weights 200, 300, substitute: Space Grotesk"
+   ]
+  ],
+  "shape": "radius buttons and compact navigation controls 12px, cards and floating interface panels 12px, large media or feature panels 24px, pills, tags and cookie actions 999px, play/reel controls 50%, inputs and small utility fields 10px \u00b7 density airy, base unit 6px, max width 1200px.",
+  "motion": "Smooth-scroll, slider and vector-animation tooling support transform-and-opacity-led transitions; no reduced-motion CSS handling is present.",
+  "sizes": [
+   "12px, 14px, 16px, 20px, 36px, 40px",
+   "40px, 56px, 72px"
+  ],
+  "tracking": [
+   "normal to slight negative tracking in large text",
+   "normal"
+  ],
+  "lh": [
+   "1.1\u20131.5",
+   "1.0\u20131.15"
+  ],
+  "desc": "Vendredi Society frames a digital studio as an immersive, image-led environment. Deep forest and near-black surfaces create a dense, nocturnal field, while an electric yellow-green is reserved for sharp moments of action, emphasis and visual charge. Photography and motion carry much of the atmosphere; interface panels remain restrained so they can sit over rich imagery without competing with it.\nTypography is clean, rounded and direct. Large, lightly weighted statements occupy the centre of the frame, supported by compact navigation and utility controls. The system alternates full-bleed visual scenes with dark content surfaces, using generous vertical pacing, soft 12px corners and circular controls. It should feel fast and reactive, but never visually crowded.",
+  "palette": [
+   [
+    "Brand",
+    "Society Green",
+    "#002921"
+   ],
+   [
+    "Brand",
+    "Acid Signal",
+    "#f0ff3d"
+   ],
+   [
+    "Accent",
+    "Vivid Orange",
+    "#ff543d"
+   ],
+   [
+    "Accent",
+    "Fresh Green",
+    "#3dff45"
+   ],
+   [
+    "Surface",
+    "Midnight Green",
+    "#001713"
+   ],
+   [
+    "Surface",
+    "Charcoal Panel",
+    "#191919"
+   ],
+   [
+    "Surface",
+    "Pale Mist",
+    "#e6efef"
+   ],
+   [
+    "Text",
+    "Pure White",
+    "#ffffff"
+   ],
+   [
+    "Text",
+    "Muted Aqua",
+    "#c0d8d7"
+   ],
+   [
+    "Border",
+    "Deep Green Edge",
+    "#003d31"
+   ],
+   [
+    "Border",
+    "Smoky Grey Edge",
+    "#32373c"
+   ]
+  ]
+ },
+ "190825": {
+  "name": "Subframe",
+  "tagline": "quietly technical minimalism, where oversized type anchors a pale canvas of floating product artefacts.",
+  "theme": "light",
+  "personality": "minimal, precise, editorial, technical, approachable",
+  "category": [
+   "Development Tools",
+   "Design Tools",
+   "Artificial Intelligence"
+  ],
+  "style": [
+   "Minimal"
+  ],
+  "colors": [
+   [
+    "Subframe Blue",
+    "#0096FF",
+    "Primary interactive and product-interface accent."
+   ],
+   [
+    "Interface Cobalt",
+    "#1F4FD8",
+    "Secondary blue used within product UI states and preview content."
+   ],
+   [
+    "Signal Green",
+    "#37833E",
+    "Success or active-status signal within product previews."
+   ],
+   [
+    "Warm Ochre",
+    "#C9764A",
+    "Warm content accent used in the illustrated product work."
+   ],
+   [
+    "Marker Yellow",
+    "#F2E94E",
+    "Highlight accent within product UI."
+   ],
+   [
+    "Canvas White",
+    "#FAFAFA",
+    "Main page background and brightest surface."
+   ],
+   [
+    "Soft Grey Surface",
+    "#F0F0F0",
+    "Primary filled button and muted panel surface."
+   ],
+   [
+    "Raised White",
+    "#F5F5F5",
+    "Subtle alternate surface for controls and product UI."
+   ],
+   [
+    "Near Black",
+    "#171717",
+    "Primary headings, navigation and button text."
+   ],
+   [
+    "Muted Graphite",
+    "#8A8A8A",
+    "Supporting copy and subdued metadata."
+   ],
+   [
+    "Light Divider",
+    "#D4D4D4",
+    "Fine UI outlines and surface separation."
+   ],
+   [
+    "Warm Preview Border",
+    "#CBC6BC",
+    "Warm-grey edge treatment visible in illustrated product windows."
+   ]
+  ],
+  "type": [
+   [
+    "PP Neue Montreal 3",
+    "display",
+    "weights 400, 500, 600, substitute: DM Sans"
+   ],
+   [
+    "Inter",
+    "ui",
+    "weights 400, 500, 600, 700, 900, substitute: Inter"
+   ],
+   [
+    "Fragment Mono",
+    "mono",
+    "weights 400, substitute: IBM Plex Mono"
+   ],
+   [
+    "OT Neue Montreal Semi Squeezed",
+    "other",
+    "weights 300, substitute: Barlow Semi Condensed"
+   ]
+  ],
+  "shape": "radius text inputs and compact controls 4px, buttons 6px, cards and preview panels 12px, large feature surfaces 16px, status chips and pills 9999px, hero product-window corners 48px\u201364px \u00b7 density airy, base unit 6px, max width 768px.",
+  "motion": "CSS keyframes provide restrained interface and ambient animation; no third-party motion library is detected.",
+  "sizes": [
+   "16px, 20px, 64px",
+   "12px, 14px, 16px, 18px",
+   "11px, 12px, 14px",
+   "12px, 14px"
+  ],
+  "tracking": [
+   "-0.05em to normal",
+   "-0.02em to normal",
+   "0",
+   "normal"
+  ],
+  "lh": [
+   "0.98\u20131.2",
+   "1.25\u20131.6",
+   "1.3\u20131.5",
+   "1.2\u20131.4"
+  ],
+  "desc": "Subframe uses an almost-paper light canvas to make its product imagery and direct typographic message feel unusually calm. The interface avoids decorative chrome: a small wordmark and underlined utility links sit at the outer edges, while the hero composes floating, tilted application windows above a centered statement.\nColour is largely restrained to off-white surfaces, near-black copy, soft grey controls and borders; stronger blue, green, red, ochre and yellow appear inside product previews rather than in primary page furniture. Large Neue Montreal-style display typography is compact and declarative, balanced by quieter Inter support copy. Generous vertical spacing, modest rounded rectangles and faint surface contrast create separation without shadow-heavy cards.",
+  "palette": [
+   [
+    "Brand",
+    "Subframe Blue",
+    "#0096ff"
+   ],
+   [
+    "Accent",
+    "Interface Cobalt",
+    "#1f4fd8"
+   ],
+   [
+    "Accent",
+    "Signal Green",
+    "#37833e"
+   ],
+   [
+    "Accent",
+    "Warm Ochre",
+    "#c9764a"
+   ],
+   [
+    "Accent",
+    "Marker Yellow",
+    "#f2e94e"
+   ],
+   [
+    "Surface",
+    "Canvas White",
+    "#fafafa"
+   ],
+   [
+    "Surface",
+    "Soft Grey Surface",
+    "#f0f0f0"
+   ],
+   [
+    "Surface",
+    "Raised White",
+    "#f5f5f5"
+   ],
+   [
+    "Text",
+    "Near Black",
+    "#171717"
+   ],
+   [
+    "Text",
+    "Muted Graphite",
+    "#8a8a8a"
+   ],
+   [
+    "Border",
+    "Light Divider",
+    "#d4d4d4"
+   ],
+   [
+    "Border",
+    "Warm Preview Border",
+    "#cbc6bc"
+   ]
+  ]
+ },
+ "190826": {
+  "name": "Aren",
+  "tagline": "soft clinical clarity meets electric blue intelligence in a spacious nursing interface.",
+  "theme": "light",
+  "personality": "reassuring, clinical, editorial, optimistic, precise",
+  "category": [
+   "Productivity"
+  ],
+  "style": [
+   "Gradients",
+   "Pastel"
+  ],
+  "colors": [
+   [
+    "Aren Cobalt",
+    "#0F60FF",
+    "Primary brand and action colour for the logo, CTA controls, arrows, and blue graphic treatment."
+   ],
+   [
+    "Vital Pink",
+    "#FF69DE",
+    "High-energy accent for selective highlighted states and animated colour emphasis."
+   ],
+   [
+    "Clinical Blue",
+    "#B2CCFF",
+    "Pastel lower-page field and cool image-adjacent atmospheric surface."
+   ],
+   [
+    "Warm Chart",
+    "#E9E5E2",
+    "Dominant warm-grey page canvas and theme colour."
+   ],
+   [
+    "Paper White",
+    "#F7F4F1",
+    "Light panel, button, and floating article-card surface."
+   ],
+   [
+    "Ink Teal",
+    "#112A33",
+    "Primary text, headline, and dark interface ink."
+   ],
+   [
+    "Muted Graphite",
+    "#969696",
+    "Secondary supporting copy and subdued interface detail."
+   ],
+   [
+    "Warm Rule",
+    "#9A918D",
+    "Low-contrast structural rules and quiet border detail."
+   ]
+  ],
+  "type": [
+   [
+    "fontSprigSans",
+    "body",
+    "weights 400, 500, substitute: DM Sans"
+   ],
+   [
+    "fontRedwardMono",
+    "mono",
+    "weights 400, substitute: IBM Plex Mono"
+   ],
+   [
+    "fontFtSpeaker",
+    "other",
+    "weights 400, substitute: Space Mono"
+   ]
+  ],
+  "shape": "radius hairline data panels and compact inputs 0px, small image or utility blocks 4px, buttons and small controls 8px, floating compact cards 12px, image panels 20px, large editorial image card 24px, pill ctas and circular arrow controls 9999px \u00b7 density airy, base unit 4px, max width 1800px.",
+  "motion": "Smooth Lenis scrolling supports restrained fades, character reveals, panel openings, and brisk blue control feedback.",
+  "sizes": [
+   "12px, 14px, 16px, 20px, 36px",
+   "10px, 11px, 12px",
+   "10px, 12px, 14px"
+  ],
+  "tracking": [
+   "approximately -0.03em on large headlines; normal in copy",
+   "0\u20130.04em",
+   "normal"
+  ],
+  "lh": [
+   "1.15\u20131.4",
+   "1.2\u20131.45",
+   "1.2\u20131.4"
+  ],
+  "desc": "Aren stages healthcare software as a calm, open editorial composition. A warm off-white field dissolves into a pale periwinkle lower horizon, while cropped clinical photographs and a cobalt painted texture form an asymmetric collage. The resulting tension is human and technical: compassionate care imagery is ordered by faint record-like data lines and exact mono labels.\nBlue is the active signal, reserved for the logo, circular arrows, primary actions, and the immersive image treatment; a small hot-pink accent belongs to emphasis rather than broad decoration. Sprig Sans carries the message in approachable, unforced large text, while Redward Mono makes navigation, metadata, and utility controls feel clinical and archival. Surface separation comes from image blocks, restrained 8\u201324px rounding, and contrast\u2014not card shadows.",
+  "palette": [
+   [
+    "Brand",
+    "Aren Cobalt",
+    "#0f60ff"
+   ],
+   [
+    "Accent",
+    "Vital Pink",
+    "#ff69de"
+   ],
+   [
+    "Accent",
+    "Clinical Blue",
+    "#b2ccff"
+   ],
+   [
+    "Surface",
+    "Warm Chart",
+    "#e9e5e2"
+   ],
+   [
+    "Surface",
+    "Paper White",
+    "#f7f4f1"
+   ],
+   [
+    "Text",
+    "Ink Teal",
+    "#112a33"
+   ],
+   [
+    "Text",
+    "Muted Graphite",
+    "#969696"
+   ],
+   [
+    "Border",
+    "Warm Rule",
+    "#9a918d"
+   ]
+  ]
+ },
+ "202558": {
+  "name": "VS Goods",
+  "tagline": "white-space commerce for vivid, kinetic designer assets.",
+  "theme": "mixed",
+  "personality": "editorial, playful, kinetic, curated, irreverent",
+  "category": [
+   "Assets",
+   "Design Tools"
+  ],
+  "style": [
+   "Animated",
+   "Colorful"
+  ],
+  "colors": [
+   [
+    "Studio Black",
+    "#000000",
+    "Brand mark, navigation controls, and the dark application theme reference."
+   ],
+   [
+    "Signal Blue",
+    "#5C8AFD",
+    "Staff-pick and highlighted status chip."
+   ],
+   [
+    "Acid Mint",
+    "#79FBA1",
+    "Animated glow, positive indicator, and energetic graphic accent."
+   ],
+   [
+    "Vermilion",
+    "#FF6A4D",
+    "Warm promotional and graphic accent."
+   ],
+   [
+    "Hot Orange",
+    "#FF6900",
+    "High-attention interactive accent."
+   ],
+   [
+    "Iris Pop",
+    "#9B51E0",
+    "Occasional vivid graphic accent."
+   ],
+   [
+    "Gallery White",
+    "#F5F3EF",
+    "Primary warm-white page and floating-surface background."
+   ],
+   [
+    "Canvas Beige",
+    "#DAD1C3",
+    "Muted secondary surface and image-adjacent neutral."
+   ],
+   [
+    "Soft Porcelain",
+    "#E8E2D9",
+    "Subtle panel fill and low-contrast separation."
+   ],
+   [
+    "Charcoal Ink",
+    "#222222",
+    "Primary interface text and dark cards."
+   ],
+   [
+    "Warm Grey",
+    "#8C8C8A",
+    "Prices, supporting metadata, and subdued labels."
+   ],
+   [
+    "Quiet Line",
+    "#BFB9B0",
+    "Low-contrast rules and contained control outlines."
+   ]
+  ],
+  "type": [
+   [
+    "Roobert",
+    "ui",
+    "weights 500, substitute: DM Sans"
+   ]
+  ],
+  "shape": "radius small tags and compact status chips 4px, inputs and utility buttons 12px, product cards and floating panels 1.2rem (19.2px), large feature cards 1.6rem (25.6px), hero or oversized media modules 2.4rem (38.4px), pills 99.9rem, avatar and circular icon controls 50% \u00b7 density airy, base unit 4px, max width 1440px.",
+  "motion": "GSAP and Lenis support a transform-heavy, layered catalogue with short UI feedback and 1s ambient graphic effects.",
+  "sizes": [
+   "12px, 14px, 16px, 20px, 24px, 32px, 48px"
+  ],
+  "tracking": [
+   "-0.03em to 0em"
+  ],
+  "lh": [
+   "1.05\u20131.35"
+  ],
+  "desc": "VS Goods stages creative assets like an editorial collage rather than a conventional storefront. An expansive warm-white field creates breathing room for oversized, cropped image fragments, while a clear top bar and compact product modules keep the experience legible. The visual tension comes from orderly commerce meeting deliberately unstable image placement: tilted rectangles, overlapping faces, and saturated work are allowed to break the grid.\nColour is restrained in the interface and concentrated in artwork, status chips, and animated accents. Roobert gives every label a direct, contemporary voice, with large text kept sparse so imagery leads. Soft off-white surfaces, charcoal controls, muted grey metadata, and rounded rectangles establish hierarchy without heavy borders. Motion is a primary layer, using fades, transforms, marquees, shimmer, ripple, and tag-like micro-animation to make the catalogue feel alive.",
+  "palette": [
+   [
+    "Brand",
+    "Studio Black",
+    "#000000"
+   ],
+   [
+    "Accent",
+    "Signal Blue",
+    "#5c8afd"
+   ],
+   [
+    "Accent",
+    "Acid Mint",
+    "#79fba1"
+   ],
+   [
+    "Accent",
+    "Vermilion",
+    "#ff6a4d"
+   ],
+   [
+    "Accent",
+    "Hot Orange",
+    "#ff6900"
+   ],
+   [
+    "Accent",
+    "Iris Pop",
+    "#9b51e0"
+   ],
+   [
+    "Surface",
+    "Gallery White",
+    "#f5f3ef"
+   ],
+   [
+    "Surface",
+    "Canvas Beige",
+    "#dad1c3"
+   ],
+   [
+    "Surface",
+    "Soft Porcelain",
+    "#e8e2d9"
+   ],
+   [
+    "Text",
+    "Charcoal Ink",
+    "#222222"
+   ],
+   [
+    "Text",
+    "Warm Grey",
+    "#8c8c8a"
+   ],
+   [
+    "Border",
+    "Quiet Line",
+    "#bfb9b0"
+   ]
+  ]
+ },
+ "223095": {
+  "name": "Aonnoy Sengupta Portfolio",
+  "tagline": "a near-black workshop where human craft meets flickering machine intelligence.",
+  "theme": "dark",
+  "personality": "technical, self-assured, tactile, futuristic, independent",
+  "category": [
+   "Portfolio"
+  ],
+  "style": [
+   "Neobrutalism",
+   "Dark"
+  ],
+  "colors": [
+   [
+    "Signal Orange",
+    "#FF5B1F",
+    "Primary brand/action colour for project CTAs, status dots, and active emphasis."
+   ],
+   [
+    "Burnt Orange",
+    "#A3380C",
+    "Darker orange state for pressed or subdued action treatment."
+   ],
+   [
+    "Obsidian",
+    "#0E0D0C",
+    "Primary page and navigation background."
+   ],
+   [
+    "Charcoal Workshop",
+    "#141311",
+    "Slightly raised dark surface and image-field background."
+   ],
+   [
+    "Graphite Grid",
+    "#2A2826",
+    "Low-contrast pixel field, subtle structure, and dark separators."
+   ],
+   [
+    "Bone",
+    "#ECE8E1",
+    "Primary display, body, logo, and high-contrast icon colour."
+   ],
+   [
+    "Warm Silver",
+    "#B9B4A9",
+    "Secondary interface and navigation text."
+   ],
+   [
+    "Muted Ash",
+    "#8F8A81",
+    "Supporting copy and monospaced metadata."
+   ],
+   [
+    "Dim Ash",
+    "#66615A",
+    "Low-priority captions and quiet decorative copy."
+   ],
+   [
+    "Hairline Charcoal",
+    "#4A4740",
+    "Fine outlines around controls and quiet component boundaries."
+   ]
+  ],
+  "type": [
+   [
+    "General Sans",
+    "display",
+    "weights 200, 300, 400, 500, substitute: Manrope"
+   ],
+   [
+    "Commit Mono",
+    "mono",
+    "weights 400, 700, substitute: IBM Plex Mono"
+   ]
+  ],
+  "shape": "radius primary cta buttons 62.5rem, header project button 62.5rem, toggle controls 62.5rem, status dots and icon discs 50%, content cards 16px, large media or feature panels 32px, images and pixel-art canvas 0px, nav links 0px \u00b7 density comfortable, base unit 4px, max width none; fluid full-viewport composition with approximately 70px desktop side padding.",
+  "motion": "Responsive interface transitions and a drifting, signal-like hero artwork combine GSAP animation with Lenis smooth scrolling.",
+  "sizes": [
+   "16px, 18px, 20px, 72px",
+   "11px, 12px, 13px"
+  ],
+  "tracking": [
+   "-0.055em on display; normal to -0.02em elsewhere",
+   "0.02em\u20130.08em"
+  ],
+  "lh": [
+   "1.03\u20131.5",
+   "1.2\u20131.5"
+  ],
+  "desc": "This is a dark, personal practice site built around the contrast between warm human typography and a computational portrait. The page stays almost entirely within charcoal and bone-white, reserving its hot orange for decisive actions, live-status signals, and small moments of emphasis. Surfaces are separated by extremely subtle shifts in black rather than panels or heavy borders.\nGeneral Sans gives the large statement an unusually light, editorial voice, while its italic cut turns the key phrase into a personal signature. Commit Mono supplies the interface\u2019s coded undercurrent: timestamps, figure captions, availability, and small metadata. A roomy, asymmetric hero places the writing on the left and an animated-looking, pixel-built portrait on the right; rounded orange calls to action punctuate the otherwise flat, restrained composition.",
+  "palette": [
+   [
+    "Brand",
+    "Signal Orange",
+    "#ff5b1f"
+   ],
+   [
+    "Accent",
+    "Burnt Orange",
+    "#a3380c"
+   ],
+   [
+    "Surface",
+    "Obsidian",
+    "#0e0d0c"
+   ],
+   [
+    "Surface",
+    "Charcoal Workshop",
+    "#141311"
+   ],
+   [
+    "Surface",
+    "Graphite Grid",
+    "#2a2826"
+   ],
+   [
+    "Text",
+    "Bone",
+    "#ece8e1"
+   ],
+   [
+    "Text",
+    "Warm Silver",
+    "#b9b4a9"
+   ],
+   [
+    "Text",
+    "Muted Ash",
+    "#8f8a81"
+   ],
+   [
+    "Text",
+    "Dim Ash",
+    "#66615a"
+   ],
+   [
+    "Border",
+    "Hairline Charcoal",
+    "#4a4740"
+   ]
+  ]
+ },
+ "226022": {
+  "name": "Santal",
+  "tagline": "monumental black type carves a measured architectural grid into a near-white field.",
+  "theme": "light",
+  "personality": "monumental, precise, austere, editorial, architectural",
+  "category": [
+   "Agency",
+   "Portfolio"
+  ],
+  "style": [
+   "Minimal"
+  ],
+  "colors": [
+   [
+    "Architect Black",
+    "#0f0f0f",
+    "Primary wordmark, oversized display typography, icons, and dominant foreground."
+   ],
+   [
+    "Intent Red",
+    "#8f2424",
+    "Rare accent and active-state emphasis; use sparingly."
+   ],
+   [
+    "Drawing White",
+    "#f0f0f0",
+    "Primary near-white page surface."
+   ],
+   [
+    "Warm Draft",
+    "#f2f0f0",
+    "Alternate subtly warm surface tone."
+   ],
+   [
+    "Ink Black",
+    "#0e0e0e",
+    "Body text and the dark browser/theme surface."
+   ],
+   [
+    "Soft Graphite",
+    "#111111",
+    "Secondary dark text and hover-state foreground."
+   ],
+   [
+    "Plan Grey",
+    "#bfbfbf",
+    "Fine grid lines, dividers, and structural borders."
+   ]
+  ],
+  "type": [
+   [
+    "Helvetica",
+    "display",
+    "weights 400, 500, substitute: Arial"
+   ]
+  ],
+  "shape": "radius buttons and navigation items 0px, cards and content panels 0px, images 0px, circular controls or indicators 50% \u00b7 density airy, base unit 4px, max width 1023px.",
+  "motion": "Smooth scrolling and continuous tickers support restrained transform, opacity, and color transitions; no reduced-motion override is defined.",
+  "sizes": [
+   "12px, 14px, 32px, clamp(128px, 20vw, 300px)"
+  ],
+  "tracking": [
+   "-0.07em for oversized display; -0.04em to 0 for text"
+  ],
+  "lh": [
+   "0.78\u20131.1"
+  ],
+  "desc": "Santal uses an almost forensic monochrome system: immense black Helvetica lettering establishes the hero, while hairline rules divide the page into disciplined editorial columns. The tension is between blunt typographic mass and the unusually quiet, small-scale navigation and copy beneath it. Space is not decorative; it is structural, turning the viewport into a drawn plan.\nNear-white surfaces carry almost all content, with charcoal type and pale grey seams providing separation rather than cards or shadows. A restrained deep red is reserved for rare state-level emphasis. Typography remains sans-serif throughout, moving from colossal, tightly set display forms to compact labels and direct body statements. Motion should preserve this precision through smooth scrolling, linear tickers, and controlled opacity or transform transitions.",
+  "palette": [
+   [
+    "Brand",
+    "Architect Black",
+    "#0f0f0f"
+   ],
+   [
+    "Accent",
+    "Intent Red",
+    "#8f2424"
+   ],
+   [
+    "Surface",
+    "Drawing White",
+    "#f0f0f0"
+   ],
+   [
+    "Surface",
+    "Warm Draft",
+    "#f2f0f0"
+   ],
+   [
+    "Text",
+    "Ink Black",
+    "#0e0e0e"
+   ],
+   [
+    "Text",
+    "Soft Graphite",
+    "#111111"
+   ],
+   [
+    "Border",
+    "Plan Grey",
+    "#bfbfbf"
+   ]
+  ]
+ },
+ "246575": {
+  "name": "Denis Turbin Portfolio",
+  "tagline": "retro-futurist portfolio console where harsh pixels, glowing screens, and playful machinery stage a designer\u2019s work.",
+  "theme": "dark",
+  "personality": "tactile, irreverent, retro-futurist, maximalist, mechanical",
+  "category": [
+   "Portfolio"
+  ],
+  "style": [
+   "Neobrutalism",
+   "Dark"
+  ],
+  "colors": [
+   [
+    "Console Black",
+    "#000000",
+    "Primary page background, deep screen interiors, and the dominant chassis contrast."
+   ],
+   [
+    "Signal Red",
+    "#ff4040",
+    "Alert-like interactive signal and selected accent colour."
+   ],
+   [
+    "Electric Blue",
+    "#408cff",
+    "Digital accent within project art and interface highlights."
+   ],
+   [
+    "CRT Yellow",
+    "#f2bf1d",
+    "Warm display glow and project-art emphasis; approximate from the rendered screen imagery rather than a listed CSS colour."
+   ],
+   [
+    "Graphite Screen",
+    "#0a0a0a",
+    "Primary dark panels and screen surface."
+   ],
+   [
+    "Machine Charcoal",
+    "#141414",
+    "Secondary casing, rails, and layered panel fill."
+   ],
+   [
+    "Steel Panel",
+    "#39393c",
+    "Metallic control-bar and raised hardware surface."
+   ],
+   [
+    "Frost White",
+    "#f5f5f5",
+    "High-contrast text, bright buttons, and display markings."
+   ],
+   [
+    "Muted Phosphor",
+    "#8f8f8f",
+    "Secondary metadata, subdued copy, and inactive labels."
+   ],
+   [
+    "Gunmetal Edge",
+    "#2b2b2e",
+    "Hard casing seams, panel outlines, and dark dividers."
+   ],
+   [
+    "Silver Edge",
+    "#e9e9e9",
+    "Bright button strokes, screen trim, and high-contrast separators."
+   ]
+  ],
+  "type": [
+   [
+    "Inter Tight",
+    "ui",
+    "weights 400, 500, 600, 700, 800, 900, substitute: Roboto Condensed"
+   ],
+   [
+    "DT LED",
+    "display",
+    "weights 400, substitute: DotGothic16"
+   ],
+   [
+    "DT Punk",
+    "display",
+    "weights 400, substitute: VT323"
+   ]
+  ],
+  "shape": "radius screen frames var(--screen-r) (visually about 25px), outer console casing 25px, cards and inset panels 12px, buttons and nav items 6px\u20138px, inputs and compact controls 4px\u20136px, round media, knobs, and icon controls 50%, pills and status chips 999px \u00b7 density compact, base unit 4px, max width 1023px.",
+  "motion": "Custom CSS keyframes animate the console boot, page-state swaps, feedback pulses, and small CRT-like interface transitions; no motion library is detected.",
+  "sizes": [
+   "12px, 14px, 16px, 18px, 20px, 24px",
+   "12px, 14px, 18px, 24px",
+   "14px, 16px, 20px"
+  ],
+  "tracking": [
+   "-0.04em to 0.02em",
+   "0.04em to 0.08em",
+   "0 to 0.03em"
+  ],
+  "lh": [
+   "1.1\u20131.35",
+   "1\u20131.15",
+   "1\u20131.2"
+  ],
+  "desc": "This portfolio treats the browser as a physical desktop console: a black, steel-grey chassis holds inset screens, a control rail, glowing trim, and deliberately low-resolution type. The main tension is between precise product-design structure and a loud, toy-like visual world of CRT noise, skeletal illustration, stickers, and interface relics.\nNearly all functional UI stays monochrome: near-black surfaces, silver text, white controls, and thin grey rules. Colour is reserved for project imagery and sparing interface signals, especially electric blue, alert red, and warm screen-yellow. Inter Tight carries readable navigation and copy, while custom LED and punk faces make labels feel machine-rendered. Borders, grain, scanlines, hard insets, and quick state changes separate surfaces instead of soft shadows.",
+  "palette": [
+   [
+    "Brand",
+    "Console Black",
+    "#000000"
+   ],
+   [
+    "Accent",
+    "Signal Red",
+    "#ff4040"
+   ],
+   [
+    "Accent",
+    "Electric Blue",
+    "#408cff"
+   ],
+   [
+    "Accent",
+    "CRT Yellow",
+    "#f2bf1d"
+   ],
+   [
+    "Surface",
+    "Graphite Screen",
+    "#0a0a0a"
+   ],
+   [
+    "Surface",
+    "Machine Charcoal",
+    "#141414"
+   ],
+   [
+    "Surface",
+    "Steel Panel",
+    "#39393c"
+   ],
+   [
+    "Text",
+    "Frost White",
+    "#f5f5f5"
+   ],
+   [
+    "Text",
+    "Muted Phosphor",
+    "#8f8f8f"
+   ],
+   [
+    "Border",
+    "Gunmetal Edge",
+    "#2b2b2e"
+   ],
+   [
+    "Border",
+    "Silver Edge",
+    "#e9e9e9"
+   ]
+  ]
+ },
+ "249518": {
+  "name": "Joel Meshak Portfolio",
+  "tagline": "soft-grey portfolio minimalism, where portrait tiles arrive with a quiet pulse.",
+  "theme": "light",
+  "personality": "minimal, kinetic, personal, restrained, playful",
+  "category": [
+   "Portfolio"
+  ],
+  "style": [
+   "Animated",
+   "Minimal"
+  ],
+  "colors": [
+   [
+    "Portfolio Grey",
+    "#CCCCCC",
+    "The dominant page canvas and visual brand field."
+   ],
+   [
+    "Signal Green",
+    "#1A9E46",
+    "Reserved interaction, active-state, and animated colour accent."
+   ],
+   [
+    "System Green",
+    "#34C759",
+    "Bright secondary green used sparingly within colour-change states."
+   ],
+   [
+    "Cloud Pill",
+    "#E4E4E7",
+    "Light fill for floating navigation and call-to-action pills."
+   ],
+   [
+    "Porcelain Highlight",
+    "#EEEEEE",
+    "Occasional high-light surface and subtle control highlight."
+   ],
+   [
+    "Ink",
+    "#2D2D2D",
+    "Primary body and interface text."
+   ],
+   [
+    "Deep Ink",
+    "#111111",
+    "Highest-contrast text and dark interactive detail."
+   ],
+   [
+    "Muted Graphite",
+    "#595959",
+    "Secondary text and softened interface labels."
+   ],
+   [
+    "Soft Graphite",
+    "#777777",
+    "Low-emphasis text, dormant controls, and quiet motion states."
+   ],
+   [
+    "Grey Edge",
+    "#BDBDBD",
+    "Subtle borders against the grey canvas."
+   ],
+   [
+    "Pale Edge",
+    "#CDCDCD",
+    "Low-contrast outlines for light pill controls."
+   ]
+  ],
+  "type": [
+   [
+    "SF Pro Display",
+    "display",
+    "weights 400, 500, 600, substitute: Inter"
+   ],
+   [
+    "SF Pro",
+    "body",
+    "weights 400, 500, 600, substitute: Inter"
+   ]
+  ],
+  "shape": "radius floating navigation and cta pills 999px, portrait media tiles 24px, large rounded panels 22px, cards and contained modules 20px, compact controls 16px, small buttons and chips 12px, fine rectangular details 2px, circular icon controls 50% \u00b7 density airy, base unit 2px, max width 1100px shell; 340px primary reading column.",
+  "motion": "CSS keyframe-led micro-motion combines quick eased arrivals with slow, low-amplitude ambient pulses and sways.",
+  "sizes": [
+   "14px, 16px, 18px",
+   "11px, 12px, 14px, 16px"
+  ],
+  "tracking": [
+   "normal to -0.02em",
+   "normal"
+  ],
+  "lh": [
+   "1.2\u20131.35",
+   "1.25\u20131.45"
+  ],
+  "desc": "This is a deliberately sparse personal portfolio built as a pale-grey field with a compact, left-aligned introduction. The interface leaves most of the viewport empty, making the three warm photographic tiles and a handful of pill controls feel like floating objects rather than conventional page furniture. Charcoal copy supplies nearly all contrast; green is reserved for small live-state or interaction moments.\nSF Pro gives the writing a candid, native-interface voice: compact, direct, and lightly informal rather than editorial. Surfaces are separated mostly by tonal shifts, rounded geometry, and restrained soft shadows instead of panels or rules. The layout moves between a broad desktop canvas and narrow 300\u2013380px reading measures. Motion is part of the identity, using short eased entrances, subtle sways, pulses, and fades without turning the page into a loud showcase.",
+  "palette": [
+   [
+    "Brand",
+    "Portfolio Grey",
+    "#cccccc"
+   ],
+   [
+    "Accent",
+    "Signal Green",
+    "#1a9e46"
+   ],
+   [
+    "Accent",
+    "System Green",
+    "#34c759"
+   ],
+   [
+    "Surface",
+    "Cloud Pill",
+    "#e4e4e7"
+   ],
+   [
+    "Surface",
+    "Porcelain Highlight",
+    "#eeeeee"
+   ],
+   [
+    "Text",
+    "Ink",
+    "#2d2d2d"
+   ],
+   [
+    "Text",
+    "Deep Ink",
+    "#111111"
+   ],
+   [
+    "Text",
+    "Muted Graphite",
+    "#595959"
+   ],
+   [
+    "Text",
+    "Soft Graphite",
+    "#777777"
+   ],
+   [
+    "Border",
+    "Grey Edge",
+    "#bdbdbd"
+   ],
+   [
+    "Border",
+    "Pale Edge",
+    "#cdcdcd"
+   ]
+  ]
+ },
+ "249519": {
+  "name": "Incolume",
+  "tagline": "quiet strategy studio minimalism, where editorial serif conviction meets a precise monochrome interface.",
+  "theme": "light",
+  "personality": "restrained, editorial, methodical, quietly confident, contemporary",
+  "category": [
+   "Agency"
+  ],
+  "style": [
+   "Minimal"
+  ],
+  "colors": [
+   [
+    "Incolume Black",
+    "#0d0d0d",
+    "Primary brand ink, filled primary buttons, and dark portfolio/image frames."
+   ],
+   [
+    "Amber Frame",
+    "#ffbc61",
+    "Warm project-image accent; visible as image-led colour rather than general UI chrome."
+   ],
+   [
+    "Studio White",
+    "#fafafa",
+    "Primary page and content-panel surface."
+   ],
+   [
+    "Gallery Mist",
+    "#eeeeee",
+    "Outer application canvas, quiet rails, and muted control backgrounds."
+   ],
+   [
+    "Paper Warmth",
+    "#eeece8",
+    "Occasional warm-neutral surface variation."
+   ],
+   [
+    "Charcoal Copy",
+    "#1c1c1c",
+    "Secondary dark text and dark-surface variation."
+   ],
+   [
+    "Muted Graphite",
+    "#686868",
+    "Supporting copy, small labels, and inactive interface icons."
+   ],
+   [
+    "Pale Gray Ink",
+    "#aaaaaa",
+    "Low-emphasis metadata and subdued client marks."
+   ],
+   [
+    "Hairline Gray",
+    "#ededed",
+    "Subtle panel, navigation, and control dividers."
+   ],
+   [
+    "Soft Divider",
+    "#d8d8d8",
+    "Slightly stronger boundary for inactive UI elements."
+   ]
+  ],
+  "type": [
+   [
+    "STK Saga",
+    "display",
+    "weights 300, 400, substitute: Cormorant Garamond"
+   ],
+   [
+    "Inter",
+    "ui",
+    "weights 400, 500, 700, substitute: Inter"
+   ],
+   [
+    "ABC Monument Grotesk Widths Variable Trial",
+    "body",
+    "weights 400, substitute: Space Grotesk"
+   ],
+   [
+    "Web 01 Variable",
+    "other",
+    "weights 400, substitute: DM Sans"
+   ]
+  ],
+  "shape": "radius primary and secondary buttons 8px, inputs and compact controls 8px, cards and project frames 8px, larger panels 16px, active navigation item 8px, small icon controls 50%, images 8px \u00b7 density airy, base unit 4px, max width 809px.",
+  "motion": "Smooth scrolling and restrained interface transitions support the quiet layout; motion is reduced when user preferences request it.",
+  "sizes": [
+   "26px, 32px, 48px",
+   "10px, 11px, 12px, 14px, 16px",
+   "12px, 14px, 16px",
+   "10px, 12px, 14px"
+  ],
+  "tracking": [
+   "-0.03em to -0.015em",
+   "-0.02em to 0em",
+   "-0.02em",
+   "0em"
+  ],
+  "lh": [
+   "1.08\u20131.2",
+   "1.2\u20131.45",
+   "1.3\u20131.5",
+   "1.2\u20131.4"
+  ],
+  "desc": "Incolume builds a near-white field around a compact, editorial message. Its central tension is between generous, almost gallery-like emptiness and a highly controlled interface: a slim utility rail, hairline dividers, small monochrome controls, and tightly measured calls to action. Black is reserved for decisive type, the primary button, and the dark portfolio frame; a warm amber appears only within selected project imagery.\nTypography gives the system its voice. STK Saga\u2019s light, high-contrast serif carries the proposition, while Inter and Monument-style grotesk text keep navigation, metadata, and supporting copy crisp and diminutive. Pale gray surfaces distinguish the outer canvas, page shell, and active rail state without relying on elevation. Rounded corners are present but restrained, keeping the system soft rather than playful.",
+  "palette": [
+   [
+    "Brand",
+    "Incolume Black",
+    "#0d0d0d"
+   ],
+   [
+    "Accent",
+    "Amber Frame",
+    "#ffbc61"
+   ],
+   [
+    "Surface",
+    "Studio White",
+    "#fafafa"
+   ],
+   [
+    "Surface",
+    "Gallery Mist",
+    "#eeeeee"
+   ],
+   [
+    "Surface",
+    "Paper Warmth",
+    "#eeece8"
+   ],
+   [
+    "Text",
+    "Charcoal Copy",
+    "#1c1c1c"
+   ],
+   [
+    "Text",
+    "Muted Graphite",
+    "#686868"
+   ],
+   [
+    "Text",
+    "Pale Gray Ink",
+    "#aaaaaa"
+   ],
+   [
+    "Border",
+    "Hairline Gray",
+    "#ededed"
+   ],
+   [
+    "Border",
+    "Soft Divider",
+    "#d8d8d8"
+   ]
+  ]
+ },
+ "261266": {
+  "name": "Jorge Marti\u0301nez Portfolio",
+  "tagline": "a nocturnal digital meadow where quiet strategy meets playful, cinematic craft.",
+  "theme": "dark",
+  "personality": "cinematic, restrained, playful, tactile, mysterious",
+  "category": [
+   "Portfolio"
+  ],
+  "style": [
+   "Minimal"
+  ],
+  "colors": [
+   [
+    "Meadow Peach",
+    "#E9B4A2",
+    "Warm brand signal used sparingly for selected or expressive moments."
+   ],
+   [
+    "Petal Cream",
+    "#F3EEE4",
+    "Primary light ink for prominent text and high-contrast interface marks."
+   ],
+   [
+    "Night Iris",
+    "#152139",
+    "Blue-black atmospheric field behind the hero world."
+   ],
+   [
+    "Meadow Green",
+    "#27352B",
+    "Natural dark green within the rendered meadow and supporting atmospheric imagery."
+   ],
+   [
+    "Slate Haze",
+    "#485465",
+    "Muted blue-grey for low-emphasis scene and interface detail."
+   ],
+   [
+    "Void",
+    "#080A10",
+    "Deepest full-bleed page surface and night backdrop."
+   ],
+   [
+    "Ink Navy",
+    "#0D1018",
+    "Primary dark UI surface and overlay tone."
+   ],
+   [
+    "Charcoal Veil",
+    "#16171C",
+    "Subtle elevated or translucent control surface."
+   ],
+   [
+    "Muted Bone",
+    "#F3EEE4",
+    "Readable text over the night palette."
+   ],
+   [
+    "Quiet Slate",
+    "#485465",
+    "De-emphasized navigation labels and secondary metadata."
+   ],
+   [
+    "Midnight Rule",
+    "#141925",
+    "Hairline separators and low-contrast control outlines."
+   ]
+  ],
+  "type": [
+   [
+    "PP Neue Montreal",
+    "display",
+    "weights 400, 500, substitute: DM Sans"
+   ],
+   [
+    "Inter",
+    "ui",
+    "weights 400, 500, substitute: Inter"
+   ]
+  ],
+  "shape": "radius inputs 7px, buttons and compact controls 7px, cards and floating panels 12px, small ui chips 22px, pills 999px, circular menu mark and image masks 50%, fine outlined navigation items 1px \u00b7 density compact, base unit 2px, max width 440px.",
+  "motion": "A bespoke CSS-keyframe interaction system, with quick state changes and a cinematic introductory veil.",
+  "sizes": [
+   "14px, 16px, 24px, 48px, 72px",
+   "10px, 12px, 14px, 16px"
+  ],
+  "tracking": [
+   "-0.04em to 0em",
+   "0em to 0.04em"
+  ],
+  "lh": [
+   "1.05\u20131.25",
+   "1.2\u20131.5"
+  ],
+  "desc": "This portfolio begins as an immersive, full-viewport night scene rather than a conventional editorial landing page. A soft 3D character, dense meadow grass and sparse stars create a tactile world against a nearly black navy sky. The visual tension is between this richly rendered, playful environment and a highly restrained interface that stays close to the screen edge.\nColour is scarce outside the scene: deep blue-black surfaces hold muted foliage green, occasional pale blue petals and a small warm peach signal. PP Neue Montreal gives primary navigation and portfolio language an understated contemporary voice, while Inter supports compact interface details. Fine 1px rules, dim labels and small rounded controls preserve the sense that the interface is an unobtrusive layer over the work.",
+  "palette": [
+   [
+    "Brand",
+    "Meadow Peach",
+    "#e9b4a2"
+   ],
+   [
+    "Brand",
+    "Petal Cream",
+    "#f3eee4"
+   ],
+   [
+    "Accent",
+    "Night Iris",
+    "#152139"
+   ],
+   [
+    "Accent",
+    "Meadow Green",
+    "#27352b"
+   ],
+   [
+    "Accent",
+    "Slate Haze",
+    "#485465"
+   ],
+   [
+    "Surface",
+    "Void",
+    "#080a10"
+   ],
+   [
+    "Surface",
+    "Ink Navy",
+    "#0d1018"
+   ],
+   [
+    "Surface",
+    "Charcoal Veil",
+    "#16171c"
+   ],
+   [
+    "Text",
+    "Muted Bone",
+    "#f3eee4"
+   ],
+   [
+    "Text",
+    "Quiet Slate",
+    "#485465"
+   ],
+   [
+    "Border",
+    "Midnight Rule",
+    "#141925"
+   ]
+  ]
+ },
+ "261267": {
+  "name": "Plnty App",
+  "tagline": "bright creative command center where oversized type meets playful, ever-moving maker artifacts.",
+  "theme": "light",
+  "personality": "confident, playful, editorial, collaborative, kinetic",
+  "category": [
+   "Design Tools",
+   "Artificial Intelligence"
+  ],
+  "style": [
+   "Neobrutalism",
+   "Animated",
+   "Colorful"
+  ],
+  "colors": [
+   [
+    "Plnty Ink",
+    "#1A1A19",
+    "Primary brand ink for the wordmark, hero headline, primary buttons and dark interface moments."
+   ],
+   [
+    "Signal Blue",
+    "#0082F1",
+    "Primary saturated creative-canvas accent and interactive visual highlight."
+   ],
+   [
+    "Sky Tool Blue",
+    "#76C1F5",
+    "Lighter blue used within illustrated and generative-work content."
+   ],
+   [
+    "Maker Orange",
+    "#FF5C00",
+    "High-energy accent reserved for creative media and illustrated objects."
+   ],
+   [
+    "Deep Plum",
+    "#500304",
+    "Dark warm accent appearing in creative artwork and rich graphic details."
+   ],
+   [
+    "Canvas White",
+    "#F8F8F8",
+    "Dominant page surface behind navigation, hero copy and content."
+   ],
+   [
+    "Warm Paper",
+    "#F7F7F2",
+    "Slightly warm alternate surface for soft panel and artwork separation."
+   ],
+   [
+    "Soft Ash",
+    "#EBE9E4",
+    "Subtle pale surface used to distinguish secondary areas without heavy cards."
+   ],
+   [
+    "Quiet Grey",
+    "#6C6962",
+    "Muted supporting text, including hero description and subdued brand marks."
+   ],
+   [
+    "Graphite",
+    "#282827",
+    "Secondary dark text and dark control detailing."
+   ],
+   [
+    "Mist Border",
+    "#E6E3DC",
+    "Low-contrast dividers and pale panel edges."
+   ],
+   [
+    "Dove Border",
+    "#D9D9DE",
+    "Cool light border used in embedded creative interface elements."
+   ]
+  ],
+  "type": [
+   [
+    "KMR Apparat",
+    "display",
+    "weights 500, substitute: Space Grotesk"
+   ],
+   [
+    "Suisse Intl",
+    "ui",
+    "weights 300, 400, 450, 500, substitute: Inter"
+   ],
+   [
+    "Suisse Works",
+    "other",
+    "weights 400, substitute: DM Serif Text"
+   ]
+  ],
+  "shape": "radius primary and secondary buttons 14px, small menu and compact ui controls 4px, fine embedded controls 2px\u20133px, creative artwork cards 18px\u201320px, pills and tags 9999px, circular icons and avatars 50% \u00b7 density airy, base unit 4px, max width 860px for the centered hero headline; 640px for constrained supporting copy.",
+  "motion": "Short, transform-led interface feedback sits alongside continuous ticker and creative-canvas motion; reduced-motion handling is present.",
+  "sizes": [
+   "64px, 72px, 96px",
+   "12px, 14px, 16px, 18px",
+   "16px, 18px"
+  ],
+  "tracking": [
+   "-0.04em to -0.02em",
+   "-0.02em to 0em",
+   "0em"
+  ],
+  "lh": [
+   "0.98\u20131.05",
+   "1.2\u20131.5",
+   "1.35\u20131.5"
+  ],
+  "desc": "Plnty pairs an almost gallery-white interface with an assertive black typographic voice. The homepage is deliberately spacious: a slim utility ticker and compact navigation frame a centered, oversized statement, then give way to small, functional calls to action and a quiet row of customer marks. The result is product-led but not sterile.\nColour is restrained in the interface itself\u2014near-black, warm whites and quiet grey dominate\u2014then released inside the creative canvas imagery as electric blue, vivid orange, plum, and organic illustration. KMR Apparat makes major statements feel blunt and architectural, while Suisse Intl keeps navigation and supporting copy calm and precise. Rounded controls remain modest rather than bubbly; images and animated creative artifacts provide the softness, texture and motion.",
+  "palette": [
+   [
+    "Brand",
+    "Plnty Ink",
+    "#1a1a19"
+   ],
+   [
+    "Accent",
+    "Signal Blue",
+    "#0082f1"
+   ],
+   [
+    "Accent",
+    "Sky Tool Blue",
+    "#76c1f5"
+   ],
+   [
+    "Accent",
+    "Maker Orange",
+    "#ff5c00"
+   ],
+   [
+    "Accent",
+    "Deep Plum",
+    "#500304"
+   ],
+   [
+    "Surface",
+    "Canvas White",
+    "#f8f8f8"
+   ],
+   [
+    "Surface",
+    "Warm Paper",
+    "#f7f7f2"
+   ],
+   [
+    "Surface",
+    "Soft Ash",
+    "#ebe9e4"
+   ],
+   [
+    "Text",
+    "Quiet Grey",
+    "#6c6962"
+   ],
+   [
+    "Text",
+    "Graphite",
+    "#282827"
+   ],
+   [
+    "Border",
+    "Mist Border",
+    "#e6e3dc"
+   ],
+   [
+    "Border",
+    "Dove Border",
+    "#d9d9de"
+   ]
+  ]
+ },
+ "281835": {
+  "name": "Zero",
+  "tagline": "soft lilac ambition meets fluorescent signal in a precise, playful crm control room.",
+  "theme": "light",
+  "personality": "optimistic, technical, playful, precise, kinetic",
+  "category": [
+   "Productivity",
+   "Artificial Intelligence",
+   "Marketing"
+  ],
+  "style": [
+   "Gradients"
+  ],
+  "colors": [
+   [
+    "Zero Ink",
+    "#12141A",
+    "Primary wordmark, major headings, body text, and dark controls."
+   ],
+   [
+    "Oxblood Action",
+    "#2E0000",
+    "Primary CTA fills and deep branded emphasis."
+   ],
+   [
+    "Signal Lime",
+    "#F6FF00",
+    "Hero dot field and luminous graphic emphasis."
+   ],
+   [
+    "Electric Blue",
+    "#0090FF",
+    "Interactive product accents, links, and information states."
+   ],
+   [
+    "Growth Green",
+    "#30A46C",
+    "Positive status marks and segmented score indicators."
+   ],
+   [
+    "Rose Alert",
+    "#E01E5A",
+    "Exception, alert, and high-attention status accents."
+   ],
+   [
+    "Warm Canvas",
+    "#F2EFE8",
+    "Base page and soft neutral section ground."
+   ],
+   [
+    "Lilac Mist",
+    "#DED7DA",
+    "Hero field; the pale lilac visible behind the yellow dot treatment."
+   ],
+   [
+    "Cloud Panel",
+    "#F4F4F4",
+    "Muted panels, secondary button fills, and quiet control surfaces."
+   ],
+   [
+    "White",
+    "#F9F9F9",
+    "Floating cards, nav bar, and primary product-screenshot surfaces."
+   ],
+   [
+    "Muted Graphite",
+    "#646464",
+    "Supporting copy, metadata, and subdued UI labels."
+   ],
+   [
+    "Hairline Gray",
+    "#E0E0E0",
+    "Table rules, input outlines, and restrained surface separation."
+   ]
+  ],
+  "type": [
+   [
+    "Geist",
+    "ui",
+    "weights 400, 500, 600, 700, 800, 900, substitute: Inter"
+   ],
+   [
+    "IBM Plex Mono",
+    "mono",
+    "weights 400, 500, substitute: IBM Plex Mono"
+   ],
+   [
+    "Geist Mono",
+    "mono",
+    "weights 400, 500, substitute: Roboto Mono"
+   ],
+   [
+    "Lato",
+    "body",
+    "weights 400, 700, 900, substitute: Lato"
+   ]
+  ],
+  "shape": "radius circular icons and avatar-like markers 50%, pills, badges, primary and secondary buttons 999px, inputs and compact product controls 5px, small cards, table modules, and floating prompts 8px, larger product panels 12px, hero frame and large image-like surfaces 24px \u00b7 density compact, base unit 4px, max width 899px for the core content column; 1400px for wide page framing.",
+  "motion": "Fast UI feedback is paired with slow, ambient hero animation; no external motion library is detected.",
+  "sizes": [
+   "12px, 14px, 16px, 20px, 48px, 52px",
+   "10px, 11px, 12px, 13px",
+   "10px, 11px, 12px",
+   "12px, 14px, 16px"
+  ],
+  "tracking": [
+   "-0.04em on display headlines; normal to slight negative tracking in UI",
+   "0\u20130.02em",
+   "0\u20130.02em",
+   "normal"
+  ],
+  "lh": [
+   "1.1\u20131.5",
+   "1.2\u20131.4",
+   "1.2\u20131.4",
+   "1.35\u20131.5"
+  ],
+  "desc": "Zero pairs the operational clarity of a SaaS CRM with a distinctly experimental visual language. The interface lives on warm off-white and pale lilac surfaces, while nearly black typography and dense miniature controls keep the product credible. Its hero turns sales workflow into a bright ambient scene: a luminous lime halo, pixel-like dot trails, floating task prompts, and a glassy central object frame the main message.\nColour is restrained in the UI itself, then released as high-voltage yellow, clean blue, green progress marks, and occasional rose-red states. Geist gives headings and controls a contemporary, compact voice; IBM Plex Mono and Geist Mono make metadata feel machine-readable. Rounded pills, modest card corners, hairline borders, and fast micro-interactions soften an otherwise highly structured product surface.",
+  "palette": [
+   [
+    "Brand",
+    "Zero Ink",
+    "#12141a"
+   ],
+   [
+    "Brand",
+    "Oxblood Action",
+    "#2e0000"
+   ],
+   [
+    "Accent",
+    "Signal Lime",
+    "#f6ff00"
+   ],
+   [
+    "Accent",
+    "Electric Blue",
+    "#0090ff"
+   ],
+   [
+    "Accent",
+    "Growth Green",
+    "#30a46c"
+   ],
+   [
+    "Accent",
+    "Rose Alert",
+    "#e01e5a"
+   ],
+   [
+    "Surface",
+    "Warm Canvas",
+    "#f2efe8"
+   ],
+   [
+    "Surface",
+    "Lilac Mist",
+    "#ded7da"
+   ],
+   [
+    "Surface",
+    "Cloud Panel",
+    "#f4f4f4"
+   ],
+   [
+    "Surface",
+    "White",
+    "#f9f9f9"
+   ],
+   [
+    "Text",
+    "Muted Graphite",
+    "#646464"
+   ],
+   [
+    "Border",
+    "Hairline Gray",
+    "#e0e0e0"
+   ]
+  ]
+ },
+ "281836": {
+  "name": "Sphere",
+  "tagline": "near-black tax infrastructure made luminous by precise lime signals and editorial type.",
+  "theme": "dark",
+  "personality": "precise, intelligent, restrained, assured, quietly futuristic",
+  "category": [
+   "Finance",
+   "Artificial Intelligence"
+  ],
+  "style": [
+   "Minimal",
+   "Pastel",
+   "Dark"
+  ],
+  "colors": [
+   [
+    "Sphere Night",
+    "#0D0E0D",
+    "Primary hero, navigation, and dark-page background."
+   ],
+   [
+    "Signal Lime",
+    "#99FF4B",
+    "Primary active accent for system graphics, highlights, and interactive emphasis."
+   ],
+   [
+    "Mint Wash",
+    "#DCF8DA",
+    "Soft pastel accent surface for lighter content moments."
+   ],
+   [
+    "Deep Plum",
+    "#561939",
+    "Secondary editorial accent for selected visual sections."
+   ],
+   [
+    "Circuit Teal",
+    "#074752",
+    "Secondary dark colour for illustrative or feature surfaces."
+   ],
+   [
+    "Paper White",
+    "#F9F8F3",
+    "Light-page background and highest-contrast text on dark surfaces."
+   ],
+   [
+    "Warm Fog",
+    "#ECEBE7",
+    "Muted light surface and pale content background."
+   ],
+   [
+    "Forest Panel",
+    "#1F231F",
+    "Elevated dark panel and low-contrast component fill."
+   ],
+   [
+    "Bright Ivory",
+    "#F9F8F3",
+    "Primary headline and button text against the dark system."
+   ],
+   [
+    "Sage Grey",
+    "#8A8F8A",
+    "Body copy, customer marks, and secondary UI text."
+   ],
+   [
+    "Dim Moss",
+    "#5E625E",
+    "Tertiary metadata and subdued inactive interface text."
+   ],
+   [
+    "Moss Edge",
+    "#414441",
+    "Subtle dark-surface outlines and separators."
+   ],
+   [
+    "Parchment Edge",
+    "#DFDDCF",
+    "Borders on warm light surfaces."
+   ]
+  ],
+  "type": [
+   [
+    "cambon",
+    "display",
+    "weights 400, substitute: Cormorant Garamond"
+   ],
+   [
+    "cofoGothic",
+    "ui",
+    "weights 400, 500, substitute: DM Sans"
+   ],
+   [
+    "monospace",
+    "mono",
+    "weights 400, substitute: IBM Plex Mono"
+   ]
+  ],
+  "shape": "radius inputs 5px, small utility controls 3px, buttons 9999px, pills and status tags 9999px, cards var(--radius-lg), large feature panels var(--radius-2xl) to var(--radius-4xl), images and media panels 7px, circular marks 50% \u00b7 density airy, base unit 4px, max width 650px for centred editorial copy; 1200px inferred page-wide content span.",
+  "motion": "CSS-native micro-motion and long linear system animations; no motion library is detected.",
+  "sizes": [
+   "48px, 56px",
+   "12px, 14px, 16px",
+   "12px"
+  ],
+  "tracking": [
+   "-0.03em to -0.02em",
+   "-0.01em to 0em",
+   "0.04em"
+  ],
+  "lh": [
+   "0.95\u20131.05",
+   "1.2\u20131.5",
+   "1.2"
+  ],
+  "desc": "Sphere frames global tax compliance as calm infrastructure rather than noisy fintech. A near-black canvas carries the primary experience, with warm off-white typography and finely muted green-grey support copy creating a low-glare, considered reading environment. Acid lime is reserved for moments of system activity, confirmation, and visual intelligence; occasional pastel panels extend the palette beyond the dark landing state.\nThe voice hinges on the contrast between high-fashion editorial Cambon headlines and compact Cofo Gothic interface text. Layouts are narrow and centred, allowing oversized serif statements to lead while small functional controls remain almost architectural. Surfaces stay flat and borders are faint. Motion is decorative but data-like: dots, spokes, tickers, and circuits drift, grow, or traverse with measured timing behind the content.",
+  "palette": [
+   [
+    "Brand",
+    "Sphere Night",
+    "#0d0e0d"
+   ],
+   [
+    "Accent",
+    "Signal Lime",
+    "#99ff4b"
+   ],
+   [
+    "Accent",
+    "Mint Wash",
+    "#dcf8da"
+   ],
+   [
+    "Accent",
+    "Deep Plum",
+    "#561939"
+   ],
+   [
+    "Accent",
+    "Circuit Teal",
+    "#074752"
+   ],
+   [
+    "Surface",
+    "Paper White",
+    "#f9f8f3"
+   ],
+   [
+    "Surface",
+    "Warm Fog",
+    "#ecebe7"
+   ],
+   [
+    "Surface",
+    "Forest Panel",
+    "#1f231f"
+   ],
+   [
+    "Text",
+    "Bright Ivory",
+    "#f9f8f3"
+   ],
+   [
+    "Text",
+    "Sage Grey",
+    "#8a8f8a"
+   ],
+   [
+    "Text",
+    "Dim Moss",
+    "#5e625e"
+   ],
+   [
+    "Border",
+    "Moss Edge",
+    "#414441"
+   ],
+   [
+    "Border",
+    "Parchment Edge",
+    "#dfddcf"
+   ]
+  ]
+ },
+ "287717": {
+  "name": "Clusia",
+  "tagline": "a dark assurance room where human warmth meets precise financial infrastructure.",
+  "theme": "dark",
+  "personality": "assured, human, editorial, precise, restrained",
+  "category": [
+   "Finance",
+   "Artificial Intelligence"
+  ],
+  "style": [
+   "Animated",
+   "Dark"
+  ],
+  "colors": [
+   [
+    "Clusia Obsidian",
+    "#1C130F",
+    "Dominant site canvas and dark hero background."
+   ],
+   [
+    "Audit Moss",
+    "#386100",
+    "Primary audit-state green and selected product-interface indicator."
+   ],
+   [
+    "Completion Green",
+    "#1D9D12",
+    "High-visibility success and completed-status signal."
+   ],
+   [
+    "Soft Signal Green",
+    "#C4FFBF",
+    "Pale success fill and positive status background."
+   ],
+   [
+    "Warm Paper",
+    "#F5F7F0",
+    "Primary light surface, prominent button fill, and light UI table surface."
+   ],
+   [
+    "Porcelain",
+    "#FBFCF9",
+    "Clean secondary white surface within product UI."
+   ],
+   [
+    "Moss Wash",
+    "#F1F5E8",
+    "Quiet pale-green interface fill and selected-state surface."
+   ],
+   [
+    "Soft Ash",
+    "#F3F2F2",
+    "Subtle neutral surface and low-contrast UI separation."
+   ],
+   [
+    "Chalk",
+    "#FAFAFA",
+    "High-contrast navigation, headline, and button text on the dark canvas."
+   ],
+   [
+    "Muted Taupe",
+    "#928B87",
+    "Secondary copy and low-emphasis interface text."
+   ],
+   [
+    "Deep Umber",
+    "#241A19",
+    "Slightly lifted dark surface and dark control fill against the main canvas."
+   ],
+   [
+    "Warm Graphite",
+    "#423A38",
+    "Subtle dark-on-dark borders and interface dividers."
+   ],
+   [
+    "Pale Divider",
+    "#EBEDE4",
+    "Hairline separators inside the light audit-table interface."
+   ]
+  ],
+  "type": [
+   [
+    "dieGrotesk",
+    "display",
+    "weights 100, 400, 500, 600, 700, 900, substitute: DM Sans"
+   ],
+   [
+    "vitruvText",
+    "body",
+    "weights 300, 400, substitute: Cormorant Garamond"
+   ]
+  ],
+  "shape": "radius primary and secondary buttons 2147483647px, hero image frame 10px, product-interface panel 10px, small interface chips and tags 3px\u20135px, avatar 50%, navigation items 0 \u00b7 density comfortable, base unit 8px, max width 960px.",
+  "motion": "Lightweight CSS-led motion: marquees and short colour-state transitions, with a reduced-motion query present.",
+  "sizes": [
+   "12px, 14px, 16px, 40px",
+   "14px, 16px, 40px"
+  ],
+  "tracking": [
+   "-0.04em to 0em",
+   "normal"
+  ],
+  "lh": [
+   "1.05\u20131.35",
+   "1.35\u20131.5"
+  ],
+  "desc": "Clusia pairs the gravity of a near-black compliance environment with an unexpectedly human, warm photographic voice. Large pale grotesk headlines establish clarity and scale, while italic Vitruv Text introduces a softer editorial emphasis on a single meaningful phrase. Supporting copy stays compact and quiet, giving the proposition and calls to action room to lead.\nColour is tightly controlled: warm white handles primary actions and type, muted taupe recedes into support copy, and moss-to-bright green is reserved for audit states and product-interface signals. The main photo is broad, rounded, and overlaid with a translucent operational UI panel, connecting people to the product. Surfaces are mostly flat; subtle borders, translucency, and small-radius corners create hierarchy without glossy decoration.",
+  "palette": [
+   [
+    "Brand",
+    "Clusia Obsidian",
+    "#1c130f"
+   ],
+   [
+    "Brand",
+    "Audit Moss",
+    "#386100"
+   ],
+   [
+    "Accent",
+    "Completion Green",
+    "#1d9d12"
+   ],
+   [
+    "Accent",
+    "Soft Signal Green",
+    "#c4ffbf"
+   ],
+   [
+    "Surface",
+    "Warm Paper",
+    "#f5f7f0"
+   ],
+   [
+    "Surface",
+    "Porcelain",
+    "#fbfcf9"
+   ],
+   [
+    "Surface",
+    "Moss Wash",
+    "#f1f5e8"
+   ],
+   [
+    "Surface",
+    "Soft Ash",
+    "#f3f2f2"
+   ],
+   [
+    "Text",
+    "Chalk",
+    "#fafafa"
+   ],
+   [
+    "Text",
+    "Muted Taupe",
+    "#928b87"
+   ],
+   [
+    "Border",
+    "Deep Umber",
+    "#241a19"
+   ],
+   [
+    "Border",
+    "Warm Graphite",
+    "#423a38"
+   ],
+   [
+    "Border",
+    "Pale Divider",
+    "#ebede4"
+   ]
+  ]
+ },
+ "76446": {
+  "name": "TypeSafe",
+  "tagline": "electric machine intelligence in a pink-cloud sky, voiced through oversized black type and terminal-grade notices.",
+  "theme": "mixed",
+  "personality": "neobrutalist, technical, irreverent, optimistic, editorial",
+  "category": [
+   "Productivity",
+   "Artificial Intelligence"
+  ],
+  "style": [
+   "Neobrutalism"
+  ],
+  "colors": [
+   [
+    "TypeSafe Black",
+    "#1E1E1E",
+    "Primary brand ink for the wordmark, hero typography, navigation, borders, and dark calls to action."
+   ],
+   [
+    "Signal Pink",
+    "#F386A1",
+    "Primary atmospheric accent, visible in the pink cloud field and expressive visual moments."
+   ],
+   [
+    "Orchid Burst",
+    "#D45BB6",
+    "Deeper pink-purple accent used sparingly within the hero atmosphere."
+   ],
+   [
+    "System Green",
+    "#03AA5C",
+    "Small status-like accent for success, availability, or active machine states."
+   ],
+   [
+    "Cloud Blue",
+    "#DCEEF9",
+    "Approximate image-derived pale-blue hero-sky surface; not present as a dominant extracted CSS colour."
+   ],
+   [
+    "Paper White",
+    "#FEFEFE",
+    "Primary page ground and high-contrast light surface."
+   ],
+   [
+    "Terminal Grey",
+    "#DEDEDE",
+    "Announcement-panel fill and secondary utility surface."
+   ],
+   [
+    "Machine Grey",
+    "#C4C4C4",
+    "Muted fill, inset treatment, and secondary neutral surface."
+   ],
+   [
+    "Graphite",
+    "#3D3D3D",
+    "Secondary dark text and subdued dark interface details."
+   ],
+   [
+    "Quiet Grey",
+    "#555555",
+    "Muted supporting copy and lower-emphasis metadata."
+   ],
+   [
+    "Hardline",
+    "#1E1E1E",
+    "High-contrast 1\u20132px borders around notices, buttons, and structured modules."
+   ],
+   [
+    "Soft Rule",
+    "#C4C4C4",
+    "Low-emphasis dividers and pale surface boundaries."
+   ]
+  ],
+  "type": [
+   [
+    "Die Grotesk C",
+    "display",
+    "weights 400, 500, substitute: Space Grotesk"
+   ],
+   [
+    "Inter",
+    "ui",
+    "weights 400, 700, 900, substitute: Inter"
+   ],
+   [
+    "JetBrains Mono",
+    "mono",
+    "weights 300, 400, 500, substitute: JetBrains Mono"
+   ],
+   [
+    "Fragment Mono",
+    "mono",
+    "weights 400, substitute: Fragment Mono"
+   ]
+  ],
+  "shape": "radius announcement panels 0px, primary and secondary buttons 0px, inputs 0px, cards and editorial modules 0px, images and hero media 0px, navigation items 0px, occasional secondary chip or utility treatment 4px, rare rounded component 20px \u00b7 density comfortable, base unit 10px, max width 1240px.",
+  "motion": "Generative atmospheric motion and looping graphic transforms support a mostly hard-edged, editorial interface; no reduced-motion handling is defined.",
+  "sizes": [
+   "20px, 32px, 48px, 64px, 80px, 96px",
+   "12px, 14px, 16px, 20px",
+   "10px, 11px, 12px, 14px",
+   "10px, 12px"
+  ],
+  "tracking": [
+   "-0.06em to -0.03em",
+   "-0.03em to 0em",
+   "-0.04em to 0em",
+   "0em"
+  ],
+  "lh": [
+   "0.88\u20131.05",
+   "1.1\u20131.4",
+   "1.15\u20131.4",
+   "1.2\u20131.4"
+  ],
+  "desc": "TypeSafe pairs a soft, synthetic cloud field with severe editorial typography and utilitarian terminal panels. The tension is intentional: bright pinks and pale blue are reserved for the atmospheric hero, while all interface structure resolves into black, white, and machine-grey rectangles with visible hard borders.\nThe voice is direct, oversized, and highly compressed. Die Grotesk carries statements at monumental scale; compact monospace faces make announcements, metadata, and system language feel operational. Surfaces do not rely on depth: borders, stacked outlines, and abrupt colour blocks establish hierarchy. The page is spacious around the hero but its components are tightly constructed on a small spacing grid, creating a public-facing AI lab identity that feels both experimental and engineered.",
+  "palette": [
+   [
+    "Brand",
+    "TypeSafe Black",
+    "#1e1e1e"
+   ],
+   [
+    "Accent",
+    "Signal Pink",
+    "#f386a1"
+   ],
+   [
+    "Accent",
+    "Orchid Burst",
+    "#d45bb6"
+   ],
+   [
+    "Accent",
+    "System Green",
+    "#03aa5c"
+   ],
+   [
+    "Surface",
+    "Cloud Blue",
+    "#dceef9"
+   ],
+   [
+    "Surface",
+    "Paper White",
+    "#fefefe"
+   ],
+   [
+    "Surface",
+    "Terminal Grey",
+    "#dedede"
+   ],
+   [
+    "Surface",
+    "Machine Grey",
+    "#c4c4c4"
+   ],
+   [
+    "Text",
+    "Graphite",
+    "#3d3d3d"
+   ],
+   [
+    "Text",
+    "Quiet Grey",
+    "#555555"
+   ],
+   [
+    "Border",
+    "Hardline",
+    "#1e1e1e"
+   ],
+   [
+    "Border",
+    "Soft Rule",
+    "#c4c4c4"
+   ]
+  ]
+ },
+ "84571": {
+  "name": "Askpalette",
+  "tagline": "dark matchmaking room where vivid studio work becomes the proof of a precise creative fit.",
+  "theme": "dark",
+  "personality": "curated, direct, kinetic, confident, color-charged",
+  "category": [
+   "Agency",
+   "Design Tools"
+  ],
+  "style": [
+   "Gradients",
+   "Animated",
+   "Colorful"
+  ],
+  "colors": [
+   [
+    "Palette Blue",
+    "#0099FF",
+    "Primary brand blue used in identity details and selected graphic accents."
+   ],
+   [
+    "Match Coral",
+    "#FC6435",
+    "Warm highlight for the live matches-made counter."
+   ],
+   [
+    "Signal Gold",
+    "#FFB638",
+    "Occasional warm graphic accent within branded visual details."
+   ],
+   [
+    "Sky Tint",
+    "#80BDFF",
+    "Light blue supporting accent, used sparingly alongside the primary blue."
+   ],
+   [
+    "Ink Black",
+    "#0F0F0F",
+    "Primary page canvas behind the hero and work rail."
+   ],
+   [
+    "Deep Void",
+    "#050505",
+    "Deepest dark surface used for visual depth and dark media framing."
+   ],
+   [
+    "Nav Charcoal",
+    "#202020",
+    "Floating navigation-bar surface."
+   ],
+   [
+    "Soft White",
+    "#F5F5F5",
+    "Hero headlines, primary button fill, and highest-emphasis UI."
+   ],
+   [
+    "Silver",
+    "#B8B8B8",
+    "Supporting navigation and secondary interface text."
+   ],
+   [
+    "Muted Gray",
+    "#999999",
+    "Hero description and studio-card metadata."
+   ],
+   [
+    "Quiet Gray",
+    "#6B6B6B",
+    "Low-emphasis captions and subdued card information."
+   ],
+   [
+    "Charcoal Edge",
+    "#3A3A3A",
+    "Subtle dark UI delineation where separation is needed."
+   ]
+  ],
+  "type": [
+   [
+    "Inter",
+    "ui",
+    "weights 400, 500, 600, 700, 900, substitute: Inter"
+   ],
+   [
+    "Geist",
+    "body",
+    "weights 400, 500, 600, 700, substitute: Geist"
+   ],
+   [
+    "DM Mono",
+    "mono",
+    "weights 400, 500, substitute: DM Mono"
+   ],
+   [
+    "Adobe Garamond Pro",
+    "display",
+    "weights 400, 700, substitute: Cormorant Garamond"
+   ]
+  ],
+  "shape": "radius floating navigation bar 40px, primary cta buttons 40px, studio tag chips 40px, small status badge 7px, media cards 0px, work images 0px \u00b7 density comfortable, base unit 4px, max width 1280px.",
+  "motion": "No motion library, keyframes, transition durations, or reduced-motion handling are evidenced in the available CSS.",
+  "sizes": [
+   "12px, 14px, 16px, 48px",
+   "12px, 14px, 16px",
+   "10px, 12px, 14px",
+   "24px, 32px, 48px"
+  ],
+  "tracking": [
+   "-0.04em to 0em",
+   "-0.02em to 0em",
+   "0em",
+   "-0.02em"
+  ],
+  "lh": [
+   "1.15\u20131.45",
+   "1.3\u20131.5",
+   "1.2\u20131.4",
+   "1.05\u20131.2"
+  ],
+  "desc": "Palette uses a near-black interface as a neutral stage for the highly varied visual languages of its featured studios. A centered, compact navigation bar and single white call to action establish an editorially restrained shell; colour is concentrated in the tiny gradient-like logo mark, warm match counter, and\u2014most importantly\u2014the full-bleed work imagery in the studio rail.\nThe typographic voice is plainspoken and modern: large white sans-serif hero copy makes the matching promise feel immediate, while smaller muted explanatory text stays deliberately secondary. Rounded dark navigation, pill buttons, and overlay tags soften the system without making it ornamental. The horizontal row of tall portfolio cards provides the density and visual evidence, separated by narrow black gutters rather than borders or elevated surfaces.",
+  "palette": [
+   [
+    "Brand",
+    "Palette Blue",
+    "#0099ff"
+   ],
+   [
+    "Accent",
+    "Match Coral",
+    "#fc6435"
+   ],
+   [
+    "Accent",
+    "Signal Gold",
+    "#ffb638"
+   ],
+   [
+    "Accent",
+    "Sky Tint",
+    "#80bdff"
+   ],
+   [
+    "Surface",
+    "Ink Black",
+    "#0f0f0f"
+   ],
+   [
+    "Surface",
+    "Deep Void",
+    "#050505"
+   ],
+   [
+    "Surface",
+    "Nav Charcoal",
+    "#202020"
+   ],
+   [
+    "Text",
+    "Soft White",
+    "#f5f5f5"
+   ],
+   [
+    "Text",
+    "Silver",
+    "#b8b8b8"
+   ],
+   [
+    "Text",
+    "Muted Gray",
+    "#999999"
+   ],
+   [
+    "Text",
+    "Quiet Gray",
+    "#6b6b6b"
+   ],
+   [
+    "Border",
+    "Charcoal Edge",
+    "#3a3a3a"
+   ]
+  ]
+ },
+ "84572": {
+  "name": "Resflow",
+  "tagline": "dark kinetic studio theatre, where monumental type cuts through a near-black field.",
+  "theme": "dark",
+  "personality": "kinetic, technical, cinematic, assertive, playful",
+  "category": [
+   "Agency",
+   "Portfolio"
+  ],
+  "style": [
+   "Animated",
+   "Dark"
+  ],
+  "colors": [
+   [
+    "Flow Green",
+    "#1DB954",
+    "Primary brand and active-state signal; use for key interactive highlights and process indicators."
+   ],
+   [
+    "Mint Signal",
+    "#00D294",
+    "Brighter green highlight used alongside the primary green in animated and status-like details."
+   ],
+   [
+    "Electric Blue",
+    "#3080FF",
+    "Secondary expressive accent for skill, process, or illustrative elements."
+   ],
+   [
+    "Orbit Violet",
+    "#8D54FF",
+    "Secondary expressive accent for animated decorative objects."
+   ],
+   [
+    "Ticker Yellow",
+    "#FACC15",
+    "High-visibility accent for small graphic signals and labels."
+   ],
+   [
+    "Warm Orange",
+    "#F99C00",
+    "Occasional warm counterpoint in graphic and process accents."
+   ],
+   [
+    "Pulse Pink",
+    "#F472B6",
+    "Occasional tertiary highlight in the animated visual system."
+   ],
+   [
+    "Ink Stage",
+    "#09090B",
+    "Dominant page background and primary dark surface."
+   ],
+   [
+    "True Black",
+    "#050505",
+    "Deepened backdrop for hero depth and dark media regions."
+   ],
+   [
+    "Charcoal Plane",
+    "#18181B",
+    "Raised dark panel, control, and inset surface."
+   ],
+   [
+    "Ivory Display",
+    "#F0EBE3",
+    "Hero display type and high-emphasis editorial text."
+   ],
+   [
+    "Cloud White",
+    "#F4F4F5",
+    "High-contrast UI text, marks, and small active elements."
+   ],
+   [
+    "Muted Zinc",
+    "#71717B",
+    "Navigation, body copy, metadata, and restrained secondary text."
+   ],
+   [
+    "Zinc Border",
+    "#3F3F46",
+    "Low-contrast dividers, outlines, and quiet control boundaries."
+   ]
+  ],
+  "type": [
+   [
+    "Bebas Neue",
+    "display",
+    "weights 400, substitute: Bebas Neue"
+   ],
+   [
+    "Inter",
+    "ui",
+    "weights 400, 500, 600, 700, substitute: Inter"
+   ],
+   [
+    "monospace",
+    "mono",
+    "weights 400, substitute: Roboto Mono"
+   ]
+  ],
+  "shape": "radius hero and process organic blobs 42% 58% 48% 52%, with alternate asymmetric 58% 42% 62% 38% shapes, large feature panels var(--radius-3xl), cards and major media frames var(--radius-2xl), standard controls var(--radius-lg), compact controls var(--radius-md), pills and status chips 3.40282e38px, square editorial graphic elements 0 \u00b7 density airy, base unit 4px, max width 768px for centred editorial copy; 320px for narrow mobile copy blocks.",
+  "motion": "A reduced-motion media query is present; retain it and suppress nonessential looping, transform-heavy motion when motion reduction is requested.",
+  "sizes": [
+   "64px, 96px, 112px",
+   "10px, 11px, 12px, 14px, 16px",
+   "10px, 11px, 12px"
+  ],
+  "tracking": [
+   "-0.02em to 0em",
+   "-0.02em to 0.24em",
+   "0.12em to 0.24em"
+  ],
+  "lh": [
+   "0.88\u20130.98",
+   "1.25\u20131.6",
+   "1.2\u20131.4"
+  ],
+  "desc": "Resflow uses a near-black, almost stage-like canvas to make its work feel authored rather than templated. The landing composition is deliberately sparse: a narrow navigation bar, a centred manifesto, an oversized condensed wordmark, and tiny navigational and scroll cues. Pale ivory is reserved for the strongest typographic moments; muted zinc greys carry supporting information without breaking the darkness.\nColour becomes more expressive inside interactive and process-oriented details, where green leads a small set of signal-like blue, violet, yellow, orange, and pink accents. Inter keeps utility copy clean and quiet, while Bebas Neue gives headings a tall, poster-scale voice. Most surfaces remain flat and dark, separated by subtle charcoal borders, luminous glows, and animated organic shapes rather than conventional card chrome.",
+  "palette": [
+   [
+    "Brand",
+    "Flow Green",
+    "#1db954"
+   ],
+   [
+    "Brand",
+    "Mint Signal",
+    "#00d294"
+   ],
+   [
+    "Accent",
+    "Electric Blue",
+    "#3080ff"
+   ],
+   [
+    "Accent",
+    "Orbit Violet",
+    "#8d54ff"
+   ],
+   [
+    "Accent",
+    "Ticker Yellow",
+    "#facc15"
+   ],
+   [
+    "Accent",
+    "Warm Orange",
+    "#f99c00"
+   ],
+   [
+    "Accent",
+    "Pulse Pink",
+    "#f472b6"
+   ],
+   [
+    "Surface",
+    "Ink Stage",
+    "#09090b"
+   ],
+   [
+    "Surface",
+    "True Black",
+    "#050505"
+   ],
+   [
+    "Surface",
+    "Charcoal Plane",
+    "#18181b"
+   ],
+   [
+    "Text",
+    "Ivory Display",
+    "#f0ebe3"
+   ],
+   [
+    "Text",
+    "Cloud White",
+    "#f4f4f5"
+   ],
+   [
+    "Text",
+    "Muted Zinc",
+    "#71717b"
+   ],
+   [
+    "Border",
+    "Zinc Border",
+    "#3f3f46"
+   ]
+  ]
+ }
+}

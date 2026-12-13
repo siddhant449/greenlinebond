@@ -1,0 +1,470 @@
+{
+  "title": "Cure Your Chocolate Craving | Theobroma Chocolate",
+  "description": "Shop handcrafted fine chocolate online at Theobroma Chocolate. Premium ingredients, small batch quality, and fast shipping. Order yours today.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "js",
+  "body": {
+    "background": "rgb(255, 244, 227)",
+    "color": "rgb(47, 27, 18)",
+    "family": "Figtree"
+  },
+  "fontsByCharacters": [
+    [
+      "Figtree",
+      5651
+    ],
+    [
+      "Bowlby One SC",
+      3593
+    ]
+  ],
+  "loadedFontFaces": [
+    "Bowlby One SC 400 normal",
+    "Figtree 300 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Pause mode: on Flavour: loud",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "110.4px",
+        "lineHeight": "110.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Cart",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "25.6px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(47, 27, 18)"
+      },
+      {
+        "text": "Mini Sugar Free Dark Chocolate with Raspberry 90g",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "OUR PRODUCTS",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "110.4px",
+        "lineHeight": "110.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(47, 27, 18)"
+      },
+      {
+        "text": "Delicious",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "110.4px",
+        "lineHeight": "110.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "Fairtrade",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "110.4px",
+        "lineHeight": "110.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "REAL INGREDIENTS",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "110.4px",
+        "lineHeight": "110.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "WHAT ARE STICKS?",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "WHAT ARE CHUNKIES?",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "WHAT ARE MINIS?",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "DELICIOUS? OH YES.",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "YOUR CART IS CURRENTLY EMPTY.",
+        "family": "Figtree",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(47, 27, 18)"
+      },
+      {
+        "text": "FOR CRAVINGS. FOR SHARING. FOR DAYS THAT END IN “Y.” BETTER-FOR-YOU CHOCOLATE FOR YOUR DAI",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "52px",
+        "lineHeight": "52px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(47, 27, 18)"
+      },
+      {
+        "text": "Creamy chocolate bars. Mouthwatering flavours. Just enough for every day.",
+        "family": "Figtree",
+        "weight": "400",
+        "size": "22px",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "Clusters with crunch. Chocolate with protein. Built for the pace of your day.",
+        "family": "Figtree",
+        "weight": "400",
+        "size": "22px",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Sticks ▸",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "Chunkies ▸",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "Minis ▸",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "View all",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      }
+    ],
+    "button": [
+      {
+        "text": "FR",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "0 CART",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 244, 227)"
+      },
+      {
+        "text": "SIGN UP",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "13.3333px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "SIGN UP",
+        "family": "Bowlby One SC",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(47, 27, 18)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(47, 27, 18)",
+      6736
+    ],
+    [
+      "rgb(255, 244, 227)",
+      2396
+    ],
+    [
+      "rgb(194, 219, 111)",
+      91
+    ],
+    [
+      "rgb(0, 0, 238)",
+      21
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(194, 219, 111)",
+      8533
+    ],
+    [
+      "rgb(47, 27, 18)",
+      3723
+    ],
+    [
+      "rgb(255, 244, 227)",
+      1677
+    ],
+    [
+      "rgb(145, 98, 77)",
+      271
+    ],
+    [
+      "rgb(211, 17, 39)",
+      24
+    ],
+    [
+      "rgb(216, 53, 148)",
+      5
+    ],
+    [
+      "rgb(17, 71, 162)",
+      5
+    ],
+    [
+      "rgb(255, 152, 0)",
+      5
+    ],
+    [
+      "color(srgb 0.184314 0.105882 0.0705882 / 0.18)",
+      3
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-background": "#fff4e3",
+    ":root --color-foreground": "#2F1B12",
+    ":root --tint-green": "#d7f087",
+    ":root --tint-eggshell": "#fdf7ee27",
+    ":root --ting-white": "#fdf7eea1",
+    ":root --tint-brown": "#45261876",
+    ":root --tint": "#2f1b1217",
+    ":root --green": "#c2db6f",
+    ":root --link-green": "#b1cf4e",
+    ":root --eggshell": "#fff4e3",
+    ":root --brown": "#2f1b12",
+    ":root --lbrown": "#91624d",
+    ":root --blue": "#1147a2",
+    ":root --lblue": "#3368c2",
+    ":root --orange": "#ff9800",
+    ":root --pink": "#d83594",
+    ":root --red": "#d31127",
+    ":root --yellow": "#ffc800"
+  },
+  "headings": [
+    "H2: Cart",
+    "H1: Pause mode: on Flavour: loud",
+    "H2: Mini Sugar Free Dark Chocolate with Raspberry 90g",
+    "H2: OUR PRODUCTS",
+    "H2: Delicious",
+    "H2: Fairtrade",
+    "H2: REAL INGREDIENTS",
+    "H2: ETHICALLY SOURCED",
+    "H2: Our best sellers",
+    "H2: THEOBROMA CACAO FOOD OF THE GODS",
+    "H2: Our happy customers",
+    "H2: Get 15% off your first order",
+    "H2: Follow us @theobromachoc"
+  ],
+  "navLabels": [
+    "Sticks ▸",
+    "Chunkies ▸",
+    "Minis ▸",
+    "View all",
+    "Shop▾",
+    "About",
+    "Wholesale",
+    "FAQ",
+    "0 CART"
+  ],
+  "ctaLabels": [
+    "FR",
+    "0 CART",
+    "-",
+    "+",
+    "SIGN UP"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": true,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1744x1112",
+      "436x872",
+      "436x872",
+      "436x872",
+      "1744x746",
+      "1744x746",
+      "1744x746",
+      "1744x746"
+    ],
+    "videos": 0,
+    "svgs": 228,
+    "images": 82
+  },
+  "url": "https://theobromachocolat.com/",
+  "finalUrl": "https://theobromachocolat.com/",
+  "capturedAt": "2026-12-11T19:23:55.606Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 10274,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    843,
+    1686,
+    2529,
+    3372,
+    4215,
+    5059,
+    5719,
+    6745,
+    7588,
+    8431,
+    9274
+  ],
+  "fontFiles": [
+    "https://theobromachocolat.com/cdn/fonts/work_sans/worksans_n4.b7973b3d07d0ace13de1b1bea9c45759cdbe12cf.woff2",
+    "https://theobromachocolat.com/cdn/shop/files/Font_Cerise_Perrier.ttf",
+    "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DQ.woff2",
+    "https://fonts.gstatic.com/s/bowlbyonesc/v27/DtVlJxerQqQm37tzN3wMug9P_g_2og.woff2"
+  ]
+}

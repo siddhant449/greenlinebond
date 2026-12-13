@@ -1,0 +1,1090 @@
+{
+  "url": "https://www.vooma.com/",
+  "finalUrl": "https://www.vooma.com/",
+  "title": "Vooma",
+  "capturedAt": "2026-12-11T11:39:08.178Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "video": {
+    "file": "vooma-m.mp4",
+    "seconds": 41.4,
+    "frames": 341
+  },
+  "phases": {
+    "load": [
+      0,
+      8.7
+    ],
+    "scroll": [
+      8.7,
+      31
+    ],
+    "hover": [
+      32.8,
+      41.1
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.02,
+      "event": "recording-started"
+    },
+    {
+      "t": 1.18,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 1.87,
+      "event": "window-load"
+    },
+    {
+      "t": 8.22,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.67,
+      "event": "scroll-started",
+      "pageHeight": 7159,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 12.72,
+      "event": "scroll-position",
+      "y": 1305
+    },
+    {
+      "t": 19.04,
+      "event": "scroll-position",
+      "y": 2610
+    },
+    {
+      "t": 22.61,
+      "event": "scroll-position",
+      "y": 3915
+    },
+    {
+      "t": 27.03,
+      "event": "scroll-position",
+      "y": 5220
+    },
+    {
+      "t": 31,
+      "event": "scroll-ended",
+      "y": 6336,
+      "pageHeight": 7180
+    },
+    {
+      "t": 32.77,
+      "event": "back-at-top"
+    },
+    {
+      "t": 33.41,
+      "event": "hover",
+      "target": "button: BOOK A DEMO"
+    },
+    {
+      "t": 35.09,
+      "event": "hover",
+      "target": "nav-link: Vooma"
+    },
+    {
+      "t": 36.66,
+      "event": "hover",
+      "target": "card: "
+    },
+    {
+      "t": 38.27,
+      "event": "hover",
+      "target": "card: "
+    },
+    {
+      "t": 39.81,
+      "event": "hover",
+      "target": "card: "
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 15,
+      "infinite": 0,
+      "easings": [
+        [
+          "ease",
+          15
+        ]
+      ],
+      "durationsMs": [
+        [
+          "200",
+          9
+        ],
+        [
+          "600",
+          4
+        ],
+        [
+          "250",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "box-shadow",
+          "duration": 250,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a.tab-content__item.w-inline-block",
+          "properties": [
+            "boxShadow"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 250,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a.tab-content__item.w-inline-block",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "color",
+          "duration": 600,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "p.u-color-secondary",
+          "properties": [
+            "color"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "color",
+          "duration": 600,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "p.u-color-secondary",
+          "properties": [
+            "color"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 600,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.testimonial_grid",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.testimonial_grid",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a#w-tabs-1-data-w-tab-0.tabs_link.w-inline-block",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a#w-tabs-1-data-w-tab-1.tabs_link.w-inline-block",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "color",
+          "duration": 200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a#w-tabs-1-data-w-tab-1.tabs_link.w-inline-block",
+          "properties": [
+            "color"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a#w-tabs-1-data-w-tab-2.tabs_link.w-inline-block",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "color",
+          "duration": 200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a#w-tabs-1-data-w-tab-2.tabs_link.w-inline-block",
+          "properties": [
+            "color"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a#w-tabs-1-data-w-tab-3.tabs_link.w-inline-block",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "color",
+          "duration": 200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a#w-tabs-1-data-w-tab-3.tabs_link.w-inline-block",
+          "properties": [
+            "color"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a#w-tabs-1-data-w-tab-4.tabs_link.w-inline-block",
+          "properties": [
+            "backgroundColor"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "mid-scroll": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.15.0",
+      "tweens": 71,
+      "eases": [
+        [
+          "none",
+          34
+        ],
+        [
+          "power4.out",
+          29
+        ],
+        [
+          "power4.inOut",
+          5
+        ],
+        [
+          "custom-function",
+          3
+        ]
+      ],
+      "durations": [
+        [
+          "0.6",
+          29
+        ],
+        [
+          "1.2",
+          19
+        ],
+        [
+          "0.5",
+          8
+        ],
+        [
+          "1.1",
+          4
+        ],
+        [
+          "0.3",
+          2
+        ],
+        [
+          "1.15",
+          2
+        ],
+        [
+          "0",
+          1
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          "0.1",
+          1
+        ],
+        [
+          "1.7",
+          1
+        ],
+        [
+          "0.01",
+          1
+        ],
+        [
+          "0.05",
+          1
+        ]
+      ],
+      "staggered": 19,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 4,
+          "duration": 0.1,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "autoAlpha",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line.u-bg-green",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 22,
+      "pinned": 0,
+      "scrubbed": 13,
+      "scrubValues": [
+        "1.8",
+        "0.8"
+      ],
+      "samples": [
+        {
+          "trigger": "div.tracks_container",
+          "pin": false,
+          "scrub": 1.8,
+          "start": 996,
+          "end": 1652,
+          "length": 656
+        },
+        {
+          "trigger": "div.tab-image",
+          "pin": false,
+          "start": 1393,
+          "end": 3228,
+          "length": 1835
+        },
+        {
+          "trigger": "div.tab-image",
+          "pin": false,
+          "start": 1393,
+          "end": 3228,
+          "length": 1835
+        },
+        {
+          "trigger": "div.tab-image",
+          "pin": false,
+          "start": 1393,
+          "end": 3228,
+          "length": 1835
+        },
+        {
+          "trigger": "div.tab-image",
+          "pin": false,
+          "start": 1393,
+          "end": 3228,
+          "length": 1835
+        },
+        {
+          "trigger": "div.home_tab-lottie",
+          "pin": false,
+          "start": 4098,
+          "end": 5804,
+          "length": 1706
+        },
+        {
+          "trigger": "section.hero.section",
+          "pin": false,
+          "scrub": false,
+          "start": 0,
+          "end": 80,
+          "length": 80
+        },
+        {
+          "trigger": "div.u-line.u-bg-border",
+          "pin": false,
+          "scrub": false,
+          "start": 5958,
+          "end": 6336,
+          "length": 378
+        },
+        {
+          "trigger": "div.u-line.u-bg-border",
+          "pin": false,
+          "scrub": false,
+          "start": 6263,
+          "end": 6336,
+          "length": 73
+        },
+        {
+          "trigger": "div.testimonial_timeline",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 3762,
+          "end": 4646,
+          "length": 884
+        },
+        {
+          "trigger": "section.hero.section",
+          "pin": false,
+          "scrub": false,
+          "start": 0,
+          "end": 80,
+          "length": 80
+        },
+        {
+          "trigger": "section.hero.section",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 0,
+          "end": 717,
+          "length": 717
+        },
+        {
+          "trigger": "h3.h6",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 597,
+          "end": 1441,
+          "length": 844
+        },
+        {
+          "trigger": "h3.h6",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 762,
+          "end": 1606,
+          "length": 844
+        },
+        {
+          "trigger": "h3.h6",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 944,
+          "end": 1788,
+          "length": 844
+        },
+        {
+          "trigger": "h3.h6",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1109,
+          "end": 1953,
+          "length": 844
+        },
+        {
+          "trigger": "div.tracks_container",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 436,
+          "end": 858,
+          "length": 422
+        },
+        {
+          "trigger": "rect",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1287,
+          "end": 1694,
+          "length": 407
+        },
+        {
+          "trigger": "path",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1287,
+          "end": 1694,
+          "length": 407
+        },
+        {
+          "trigger": "path",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1287,
+          "end": 1694,
+          "length": 407
+        },
+        {
+          "trigger": "rect",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1287,
+          "end": 1694,
+          "length": 407
+        },
+        {
+          "trigger": "path",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1287,
+          "end": 1694,
+          "length": 407
+        }
+      ]
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 0,
+    "splitTextHint": 154
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "BOOK A DEMO",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 2,
+      "kind": "nav-link",
+      "text": "Vooma",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "card",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 4,
+      "kind": "card",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 5,
+      "kind": "card",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.19, 1, 0.22, 1)",
+          5
+        ],
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.625, 0.05, 0, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".25s",
+          10
+        ],
+        [
+          ".2s",
+          10
+        ],
+        [
+          ".3s",
+          4
+        ],
+        [
+          ".6s",
+          4
+        ],
+        [
+          ".15s",
+          2
+        ],
+        [
+          ".1s",
+          1
+        ],
+        [
+          ".4s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          ".8s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "spin"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "power2.out",
+          5
+        ],
+        [
+          "none",
+          3
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          ".6",
+          8
+        ],
+        [
+          ".01",
+          8
+        ],
+        [
+          "1.2",
+          7
+        ],
+        [
+          ".15",
+          6
+        ],
+        [
+          "0",
+          3
+        ],
+        [
+          ".3",
+          2
+        ],
+        [
+          ".001",
+          1
+        ],
+        [
+          ".5",
+          1
+        ],
+        [
+          ".05",
+          1
+        ],
+        [
+          ".4",
+          1
+        ],
+        [
+          "2.4",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "lottie",
+        "gsap",
+        "splitText"
+      ]
+    }
+  }
+}

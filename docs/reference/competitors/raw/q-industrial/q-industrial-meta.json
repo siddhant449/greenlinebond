@@ -1,0 +1,347 @@
+{
+  "title": "Q-Industrial",
+  "description": "Coatings for metal and plastic in the general industrial segments. Best-in-class performance. Optimal product range. Short supply chain model. Get higher results with optimized processes.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en-DE",
+  "htmlClass": "w-mod-js w-mod-ix wf-droidsans-n4-active wf-varela-n4-active wf-droidsans-n7-active wf-lato-n1-active wf-lato-i1-active wf-lato-n3-active wf-lato-i3-active wf-lato-n4-active wf-lato-i4-active wf-lato-",
+  "body": {
+    "background": "rgb(1, 1, 1)",
+    "color": "rgb(230, 230, 230)",
+    "family": "Q-L, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Q-L",
+      3176
+    ],
+    [
+      "Q-R",
+      2430
+    ],
+    [
+      "Q-M",
+      186
+    ],
+    [
+      "Droid Sans",
+      26
+    ],
+    [
+      "Varela",
+      15
+    ],
+    [
+      "Tahoma",
+      10
+    ]
+  ],
+  "loadedFontFaces": [
+    "Q-R 400 normal",
+    "Q-L 300 normal",
+    "Q-M 500 normal",
+    "Droid Sans 400 normal",
+    "Droid Sans 700 normal",
+    "Lato 100 italic",
+    "Lato 300 italic",
+    "Lato 400 italic",
+    "Lato 700 italic",
+    "Lato 900 italic",
+    "Lato 100 normal",
+    "Lato 300 normal",
+    "Lato 400 normal",
+    "Lato 700 normal",
+    "Lato 900 normal",
+    "Varela 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Industrial",
+        "family": "Q-L",
+        "weight": "300",
+        "size": "80.64px",
+        "lineHeight": "72.576px",
+        "letterSpacing": "-4.032px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 230, 230)"
+      },
+      {
+        "text": "Coatings",
+        "family": "Q-L",
+        "weight": "300",
+        "size": "80.64px",
+        "lineHeight": "72.576px",
+        "letterSpacing": "-4.032px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 230, 230)"
+      },
+      {
+        "text": "Flexible and responsive to market demands",
+        "family": "Q-L",
+        "weight": "300",
+        "size": "57.6px",
+        "lineHeight": "52.992px",
+        "letterSpacing": "-1.152px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 230, 230)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Transforming industries with effective paint and coating solutions",
+        "family": "Q-L",
+        "weight": "300",
+        "size": "84.96px",
+        "lineHeight": "84.96px",
+        "letterSpacing": "-1.6992px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 230, 230)"
+      },
+      {
+        "text": "Benefits",
+        "family": "Q-R",
+        "weight": "400",
+        "size": "75.6px",
+        "lineHeight": "75.6px",
+        "letterSpacing": "-3.024px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      },
+      {
+        "text": "of Q-Industrial",
+        "family": "Q-R",
+        "weight": "400",
+        "size": "75.6px",
+        "lineHeight": "75.6px",
+        "letterSpacing": "-3.024px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "We redefine the potential of industrial businesses through our extensive market experience",
+        "family": "Q-L",
+        "weight": "300",
+        "size": "54.72px",
+        "lineHeight": "54.72px",
+        "letterSpacing": "-2.1888px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 230, 230)"
+      }
+    ],
+    "paragraph": [],
+    "nav": [],
+    "button": [
+      {
+        "text": "Accept",
+        "family": "Q-L",
+        "weight": "500",
+        "size": "12.672px",
+        "lineHeight": "12.672px",
+        "letterSpacing": "-0.25344px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      },
+      {
+        "text": "Do not accept",
+        "family": "Q-L",
+        "weight": "500",
+        "size": "12.672px",
+        "lineHeight": "12.672px",
+        "letterSpacing": "-0.25344px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Explore Catalog",
+        "family": "Q-M",
+        "weight": "300",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "-0.144px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 230, 230)"
+      },
+      {
+        "text": "Explore Catalog",
+        "family": "Q-L",
+        "weight": "300",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "-0.144px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 230, 230)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(230, 230, 230)",
+      3862
+    ],
+    [
+      "rgba(1, 1, 1, 0.55)",
+      1320
+    ],
+    [
+      "rgba(230, 230, 230, 0.45)",
+      344
+    ],
+    [
+      "rgb(1, 1, 1)",
+      251
+    ],
+    [
+      "rgb(202, 0, 0)",
+      53
+    ],
+    [
+      "rgb(255, 255, 255)",
+      13
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(1, 1, 1)",
+      5743
+    ],
+    [
+      "rgb(230, 230, 230)",
+      1622
+    ],
+    [
+      "rgba(0, 0, 0, 0.25)",
+      1555
+    ],
+    [
+      "rgba(0, 0, 0, 0.35)",
+      1092
+    ],
+    [
+      "rgba(0, 0, 0, 0.12)",
+      155
+    ],
+    [
+      "rgba(1, 1, 1, 0)",
+      99
+    ],
+    [
+      "rgb(20, 20, 20)",
+      44
+    ],
+    [
+      "rgb(202, 0, 0)",
+      37
+    ],
+    [
+      "rgba(202, 0, 0, 0)",
+      13
+    ],
+    [
+      "rgba(230, 230, 230, 0)",
+      4
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --black": "#010101",
+    ":root --white": "#e6e6e6",
+    ":root --primary": "#ca0000"
+  },
+  "headings": [
+    "H1: Industrial",
+    "H1: Coatings",
+    "H2: Transforming industries with effective paint and coating solutions",
+    "H1: Flexible and responsive to market demands",
+    "H2: Benefits",
+    "H2: of Q-Industrial"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Accept",
+    "Do not accept",
+    "Explore Catalog",
+    "Contact Us"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 2,
+    "svgs": 1,
+    "images": 21
+  },
+  "url": "https://www.q-industrial.com/en-de",
+  "finalUrl": "https://www.q-industrial.com/en-de",
+  "capturedAt": "2026-12-11T09:30:59.242Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7482,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    806,
+    1512,
+    2117,
+    2923,
+    3729,
+    4435,
+    5040,
+    5846,
+    6582
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/65cdce1948e4112d27a91093/663a574a19a964a941d2cb20_q-r.woff2",
+    "https://cdn.prod.website-files.com/65cdce1948e4112d27a91093/663a574bc20e797a55fa2281_q-l.woff2",
+    "https://cdn.prod.website-files.com/65cdce1948e4112d27a91093/663a574b69b4e2667a007f7b_q-m.woff2",
+    "https://fonts.gstatic.com/s/droidsans/v19/SlGVmQWMvZQIdix7AFxXkHNSbQ.woff2",
+    "https://fonts.gstatic.com/s/varela/v17/DPEtYwqExx0AWHX5Ax4E.woff2",
+    "https://fonts.gstatic.com/s/droidsans/v19/SlGWmQWMvZQIdix7AFxXmMh3eDs1Zw.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHh30AXC-q.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6u-w4BMUTPHjxsIPx-oPCI.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USSwiPGQ.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI9w2_Gwft.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXg.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAXC-q.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_Gwft.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh50XSwiPGQ.woff2",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI3wi_Gwft.woff2"
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "title": "WaxyWeb",
+  "description": "Elevate your brand with bold designs, smart strategies, and real results. At Waxy Web, we turn ideas into extraordinary realities. Let’s create some Waxy together.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "html lenis",
+  "body": {
+    "background": "rgb(0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "HelveticaNeue"
+  },
+  "fontsByCharacters": [
+    [
+      "HelveticaNeue",
+      4956
+    ],
+    [
+      "EditorialLight",
+      20
+    ]
+  ],
+  "loadedFontFaces": [
+    "EditorialLight normal normal",
+    "HelveticaNeue normal normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Design so good, Your competitors will hate you.",
+        "family": "HelveticaNeue",
+        "weight": "300",
+        "size": "64px",
+        "lineHeight": "51.2px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Let's craft your success.",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "48.7px",
+        "letterSpacing": "-4%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "UI/UX Design",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-2.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Brand Identity",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-2.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "No-Code",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-2.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Front-End",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-2.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Email",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "64px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Whatsapp",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "64px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Hold on a second while Waxy gets a little glam makeover! ✨",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "-4%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Elevate your brand with bold designs, smart strategies, and real results. At WaxyWeb, we t",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(0, 0, 0, 0.64)"
+      },
+      {
+        "text": "CP Benq",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "32px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Designstripe",
+        "family": "HelveticaNeue",
+        "weight": "500",
+        "size": "32px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "nav": [],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      3738
+    ],
+    [
+      "rgba(0, 0, 0, 0.64)",
+      953
+    ],
+    [
+      "rgba(0, 0, 0, 0.08)",
+      180
+    ],
+    [
+      "rgba(0, 0, 0, 0.48)",
+      82
+    ],
+    [
+      "rgb(255, 255, 255)",
+      20
+    ],
+    [
+      "rgb(215, 71, 167)",
+      3
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(240, 240, 240)",
+      2338
+    ],
+    [
+      "rgb(37, 167, 80)",
+      1954
+    ],
+    [
+      "rgb(255, 173, 228)",
+      1903
+    ],
+    [
+      "rgb(0, 136, 204)",
+      1796
+    ],
+    [
+      "rgb(255, 245, 112)",
+      1621
+    ],
+    [
+      "rgb(255, 169, 112)",
+      1531
+    ],
+    [
+      "rgb(171, 99, 73)",
+      1529
+    ],
+    [
+      "rgb(163, 218, 245)",
+      208
+    ],
+    [
+      "rgb(255, 255, 255)",
+      163
+    ],
+    [
+      "rgb(180, 228, 219)",
+      132
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: Design so good, Your competitors will hate you.",
+    "H2: UI/UX Design",
+    "H2: Brand Identity",
+    "H2: No-Code",
+    "H2: Front-End",
+    "H1: Let's craft your success.",
+    "H2: Email",
+    "H2: Whatsapp"
+  ],
+  "navLabels": [],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 3,
+    "images": 149
+  },
+  "url": "https://www.waxyweb.agency/",
+  "finalUrl": "https://waxyweb.com/",
+  "capturedAt": "2026-12-11T09:41:19.552Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 9455,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    699,
+    1399,
+    2098,
+    2797,
+    3914,
+    4697,
+    5480,
+    6263,
+    7045,
+    7828,
+    8611
+  ],
+  "fontFiles": [
+    "https://waxyweb.com/fonts/EditorialNew-Light.otf",
+    "https://waxyweb.com/fonts/HelveticaNeue.ttf",
+    "https://waxyweb.com/fonts/HelveticaNeueMedium.otf"
+  ]
+}

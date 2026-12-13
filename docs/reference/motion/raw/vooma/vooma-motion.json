@@ -1,0 +1,957 @@
+{
+  "url": "https://www.vooma.com/",
+  "finalUrl": "https://www.vooma.com/",
+  "title": "Vooma",
+  "capturedAt": "2026-12-11T11:28:54.619Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "vooma.mp4",
+    "seconds": 42,
+    "frames": 355
+  },
+  "phases": {
+    "load": [
+      0,
+      8.6
+    ],
+    "scroll": [
+      8.6,
+      29.3
+    ],
+    "hover": [
+      31,
+      41.5
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.08,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.32,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.7,
+      "event": "window-load"
+    },
+    {
+      "t": 8.15,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.61,
+      "event": "scroll-started",
+      "pageHeight": 8140,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 12.69,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 17.35,
+      "event": "scroll-position",
+      "y": 2700
+    },
+    {
+      "t": 20.71,
+      "event": "scroll-position",
+      "y": 4050
+    },
+    {
+      "t": 24.03,
+      "event": "scroll-position",
+      "y": 5400
+    },
+    {
+      "t": 27.25,
+      "event": "scroll-position",
+      "y": 6750
+    },
+    {
+      "t": 29.35,
+      "event": "scroll-ended",
+      "y": 7245,
+      "pageHeight": 8161
+    },
+    {
+      "t": 30.95,
+      "event": "back-at-top"
+    },
+    {
+      "t": 31.4,
+      "event": "hover",
+      "target": "button: SOLUTIONS"
+    },
+    {
+      "t": 32.98,
+      "event": "hover",
+      "target": "button: CONTENT"
+    },
+    {
+      "t": 34.45,
+      "event": "hover",
+      "target": "button: BOOK A DEMO"
+    },
+    {
+      "t": 35.92,
+      "event": "hover",
+      "target": "nav-link: Vooma"
+    },
+    {
+      "t": 37.38,
+      "event": "hover",
+      "target": "nav-link: CUSTOMERS"
+    },
+    {
+      "t": 38.98,
+      "event": "hover",
+      "target": "nav-link: INTEGRATIONS"
+    },
+    {
+      "t": 40.46,
+      "event": "hover",
+      "target": "link: BOOK A DEMO"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "after-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "mid-scroll": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.15.0",
+      "tweens": 68,
+      "eases": [
+        [
+          "none",
+          36
+        ],
+        [
+          "power4.out",
+          28
+        ],
+        [
+          "power4.inOut",
+          3
+        ],
+        [
+          "custom-function",
+          1
+        ]
+      ],
+      "durations": [
+        [
+          "0.6",
+          28
+        ],
+        [
+          "1.2",
+          19
+        ],
+        [
+          "0.5",
+          10
+        ],
+        [
+          "1.1",
+          3
+        ],
+        [
+          "0.8",
+          2
+        ],
+        [
+          "1.15",
+          2
+        ],
+        [
+          "0",
+          1
+        ],
+        [
+          "0.1",
+          1
+        ],
+        [
+          "0.7",
+          1
+        ],
+        [
+          "0.3",
+          1
+        ]
+      ],
+      "staggered": 19,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "motionPath",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "parent"
+          ]
+        },
+        {
+          "target": "rect",
+          "targets": 4,
+          "duration": 0.1,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "autoAlpha",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line.u-bg-green",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.integration_bars-line",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power4.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "backgroundColor",
+            "parent"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 24,
+      "pinned": 0,
+      "scrubbed": 13,
+      "scrubValues": [
+        "1.8",
+        "0",
+        "0.8"
+      ],
+      "samples": [
+        {
+          "trigger": "div.tracks_container",
+          "pin": false,
+          "scrub": 1.8,
+          "start": 1178,
+          "end": 2299,
+          "length": 1121
+        },
+        {
+          "trigger": "div.tab-image",
+          "pin": false,
+          "start": 1582,
+          "end": 3781,
+          "length": 2199
+        },
+        {
+          "trigger": "div.tab-image",
+          "pin": false,
+          "start": 1582,
+          "end": 3781,
+          "length": 2199
+        },
+        {
+          "trigger": "div.tab-image",
+          "pin": false,
+          "start": 1582,
+          "end": 3781,
+          "length": 2199
+        },
+        {
+          "trigger": "div.tab-image",
+          "pin": false,
+          "start": 1582,
+          "end": 3781,
+          "length": 2199
+        },
+        {
+          "trigger": "div.home_tab-lottie",
+          "pin": false,
+          "start": 4471,
+          "end": 6644,
+          "length": 2173
+        },
+        {
+          "trigger": "section.hero.section",
+          "pin": false,
+          "scrub": false,
+          "start": 0,
+          "end": 80,
+          "length": 80
+        },
+        {
+          "trigger": "div.u-line.u-bg-border",
+          "pin": false,
+          "scrub": false,
+          "start": 6831,
+          "end": 7261,
+          "length": 430
+        },
+        {
+          "trigger": "div.u-line.u-bg-border",
+          "pin": false,
+          "scrub": false,
+          "start": 6912,
+          "end": 7261,
+          "length": 349
+        },
+        {
+          "trigger": "footer.footer_wrapper",
+          "pin": false,
+          "scrub": 0,
+          "start": 6349,
+          "end": 7249,
+          "length": 900
+        },
+        {
+          "trigger": "div.testimonial_timeline",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 4457,
+          "end": 5397,
+          "length": 940
+        },
+        {
+          "trigger": "section.hero.section",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 0,
+          "end": 765,
+          "length": 765
+        },
+        {
+          "trigger": "h3.h6",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 823,
+          "end": 1723,
+          "length": 900
+        },
+        {
+          "trigger": "h3.h6",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1068,
+          "end": 1968,
+          "length": 900
+        },
+        {
+          "trigger": "h3.h6",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1335,
+          "end": 2235,
+          "length": 900
+        },
+        {
+          "trigger": "h3.h6",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1603,
+          "end": 2503,
+          "length": 900
+        },
+        {
+          "trigger": "section.hero.section",
+          "pin": false,
+          "scrub": false,
+          "start": 0,
+          "end": 80,
+          "length": 80
+        },
+        {
+          "trigger": "div.tracks_container",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 506,
+          "end": 956,
+          "length": 450
+        },
+        {
+          "trigger": "section.hero.section",
+          "pin": false,
+          "scrub": false,
+          "start": 0,
+          "end": 80,
+          "length": 80
+        },
+        {
+          "trigger": "rect",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1873,
+          "end": 2344,
+          "length": 471
+        },
+        {
+          "trigger": "path",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1873,
+          "end": 2344,
+          "length": 471
+        },
+        {
+          "trigger": "path",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1873,
+          "end": 2344,
+          "length": 471
+        },
+        {
+          "trigger": "rect",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1873,
+          "end": 2344,
+          "length": 471
+        },
+        {
+          "trigger": "path",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 1873,
+          "end": 2344,
+          "length": 471
+        }
+      ]
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 0,
+    "splitTextHint": 144
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "SOLUTIONS",
+      "changed": {
+        "div(^1).opacity": "0.5 -> 1"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "CONTENT",
+      "changed": {
+        "div(^1).opacity": "0.5 -> 1"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "BOOK A DEMO",
+      "changed": {
+        "div.color": "rgb(248, 250, 240) -> rgb(0, 0, 0)",
+        "a(^1).color": "rgb(248, 250, 240) -> rgb(0, 0, 0)",
+        "a(^1).background": "rgba(248, 250, 240, 0) -> rgb(248, 250, 240)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "Vooma",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "CUSTOMERS",
+      "changed": {
+        "a.opacity": "0.5 -> 1"
+      },
+      "transition": "opacity 0.25s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "INTEGRATIONS",
+      "changed": {
+        "a.opacity": "0.5 -> 1"
+      },
+      "transition": "opacity 0.25s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 7,
+      "kind": "link",
+      "text": "BOOK A DEMO",
+      "changed": {
+        "div(^1).background": "rgb(255, 95, 2) -> color(srgb 0.906985 0.554044 0.348897)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.19, 1, 0.22, 1)",
+          5
+        ],
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.625, 0.05, 0, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".25s",
+          10
+        ],
+        [
+          ".2s",
+          10
+        ],
+        [
+          ".3s",
+          4
+        ],
+        [
+          ".6s",
+          4
+        ],
+        [
+          ".15s",
+          2
+        ],
+        [
+          ".1s",
+          1
+        ],
+        [
+          ".4s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          ".8s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "spin"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "power2.out",
+          5
+        ],
+        [
+          "none",
+          3
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          ".6",
+          8
+        ],
+        [
+          ".01",
+          8
+        ],
+        [
+          "1.2",
+          7
+        ],
+        [
+          ".15",
+          6
+        ],
+        [
+          "0",
+          3
+        ],
+        [
+          ".3",
+          2
+        ],
+        [
+          ".5",
+          1
+        ],
+        [
+          ".001",
+          1
+        ],
+        [
+          ".05",
+          1
+        ],
+        [
+          ".4",
+          1
+        ],
+        [
+          "2.4",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "lottie",
+        "gsap",
+        "splitText"
+      ]
+    }
+  }
+}

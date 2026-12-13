@@ -1,0 +1,37 @@
+{
+ "url": "https://prefdigihub-v2.vercel.app/",
+ "name": "prefdigihub",
+ "dark": false,
+ "shaders": [
+  "attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}",
+  "\nprecision highp float;\nuniform vec2 uRes;\nuniform float uTime;\nuniform vec2 uMouse;\n\nfloat hash(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}\nfloat noise(vec2 p){\n  vec2 i=floor(p),f=fract(p);\n  float a=hash(i),b=hash(i+vec2(1,0)),c=hash(i+vec2(0,1)),d=hash(i+vec2(1,1));\n  vec2 u=f*f*(3.-2.*f);\n  return mix(a,b,u.x)+(c-a)*u.y*(1.-u.x)+(d-b)*u.x*u.y;\n}\nfloat fbm(vec2 p){\n  float v=0.,a=.5; mat2 r=mat2(.8,.6,-.6,.8);\n  for(int i=0;i<4;i++){v+=a*noise(p);p=r*p*2.03;a*=.5;}\n  return v;\n}\n\nuniform float uOrbs;\n\nvec3 NAVY=vec3(.024,.086,.247);   // #06163F\nvec3 BLUE=vec3(.122,.373,.651);   // #1F5FA6\nvec3 TEAL=vec3(.231,.612,.733);   // #3B9CBB\nvec3 ICE =vec3(.655,.89,.949);    // #A7E3F2\n\n// the liquid itself at point p (aspect-corrected), uv for the bias/calm masks\nvec3 liquid(vec2 p,vec2 uv,float t){\n  vec2 q=vec2(fbm(p*1.2+vec2(0.,t)),fbm(p*1.2+vec2(4.1,-t*.8)));\n  vec2 r=vec2(fbm(p*1.6+q*1.8+vec2(1.7,9.2)+t),fbm(p*1.6+q*1.8+vec2(8.3,2.8)-t*.7));\n  float f=fbm(p*1.1+r*1.4);\n  // brighter toward the top-right, away from the headline\n  f=f+(uv.x*.55+uv.y*.45)*.32-.12;\n  vec3 col=NAVY;\n  col=mix(col,BLUE,smoothstep(.22,.62,f));\n  col=mix(col,TEAL,smoothstep(.48,.86,f));\n  col=mix(col,ICE,smoothstep(.78,1.02,f)*.65);\n  // keep the lower-left calm so the headline always reads\n  float calm=smoothstep(.9,.1,length((uv-vec2(.12,.2))*vec2(1.25,1.5)));\n  return mix(col,NAVY,calm*.5);\n}\n\n// a glass orb (Polpharma): magnifies and refracts the liquid behind it,\n// with a bright rim, an inner shade and a soft specular highlight\nvec3 orb(vec3 col,vec2 p,vec2 uv,float t,vec2 c,float rad){\n  vec2 d=p-c;\n  float l=length(d);\n  float aa=1.5/uRes.y;\n  float inside=1.-smoothstep(rad-aa,rad+aa,l);\n  if(inside<=0.) return col;\n  float k=l/rad;\n  // lens: sample closer to the centre (magnify), bent toward the rim\n  vec2 sp=c+d*(.45+.4*k*k)+vec2(.03,-.02);\n  vec3 g=liquid(sp,uv+(sp-p)*.5,t*1.15);\n  g=mix(g,ICE,.10)+.04;\n  // rim light and edge shade\n  float rim=smoothstep(.78,1.,k);\n  g=mix(g,NAVY*.6,rim*.35);\n  g+=ICE*smoothstep(.93,.995,k)*(.55+.45*dot(normalize(d+1e-4),vec2(-.6,.8)));\n  // specular highlight, upper left\n  float spec=exp(-pow(length(d/rad-vec2(-.38,.42))*3.2,2.));\n  g+=vec3(1.)*spec*.38;\n  return mix(col,g,inside);\n}\n\nvoid main(){\n  vec2 uv=gl_FragCoord.xy/uRes.xy;\n  vec2 p=(gl_FragCoord.xy-.5*uRes.xy)/uRes.y;\n  float t=uTime*.035;\n  float asp=uRes.x/uRes.y;\n\n  // the pointer gently bends the flow\n  vec2 m=(uMouse-.5)*vec2(asp,1.);\n  vec2 dm=p-m;\n  vec2 pf=p+normalize(dm+1e-4)*exp(-length(dm)*2.2)*.13;\n\n  vec3 col=liquid(pf,uv,t);\n\n  if(uOrbs>.5){\n    float T=uTime;\n    // drifting orbs, kept to the right half (the copy lives bottom-left)\n    vec2 c1=vec2(asp*.5*.62+.05*sin(T*.21),.12+.06*cos(T*.17));\n    vec2 c2=vec2(asp*.5*.18+.04*cos(T*.26),.30+.04*sin(T*.31));\n    vec2 c3=vec2(asp*.5*.86+.03*sin(T*.33),-.24+.05*cos(T*.24));\n    // the small one is drawn toward the pointer\n    c2=mix(c2,m,.22);\n    col=orb(col,pf,uv,t,c1,.27);\n    col=orb(col,pf,uv,t,c3,.14);\n    col=orb(col,pf,uv,t,c2,.075);\n  }\n\n  col+=(hash(gl_FragCoord.xy+uTime)-.5)/255.;\n  gl_FragColor=vec4(col,1.);\n}",
+  "\nattribute vec2 aHome; attribute vec3 aSeed;\nuniform vec2 uRes; uniform vec2 uCenter; uniform float uSize; uniform float uTime;\nuniform float uIntro; uniform float uScatter; uniform vec2 uMouse; uniform float uPt; uniform float uMotion;\nvarying float vTone; varying float vAlpha; varying float vSpark;\nvoid main(){\n  vec2 home=uCenter+aHome*uSize;\n  float delay=aSeed.z*.45;\n  float k=clamp((uIntro-delay)/.55,0.,1.);\n  k=1.-pow(1.-k,3.);\n  vec2 from=uCenter+(aSeed.xy-.5)*uRes*1.7;\n  vec2 p=mix(from,home,k);\n  p+=vec2(sin(uTime*1.3+aSeed.x*40.),cos(uTime*1.1+aSeed.y*40.))*1.8*uMotion;\n  vec2 d=p-uMouse; float r=uSize*.22;\n  p+=normalize(d+1e-4)*uSize*.12*exp(-dot(d,d)/(2.*r*r))*uMotion;\n  vec2 dir=normalize(aHome+(aSeed.xy-.5)*.7+1e-4);\n  p+=dir*uScatter*(uSize*.6+aSeed.z*uSize*1.6);\n  vTone=aHome.y+.5;\n  vSpark=step(.93,aSeed.x);\n  vAlpha=(1.-uScatter*.85)*smoothstep(0.,.25,k);\n  vec2 c=(p/uRes)*2.-1.; c.y=-c.y;\n  gl_Position=vec4(c,0.,1.);\n  gl_PointSize=uPt*(.75+aSeed.y*.55)*(1.+vSpark*.5);\n}",
+  "\nprecision mediump float;\nvarying float vTone; varying float vAlpha; varying float vSpark;\nvoid main(){\n  vec2 c=gl_PointCoord-.5; float r=length(c);\n  float a=smoothstep(.5,.32,r);\n  vec3 ice=vec3(.655,.89,.949), teal=vec3(.231,.612,.733);\n  vec3 col=mix(ice,teal,smoothstep(.05,1.,vTone));\n  col=mix(col,vec3(1.),vSpark*.7);\n  gl_FragColor=vec4(col*a*vAlpha,a*vAlpha);\n}"
+ ],
+ "grads": [],
+ "uniforms": {
+  "uniform1f:uOrbs": "[0]",
+  "uniform1f:uTime": "[0.005300000000279397]",
+  "uniform1f:uSize": "[417.68]",
+  "uniform1f:uPt": "[5.267136842105263]",
+  "uniform1f:uIntro": "[1]",
+  "uniform1f:uScatter": "[0]",
+  "uniform1f:uMotion": "[0]"
+ },
+ "canvases": [
+  {
+   "y": -37,
+   "w": 2260,
+   "h": 1135,
+   "cls": "",
+   "parent": "size-full bg-navy"
+  },
+  {
+   "y": 76,
+   "w": 1808,
+   "h": 908,
+   "cls": "",
+   "parent": "pointer-events-none absolute inset-0"
+  }
+ ]
+}

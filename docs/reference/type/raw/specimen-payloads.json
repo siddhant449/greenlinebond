@@ -1,0 +1,94 @@
+{
+ "a-newsreader-geist": {
+  "code": "A",
+  "title": "Newsreader + Geist + Geist Mono + Noto Serif Devanagari",
+  "total_kb": 448,
+  "parts": [
+   "Newsreader 129 KB",
+   "Newsreader Italic 143 KB",
+   "Geist 29 KB",
+   "Geist Mono 23 KB",
+   "Noto Serif Devanagari 124 KB"
+  ]
+ },
+ "b-fraunces-dmsans": {
+  "code": "B",
+  "title": "Fraunces + DM Sans + DM Mono + Eczar (Devanagari)",
+  "total_kb": 322,
+  "parts": [
+   "Fraunces 66 KB",
+   "Fraunces Italic 80 KB",
+   "DM Sans 61 KB",
+   "DM Mono 14 KB",
+   "DM Mono 15 KB",
+   "Eczar 86 KB"
+  ]
+ },
+ "c-instrument": {
+  "code": "C",
+  "title": "Instrument Serif + Instrument Sans + JetBrains Mono + Tiro Devanagari Hindi",
+  "total_kb": 234,
+  "parts": [
+   "Instrument Serif 21 KB",
+   "Instrument Serif Italic 22 KB",
+   "Instrument Sans 56 KB",
+   "JetBrains Mono 39 KB",
+   "Tiro Devanagari Hindi 97 KB"
+  ]
+ },
+ "d-inter": {
+  "code": "D",
+  "title": "Inter (Display optical size) + Geist Mono + Noto Sans Devanagari",
+  "total_kb": 289,
+  "parts": [
+   "Inter 71 KB",
+   "Inter Italic 78 KB",
+   "Geist Mono 23 KB",
+   "Noto Sans Devanagari 117 KB"
+  ]
+ },
+ "e-generalsans-commit": {
+  "code": "E",
+  "title": "General Sans + Commit Mono + Hind (Devanagari)",
+  "total_kb": 303,
+  "parts": [
+   "General Sans 37 KB",
+   "General Sans Italic 40 KB",
+   "Commit Mono 85 KB",
+   "Hind 69 KB",
+   "Hind 73 KB"
+  ]
+ },
+ "f-anek": {
+  "code": "F",
+  "title": "Anek Latin + Anek Devanagari + Geist Mono",
+  "total_kb": 376,
+  "parts": [
+   "Anek Latin 101 KB",
+   "Anek Devanagari 252 KB",
+   "Geist Mono 23 KB"
+  ]
+ },
+ "g-cormorant-outfit": {
+  "code": "G",
+  "title": "Cormorant Garamond + Outfit + Noto Serif Devanagari (no mono)",
+  "total_kb": 231,
+  "parts": [
+   "Cormorant Garamond 37 KB",
+   "Cormorant Garamond Italic 38 KB",
+   "Outfit 32 KB",
+   "Noto Serif Devanagari 124 KB"
+  ]
+ },
+ "h-geist-instrument": {
+  "code": "H",
+  "title": "Geist + Instrument Serif Italic accent + Geist Mono + Tiro Devanagari Hindi",
+  "total_kb": 169,
+  "parts": [
+   "Geist 29 KB",
+   "Instrument Serif Italic 22 KB",
+   "Geist Mono 23 KB",
+   "Tiro Devanagari Hindi 97 KB"
+  ]
+ }
+}

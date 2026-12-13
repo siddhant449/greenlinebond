@@ -1,0 +1,435 @@
+{
+  "title": "Nfinite Ultra-High Barrier Paper",
+  "description": "Nfinite delivers ultra–high barrier, fully recyclable paper packaging that replaces multilayer plastics. Lower carbon footprint, curbside recyclable worldwide.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en-nz",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgb(255, 250, 246)",
+    "color": "rgb(15, 19, 26)",
+    "family": "mainFont, \"mainFont Fallback\", sans-serif, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "mainFont",
+      17188
+    ],
+    [
+      "Roboto Mono",
+      666
+    ]
+  ],
+  "loadedFontFaces": [
+    "mainFont 500 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "100% Curbside Recyclable, sealable, printable ultra high barrier paper, designed to replac",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "18.7px",
+        "lineHeight": "28.05px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Introducing a fully recyclable ultra high-barrier paper structure for the flexible packagi",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "42.075px",
+        "lineHeight": "50.49px",
+        "letterSpacing": "-1.26225px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "Barrier Performance",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "24.5438px",
+        "lineHeight": "24.5438px",
+        "letterSpacing": "-0.736313px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "Our Barrier Technology",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "116.875px",
+        "lineHeight": "133.238px",
+        "letterSpacing": "-3.50625px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 250, 246)"
+      },
+      {
+        "text": "Paper recycling to end flexible plastics pollution",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "24.5438px",
+        "lineHeight": "29.4525px",
+        "letterSpacing": "-0.736313px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "A 40% lower carbon footprint 2 trillion fewer plastic packages polluting the environment",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "98.175px",
+        "lineHeight": "98.175px",
+        "letterSpacing": "-2.94525px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "Our High Barrier Paper Manufacturing Plant, scaling sustainable packaging in North America",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "70.125px",
+        "lineHeight": "84.15px",
+        "letterSpacing": "-2.10375px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 250, 246)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Moisture",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "12.8563px",
+        "lineHeight": "12.8563px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "Oxygen",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "12.8563px",
+        "lineHeight": "12.8563px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "Grease",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "12.8563px",
+        "lineHeight": "12.8563px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "Fiber content",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "24.5438px",
+        "lineHeight": "24.5438px",
+        "letterSpacing": "-0.736313px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "100% Curbside Recyclable, sealable, printable ultra high barrier paper, designed to replac",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "70.125px",
+        "lineHeight": "84.15px",
+        "letterSpacing": "-2.10375px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 250, 246)"
+      },
+      {
+        "text": "<0.3 g/m2/day WVTR (38°C, 90% RH)",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "15.1938px",
+        "lineHeight": "22.7906px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(15, 19, 26, 0.6)"
+      },
+      {
+        "text": "<1 cc/m2/day OTR (23°C, 50% RH)",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "15.1938px",
+        "lineHeight": "22.7906px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(15, 19, 26, 0.6)"
+      },
+      {
+        "text": "Excellent resistance to grease and oils",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "15.1938px",
+        "lineHeight": "22.7906px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(15, 19, 26, 0.6)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Specifications",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "15.1938px",
+        "lineHeight": "22.7906px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "Technology",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "15.1938px",
+        "lineHeight": "22.7906px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "Impact",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "15.1938px",
+        "lineHeight": "22.7906px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "News",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "15.1938px",
+        "lineHeight": "22.7906px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Contact us",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "15.1938px",
+        "lineHeight": "22.7906px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 19, 26)"
+      },
+      {
+        "text": "Contact us",
+        "family": "mainFont",
+        "weight": "400",
+        "size": "15.1938px",
+        "lineHeight": "22.7906px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 250, 246)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(15, 19, 26)",
+      12738
+    ],
+    [
+      "rgba(15, 19, 26, 0.6)",
+      2222
+    ],
+    [
+      "rgb(255, 250, 246)",
+      1201
+    ],
+    [
+      "oklab(0.987834 0.00364953 0.00664616 / 0.8)",
+      714
+    ],
+    [
+      "rgba(187, 188, 196, 0.7)",
+      428
+    ],
+    [
+      "oklab(0.987834 0.00364953 0.00664616 / 0.75)",
+      271
+    ],
+    [
+      "rgb(187, 188, 196)",
+      202
+    ],
+    [
+      "rgb(138, 180, 252)",
+      42
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(15, 19, 26)",
+      11140
+    ],
+    [
+      "oklab(0.185908 -0.00229879 -0.0155266 / 0.3)",
+      5346
+    ],
+    [
+      "rgb(233, 226, 210)",
+      2600
+    ],
+    [
+      "rgb(223, 242, 243)",
+      2470
+    ],
+    [
+      "rgb(255, 250, 246)",
+      27
+    ],
+    [
+      "rgb(113, 203, 225)",
+      6
+    ],
+    [
+      "oklab(0.794092 -0.0745135 -0.0531292 / 0.1)",
+      1
+    ],
+    [
+      "oklab(0.794092 -0.0745135 -0.0531292 / 0.8)",
+      1
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: 100% Curbside Recyclable, sealable, printable ultra high barrier paper, designed to replace flexible plastic p",
+    "H2: Introducing a fully recyclable ultra high-barrier paper structure for the flexible packaging industry.",
+    "H2: Barrier Performance",
+    "H2: Our Barrier Technology",
+    "H2: Paper recycling to end flexible plastics pollution",
+    "H2: A 40% lower carbon footprint 2 trillion fewer plastic packages polluting the environment",
+    "H2: Our High Barrier Paper Manufacturing Plant, scaling sustainable packaging in North America",
+    "H2: Here are the essentials about Nfinite paper, how it works, and how it replaces plastic.",
+    "H2: Our News",
+    "H2: Subscribe to learn more about how our paper can eliminate plastic packaging from daily life"
+  ],
+  "navLabels": [
+    "Specifications",
+    "Technology",
+    "Impact",
+    "News",
+    "About",
+    "Privacy Policy",
+    "Made by Numbered"
+  ],
+  "ctaLabels": [
+    "Contact us"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1840x1000",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ],
+    "videos": 2,
+    "svgs": 109,
+    "images": 33
+  },
+  "url": "https://www.nfinitenano.com/",
+  "finalUrl": "https://nfinitepaper.com/",
+  "capturedAt": "2026-12-11T19:10:31.097Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 17729,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    880,
+    1761,
+    2641,
+    3522,
+    4402,
+    5283,
+    6163,
+    7043,
+    7924,
+    8804,
+    9685,
+    10565,
+    11445,
+    12326,
+    13206,
+    14087,
+    14968,
+    15849,
+    16729
+  ],
+  "fontFiles": [
+    "https://nfinitepaper.com/_next/static/media/subset_00Hypertext_Medium-s.p.4840b826.woff2"
+  ]
+}

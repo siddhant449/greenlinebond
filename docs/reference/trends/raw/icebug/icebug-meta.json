@@ -1,0 +1,495 @@
+{
+  "title": "Icebug Webshop – Largest selection of Icebug shoes | Icebug",
+  "description": "Swedish Icebug makes shoes with traction for all seasons. Run, hike, walk - no matter the conditions!",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "suisseintlregular_1c1d85c5-module__GP3JHG__variable suisseintlmedium_b356e29a-module__GDRfOG__variable suisseintlsemibold_acd28a2a-module__co2YGq__variable suisseintlmono_503ca407-module__XkH6Na__vari",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(38, 38, 38)",
+    "family": "suisseIntlMono, \"suisseIntlMono Fallback\", system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "suisseIntlMono",
+      27289
+    ],
+    [
+      "suisseIntlRegular",
+      4887
+    ],
+    [
+      "suisseIntlMedium",
+      946
+    ],
+    [
+      "suisseIntlSemiBold",
+      572
+    ],
+    [
+      "Suisse Intl Mono Regular",
+      477
+    ],
+    [
+      "Suisse",
+      66
+    ]
+  ],
+  "loadedFontFaces": [
+    "suisseIntlRegular 450 normal",
+    "suisseIntlMedium 500 normal",
+    "suisseIntlSemiBold 600 normal",
+    "suisseIntlMono 400 normal",
+    "Suisse Intl Mono Regular 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Warm and exceptionally grippy",
+        "family": "suisseIntlSemiBold",
+        "weight": "400",
+        "size": "88px",
+        "lineHeight": "79.2px",
+        "letterSpacing": "-1.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "READY FOR WINTER",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "Guides, stories and inspiration to get out more",
+        "family": "suisseIntlSemiBold",
+        "weight": "400",
+        "size": "88px",
+        "lineHeight": "79.2px",
+        "letterSpacing": "-1.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "EXPLORE BY CATEGORY",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "Made for winter runs",
+        "family": "suisseIntlSemiBold",
+        "weight": "400",
+        "size": "88px",
+        "lineHeight": "79.2px",
+        "letterSpacing": "-1.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "WINTER RUNNING SHOES",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "Simplifying everyday life",
+        "family": "suisseIntlSemiBold",
+        "weight": "400",
+        "size": "88px",
+        "lineHeight": "79.2px",
+        "letterSpacing": "-1.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Last day to order for delivery before the holidays | Sweden: Dec 20 | EU & UK: Dec 15 | US",
+        "family": "suisseIntlRegular",
+        "weight": "450",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "0.13px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "Last day to order for delivery before the holidays | Sweden: Dec 20 | EU & UK: Dec 15 | US",
+        "family": "suisseIntlRegular",
+        "weight": "450",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "0.13px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "Last day to order for delivery before the holidays | Sweden: Dec 20 | EU & UK: Dec 15 | US",
+        "family": "suisseIntlRegular",
+        "weight": "450",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "0.13px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "Last day to order for delivery before the holidays | Sweden: Dec 20 | EU & UK: Dec 15 | US",
+        "family": "suisseIntlRegular",
+        "weight": "450",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "0.13px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "SHOE FINDER",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "HELP",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "FAQ",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.12px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Shoe care",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.12px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Pause announcement",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "-0.13px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "WOMEN",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "MEN",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      },
+      {
+        "text": "IMPACT",
+        "family": "suisseIntlMono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 38)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(38, 38, 38)",
+      31993
+    ],
+    [
+      "rgb(255, 255, 255)",
+      2108
+    ],
+    [
+      "rgb(135, 135, 135)",
+      48
+    ],
+    [
+      "rgb(68, 68, 68)",
+      22
+    ],
+    [
+      "rgb(118, 118, 118)",
+      22
+    ],
+    [
+      "rgb(242, 177, 85)",
+      14
+    ],
+    [
+      "rgb(60, 76, 61)",
+      11
+    ],
+    [
+      "rgb(205, 210, 205)",
+      11
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(236, 236, 236)",
+      3718
+    ],
+    [
+      "rgba(38, 38, 38, 0.3)",
+      1296
+    ],
+    [
+      "rgb(60, 76, 61)",
+      887
+    ],
+    [
+      "rgb(255, 255, 255)",
+      853
+    ],
+    [
+      "rgb(38, 38, 38)",
+      493
+    ],
+    [
+      "rgba(255, 255, 255, 0)",
+      35
+    ],
+    [
+      "rgba(0, 0, 0, 0.55)",
+      2
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-gray": "rgba(var(--color-black-rgb), .08)",
+    ":root --color-gray-text": "rgb(var(--color-gray-text-rgb))",
+    ":root --color-black": "rgb(var(--color-black-rgb))",
+    ":root --color-black-hover": "rgba(var(--color-black-rgb), .9)",
+    ":root --color-white": "rgb(var(--color-white-rgb))",
+    ":root --color-border": "rgb(var(--color-border-rgb))",
+    ":root --color-border-dark": "rgb(var(--color-border-dark-rgb))",
+    ":root --color-error": "rgb(var(--color-error-rgb))",
+    ":root --color-pending": "rgb(var(--color-pending-rgb))",
+    ":root --color-success": "rgb(var(--color-success-rgb))",
+    ":root --color-focused": "rgb(var(--color-focused-rgb))",
+    ":root --color-green": "rgb(var(--color-green-rgb))",
+    ":root --color-dark-green": "rgb(var(--color-dark-green-rgb))",
+    ":root --color-blue": "rgb(var(--color-blue-rgb))",
+    ":root --color-backdrop": "rgba(var(--color-black-rgb), .5)",
+    ":root --color-orange": "rgb(var(--color-orange-rgb))",
+    ":root --color-accessible-gray": "rgb(var(--color-accessible-gray-rgb))",
+    ":root --color-placeholder": "rgb(var(--color-placeholder-rgb))",
+    ":root --color-text-muted": "rgb(var(--color-text-muted-rgb))",
+    ":root --color-text-muted-inverted": "rgb(var(--color-text-muted-inverted-rgb))",
+    ":root --color-error-text": "rgb(var(--color-error-text-rgb))",
+    ":root --color-focus-outline-inverted": "rgb(var(--color-focus-outline-inverted-rgb))",
+    ":root --color-gray-disabled": "rgb(var(--color-gray-disabled-rgb))",
+    ":root.dark-mode --color-image-bg": "#262626",
+    "html.dark-mode --adyen-sdk-color-label-primary": "rgb(var(--color-black-rgb))",
+    "html.dark-mode --adyen-sdk-color-label-secondary": "rgba(var(--color-black-rgb), .6)",
+    "html.dark-mode --adyen-sdk-color-label-tertiary": "rgba(var(--color-black-rgb), .4)",
+    "html.dark-mode --adyen-sdk-color-background-primary": "rgb(var(--color-white-rgb))",
+    "html.dark-mode --adyen-sdk-color-background-secondary": "rgba(var(--color-black-rgb), .08)",
+    "html.dark-mode --adyen-sdk-color-background-secondary-hover": "rgba(var(--color-black-rgb), .15)",
+    "html.dark-mode --adyen-sdk-color-background-disabled": "rgba(var(--color-black-rgb), .1)",
+    "html.dark-mode --adyen-sdk-color-outline-primary": "rgb(var(--color-border-rgb))",
+    "html.dark-mode --adyen-sdk-color-outline-primary-hover": "rgba(var(--color-black-rgb), .4)",
+    "html.dark-mode --adyen-sdk-color-outline-primary-active": "rgb(var(--color-black-rgb))",
+    "html.dark-mode --adyen-sdk-color-outline-secondary": "rgb(var(--color-border-dark-rgb))",
+    "html.dark-mode --adyen-sdk-color-separator-primary": "rgb(var(--color-border-rgb))",
+    ":root --kl-reviews-color-light-gray": "#e9e9eb",
+    ":root --main-color": "#2C622C",
+    ":root --link-color": "#234923",
+    ":root --text-color": "#222",
+    ":root --hover-color": "#234923",
+    ":root --decline-color": "#f6f6f6",
+    ":root --decline-text": "#000",
+    ":root --decline-hover": "#dddddd",
+    ":root --footer-background": "#f6f6f6"
+  },
+  "headings": [
+    "H2: Cart",
+    "H2: Log in",
+    "H2: Search",
+    "H1: Warm and exceptionally grippy",
+    "H2: READY FOR WINTER",
+    "H2: Guides, stories and inspiration to get out more",
+    "H2: EXPLORE BY CATEGORY",
+    "H2: Made for winter runs",
+    "H2: WINTER RUNNING SHOES",
+    "H2: Simplifying everyday life",
+    "H2: WINTER BOOTS",
+    "H2: Need help finding the right shoe for your next adventure? We’ve got you covered! Try our shoe finder here.",
+    "H2: Great shoes. Fair conditions. Radical transparency.",
+    "H2: WE’RE IN IT FOR THE LONG RUN. AND SO IS OUR GEAR.",
+    "H2: INFO",
+    "H2: SOCIAL MEDIA",
+    "H2: ICEBUG",
+    "H2: JOIN OUR COMMUNITY",
+    "H2: Language and Country",
+    "H2: WELCOME!",
+    "H2: Something went wrong. Please try again later."
+  ],
+  "navLabels": [
+    "SHOE FINDER",
+    "HELP",
+    "FAQ",
+    "Shoe care",
+    "Privacy Policy",
+    "Shipping & Terms",
+    "Store Locator",
+    "Withdraw order",
+    "Create Return",
+    "Cookie Policy",
+    "Contact",
+    "About us",
+    "Explore",
+    "Impact",
+    "Traction technologies",
+    "Careers"
+  ],
+  "ctaLabels": [
+    "Pause announcement",
+    "WOMEN",
+    "MEN",
+    "IMPACT",
+    "SEARCH",
+    "EN/SEK",
+    "LOGIN",
+    "CART 0",
+    "Prev",
+    "Next",
+    "Cookie Settings",
+    "SIGN UP NOW",
+    "EN / SEK",
+    "LIGHT",
+    "DARK",
+    "SYSTEM"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 2,
+    "svgs": 13,
+    "images": 92
+  },
+  "url": "https://icebug.com/",
+  "finalUrl": "https://www.icebug.com/en-SE",
+  "capturedAt": "2026-12-11T09:29:27.891Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8986,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    808,
+    1617,
+    2426,
+    3234,
+    4043,
+    4852,
+    5660,
+    6469,
+    7277,
+    8086
+  ],
+  "fontFiles": [
+    "https://www.icebug.com/_next/static/media/SuisseIntlMono_Regular-s.p.15-yu-zs6f.fi.woff2",
+    "https://www.icebug.com/_next/static/media/SuisseIntl_Book-s.p.0t0h9yov.qkt8.woff2",
+    "https://www.icebug.com/_next/static/media/SuisseIntl_SemiBold-s.p.0zig2-a8rp.d4.woff2",
+    "https://www.icebug.com/_next/static/media/SuisseIntl_Medium-s.p.13~5uxg43ldft.woff2"
+  ]
+}

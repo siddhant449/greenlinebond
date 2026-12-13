@@ -1,0 +1,255 @@
+{
+  "title": "Loaf - More than Creative",
+  "description": "Independent since 2005, Loaf build brands, campaigns and digital experiences that people feel — and embrace.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en-GB",
+  "htmlClass": "js is-chrome is-desktop",
+  "body": {
+    "background": "rgb(0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "family": "Circular"
+  },
+  "fontsByCharacters": [
+    [
+      "Circular",
+      3867
+    ]
+  ],
+  "loadedFontFaces": [
+    "Circular 400 normal",
+    "Circular 500 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "Nothingfeels likeCheltenham",
+        "family": "Circular",
+        "weight": "400",
+        "size": "52.5px",
+        "lineHeight": "59.3249px",
+        "letterSpacing": "-1.4175px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Yourtickettoan epicsummer",
+        "family": "Circular",
+        "weight": "400",
+        "size": "52.5px",
+        "lineHeight": "59.3249px",
+        "letterSpacing": "-1.4175px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Rewiringthe futureofproperty transactions",
+        "family": "Circular",
+        "weight": "400",
+        "size": "52.5px",
+        "lineHeight": "59.3249px",
+        "letterSpacing": "-1.4175px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Madetomove",
+        "family": "Circular",
+        "weight": "400",
+        "size": "52.5px",
+        "lineHeight": "59.3249px",
+        "letterSpacing": "-1.4175px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Together,against assaults",
+        "family": "Circular",
+        "weight": "400",
+        "size": "52.5px",
+        "lineHeight": "59.3249px",
+        "letterSpacing": "-1.4175px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Latest News",
+        "family": "Circular",
+        "weight": "500",
+        "size": "38px",
+        "lineHeight": "42.94px",
+        "letterSpacing": "-0.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Let's talk",
+        "family": "Circular",
+        "weight": "500",
+        "size": "38px",
+        "lineHeight": "42.94px",
+        "letterSpacing": "-0.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "hello@loaf.agency +44 (0)161 672 9844",
+        "family": "Circular",
+        "weight": "500",
+        "size": "55px",
+        "lineHeight": "55px",
+        "letterSpacing": "-1.1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Cheltenham Festival – Campaign + Sonic Identity",
+        "family": "Circular",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "23.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Merseyrail – Leisure Campaign",
+        "family": "Circular",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "23.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "LMS – NPTN Brand Development",
+        "family": "Circular",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "23.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "SGI – SOLP Placemaking",
+        "family": "Circular",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "23.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      2809
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1058
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(0, 0, 0)",
+      22262
+    ],
+    [
+      "rgb(216, 212, 211)",
+      2592
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1781
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: Nothingfeels likeCheltenham",
+    "H2: Yourtickettoan epicsummer",
+    "H2: Rewiringthe futureofproperty transactions",
+    "H2: Madetomove",
+    "H2: Together,against assaults"
+  ],
+  "navLabels": [],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 6,
+    "svgs": 5,
+    "images": 20
+  },
+  "url": "https://loaf.agency/",
+  "finalUrl": "https://loaf.agency/",
+  "capturedAt": "2026-12-11T09:30:21.718Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8630,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    773,
+    1546,
+    2319,
+    3092,
+    3865,
+    4638,
+    5411,
+    6184,
+    6957,
+    7730
+  ],
+  "fontFiles": [
+    "https://loaf.agency/static/fonts/CircularStd-Book.9da2e9e.woff2",
+    "https://loaf.agency/static/fonts/CircularStd-Medium.6ba84e1.woff2"
+  ]
+}

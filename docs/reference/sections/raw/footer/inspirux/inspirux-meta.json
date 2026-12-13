@@ -1,0 +1,352 @@
+{
+  "title": "Inspirux",
+  "description": "Inspirux is a creative digital agency specializing in UI/UX design, website development, and complete branding solutions. We craft seamless digital experiences that elevate your brand and engage your audience.",
+  "generator": null,
+  "themeColor": "#ffffff",
+  "lang": "en",
+  "htmlClass": "js-has-global-canvas lenis",
+  "body": {
+    "background": "rgb(16, 16, 18)",
+    "color": "rgb(0, 0, 0)",
+    "family": "PPMoriRegular, Arial, Helvetica, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "PPMoriRegular",
+      3706
+    ],
+    [
+      "PPMoriSemiBold",
+      16
+    ]
+  ],
+  "loadedFontFaces": [
+    "PPMoriRegular normal normal",
+    "PPMoriSemiBold normal normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "Where ideas",
+        "family": "PPMoriRegular",
+        "weight": "500",
+        "size": "150px",
+        "lineHeight": "120px",
+        "letterSpacing": "-6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(179, 236, 17)"
+      },
+      {
+        "text": "races to victory!",
+        "family": "PPMoriRegular",
+        "weight": "500",
+        "size": "150px",
+        "lineHeight": "120px",
+        "letterSpacing": "-6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(249, 250, 247)"
+      },
+      {
+        "text": "SELECTED",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "216px",
+        "lineHeight": "226.8px",
+        "letterSpacing": "-14.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "WORKS",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "216px",
+        "lineHeight": "226.8px",
+        "letterSpacing": "-14.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "ORBITAL",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "52px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(16, 16, 18)"
+      },
+      {
+        "text": "BENTLEY",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "52px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(16, 16, 18)"
+      },
+      {
+        "text": "ACRE MADE",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "52px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(16, 16, 18)"
+      },
+      {
+        "text": "MUNCH",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "52px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(16, 16, 18)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Our website utilizes cookies to customize content & enhance website performance.",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "19.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(16, 16, 18)"
+      },
+      {
+        "text": "EXPLORE WORKS",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(238, 238, 238)"
+      },
+      {
+        "text": "PLAY REEL",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(16, 16, 18)"
+      },
+      {
+        "text": "SCROLL DOWN",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(16, 16, 18)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "WORKS",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(238, 238, 238)"
+      },
+      {
+        "text": "EXPERTISE",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(238, 238, 238)"
+      },
+      {
+        "text": "ABOUT",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(238, 238, 238)"
+      },
+      {
+        "text": "INSIGHTS",
+        "family": "PPMoriRegular",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(238, 238, 238)"
+      }
+    ],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(238, 238, 238)",
+      1493
+    ],
+    [
+      "rgb(16, 16, 18)",
+      1067
+    ],
+    [
+      "rgb(0, 0, 0)",
+      567
+    ],
+    [
+      "rgb(147, 147, 147)",
+      430
+    ],
+    [
+      "rgb(249, 250, 247)",
+      69
+    ],
+    [
+      "rgb(76, 76, 76)",
+      68
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      28
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(249, 250, 247)",
+      8096
+    ],
+    [
+      "rgb(16, 16, 18)",
+      5728
+    ],
+    [
+      "rgb(212, 217, 215)",
+      2838
+    ],
+    [
+      "rgb(179, 236, 17)",
+      537
+    ],
+    [
+      "rgb(59, 78, 255)",
+      91
+    ],
+    [
+      "rgb(238, 238, 238)",
+      91
+    ],
+    [
+      "rgba(16, 16, 18, 0.937)",
+      70
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: Where ideas",
+    "H2: races to victory!",
+    "H2: SELECTED",
+    "H2: WORKS"
+  ],
+  "navLabels": [
+    "WORKS",
+    "EXPERTISE",
+    "ABOUT",
+    "INSIGHTS",
+    "CONTACT"
+  ],
+  "ctaLabels": [
+    "EXPLORE WORKS"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900"
+    ],
+    "videos": 3,
+    "svgs": 1,
+    "images": 45
+  },
+  "url": "https://inspirux.com/",
+  "finalUrl": "https://inspirux.com/",
+  "capturedAt": "2026-12-11T09:47:05.971Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 10641,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    749,
+    1499,
+    2248,
+    2997,
+    3747,
+    4496,
+    5245,
+    5994,
+    6744,
+    7493,
+    8242,
+    8992,
+    9741
+  ],
+  "fontFiles": [
+    "https://inspirux.com/fonts/PPMori-Regular.otf",
+    "https://inspirux.com/fonts/PPMori-SemiBold.otf"
+  ]
+}

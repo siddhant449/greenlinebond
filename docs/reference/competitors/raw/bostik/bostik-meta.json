@@ -1,0 +1,386 @@
+{
+  "title": "Industrial, Construction & DIY Adhesives | Bostik Global",
+  "description": "Bostik provides adhesive technologies across a wide range of sectors including construction, automotive, aerospace, rail, packaging, tapes, labels, flexible lamination and footwear industries.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(109, 109, 109)",
+    "family": "WorkSans, \"Work Sans\", sans-serif, Arial, Roboto, Ubuntu, -apple-system"
+  },
+  "fontsByCharacters": [
+    [
+      "WorkSans",
+      10530
+    ]
+  ],
+  "loadedFontFaces": [
+    "Work Sans 400 italic",
+    "Work Sans 400 normal",
+    "Work Sans 600 normal",
+    "Work Sans 700 normal",
+    "Work Sans 800 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Recognized innovation powering the future of hygiene",
+        "family": "WorkSans",
+        "weight": "700",
+        "size": "46px",
+        "lineHeight": "49.68px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(61, 61, 61)"
+      },
+      {
+        "text": "Bostik and GTT Expand Long-standing Partnership to Strengthen Global Liquefied Natural Gas",
+        "family": "WorkSans",
+        "weight": "700",
+        "size": "46px",
+        "lineHeight": "49.68px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(61, 61, 61)"
+      },
+      {
+        "text": "Bostik renews its commitment to women's cycling with the Tour de France Femmes avec Zwift ",
+        "family": "WorkSans",
+        "weight": "700",
+        "size": "46px",
+        "lineHeight": "49.68px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(61, 61, 61)"
+      },
+      {
+        "text": "Recognized innovation powering the future of hygiene",
+        "family": "WorkSans",
+        "weight": "700",
+        "size": "46px",
+        "lineHeight": "49.68px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(61, 61, 61)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Our latest news",
+        "family": "WorkSans",
+        "weight": "700",
+        "size": "34px",
+        "lineHeight": "34px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(61, 61, 61)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Bostik has been honored at the INDEX™ 26 Awards for Kizen® Miles 9.0, a breakthrough adhes",
+        "family": "WorkSans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(109, 109, 109)"
+      },
+      {
+        "text": "Bostik, the adhesive solutions business of the Arkema Group and a global leader in special",
+        "family": "WorkSans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(109, 109, 109)"
+      },
+      {
+        "text": "By renewing its partnership for four additional years, Bostik reaffirms its commitment to ",
+        "family": "WorkSans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(109, 109, 109)"
+      },
+      {
+        "text": "Bostik has been honored at the INDEX™ 26 Awards for Kizen® Miles 9.0, a breakthrough adhes",
+        "family": "WorkSans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(109, 109, 109)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "DIY Solutions",
+        "family": "WorkSans",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 32, 99)"
+      },
+      {
+        "text": "Products",
+        "family": "WorkSans",
+        "weight": "600",
+        "size": "12px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(45, 70, 145)"
+      },
+      {
+        "text": "Sustainability",
+        "family": "WorkSans",
+        "weight": "600",
+        "size": "12px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(45, 70, 145)"
+      },
+      {
+        "text": "Contact Us",
+        "family": "WorkSans",
+        "weight": "600",
+        "size": "12px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(45, 70, 145)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Go to search",
+        "family": "WorkSans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Building & Construction Solutions",
+        "family": "WorkSans",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 32, 99)"
+      },
+      {
+        "text": "Industrial Solutions",
+        "family": "WorkSans",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 32, 99)"
+      },
+      {
+        "text": "DISCOVER THE INNOVATION",
+        "family": "WorkSans",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "18.06px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(109, 109, 109)",
+      7129
+    ],
+    [
+      "rgb(0, 32, 99)",
+      1562
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1012
+    ],
+    [
+      "rgb(61, 61, 61)",
+      413
+    ],
+    [
+      "rgb(45, 70, 145)",
+      343
+    ],
+    [
+      "rgb(0, 0, 238)",
+      71
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      3785
+    ],
+    [
+      "rgb(0, 32, 99)",
+      876
+    ],
+    [
+      "rgb(45, 70, 145)",
+      452
+    ],
+    [
+      "rgb(0, 0, 0)",
+      270
+    ],
+    [
+      "rgb(0, 0, 53)",
+      151
+    ],
+    [
+      "rgb(162, 189, 48)",
+      85
+    ],
+    [
+      "rgb(243, 153, 0)",
+      85
+    ],
+    [
+      "rgb(241, 203, 0)",
+      85
+    ],
+    [
+      "rgb(241, 241, 241)",
+      58
+    ],
+    [
+      "rgba(0, 0, 0, 0.15)",
+      2
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --prox-document_list-color-name": "#2d4691",
+    ":root --prox-document_list-color-action": "#002063",
+    ":root --prox-document_list-color-border": "#d5d6d2",
+    ":root --icon-color-1": "#000",
+    ":root --icon-color-2": "#fff"
+  },
+  "headings": [
+    "H1: Recognized innovation powering the future of hygiene",
+    "H1: Bostik and GTT Expand Long-standing Partnership to Strengthen Global Liquefied Natural Gas Supply Chain",
+    "H1: Bostik renews its commitment to women's cycling with the Tour de France Femmes avec Zwift through 2030",
+    "H2: Our latest news"
+  ],
+  "navLabels": [
+    "DIY Solutions",
+    "Products",
+    "Sustainability",
+    "Contact Us",
+    "Markets & Applications",
+    "Industrial Solutions",
+    "Resources & Tools",
+    "Product Finder",
+    "Safety Data Sheets",
+    "Bostik Academy",
+    "Case Studies",
+    "Webinars",
+    "Sustainable Solutions",
+    "CSR Policy",
+    "About Bostik",
+    "Our History"
+  ],
+  "ctaLabels": [
+    "Go to search",
+    "Building & Construction Solutions",
+    "Industrial Solutions",
+    "DISCOVER THE INNOVATION",
+    "DISCOVER MORE",
+    "READ THE PRESS RELEASE",
+    "Search",
+    "READ MORE",
+    "SEE MORE NEWS",
+    "DISCOVER OUR LOCATIONS"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 111,
+    "images": 21
+  },
+  "url": "https://www.bostik.com/global/en/",
+  "finalUrl": "https://www.bostik.com/global/en/",
+  "capturedAt": "2026-12-11T09:23:04.956Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 3797,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    724,
+    1449,
+    2173,
+    2897
+  ],
+  "fontFiles": [
+    "https://fonts.gstatic.com/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+    "https://fonts.gstatic.com/s/worksans/v24/QGYqz_wNahGAdqQ43Rh_eZDrv_0.woff2"
+  ]
+}

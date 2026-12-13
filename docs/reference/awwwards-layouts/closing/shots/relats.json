@@ -1,0 +1,441 @@
+{
+ "source": "https://toptier.relats.com/",
+ "viewport": {
+  "w": 1840,
+  "h": 1000
+ },
+ "pageHeight": 68468,
+ "note": "Computed styles read with playwright-core at the viewport above; rect = document coordinates in CSS px.",
+ "blocks": [
+  {
+   "tag": "section",
+   "cls": "component component--worldwide worldwide",
+   "rect": {
+    "x": 0,
+    "y": 65211,
+    "w": 1840,
+    "h": 1133
+   },
+   "bg": "rgb(29, 29, 29)",
+   "color": "rgb(255, 255, 255)",
+   "pad": "76.6728px 0px 76.6728px 0px",
+   "margin": "0px 0px",
+   "position": "relative",
+   "text": "Innovating worldwide Relats is ahead of the curve in achieving sustainable change across the globe. Presence in 4 continents Clients in 55 countries Manufacturi",
+   "type": [
+    {
+     "tag": "div",
+     "text": "Innovating",
+     "font": "Roobert",
+     "size": "102.23px",
+     "weight": "500",
+     "lh": "122.676px",
+     "ls": "-5.11152px",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 51,
+      "y": 65287,
+      "w": 444,
+      "h": 123
+     }
+    },
+    {
+     "tag": "p",
+     "text": "Relats is ahead of the curve in achieving sustainable change",
+     "font": "Roobert",
+     "size": "30.6728px",
+     "weight": "500",
+     "lh": "39.8746px",
+     "ls": "-0.920184px",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 51,
+      "y": 65573,
+      "w": 569,
+      "h": 80
+     }
+    },
+    {
+     "tag": "div",
+     "text": "Presence in",
+     "font": "Roobert",
+     "size": "17.8848px",
+     "weight": "400",
+     "lh": "25.7541px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 84,
+      "y": 66070,
+      "w": 164,
+      "h": 26
+     }
+    },
+    {
+     "tag": "div",
+     "text": "continents",
+     "font": "Roobert",
+     "size": "30.6728px",
+     "weight": "500",
+     "lh": "36.8074px",
+     "ls": "-1.53364px",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 84,
+      "y": 66196,
+      "w": 135,
+      "h": 37
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "boxes",
+     "display": "flex",
+     "cols": "row",
+     "gap": "25.5576px / 25.5576px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 4,
+     "rect": {
+      "x": 51,
+      "y": 66036,
+      "w": 1738,
+      "h": 230
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "box",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "normal",
+     "pad": "33.2304px",
+     "children": 2,
+     "rect": {
+      "x": 51,
+      "y": 66036,
+      "w": 230,
+      "h": 230
+     },
+     "bg": "rgba(255, 255, 255, 0.15)",
+     "radius": "25.5576px"
+    },
+    {
+     "tag": "div",
+     "cls": "box",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "normal",
+     "pad": "33.2304px",
+     "children": 2,
+     "rect": {
+      "x": 307,
+      "y": 66036,
+      "w": 230,
+      "h": 230
+     },
+     "bg": "rgba(255, 255, 255, 0.15)",
+     "radius": "25.5576px"
+    },
+    {
+     "tag": "div",
+     "cls": "box",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "normal",
+     "pad": "33.2304px",
+     "children": 2,
+     "rect": {
+      "x": 562,
+      "y": 66036,
+      "w": 230,
+      "h": 230
+     },
+     "bg": "rgba(255, 255, 255, 0.15)",
+     "radius": "25.5576px"
+    },
+    {
+     "tag": "div",
+     "cls": "box",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "normal",
+     "pad": "33.2304px",
+     "children": 2,
+     "rect": {
+      "x": 818,
+      "y": 66036,
+      "w": 230,
+      "h": 230
+     },
+     "bg": "rgba(255, 255, 255, 0.15)",
+     "radius": "25.5576px"
+    }
+   ],
+   "media": [
+    {
+     "tag": "img",
+     "src": "https://toptier.relats.com/wp-content/themes/relats/img/worldwide/world.svg",
+     "rect": {
+      "x": 920,
+      "y": 65317,
+      "w": 920,
+      "h": 897
+     },
+     "fit": "fill"
+    }
+   ],
+   "radii": {
+    "25.5576px": 4
+   }
+  },
+  {
+   "tag": "section",
+   "cls": "component component--animation",
+   "rect": {
+    "x": 0,
+    "y": 66343,
+    "w": 1840,
+    "h": 2000
+   },
+   "bg": "rgb(29, 29, 29)",
+   "color": "rgb(29, 29, 29)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px 0px",
+   "position": "relative",
+   "text": "Join the ride Browse catalog Request information",
+   "type": [
+    {
+     "tag": "a",
+     "text": "Browse catalog",
+     "font": "Roobert",
+     "size": "19.1728px",
+     "weight": "500",
+     "lh": "61.3272px",
+     "ls": "normal",
+     "color": "rgb(29, 29, 29)",
+     "rect": {
+      "x": 690,
+      "y": 67012,
+      "w": 218,
+      "h": 61
+     },
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(255, 255, 255) / bottom 1px rgb(255, 255, 255)",
+     "radius": "19.1728px",
+     "pad": "0px 40.8848px",
+     "h": 61
+    },
+    {
+     "tag": "a",
+     "text": "Request information",
+     "font": "Roobert",
+     "size": "19.1728px",
+     "weight": "400",
+     "lh": "23.0074px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 934,
+      "y": 67012,
+      "w": 216,
+      "h": 61
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(255, 255, 255) / bottom 0px rgb(255, 255, 255)",
+     "radius": "0px",
+     "pad": "0px",
+     "h": 61
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "actions",
+     "display": "flex",
+     "cols": "row",
+     "gap": "25.5576px / 25.5576px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 690,
+      "y": 67012,
+      "w": 460,
+      "h": 61
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "video",
+     "src": "https://toptier.relats.com/wp-content/themes/relats/videos/jointheride/cable.mp4",
+     "rect": {
+      "x": 0,
+      "y": 66328,
+      "w": 1840,
+      "h": 1030
+     },
+     "fit": "cover"
+    }
+   ],
+   "radii": {
+    "": 1,
+    "19.1728px": 1
+   }
+  },
+  {
+   "tag": "footer",
+   "id": "footer",
+   "cls": "component component--footer footer",
+   "rect": {
+    "x": 0,
+    "y": 68342,
+    "w": 1840,
+    "h": 126
+   },
+   "bg": "rgb(29, 29, 29)",
+   "color": "rgb(117, 116, 116)",
+   "pad": "38.3272px 0px 38.3272px 0px",
+   "margin": "-1px 0px",
+   "position": "relative",
+   "text": "M relatshq@relats.com T +34 93 862 7510 RELATS \u00a9 2026",
+   "type": [
+    {
+     "tag": "div",
+     "text": "relatshq@relats.com",
+     "font": "Roobert",
+     "size": "19.1728px",
+     "weight": "400",
+     "lh": "23.0074px",
+     "ls": "normal",
+     "color": "rgb(117, 116, 116)",
+     "rect": {
+      "x": 749,
+      "y": 68393,
+      "w": 180,
+      "h": 23
+     }
+    },
+    {
+     "tag": "div",
+     "text": "RELATS \u00a9 2026",
+     "font": "DM Mono",
+     "size": "15.3272px",
+     "weight": "400",
+     "lh": "19.1728px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 1402,
+      "y": 68395,
+      "w": 119,
+      "h": 19
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "columns --centered",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "0px",
+     "children": 5,
+     "rect": {
+      "x": 38,
+      "y": 68380,
+      "w": 1763,
+      "h": 49
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "flex",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "center",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 694,
+      "y": 68384,
+      "w": 460,
+      "h": 42
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "link --round",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "center",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 694,
+      "y": 68384,
+      "w": 235,
+      "h": 42
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "link --round",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "center",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 954,
+      "y": 68384,
+      "w": 200,
+      "h": 42
+     }
+    }
+   ],
+   "media": [],
+   "radii": {
+    "10.2304px": 1,
+    "42.1728px": 2
+   }
+  }
+ ],
+ "crops": [
+  "relats-map.jpg",
+  "relats-cta-footer.jpg",
+  "relats-cta-sequence.jpg"
+ ],
+ "colours": {
+  "ground": "#1D1D1D",
+  "ink": "#FFFFFF",
+  "muted": "#757474",
+  "stat_card": "rgba(255,255,255,0.15), radius 25.6",
+  "map_land": "~#2E2E2E on #1D1D1D",
+  "dots": "orange #FF5710 (offices) and blue (plants), with soft halo; thin orange arcs between them",
+  "button": "white pill radius 19 (61 px tall) with #1D1D1D label; text link with orange arrow"
+ },
+ "notes": "Join the ride: section is 2000 px tall and pinned; a cable video (cable.mp4) is scrubbed across it, changing colour from black to lilac to copper while the headline letters ink in left to right; buttons sit 60 px under the headline centre."
+}

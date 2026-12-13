@@ -1,0 +1,176 @@
+{
+  "title": "AFTERWORK INDUSTRIES",
+  "description": "Creating for the sake of it. No rules, no briefs—just objects we wanted to make and share. It’s a space to explore ideas that don’t have to be useful, necessary, or tied to a purpose",
+  "generator": "Framer c07a8c1",
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(250, 250, 250)",
+    "color": "rgb(0, 0, 0)",
+    "family": "sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "sans-serif",
+      1721
+    ],
+    [
+      "RM Neue TRIAL Regular",
+      167
+    ]
+  ],
+  "loadedFontFaces": [
+    "RM Neue TRIAL Regular normal normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Shop",
+        "family": "RM Neue TRIAL Regular",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 33, 33)"
+      },
+      {
+        "text": "Incense Holder Kit",
+        "family": "RM Neue TRIAL Regular",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 33, 33)"
+      },
+      {
+        "text": "Shop Now",
+        "family": "RM Neue TRIAL Regular",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 33, 33)"
+      },
+      {
+        "text": "Locked",
+        "family": "RM Neue TRIAL Regular",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 33, 33)"
+      }
+    ],
+    "nav": [],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      1721
+    ],
+    [
+      "rgb(33, 33, 33)",
+      125
+    ],
+    [
+      "rgba(43, 43, 43, 0.5)",
+      42
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(230, 230, 230)",
+      4976
+    ],
+    [
+      "rgb(250, 250, 250)",
+      3826
+    ],
+    [
+      "rgba(33, 33, 33, 0.08)",
+      28
+    ]
+  ],
+  "cssColorVariables": {
+    "body --token-69f43ac2-0b80-4674-9397-3f99b0cfb880": "rgb(0, 0, 0)",
+    "body --token-4105efee-1731-436d-a6e3-3b2b69814807": "rgb(41, 41, 41)",
+    "body --token-bc2d4e65-2d26-4660-b2d4-d5e081f3e5df": "rgb(211, 211, 211)",
+    "body --token-23e51b5d-49c3-40b8-abd3-c65f2f93dee7": "rgba(211, 211, 211, .5)",
+    "body --token-c329413c-6e4b-421c-ab72-e4021086b064": "rgb(255, 255, 255)",
+    "body --token-b0433c41-8bfa-4502-9d92-0e300f210e63": "rgb(77, 77, 77)",
+    "body --token-6bf92290-7740-4d20-9f17-de75aa2be0bf": "rgb(250, 250, 250)",
+    "body --token-1a945f2c-040a-4586-b737-7ae5fbbd5632": "rgb(230, 230, 230)",
+    "body --token-36070c71-6927-4f13-8ede-6fdc7d421b4b": "rgb(33, 33, 33)",
+    "body --token-bff1fa0a-4bc4-4b68-b047-8985e33ad865": "rgba(43, 43, 43, .5)",
+    "body --token-4f62dfe8-999b-46cc-aa43-98ccee2f9336": "rgb(255, 255, 255)",
+    "body --token-b53c7e14-a129-4aad-8547-4b0167901b75": "rgba(33, 33, 33, .28)",
+    "body --token-617f7ec8-0c9d-4dff-b291-03ac9d4db5cc": "rgb(250, 250, 250)",
+    "body --token-13141a09-9543-4d56-bb5d-606f4ffe181a": "rgba(0, 0, 0, .06)",
+    "body --token-b38be2ee-3e9f-41d2-bf5f-89e557f2c8e7": "rgb(255, 255, 255)",
+    "body --token-a62aef9f-f027-4064-ac76-c5d28b8cdfb3": "rgba(33, 33, 33, .08)"
+  },
+  "headings": [],
+  "navLabels": [],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": true,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": true,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 13,
+    "images": 4
+  },
+  "url": "https://www.madeafterwork.com/",
+  "finalUrl": "https://www.madeafterwork.com/",
+  "capturedAt": "2026-12-11T09:45:28.870Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 2657,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    439,
+    879,
+    1318,
+    1757
+  ],
+  "fontFiles": [
+    "https://framerusercontent.com/assets/79A6A2COpDTN7ZEF6CIfQJg1H0c.woff2"
+  ]
+}

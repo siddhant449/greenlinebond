@@ -1,0 +1,487 @@
+{
+  "title": "Seasats | Ocean Autonomy That Works",
+  "description": "Missions completed for defense, science, and commercial customers around the world.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "__variable_cbe790 __variable_029679 __variable_1819be lenis",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(35, 35, 35)",
+    "family": "seasonSans, \"seasonSans Fallback\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "seasonSans",
+      22387
+    ],
+    [
+      "seasonMix",
+      3562
+    ],
+    [
+      "supplyMono",
+      1779
+    ]
+  ],
+  "loadedFontFaces": [
+    "seasonMix 400 normal",
+    "seasonMix 500 normal",
+    "seasonSans 400 normal",
+    "supplyMono 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Ocean Autonomy That Works",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "63.5115px",
+        "lineHeight": "63.5115px",
+        "letterSpacing": "-0.635114px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Mission after mission",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "35.7252px",
+        "lineHeight": "35.7252px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 253, 253)"
+      },
+      {
+        "text": "Satellites at sea",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "47.6336px",
+        "lineHeight": "47.6336px",
+        "letterSpacing": "-0.476336px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      },
+      {
+        "text": "Engineered for every need",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "35.7252px",
+        "lineHeight": "35.7252px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      },
+      {
+        "text": "Lightfish",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "47.6336px",
+        "lineHeight": "47.6336px",
+        "letterSpacing": "-0.476336px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      },
+      {
+        "text": "Quickfish",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "47.6336px",
+        "lineHeight": "47.6336px",
+        "letterSpacing": "-0.476336px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 253, 253)"
+      },
+      {
+        "text": "Heavyfish",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "47.6336px",
+        "lineHeight": "47.6336px",
+        "letterSpacing": "-0.476336px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 253, 253)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "React at once.",
+        "family": "seasonSans",
+        "weight": "400",
+        "size": "15.8779px",
+        "lineHeight": "22.229px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      },
+      {
+        "text": "Taiwan Strait Transit",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "17.8626px",
+        "lineHeight": "21.4351px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 57, 34)"
+      },
+      {
+        "text": "Crimson Viper",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "17.8626px",
+        "lineHeight": "21.4351px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 57, 34)"
+      },
+      {
+        "text": "La Jolla Canyon Mapping",
+        "family": "seasonMix",
+        "weight": "400",
+        "size": "17.8626px",
+        "lineHeight": "21.4351px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 57, 34)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "GHOST FLEET",
+        "family": "supplyMono",
+        "weight": "400",
+        "size": "13.8931px",
+        "lineHeight": "12.5038px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      },
+      {
+        "text": "PATH OF HURRICANES",
+        "family": "supplyMono",
+        "weight": "400",
+        "size": "13.8931px",
+        "lineHeight": "12.5038px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      },
+      {
+        "text": "LOCATION - ILLEGAL FISHING",
+        "family": "supplyMono",
+        "weight": "400",
+        "size": "13.8931px",
+        "lineHeight": "12.5038px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      },
+      {
+        "text": "THE SPREAD OF TOXIC ALGAL BLOOMS",
+        "family": "supplyMono",
+        "weight": "400",
+        "size": "13.8931px",
+        "lineHeight": "12.5038px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Home Home",
+        "family": "seasonMix",
+        "weight": "500",
+        "size": "23.8168px",
+        "lineHeight": "28.5802px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 253, 253)"
+      },
+      {
+        "text": "Products Products",
+        "family": "seasonMix",
+        "weight": "500",
+        "size": "23.8168px",
+        "lineHeight": "28.5802px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 253, 253)"
+      },
+      {
+        "text": "Careers Careers",
+        "family": "seasonMix",
+        "weight": "500",
+        "size": "23.8168px",
+        "lineHeight": "28.5802px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 253, 253)"
+      },
+      {
+        "text": "Press Press",
+        "family": "seasonMix",
+        "weight": "500",
+        "size": "23.8168px",
+        "lineHeight": "28.5802px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 253, 253)"
+      }
+    ],
+    "button": [
+      {
+        "text": "MENU MENU",
+        "family": "supplyMono",
+        "weight": "400",
+        "size": "11.9084px",
+        "lineHeight": "10.7176px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      },
+      {
+        "text": "EXPLORE PRODUCTS EXPLORE PRODUCTS",
+        "family": "supplyMono",
+        "weight": "400",
+        "size": "13.8931px",
+        "lineHeight": "12.5038px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      },
+      {
+        "text": "ALL",
+        "family": "supplyMono",
+        "weight": "400",
+        "size": "11.9084px",
+        "lineHeight": "10.7176px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 253, 253)"
+      },
+      {
+        "text": "COMMERCIAL",
+        "family": "supplyMono",
+        "weight": "400",
+        "size": "11.9084px",
+        "lineHeight": "10.7176px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(35, 35, 35)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(35, 35, 35)",
+      20022
+    ],
+    [
+      "rgb(43, 57, 34)",
+      2653
+    ],
+    [
+      "rgb(255, 253, 253)",
+      2453
+    ],
+    [
+      "rgb(255, 255, 255)",
+      2013
+    ],
+    [
+      "color(srgb 0.137255 0.137255 0.137255 / 0.7)",
+      138
+    ],
+    [
+      "color(srgb 0.137255 0.137255 0.137255 / 0.5)",
+      135
+    ],
+    [
+      "rgba(35, 35, 35, 0.7)",
+      128
+    ],
+    [
+      "rgba(255, 253, 253, 0.5)",
+      77
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgba(0, 0, 0, 0.1)",
+      9404
+    ],
+    [
+      "rgb(255, 253, 253)",
+      3632
+    ],
+    [
+      "rgb(207, 207, 207)",
+      722
+    ],
+    [
+      "rgb(217, 217, 217)",
+      306
+    ],
+    [
+      "rgba(255, 253, 253, 0.5)",
+      290
+    ],
+    [
+      "rgb(43, 57, 34)",
+      193
+    ],
+    [
+      "rgb(183, 200, 190)",
+      90
+    ],
+    [
+      "rgb(215, 197, 186)",
+      54
+    ],
+    [
+      "rgb(227, 237, 228)",
+      50
+    ],
+    [
+      "rgb(142, 148, 137)",
+      18
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: Ocean Autonomy That Works",
+    "H2: Mission after mission",
+    "H2: Satellites at sea",
+    "H2: Engineered for every need",
+    "H2: Lightfish",
+    "H2: Quickfish",
+    "H2: Heavyfish",
+    "H2: Leadership",
+    "H2: Join the crew. Build the future.",
+    "H2: Press",
+    "H2: Take action"
+  ],
+  "navLabels": [
+    "Home Home",
+    "Products Products",
+    "Careers Careers",
+    "Press Press",
+    "Contact Contact",
+    "LINKEDIN LINKEDIN",
+    "PRIVACY POLICY PRIVACY POLICY"
+  ],
+  "ctaLabels": [
+    "MENU MENU",
+    "EXPLORE PRODUCTS EXPLORE PRODUCTS",
+    "ALL",
+    "COMMERCIAL",
+    "DEFENSE",
+    "SCIENCE",
+    "READ MORE READ MORE",
+    "LIGHTFISH",
+    "QUICKFISH",
+    "HEAVYFISH",
+    "BASE MODEL",
+    "SECURITY",
+    "HYDROGRAPHIC",
+    "ENVIRONMENTAL",
+    "Prev",
+    "Next"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "390x844",
+      "390x595",
+      "358x202",
+      "358x202",
+      "0x0"
+    ],
+    "videos": 26,
+    "svgs": 34,
+    "images": 125
+  },
+  "url": "https://www.seasats.com/",
+  "finalUrl": "https://www.seasats.com/#contact",
+  "capturedAt": "2026-12-11T10:27:42.002Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 28276,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1614,
+    3227,
+    4841,
+    6455,
+    8068,
+    9682,
+    11296,
+    12909,
+    14523,
+    16136,
+    17750,
+    19364,
+    20977,
+    22591,
+    24205,
+    25818,
+    27232
+  ],
+  "fontFiles": [
+    "https://www.seasats.com/_next/static/media/13be4abfd8609ebb-s.p.woff2",
+    "https://www.seasats.com/_next/static/media/fbfb48e1b67fc10e-s.p.woff2",
+    "https://www.seasats.com/_next/static/media/310b4a069ec82868-s.p.woff2",
+    "https://www.seasats.com/_next/static/media/9350f266b74e3a7f-s.p.woff2"
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "url": "https://dinesen.com/en-gb",
+  "finalUrl": "https://dinesen.com/en-gb",
+  "title": "Dinesen - Unique wooden flooring",
+  "capturedAt": "2026-12-11T10:48:49.770Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "dinesen.mp4",
+    "seconds": 31.3,
+    "frames": 164
+  },
+  "phases": {
+    "load": [
+      0,
+      8.7
+    ],
+    "scroll": [
+      8.7,
+      20.7
+    ],
+    "hover": [
+      22.3,
+      26.9
+    ],
+    "menu": [
+      27.9,
+      31.3
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0.04,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.8,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 8.25,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.69,
+      "event": "scroll-started",
+      "pageHeight": 5863,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 11.64,
+      "event": "scroll-position",
+      "y": 0
+    },
+    {
+      "t": 14.74,
+      "event": "scroll-position",
+      "y": 0
+    },
+    {
+      "t": 17.7,
+      "event": "scroll-position",
+      "y": 0
+    },
+    {
+      "t": 20.72,
+      "event": "scroll-ended",
+      "y": 0,
+      "pageHeight": 5863
+    },
+    {
+      "t": 21.23,
+      "event": "window-load"
+    },
+    {
+      "t": 22.32,
+      "event": "back-at-top"
+    },
+    {
+      "t": 22.76,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 24.23,
+      "event": "hover",
+      "target": "nav-link: About"
+    },
+    {
+      "t": 25.84,
+      "event": "hover",
+      "target": "nav-link: Shop"
+    },
+    {
+      "t": 27.9,
+      "event": "menu-click",
+      "label": "Products"
+    },
+    {
+      "t": 32.3,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 14,
+      "infinite": 0,
+      "easings": [
+        [
+          "ease",
+          9
+        ],
+        [
+          "cubic-bezier(0.22, 1, 0.36, 1)",
+          5
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1200",
+          9
+        ],
+        [
+          "1400",
+          5
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.case-carousel__backdrop.absolute",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "scale",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.img-fade.absolute",
+          "properties": [
+            "scale"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.case-carousel__backdrop.absolute",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "scale",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.img-fade.absolute",
+          "properties": [
+            "scale"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.case-carousel__backdrop.absolute",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "scale",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.img-fade.absolute",
+          "properties": [
+            "scale"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.case-carousel__backdrop.absolute",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "scale",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.img-fade.absolute",
+          "properties": [
+            "scale"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.case-carousel__backdrop.absolute",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "scale",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.img-fade.absolute",
+          "properties": [
+            "scale"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "span.journal-carousel__tint.absolute",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "span.journal-carousel__tint.absolute",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "span.journal-carousel__tint.absolute",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "span.journal-carousel__tint.absolute",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "mid-scroll": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": true,
+    "stickyElements": 1,
+    "blendModes": [
+      "multiply"
+    ],
+    "viewTransitions": true,
+    "willChangeCount": 1,
+    "splitTextHint": 0
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "nav-link",
+      "text": "About",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "nav-link",
+      "text": "Shop",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": {
+    "label": "Products",
+    "animations": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.2, 0.7, 0.2, 1)",
+          5
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.22, 1, 0.36, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.4, 0, 1, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0, 0, 0.2, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.2, 0, 0, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          23
+        ],
+        [
+          "ease-in-out",
+          1
+        ],
+        [
+          "ease-in",
+          1
+        ],
+        [
+          "ease-out",
+          1
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          6
+        ],
+        [
+          ".7s",
+          4
+        ],
+        [
+          ".15s",
+          3
+        ],
+        [
+          ".2s",
+          2
+        ],
+        [
+          ".5s",
+          2
+        ],
+        [
+          "1.2s",
+          2
+        ],
+        [
+          ".45s",
+          2
+        ],
+        [
+          ".25s",
+          2
+        ],
+        [
+          "0s",
+          1
+        ],
+        [
+          "1.4s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "1.4s",
+          2
+        ],
+        [
+          "4s",
+          2
+        ],
+        [
+          ".4s",
+          1
+        ],
+        [
+          ".6s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "shopify-rotator",
+        "shopify-dash",
+        "acceleratedCheckoutLoadingSkeleton",
+        "cases-fade-in",
+        "floor-planner-rise"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--tw-duration": ".7s",
+        "--tw-ease": "var(--ease-out)",
+        "--ease-in": "cubic-bezier(.4, 0, 1, 1)",
+        "--ease-out": "cubic-bezier(0, 0, .2, 1)",
+        "--default-transition-duration": ".15s",
+        "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+        "--img-zoom-duration": "1.2s",
+        "--img-zoom-ease": "cubic-bezier(.22,1,.36,1)"
+      }
+    },
+    "js": {
+      "easeNames": [],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "0",
+          5
+        ]
+      ],
+      "staggers": [],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": []
+    }
+  }
+}

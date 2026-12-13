@@ -1,0 +1,742 @@
+{
+  "url": "https://www.icomat.co.uk/",
+  "finalUrl": "https://www.icomat.co.uk/",
+  "title": "ICOMAT - Engineer Without Limits™",
+  "capturedAt": "2026-12-11T19:32:30.256Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "icomat.mp4",
+    "seconds": 1013.7,
+    "frames": 883
+  },
+  "phases": {
+    "load": [
+      0,
+      14.7
+    ],
+    "scroll": [
+      14.7,
+      818.5
+    ],
+    "hover": [
+      824.2,
+      1009.3
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 2.12,
+      "event": "recording-started"
+    },
+    {
+      "t": 5.64,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 13.45,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 14.37,
+      "event": "window-load"
+    },
+    {
+      "t": 14.69,
+      "event": "scroll-started",
+      "pageHeight": 21121,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 51.52,
+      "event": "scroll-position",
+      "y": 1305
+    },
+    {
+      "t": 110.92,
+      "event": "scroll-position",
+      "y": 2655
+    },
+    {
+      "t": 146.09,
+      "event": "scroll-position",
+      "y": 4004
+    },
+    {
+      "t": 179.18,
+      "event": "scroll-position",
+      "y": 5354
+    },
+    {
+      "t": 246.26,
+      "event": "scroll-position",
+      "y": 6705
+    },
+    {
+      "t": 292.17,
+      "event": "scroll-position",
+      "y": 8055
+    },
+    {
+      "t": 320.95,
+      "event": "scroll-position",
+      "y": 9405
+    },
+    {
+      "t": 382.06,
+      "event": "scroll-position",
+      "y": 10755
+    },
+    {
+      "t": 474.33,
+      "event": "scroll-position",
+      "y": 12105
+    },
+    {
+      "t": 518.23,
+      "event": "scroll-position",
+      "y": 13455
+    },
+    {
+      "t": 576.88,
+      "event": "scroll-position",
+      "y": 14804
+    },
+    {
+      "t": 637.21,
+      "event": "scroll-position",
+      "y": 16155
+    },
+    {
+      "t": 695.8,
+      "event": "scroll-position",
+      "y": 17505
+    },
+    {
+      "t": 739.76,
+      "event": "scroll-position",
+      "y": 18855
+    },
+    {
+      "t": 817.11,
+      "event": "scroll-position",
+      "y": 20204
+    },
+    {
+      "t": 818.53,
+      "event": "scroll-ended",
+      "y": 20205,
+      "pageHeight": 21121
+    },
+    {
+      "t": 824.16,
+      "event": "back-at-top"
+    },
+    {
+      "t": 831.75,
+      "event": "hover",
+      "target": "button: SOLUTIONS"
+    },
+    {
+      "t": 851.6,
+      "event": "hover",
+      "target": "button: TECH"
+    },
+    {
+      "t": 879,
+      "event": "hover",
+      "target": "button: INDUSTRIES"
+    },
+    {
+      "t": 897.16,
+      "event": "hover",
+      "target": "nav-link: SOLUTIONS"
+    },
+    {
+      "t": 928.07,
+      "event": "hover",
+      "target": "nav-link: TECH"
+    },
+    {
+      "t": 965.41,
+      "event": "hover",
+      "target": "nav-link: INDUSTRIES"
+    },
+    {
+      "t": 989.63,
+      "event": "hover",
+      "target": "link: ICOMAT - Back home"
+    },
+    {
+      "t": 1002.42,
+      "event": "hover",
+      "target": "link: "
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "after-load": {
+      "count": 14,
+      "infinite": 0,
+      "easings": [
+        [
+          "ease-in-out",
+          14
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          14
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "iterations": 1,
+          "target": "img.styles_image__8mDPx.styles_loaded__C3h5n",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 1,
+      "infinite": 0,
+      "easings": [
+        [
+          "ease",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "100",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 100,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.AccordionSection_progressBarFill__AFGEa",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": true,
+    "stickyElements": 4,
+    "blendModes": [
+      "difference"
+    ],
+    "viewTransitions": true,
+    "willChangeCount": 215,
+    "splitTextHint": 191
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "SOLUTIONS",
+      "changed": {
+        "div.transform": "matrix(1, 0, 0, 1, 0, 0) -> none"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "TECH",
+      "changed": {
+        "div.transform": "matrix(1, 0, 0, 1, 0, 0) -> matrix(1, 0, 0, 1, 0, -9.60843)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "INDUSTRIES",
+      "changed": {
+        "div.transform": "matrix(1, 0, 0, 1, 0, 0) -> none"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "SOLUTIONS",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "TECH",
+      "changed": {
+        "div.transform": "matrix(1, 0, 0, 1, 0, 0) -> none"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "INDUSTRIES",
+      "changed": {
+        "div.transform": "matrix(1, 0, 0, 1, 0, 0) -> none"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 7,
+      "kind": "link",
+      "text": "ICOMAT - Back home",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 8,
+      "kind": "link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.645, 0.045, 0.355, 1)",
+          6
+        ],
+        [
+          "cubic-bezier(0.445, 0.05, 0.55, 0.95)",
+          4
+        ],
+        [
+          "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.55, 0.085, 0.68, 0.53)",
+          2
+        ],
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          29
+        ],
+        [
+          "ease-in-out",
+          3
+        ],
+        [
+          "linear",
+          1
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          24
+        ],
+        [
+          "0s",
+          4
+        ],
+        [
+          ".6s",
+          4
+        ],
+        [
+          ".8s",
+          3
+        ],
+        [
+          ".7s",
+          3
+        ],
+        [
+          "1s",
+          3
+        ],
+        [
+          ".5s",
+          3
+        ],
+        [
+          ".1s",
+          2
+        ],
+        [
+          "2s",
+          2
+        ],
+        [
+          ".25s",
+          2
+        ]
+      ],
+      "animationDurations": [],
+      "keyframes": [
+        "DialogTriggerButton_dialogtrigger-glow__Cf_MW"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--tw-duration": ".15s"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "power2.out",
+          46
+        ],
+        [
+          "power3.out",
+          32
+        ],
+        [
+          "power1.out",
+          17
+        ],
+        [
+          "power2.inOut",
+          12
+        ],
+        [
+          "power1.in",
+          12
+        ],
+        [
+          "none",
+          10
+        ],
+        [
+          "back.out(2)",
+          10
+        ],
+        [
+          "power2.in",
+          10
+        ],
+        [
+          "power1.inOut",
+          7
+        ],
+        [
+          "linear",
+          6
+        ],
+        [
+          "expo.out",
+          5
+        ],
+        [
+          "power3.in",
+          4
+        ],
+        [
+          "power3.inOut",
+          2
+        ],
+        [
+          "power4.out",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "1",
+          48
+        ],
+        [
+          ".5",
+          31
+        ],
+        [
+          ".8",
+          17
+        ],
+        [
+          ".7",
+          14
+        ],
+        [
+          ".3",
+          10
+        ],
+        [
+          "1.2",
+          8
+        ],
+        [
+          ".4",
+          8
+        ],
+        [
+          "2",
+          7
+        ],
+        [
+          "1.7",
+          7
+        ],
+        [
+          "0",
+          5
+        ],
+        [
+          ".6",
+          4
+        ],
+        [
+          "2.4",
+          4
+        ]
+      ],
+      "staggers": [
+        [
+          ".05",
+          11
+        ],
+        [
+          ".03",
+          5
+        ],
+        [
+          ".1",
+          4
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          ".06",
+          2
+        ],
+        [
+          ".02",
+          2
+        ],
+        [
+          ".08",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "lottie",
+        "gsap",
+        "lenis",
+        "three",
+        "splitText"
+      ]
+    }
+  }
+}

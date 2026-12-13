@@ -1,0 +1,354 @@
+{
+  "title": "UHU | Glues anything, anytime.",
+  "description": "UHU – a well-known brand for adhesives – is always a reliable partner in gluing, handicrafting, repairs and mounting. Whatever happens, UHU has the right product for you.",
+  "generator": null,
+  "themeColor": "#ffffff",
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(51, 51, 51)",
+    "family": "robotocondensed, Helvetica, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "robotocondensed",
+      3235
+    ]
+  ],
+  "loadedFontFaces": [
+    "robotocondensed 400 normal",
+    "robotocondensed 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "BACK TO SCHOOL",
+        "family": "robotocondensed",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "55.2px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "PRODUCTS",
+        "family": "robotocondensed",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "38px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "CONTACT",
+        "family": "robotocondensed",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "38px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "YOU WANT TO THROW IT AWAY? JUST FIX IT!",
+        "family": "robotocondensed",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "60px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "SLIME!",
+        "family": "robotocondensed",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "60px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Show off your handicraft skills and discover all the UHU products that help you create you",
+        "family": "robotocondensed",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "23px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "We offer a wide range of products. The right product for every project!",
+        "family": "robotocondensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Ask your questions about adhesives or advice for a particular application.",
+        "family": "robotocondensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "Disposing of broken items may seem effortless, but repairing them can be just as simple wi",
+        "family": "robotocondensed",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "23px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "About UHU",
+        "family": "robotocondensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "FAQs",
+        "family": "robotocondensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "Job offers",
+        "family": "robotocondensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "Contact",
+        "family": "robotocondensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "button": [
+      {
+        "text": "International",
+        "family": "robotocondensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "GLUEING ACTIVITIES",
+        "family": "robotocondensed",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "16.03px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "GLUE ADVICE",
+        "family": "robotocondensed",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "16.03px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "SUSTAINABILITY",
+        "family": "robotocondensed",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "16.03px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(51, 51, 51)",
+      2939
+    ],
+    [
+      "rgb(255, 255, 255)",
+      245
+    ],
+    [
+      "rgb(0, 0, 0)",
+      34
+    ],
+    [
+      "rgb(156, 156, 156)",
+      17
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 230, 0)",
+      927
+    ],
+    [
+      "rgb(51, 51, 51)",
+      651
+    ],
+    [
+      "rgb(255, 255, 255)",
+      142
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --toastify-color-light": "#fff",
+    ":root --toastify-color-dark": "#121212",
+    ":root --toastify-color-info": "#3498db",
+    ":root --toastify-color-success": "#07bc0c",
+    ":root --toastify-color-warning": "#f1c40f",
+    ":root --toastify-color-error": "#e74c3c",
+    ":root --toastify-color-transparent": "rgba(255, 255, 255, 0.7)",
+    ":root --toastify-toast-background": "#fff",
+    ":root --toastify-text-color-light": "#757575",
+    ":root --toastify-text-color-dark": "#fff",
+    ":root --toastify-text-color-info": "#fff",
+    ":root --toastify-text-color-success": "#fff",
+    ":root --toastify-text-color-warning": "#fff",
+    ":root --toastify-text-color-error": "#fff",
+    ":root --toastify-spinner-color": "#616161",
+    ":root --toastify-spinner-color-empty-area": "#e0e0e0",
+    ":root --toastify-color-progress-light": "linear-gradient(\n    to right,\n    #4cd964,\n    #5ac8fa,\n    #007aff,\n    #34aad",
+    ":root --toastify-color-progress-dark": "#bb86fc"
+  },
+  "headings": [
+    "H1: BACK TO SCHOOL",
+    "H2: PRODUCTS",
+    "H2: CONTACT",
+    "H2: YOU WANT TO THROW IT AWAY? JUST FIX IT!",
+    "H2: SLIME!"
+  ],
+  "navLabels": [
+    "About UHU",
+    "FAQs",
+    "Job offers",
+    "Contact",
+    "PRODUCTS"
+  ],
+  "ctaLabels": [
+    "International",
+    "GLUEING ACTIVITIES",
+    "GLUE ADVICE",
+    "SUSTAINABILITY",
+    "OPEN MODAL WINDOW FOR SEARCHING"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 47,
+    "images": 6
+  },
+  "url": "https://www.uhu.com/en-en",
+  "finalUrl": "https://www.uhu.com/en-en",
+  "capturedAt": "2026-12-11T09:30:48.204Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 3237,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    810,
+    1620,
+    2337,
+    2337,
+    2337,
+    2337,
+    2337,
+    2337,
+    2337,
+    2337,
+    2337,
+    2337,
+    2337
+  ],
+  "fontFiles": [
+    "https://www.uhu.com/assets/dist/fonts/robotocondensed-bold.woff2",
+    "https://www.uhu.com/assets/dist/fonts/robotocondensed-regular.woff2"
+  ]
+}

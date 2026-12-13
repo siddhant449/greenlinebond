@@ -1,0 +1,448 @@
+{
+  "title": "AI-native compliance firm for companies that move money | Clusia",
+  "description": "Collaborative AI for compliance and payment operations",
+  "generator": null,
+  "themeColor": "#fafafa",
+  "lang": "en",
+  "htmlClass": "scroll-smooth",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "lab(6.81729 3.95972 3.80137)",
+    "family": "vitruvText, \"vitruvText Fallback\", system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "vitruvText",
+      13375
+    ],
+    [
+      "dieGrotesk",
+      2496
+    ]
+  ],
+  "loadedFontFaces": [
+    "dieGrotesk 100 900 normal",
+    "vitruvText 400 normal",
+    "vitruvText 400 italic"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "The AI-native assurance firm for companies that move money",
+        "family": "dieGrotesk",
+        "weight": "400",
+        "size": "52px",
+        "lineHeight": "52px",
+        "letterSpacing": "-0.52px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(98.8272 -0.737339 1.32452)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Our experts make the calls. The software does the legwork.",
+        "family": "dieGrotesk",
+        "weight": "420",
+        "size": "36px",
+        "lineHeight": "41.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(98.8272 -0.737339 1.32452)"
+      },
+      {
+        "text": "Connect your systems, and the audit fills itself in",
+        "family": "dieGrotesk",
+        "weight": "420",
+        "size": "36px",
+        "lineHeight": "41.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "Clusia reads from the systems your answers already live in. Don't want to connect? Upload ",
+        "family": "dieGrotesk",
+        "weight": "420",
+        "size": "32px",
+        "lineHeight": "38.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(98.8272 -0.737339 1.32452)"
+      },
+      {
+        "text": "Four steps to a signed audit",
+        "family": "dieGrotesk",
+        "weight": "420",
+        "size": "36px",
+        "lineHeight": "41.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "Built for the standard you're held to",
+        "family": "dieGrotesk",
+        "weight": "420",
+        "size": "36px",
+        "lineHeight": "41.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "Your questions answered upfront",
+        "family": "dieGrotesk",
+        "weight": "420",
+        "size": "36px",
+        "lineHeight": "41.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Connect the platforms you already use.",
+        "family": "dieGrotesk",
+        "weight": "440",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "Clusia drafts the audit.",
+        "family": "dieGrotesk",
+        "weight": "440",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "Your team confirms.",
+        "family": "dieGrotesk",
+        "weight": "440",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "A U.S.-based AAP reviews and signs.",
+        "family": "dieGrotesk",
+        "weight": "440",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "We complete the audits and independent testing fintechs and banks are required to perform ",
+        "family": "vitruvText",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "-0.36px",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)"
+      },
+      {
+        "text": "The ACH Audit",
+        "family": "vitruvText",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "italic",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "The report it came from, the policy it cites, the date it was pulled. Nothing to dig up, a",
+        "family": "vitruvText",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "-0.225px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(25.2183 3.31317 2.59337)"
+      },
+      {
+        "text": "Where your data doesn't answer a question, Clusia explains why. No silent guesses, and not",
+        "family": "vitruvText",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "-0.225px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(25.2183 3.31317 2.59337)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Audit",
+        "family": "dieGrotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "0.225px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "Sponsor Banks",
+        "family": "dieGrotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "0.225px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "About",
+        "family": "dieGrotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "0.225px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "Login",
+        "family": "dieGrotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "15px",
+        "letterSpacing": "0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Is this a real Nacha audit?",
+        "family": "dieGrotesk",
+        "weight": "440",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "Who actually performs and signs the audit?",
+        "family": "dieGrotesk",
+        "weight": "440",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "What do you need from us?",
+        "family": "dieGrotesk",
+        "weight": "440",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      },
+      {
+        "text": "What if you find problems?",
+        "family": "dieGrotesk",
+        "weight": "440",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(6.81729 3.95972 3.80137)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "lab(6.81729 3.95972 3.80137)",
+      11988
+    ],
+    [
+      "lab(25.2183 3.31317 2.59337)",
+      2024
+    ],
+    [
+      "lab(58.3873 2.14863 3.13249)",
+      813
+    ],
+    [
+      "lab(37.5723 2.36069 3.4142)",
+      577
+    ],
+    [
+      "lab(98.8272 -0.737339 1.32452)",
+      283
+    ],
+    [
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.8)",
+      101
+    ],
+    [
+      "rgb(255, 255, 255)",
+      63
+    ],
+    [
+      "lab(96.5239 -8.78677 7.51079)",
+      11
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      8793
+    ],
+    [
+      "lab(6.81729 3.95972 3.80137)",
+      5540
+    ],
+    [
+      "lab(98.8272 -0.737339 1.32452)",
+      5235
+    ],
+    [
+      "oklab(0 0 0 / 0.1)",
+      1296
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.05)",
+      891
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.07)",
+      184
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+      4
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: The AI-native assurance firm for companies that move money",
+    "H2: Our experts make the calls. The software does the legwork.",
+    "H2: Connect your systems, and the audit fills itself in",
+    "H2: Clusia reads from the systems your answers already live in. Don't want to connect? Upload documents instead, o",
+    "H2: Four steps to a signed audit",
+    "H2: Built for the standard you're held to",
+    "H2: Your questions answered upfront",
+    "H2: Ready in a day. Relied on for years."
+  ],
+  "navLabels": [
+    "Audit",
+    "Sponsor Banks",
+    "About",
+    "Login",
+    "Get in touch"
+  ],
+  "ctaLabels": [
+    "Get in touch",
+    "Is this a real Nacha audit?",
+    "What do you need from us?",
+    "What if you find problems?",
+    "What does it cost?",
+    "When should we start?",
+    "Get a demo"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "516x500"
+    ],
+    "videos": 0,
+    "svgs": 15,
+    "images": 37
+  },
+  "url": "https://www.clusia.com/",
+  "finalUrl": "https://www.clusia.com/",
+  "capturedAt": "2026-12-11T09:38:11.196Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 10796,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    761,
+    1522,
+    2284,
+    3045,
+    3806,
+    4567,
+    5329,
+    6090,
+    6851,
+    7612,
+    8374,
+    9135,
+    9896
+  ],
+  "fontFiles": [
+    "https://www.clusia.com/_next/static/immutable/media/VitruvText_Light-s.p.2a-qwjw3mkwvk.woff2",
+    "https://www.clusia.com/_next/static/immutable/media/DieGrotesk_vf_roman-s.p.3wi5e35p0fmy1.woff2",
+    "https://www.clusia.com/_next/static/immutable/media/VitruvText_Regular-s.p.2_d52ffbchsm_.woff2",
+    "https://www.clusia.com/_next/static/immutable/media/VitruvText_RegularItalic-s.p.2bwedav8ovxwj.woff2"
+  ]
+}

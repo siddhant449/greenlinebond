@@ -1,0 +1,298 @@
+{
+  "url": "https://greenlinebond.com/g11/",
+  "title": "G11 – Greenline Bond",
+  "metaDescription": null,
+  "ogImage": null,
+  "sections": [
+    {
+      "id": null,
+      "background": "rgb(171, 136, 58)",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "SPECIAL (ADHESIVE/GLUE) FOR"
+        },
+        {
+          "tag": "h1",
+          "text": "ACRYLIC | PVC | CHARCOAL"
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "div",
+          "text": "Introducing the G11 variant by Greenline Bond—a veritable powerhouse of adhesive technology formulated to excel in bonding acrylic, charcoal, and PVC materials. Engineered for lightning-fast bonding strength, this adhesive boasts anti-termite properties, making it a formidable protector against degradation. With state-of-the-art waterproof technology, the G11 variant offers a safeguard against moisture, ensuring unmatched durability. Its powerful bond strength not only secures robust adhesion but also elevates performance to a new level of excellence."
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Special-for-Acrylic-pvc-charcoal-300x121.png",
+          "alt": "Special for Acrylic pvc charcoal",
+          "width": 300,
+          "height": 121
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(249, 239, 217)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "features"
+        },
+        {
+          "tag": "h3",
+          "text": "Fast Bonding Strength"
+        },
+        {
+          "tag": "h3",
+          "text": "Poweful Bond Strength"
+        },
+        {
+          "tag": "h3",
+          "text": "Anti termite"
+        },
+        {
+          "tag": "h3",
+          "text": "Weather Proof"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Fast-Bonding-Strength-1.png",
+          "alt": "Fast Bonding Strength",
+          "width": 113,
+          "height": 113
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Poweful-Bond-Strength.png",
+          "alt": "Poweful Bond Strength",
+          "width": 113,
+          "height": 113
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G11-Product.png",
+          "alt": "G11",
+          "width": 431,
+          "height": 440
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G11-Anti-termite.png",
+          "alt": "",
+          "width": 113,
+          "height": 113
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G11-Weather-Proof.png",
+          "alt": "",
+          "width": 113,
+          "height": 113
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G11-Available-sizes.png",
+          "alt": "Available sizes",
+          "width": 1465,
+          "height": 596
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(243, 243, 243)",
+      "blocks": [],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G11-How-To-Use.png",
+          "alt": "G11 How To Use",
+          "width": 1915,
+          "height": 444
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G11-How-To-Use-English.png",
+          "alt": "G11 How To Use",
+          "width": 542,
+          "height": 240
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G11-How-To-Use-Hindi.png",
+          "alt": "G11 How To Use",
+          "width": 725,
+          "height": 269
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    }
+  ],
+  "forms": [],
+  "header": [
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    },
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    }
+  ],
+  "footer": {
+    "id": "footer",
+    "background": "rgba(0, 0, 0, 0)",
+    "blocks": [
+      {
+        "tag": "div",
+        "text": "Unleash the power of enduring strength with Greenline Bond by your side - let's create lasting bonds and strong connections together."
+      },
+      {
+        "tag": "a",
+        "text": "Facebook-square",
+        "href": "https://www.facebook.com/profile.php?id=61559093140269"
+      },
+      {
+        "tag": "a",
+        "text": "Instagram",
+        "href": "https://www.instagram.com/greenlinebond/"
+      },
+      {
+        "tag": "h3",
+        "text": "Quick Links"
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "https://greenlinebond.com/"
+      },
+      {
+        "tag": "a",
+        "text": "About Us",
+        "href": "https://greenlinebond.com/about-us/"
+      },
+      {
+        "tag": "a",
+        "text": "Products",
+        "href": "https://greenlinebond.com/products/"
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "https://greenlinebond.com/contact-us/"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Address"
+      },
+      {
+        "tag": "b",
+        "text": "Ruhi Resins and Adhesives"
+      },
+      {
+        "tag": "span",
+        "text": "18, Subhlaxmi Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "Opposite Gopinath Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "NH. Road 8, Besides Sukhram Estate, Rakhial, Ahmedabad"
+      },
+      {
+        "tag": "a",
+        "text": "+91 95125 33333",
+        "href": "tel:919512533333"
+      },
+      {
+        "tag": "a",
+        "text": "info@greenlinedecor.com",
+        "href": "mailto:info@greenlinedecor.com"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Locations​"
+      },
+      {
+        "tag": "div",
+        "text": "© 2025 Greenline Bond"
+      },
+      {
+        "tag": "div",
+        "text": "Developed & Manage By :"
+      },
+      {
+        "tag": "a",
+        "text": "Astriver",
+        "href": "http://www.astriver.com/"
+      }
+    ],
+    "images": [
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/Greenline-Bond-logo-White.jpg",
+        "alt": "",
+        "width": 225,
+        "height": 110
+      },
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/footer-img.png",
+        "alt": "",
+        "width": 800,
+        "height": 455
+      }
+    ],
+    "backgroundImages": [],
+    "videos": []
+  },
+  "status": 200
+}

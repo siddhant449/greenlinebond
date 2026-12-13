@@ -1,0 +1,233 @@
+{
+  "title": "Atom Swiss Watch",
+  "description": "Atom Swiss Watch",
+  "generator": "Taptop",
+  "themeColor": null,
+  "lang": "ru",
+  "htmlClass": "wf-displayswap-n4-inactive wf-inactive",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "family": "Arial, Helvetica, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "HelveticaN",
+      8296
+    ],
+    [
+      "HelveticaNeue",
+      1870
+    ],
+    [
+      "Arial",
+      960
+    ],
+    [
+      "Helvetica Neue",
+      438
+    ],
+    [
+      "YS Text",
+      14
+    ]
+  ],
+  "loadedFontFaces": [
+    "HelveticaNeue 500 normal",
+    "HelveticaNeue 400 normal",
+    "HelveticaN 400 normal",
+    "HelveticaN 300 normal",
+    "HelveticaN 500 normal",
+    "YS Text 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "paragraph": [],
+    "nav": [],
+    "button": [
+      {
+        "text": "Builded by SwissTeam",
+        "family": "HelveticaN",
+        "weight": "400",
+        "size": "17.082px",
+        "lineHeight": "20.4984px",
+        "letterSpacing": "-0.34164px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(156, 156, 156)"
+      },
+      {
+        "text": "ORDER NOW",
+        "family": "HelveticaN",
+        "weight": "400",
+        "size": "14.625px",
+        "lineHeight": "16.0875px",
+        "letterSpacing": "-0.73125px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ORDER NOW",
+        "family": "HelveticaN",
+        "weight": "400",
+        "size": "14.625px",
+        "lineHeight": "16.0875px",
+        "letterSpacing": "-0.73125px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ORDER NOW",
+        "family": "HelveticaN",
+        "weight": "400",
+        "size": "14.625px",
+        "lineHeight": "16.0875px",
+        "letterSpacing": "-0.73125px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(255, 255, 255)",
+      4255
+    ],
+    [
+      "rgb(156, 156, 156)",
+      2789
+    ],
+    [
+      "rgb(15, 15, 15)",
+      2411
+    ],
+    [
+      "rgb(0, 0, 0)",
+      974
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      438
+    ],
+    [
+      "rgb(242, 242, 242)",
+      241
+    ],
+    [
+      "rgb(255, 0, 0)",
+      175
+    ],
+    [
+      "rgb(70, 70, 70)",
+      134
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(15, 15, 15)",
+      4147
+    ],
+    [
+      "rgb(242, 242, 242)",
+      738
+    ],
+    [
+      "rgb(255, 255, 255)",
+      482
+    ],
+    [
+      "rgba(70, 70, 70, 0.7)",
+      363
+    ],
+    [
+      "rgba(0, 0, 0, 0.6)",
+      329
+    ],
+    [
+      "rgba(0, 0, 0, 0.4)",
+      329
+    ],
+    [
+      "rgb(0, 0, 0)",
+      270
+    ],
+    [
+      "rgb(218, 6, 18)",
+      263
+    ],
+    [
+      "rgb(70, 70, 70)",
+      150
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [],
+  "navLabels": [],
+  "ctaLabels": [
+    "Builded by SwissTeam",
+    "ORDER NOW",
+    "Submit",
+    "Builded by SwissTeam /"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": true,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 1,
+    "images": 83
+  },
+  "url": "https://atom.uprock.pro/",
+  "finalUrl": "https://atom.uprock.pro/",
+  "capturedAt": "2026-12-11T09:53:14.341Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 18527,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    2526,
+    5052,
+    7578,
+    10105,
+    12631,
+    15157,
+    17683
+  ],
+  "fontFiles": [
+    "https://atom.uprock.pro/t/images/mosaic/fonts/HelveticaN-300-normal-1.woff",
+    "https://atom.uprock.pro/t/images/mosaic/fonts/HelveticaN-500-normal-1.woff",
+    "https://atom.uprock.pro/t/images/mosaic/fonts/HelveticaNeue-500-normal-1.woff",
+    "https://atom.uprock.pro/t/images/mosaic/fonts/HelveticaNeue-400-normal-1.woff",
+    "https://atom.uprock.pro/t/images/mosaic/fonts/HelveticaN-400-normal-1.woff",
+    "https://yastatic.net/s3/home/fonts/ys/1/text-regular.woff2"
+  ]
+}

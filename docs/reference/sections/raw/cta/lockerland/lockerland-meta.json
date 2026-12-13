@@ -1,0 +1,479 @@
+{
+  "title": "Locker Land | Australia Post",
+  "description": "Australia Post Parcel Lockers: free, secure 24/7 parcel collection. Explore the benefits for shoppers, merchants and hosts — and how to get started.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "h-full scroll-pt-[100px] scroll-smooth antialiased apdisplay_49175523-module__8mMMoW__variable dmmono_2cbbf7d8-module___ijtVa__variable font-sans",
+  "body": {
+    "background": "rgb(220, 25, 40)",
+    "color": "rgb(253, 243, 219)",
+    "family": "apDisplay, \"apDisplay Fallback\", ui-sans-serif, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "apDisplay",
+      4350
+    ],
+    [
+      "dmMono",
+      39
+    ]
+  ],
+  "loadedFontFaces": [
+    "apDisplay 400 normal",
+    "apDisplay 500 normal",
+    "apDisplay 700 normal",
+    "dmMono 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "The stats",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "32px",
+        "lineHeight": "35.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      },
+      {
+        "text": "Who’s using Parcel Lockers?",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "47.9999px",
+        "lineHeight": "47.9999px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(149, 36, 37)"
+      },
+      {
+        "text": "See Parcel Lockers in action",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "47.9999px",
+        "lineHeight": "47.9999px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(149, 36, 37)"
+      },
+      {
+        "text": "Explore the benefits",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "32px",
+        "lineHeight": "35.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      },
+      {
+        "text": "Get started",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "47.9999px",
+        "lineHeight": "47.9999px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      },
+      {
+        "text": "FAQs",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "47.9999px",
+        "lineHeight": "47.9999px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(220, 25, 40)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "3 in 4",
+        "family": "apDisplay",
+        "weight": "700",
+        "size": "47.9999px",
+        "lineHeight": "68px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(149, 36, 37)"
+      },
+      {
+        "text": "69 %",
+        "family": "apDisplay",
+        "weight": "700",
+        "size": "85px",
+        "lineHeight": "68px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      },
+      {
+        "text": "1 in 2",
+        "family": "apDisplay",
+        "weight": "700",
+        "size": "47.9999px",
+        "lineHeight": "68px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      },
+      {
+        "text": "Bring your 24/7 delivery aisle to life",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "32px",
+        "lineHeight": "35.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Give your customers more delivery choice or bring more visitors to your location. Step ins",
+        "family": "apDisplay",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      },
+      {
+        "text": "Help more customers complete their purchase",
+        "family": "apDisplay",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      },
+      {
+        "text": "Say a great delivery experience makes them more likely to shop online1",
+        "family": "apDisplay",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Of shoppers want more choice at checkout1",
+        "family": "apDisplay",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Shoppers",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(149, 36, 37)"
+      },
+      {
+        "text": "Lockers in action",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(149, 36, 37)"
+      },
+      {
+        "text": "Merchant benefits",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(149, 36, 37)"
+      },
+      {
+        "text": "Host benefits",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(149, 36, 37)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Enquire now",
+        "family": "apDisplay",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(88, 10, 16)"
+      },
+      {
+        "text": "Always online, always moving - and rarely home to receive a delivery Expand",
+        "family": "apDisplay",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      },
+      {
+        "text": "Your highest frequency shoppers - and your most time poor Expand",
+        "family": "apDisplay",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      },
+      {
+        "text": "Value-driven, careful shoppers - security and reliability are paramount Expand",
+        "family": "apDisplay",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 243, 219)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(253, 243, 219)",
+      3007
+    ],
+    [
+      "rgb(0, 0, 0)",
+      559
+    ],
+    [
+      "rgb(149, 36, 37)",
+      451
+    ],
+    [
+      "rgb(88, 10, 16)",
+      218
+    ],
+    [
+      "rgb(33, 33, 41)",
+      112
+    ],
+    [
+      "lab(2.75381 0 0)",
+      38
+    ],
+    [
+      "rgb(220, 25, 40)",
+      4
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(253, 243, 219)",
+      6407
+    ],
+    [
+      "rgb(220, 25, 40)",
+      3141
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1088
+    ],
+    [
+      "rgb(228, 176, 17)",
+      155
+    ],
+    [
+      "rgb(211, 104, 49)",
+      155
+    ],
+    [
+      "rgb(93, 121, 142)",
+      120
+    ],
+    [
+      "rgb(149, 36, 37)",
+      33
+    ],
+    [
+      "rgb(88, 10, 16)",
+      30
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --background": "#fff",
+    ":root --foreground": "#0a0a0a",
+    ":root --card": "#fff",
+    ":root --card-foreground": "#0a0a0a",
+    ":root --popover": "#fff",
+    ":root --popover-foreground": "#0a0a0a",
+    ":root --primary": "#171717",
+    ":root --primary-foreground": "#fafafa",
+    ":root --secondary": "#f5f5f5",
+    ":root --secondary-foreground": "#171717",
+    ":root --muted": "#f5f5f5",
+    ":root --muted-foreground": "#737373",
+    ":root --accent": "#f5f5f5",
+    ":root --accent-foreground": "#171717",
+    ":root --destructive": "#e40014",
+    ":root --border": "#e5e5e5",
+    ":root --input": "#e5e5e5",
+    ":root --ring": "#a1a1a1",
+    ":root --chart-1": "#d4d4d4",
+    ":root --chart-2": "#737373",
+    ":root --chart-3": "#525252",
+    ":root --chart-4": "#404040",
+    ":root --chart-5": "#262626",
+    ":root --sidebar": "#fafafa",
+    ":root --sidebar-foreground": "#0a0a0a",
+    ":root --sidebar-primary": "#171717",
+    ":root --sidebar-primary-foreground": "#fafafa",
+    ":root --sidebar-accent": "#f5f5f5",
+    ":root --sidebar-accent-foreground": "#171717",
+    ":root --sidebar-border": "#e5e5e5",
+    ":root --sidebar-ring": "#a1a1a1",
+    ":root --white": "#fff",
+    ":root --black": "#000",
+    ":root --grey": "#212129",
+    ":root --grey-tint-90": "#373740",
+    ":root --primary-red": "#dc1928",
+    ":root --primary-red-tint-20": "#952425",
+    ":root --primary-red-tint-60": "#580a10",
+    ":root --cream": "#fdf3db",
+    ":root --yellow": "#e4b011",
+    ":root --blue": "#5d798e",
+    ":root --orange": "#d36831",
+    ":root --dark": "#444"
+  },
+  "headings": [
+    "H2: The stats",
+    "H2: Who’s using Parcel Lockers?",
+    "H2: See Parcel Lockers in action",
+    "H2: Explore the benefits",
+    "H2: Get started",
+    "H2: FAQs"
+  ],
+  "navLabels": [
+    "Shoppers",
+    "Lockers in action",
+    "Merchant benefits",
+    "Host benefits",
+    "Download toolkit"
+  ],
+  "ctaLabels": [
+    "Enquire now",
+    "For hosts",
+    "For merchants",
+    "Merchant toolkit",
+    "Host toolkit",
+    "I’m a merchant",
+    "I’m a host",
+    "What is a Parcel Locker?"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 56,
+    "images": 32
+  },
+  "url": "https://www.lockerland.com.au/",
+  "finalUrl": "https://www.lockerland.com.au/",
+  "capturedAt": "2026-12-11T09:34:13.050Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8130,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    804,
+    1607,
+    2411,
+    3214,
+    4018,
+    4821,
+    5623,
+    6427,
+    7230
+  ],
+  "fontFiles": [
+    "https://www.lockerland.com.au/_next/static/media/APTypeProDisplay_Regular-s.p.2cg6iv2mkfylx.woff2",
+    "https://www.lockerland.com.au/_next/static/media/APTypeProDisplay_BoldItalic-s.p.2kxw5onyoj0pa.woff2",
+    "https://www.lockerland.com.au/_next/static/media/APTypeProDisplay_RegularItalic-s.p.33dss3lp9g24p.woff2",
+    "https://www.lockerland.com.au/_next/static/media/APTypeProDisplay_Medium-s.p.3sxvy9sjulq0d.woff2",
+    "https://www.lockerland.com.au/_next/static/media/APTypeProDisplay_Light-s.p.3ct0rmviy-3xt.woff2",
+    "https://www.lockerland.com.au/_next/static/media/APTypeProDisplay_LightItalic-s.p.2rx675bu9vcqx.woff2",
+    "https://www.lockerland.com.au/_next/static/media/APTypeProDisplay_Bold-s.p.2xlrvp106gexe.woff2",
+    "https://www.lockerland.com.au/_next/static/media/APTypeProDisplay_MediumItalic-s.p.2x0d-vv723eb_.woff2",
+    "https://www.lockerland.com.au/_next/static/media/DMMono_Regular-s.22ajn6f5j472d.ttf"
+  ]
+}

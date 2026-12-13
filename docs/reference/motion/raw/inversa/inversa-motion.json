@@ -1,0 +1,979 @@
+{
+  "url": "https://inversa.com/",
+  "finalUrl": "https://inversa.com/",
+  "title": "INVERSA - Home",
+  "capturedAt": "2026-12-11T11:33:44.905Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "inversa.mp4",
+    "seconds": 72.2,
+    "frames": 731
+  },
+  "phases": {
+    "load": [
+      0,
+      8.6
+    ],
+    "scroll": [
+      8.6,
+      59.2
+    ],
+    "hover": [
+      60.7,
+      67.1
+    ],
+    "menu": [
+      68.2,
+      72.2
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0.08,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.09,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.09,
+      "event": "window-load"
+    },
+    {
+      "t": 8.12,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.58,
+      "event": "scroll-started",
+      "pageHeight": 900,
+      "nativeScroll": false,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 59.18,
+      "event": "scroll-ended",
+      "y": 0,
+      "pageHeight": 900
+    },
+    {
+      "t": 60.75,
+      "event": "back-at-top"
+    },
+    {
+      "t": 61.24,
+      "event": "hover",
+      "target": "button: Menu"
+    },
+    {
+      "t": 62.83,
+      "event": "hover",
+      "target": "nav-link: INVERSA"
+    },
+    {
+      "t": 64.46,
+      "event": "hover",
+      "target": "link: info@inversa.com"
+    },
+    {
+      "t": 66.01,
+      "event": "hover",
+      "target": "link: Get in touch"
+    },
+    {
+      "t": 68.24,
+      "event": "menu-click",
+      "label": "Menu"
+    },
+    {
+      "t": 72.53,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 11,
+      "infinite": 11,
+      "easings": [
+        [
+          "linear",
+          11
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          11
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 11,
+      "infinite": 11,
+      "easings": [
+        [
+          "linear",
+          11
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          11
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 11,
+      "infinite": 11,
+      "easings": [
+        [
+          "linear",
+          11
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          11
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 2,
+    "blendModes": [
+      "color"
+    ],
+    "viewTransitions": true,
+    "willChangeCount": 12,
+    "splitTextHint": 10
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Menu",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "nav-link",
+      "text": "INVERSA",
+      "changed": {},
+      "transition": "color 0.25s linear",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "link",
+      "text": "info@inversa.com",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "link",
+      "text": "Get in touch",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": {
+    "label": "Menu",
+    "animations": {
+      "count": 11,
+      "infinite": 11,
+      "easings": [
+        [
+          "linear",
+          11
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          11
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "flash",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "h3.title.is-blinker",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.title",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(1, 0, 0, 1)",
+          5
+        ],
+        [
+          "cubic-bezier(0.77, 0, 0.175, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.645, 0.045, 0.355, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+          1
+        ],
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+          1
+        ],
+        [
+          "cubic-bezier(0.25, 0.25, 0.75, 0.75)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "linear",
+          6
+        ],
+        [
+          "ease-in-out",
+          5
+        ],
+        [
+          "ease-out",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".25s",
+          7
+        ],
+        [
+          ".5s",
+          5
+        ],
+        [
+          "1s",
+          3
+        ],
+        [
+          ".2s",
+          2
+        ],
+        [
+          "5s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "1s",
+          7
+        ],
+        [
+          "5s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "blink",
+        "flash",
+        "flicker",
+        "spin"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--ease-in-out-quart": "cubic-bezier(.77, 0, .175, 1)",
+        "--ease-in-out-cubic": "cubic-bezier(.645, .045, .355, 1)",
+        "--ease-in-out-quad": "cubic-bezier(.455, .03, .515, .955)",
+        "--ease-out-quart": "cubic-bezier(.165, .84, .44, 1)",
+        "--ease-out-cubic": "cubic-bezier(.215, .61, .355, 1)",
+        "--ease-out-quad": "cubic-bezier(.25, .46, .45, .94)",
+        "--ease-none": "cubic-bezier(.25, .25, .75, .75)"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "none",
+          32
+        ],
+        [
+          "power3.inOut",
+          18
+        ],
+        [
+          "power3.out",
+          12
+        ],
+        [
+          "expo.inOut",
+          5
+        ],
+        [
+          "linear",
+          5
+        ],
+        [
+          "power3.in",
+          5
+        ],
+        [
+          "sine.inOut",
+          3
+        ],
+        [
+          "power1.inOut",
+          2
+        ],
+        [
+          "power2.inOut",
+          2
+        ],
+        [
+          "power2.in",
+          1
+        ],
+        [
+          "power2.out",
+          1
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "2",
+          26
+        ],
+        [
+          "1",
+          21
+        ],
+        [
+          "3",
+          11
+        ],
+        [
+          ".2",
+          5
+        ],
+        [
+          "1.5",
+          4
+        ],
+        [
+          "5",
+          3
+        ],
+        [
+          "10",
+          3
+        ],
+        [
+          ".1",
+          3
+        ],
+        [
+          ".5",
+          3
+        ],
+        [
+          ".7",
+          3
+        ],
+        [
+          ".4",
+          3
+        ],
+        [
+          ".01",
+          2
+        ]
+      ],
+      "staggers": [
+        [
+          ".1",
+          4
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          ".01",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "gsap",
+        "lenis"
+      ]
+    }
+  }
+}

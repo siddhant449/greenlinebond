@@ -1,0 +1,390 @@
+{
+  "title": "Birch Plywood Laser Cutting - Used By Apple - FREE Sample",
+  "description": "Laser cut birch plywood - Free instant proofs, quotes & ordering - Make just 1 or 10,000 - Delivered as fast as today",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(33, 37, 41)",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", \"Liberation Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji"
+  },
+  "fontsByCharacters": [
+    [
+      "Open Sans",
+      1372
+    ],
+    [
+      "-apple-system",
+      199
+    ],
+    [
+      "AvenirNext-Medium",
+      28
+    ]
+  ],
+  "loadedFontFaces": [
+    "IBM Plex Mono 400 normal",
+    "Open Sans 400 normal",
+    "Open Sans 600 normal",
+    "Open Sans 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Birch Plywood",
+        "family": "Open Sans",
+        "weight": "500",
+        "size": "32px",
+        "lineHeight": "38.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Design specifications 3.20mm 6.20mm",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "20.8px",
+        "lineHeight": "24.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "Mechanical properties",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "20.8px",
+        "lineHeight": "24.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "Physical properties",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "20.8px",
+        "lineHeight": "24.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Upload your files",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "Maximum sheet size",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "14.4px",
+        "lineHeight": "17.28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "Kerf width",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "14.4px",
+        "lineHeight": "17.28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "Minimum thickness",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "14.4px",
+        "lineHeight": "17.28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "A basic multi-layer birch plywood. This thin plywood has a consistently smooth finish that",
+        "family": "Open Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "Same day turnaround",
+        "family": "Open Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "795.00 x 395.00mm",
+        "family": "Open Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "0.20mm",
+        "family": "Open Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Laser Cutting",
+        "family": "Open Sans",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "20.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "Sheet Metal Fabrication",
+        "family": "Open Sans",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "20.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "CNC Machining",
+        "family": "Open Sans",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "20.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      },
+      {
+        "text": "3D Printing",
+        "family": "Open Sans",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "20.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 25, 25)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Get a sample ›",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(26, 25, 25)",
+      920
+    ],
+    [
+      "rgb(76, 88, 103)",
+      345
+    ],
+    [
+      "rgb(33, 37, 41)",
+      199
+    ],
+    [
+      "rgb(77, 77, 77)",
+      39
+    ],
+    [
+      "rgb(108, 117, 125)",
+      34
+    ],
+    [
+      "rgb(130, 130, 130)",
+      30
+    ],
+    [
+      "rgb(103, 103, 103)",
+      18
+    ],
+    [
+      "rgb(255, 255, 255)",
+      14
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgba(232, 232, 237, 0.4)",
+      1296
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1042
+    ],
+    [
+      "rgb(249, 249, 249)",
+      598
+    ],
+    [
+      "rgb(248, 250, 251)",
+      365
+    ],
+    [
+      "rgba(207, 207, 207, 0.15)",
+      55
+    ],
+    [
+      "rgb(26, 25, 25)",
+      5
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --blue": "#007bff",
+    ":root --indigo": "#6610f2",
+    ":root --purple": "#6f42c1",
+    ":root --pink": "#e83e8c",
+    ":root --red": "#dc3545",
+    ":root --orange": "#fd7e14",
+    ":root --yellow": "#ffc107",
+    ":root --green": "#28a745",
+    ":root --teal": "#20c997",
+    ":root --cyan": "#17a2b8",
+    ":root --white": "#fff",
+    ":root --gray": "#6c757d",
+    ":root --gray-dark": "#343a40",
+    ":root --primary": "#007bff",
+    ":root --secondary": "#6c757d",
+    ":root --success": "#28a745",
+    ":root --info": "#17a2b8",
+    ":root --warning": "#ffc107",
+    ":root --danger": "#dc3545",
+    ":root --light": "#f8f9fa",
+    ":root --dark": "#343a40"
+  },
+  "headings": [
+    "H1: Birch Plywood",
+    "H2: Design specifications 3.20mm 6.20mm",
+    "H2: Mechanical properties",
+    "H2: Physical properties"
+  ],
+  "navLabels": [
+    "Laser Cutting",
+    "Sheet Metal Fabrication",
+    "CNC Machining",
+    "3D Printing",
+    "Injection Molding",
+    "PCB/As",
+    "Finishing Services",
+    "Quality Services",
+    "Resources",
+    "Login",
+    "Free Quote in Seconds"
+  ],
+  "ctaLabels": [
+    "Free Quote in Seconds",
+    "Get a sample ›",
+    "‹",
+    "›"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 6,
+    "images": 16
+  },
+  "url": "https://www.ponoko.com/materials/birch-plywood",
+  "finalUrl": "https://www.ponoko.com/materials/birch-plywood",
+  "capturedAt": "2026-12-11T13:31:15.345Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 1487,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    587
+  ],
+  "fontFiles": [
+    "https://www.ponoko.com/fonts/subsets/open-sans-v34-latin-600-subset.woff2",
+    "https://www.ponoko.com/fonts/subsets/open-sans-v34-latin-regular-subset.woff2",
+    "https://www.ponoko.com/fonts/subsets/ibm-plex-mono-v12-latin-regular-subset.woff2",
+    "https://www.ponoko.com/fonts/subsets/open-sans-v34-latin-700-subset.woff2"
+  ]
+}

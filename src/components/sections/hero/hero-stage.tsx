@@ -1,0 +1,255 @@
+"use client";
+
+import { useMotionValue, useMotionValueEvent, useScroll, useSpring } from "motion/react";
+import { useTheme } from "next-themes";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import SeamStage, { preloadSeamStage, type SeamQuality } from "@/components/hero/seam-stage";
+import { scrubSpring } from "@/lib/motion";
+import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
+import { useMounted } from "@/lib/use-mounted";
+import { useIntroOpen } from "../intro/intro-state";
+import styles from "./hero.module.css";
+
+type Mode = "live" | "loop" | "still";
+
+/** "Now the bond." rises once when the joint has closed; the set state lights the G9 proof. */
+const BOND_AT = 0.62;
+const SET_AT = 0.88;
+
+/**
+ * One callout per step of the storyboard (scene.ts): a world point on the boards (units: board width
+ * 2, thickness 0.18, the joint at x = 0) and the progress window it shows in. Lines from the copy deck:
+ * the G9 chips (section 7) and the how-to steps (section 11); never "set", "cure" or "dry".
+ */
+const CALLOUTS = [
+  { step: "01", text: "Marine ply · veneer · laminate", at: [-0.55, 0.18, -0.75], from: 0, to: 0.06 },
+  { step: "02", text: "Spread evenly on both surfaces", at: [0, 0.2, 0.35], from: 0.06, to: 0.42 },
+  { step: "03", text: "Join 5 to 10 minutes after spreading", at: [0, 0.18, -0.55], from: 0.42, to: 0.86 },
+  { step: "04", text: "Waterproof, cross-linking", at: [0.75, 0.18, -0.35], from: 0.86, to: 1.01 },
+] as const;
+
+const PHONE_TIER = "(max-width: 767px), (pointer: coarse) and (max-width: 1099px)";
+
+/** Phones must hold a fine frame rate before they get the canvas (direction 4.1): median frame ≤ 34 ms. */
+function framesAreFine(samples = 16): Promise<boolean> {
+  return new Promise((resolve) => {
+    const times: number[] = [];
+    let last = 0;
+    const tick = (now: number) => {
+      if (last) times.push(now - last);
+      last = now;
+      if (times.length < samples) requestAnimationFrame(tick);
+      else {
+        times.sort((a, b) => a - b);
+        resolve(times[Math.floor(times.length / 2)] <= 34);
+      }
+    };
+    requestAnimationFrame(tick);
+  });
+}
+
+function fallbackMode(): Mode {
+  const c = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+  const phone = window.matchMedia("(max-width: 767px)").matches;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  return phone && !reduce && !c?.saveData && c?.effectiveType === "4g" ? "loop" : "still";
+}
+
+/**
+ * The hero's client leaf: the pin track, the stage (WebGL, loop or still) and the scroll thresholds.
+ * The copy is server HTML passed as children. The first paint is decided by html[data-seam] (boot
+ * script) and CSS alone; this leaf can only downgrade "live" (phone frame rate, onError).
+ * Thresholds are written as data attributes on the track, so the copy follows the stage without
+ * React re-renders: data-bond (once), data-set and data-scrolled (both scrubbed), data-ready.
+ * The WebGL ground and exposure follow the page theme (SeamStage `theme`; dark is the original stage).
+ */
+export function HeroStage({ children }: { children: ReactNode }) {
+  const trackRef = useRef<HTMLDivElement>(null);
+  const [mode, setMode] = useState<Mode | null>(null);
+  const [quality, setQuality] = useState<SeamQuality>("high");
+  const introOpen = useIntroOpen();
+  const { resolvedTheme } = useTheme();
+  const mounted = useMounted();
+  const theme = mounted && resolvedTheme === "light" ? "light" : "dark";
+
+  // Pinned again (the user asked for the glue on scroll): the track is taller than the screen and
+  // the stage stays one screen (sticky). Scroll through the track lays the bead, closes the second
+  // board, raises "Now the bond." and runs the glint, scrubbed through scrubSpring. Reduced motion
+  // and the still / loop modes take the set state at once and the track drops to one screen (CSS).
+  const progress = useMotionValue(0);
+  const reduced = usePrefersReducedMotion();
+  const { scrollY } = useScroll();
+  // Measured from the track itself on every scroll: a one-screen track (before the pin) reads 0, so
+  // the spring never sweeps down from 1 through the bond threshold.
+  const raw = useMotionValue(0);
+  const scrub = useSpring(raw, scrubSpring);
+  const scrubbed = mode === "live" && !reduced;
+  const measure = useCallback(() => {
+    const el = trackRef.current;
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    const span = r.height - window.innerHeight;
+    raw.set(span > 1 ? Math.min(1, Math.max(0, -r.top / span)) : 0);
+  }, [raw]);
+  useEffect(() => {
+    if (mode === null) return;
+    if (!scrubbed) {
+      progress.set(1);
+      return;
+    }
+    measure();
+    scrub.jump(raw.get());
+    progress.set(raw.get());
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, [mode, scrubbed, measure, scrub, raw, progress]);
+  useMotionValueEvent(scrub, "change", (v) => {
+    if (scrubbed) progress.set(v);
+  });
+  useMotionValueEvent(scrollY, "change", (y) => {
+    trackRef.current?.toggleAttribute("data-scrolled", y > 24);
+    measure();
+  });
+
+  const downgrade = useCallback(() => {
+    const next = fallbackMode();
+    document.documentElement.dataset.seam = next;
+    setMode(next);
+  }, []);
+
+  useEffect(() => {
+    const initial = (document.documentElement.dataset.seam as Mode | undefined) ?? "still";
+    if (initial !== "live") {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- read once from <html> after hydration
+      setMode(initial);
+      return;
+    }
+    preloadSeamStage();
+    const phone = window.matchMedia(PHONE_TIER).matches;
+    setQuality(phone ? "low" : "high");
+    if (!phone) {
+      setMode("live");
+      return;
+    }
+    let cancelled = false;
+    framesAreFine().then((fine) => {
+      if (cancelled) return;
+      if (fine) setMode("live");
+      else downgrade();
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [downgrade]);
+
+  const apply = useCallback((v: number) => {
+    const t = trackRef.current;
+    if (!t) return;
+    t.style.setProperty("--hp", v.toFixed(4));
+    if (v >= BOND_AT) t.dataset.bond = "";
+    t.toggleAttribute("data-set", v >= SET_AT);
+  }, []);
+  useMotionValueEvent(progress, "change", apply);
+  useEffect(() => apply(progress.get()), [apply, progress]);
+
+  // Callouts (the three.js css2d_label pattern): HTML labels pinned to points on the boards, placed
+  // from the stage's projection after every frame; one shows per step of the storyboard.
+  const calloutRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const onFrame = useCallback((p: number, project: (x: number, y: number, z: number) => { x: number; y: number }) => {
+    // The projection is in the canvas's box (.media): the whole sticky screen on wide screens, the
+    // lower part of it where the copy stacks above (portrait tablets), so place from its offset.
+    const media = trackRef.current?.firstElementChild?.firstElementChild as HTMLElement | null;
+    if (!media) return;
+    const w = media.clientWidth;
+    const h = media.clientHeight;
+    const ox = media.offsetLeft;
+    const oy = media.offsetTop;
+    const room = (media.parentElement?.clientWidth ?? w) - 12;
+    // Read every label's width before any write, so the loop does not force a layout per callout.
+    const widths = calloutRefs.current.map((el) => (el?.firstElementChild as HTMLElement | null)?.offsetWidth ?? 0);
+    CALLOUTS.forEach((c, i) => {
+      const el = calloutRefs.current[i];
+      if (!el) return;
+      const s = project(c.at[0], c.at[1], c.at[2]);
+      const x = ox + s.x * w;
+      el.style.setProperty("--x", `${x.toFixed(1)}px`);
+      el.style.setProperty("--y", `${(oy + s.y * h).toFixed(1)}px`);
+      el.toggleAttribute("data-on", p >= c.from && p < c.to);
+      // Hang the label left of its leader near the right edge, or wherever it would run off the screen.
+      el.toggleAttribute("data-flip", s.x > 0.66 || x + 10 + widths[i] > room);
+    });
+  }, []);
+
+  const onReady = useCallback(() => {
+    trackRef.current?.setAttribute("data-ready", "");
+    performance.mark("seam-ready");
+  }, []);
+
+  return (
+    <div ref={trackRef} className={styles.track} data-scrub={scrubbed ? "" : undefined}>
+      <div className={styles.sticky}>
+        <div className={styles.media} aria-hidden="true">
+          <div className={styles.poster} />
+          <picture className={styles.still}>
+            <source media="(max-width: 767px)" srcSet="/media/seam/seam-set-portrait-800.avif" type="image/avif" />
+            {/* Pre-encoded AVIF with art direction; next/image would re-encode it. */}
+            <img
+              src="/media/seam/seam-set-1600.avif"
+              srcSet="/media/seam/seam-set-800.avif 800w, /media/seam/seam-set-1600.avif 1600w"
+              sizes="100vw"
+              alt=""
+              width={1600}
+              height={1000}
+              decoding="async"
+            />
+          </picture>
+          {mode === "loop" && (
+            <video
+              className={styles.loop}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              poster="/media/seam/seam-close-poster.jpg"
+            >
+              <source src="/media/seam/seam-close.webm" type="video/webm" />
+              <source src="/media/seam/seam-close.mp4" type="video/mp4" />
+            </video>
+          )}
+          {mode === "live" && (
+            <SeamStage
+              progress={progress}
+              smoothing={0}
+              quality={quality}
+              theme={theme}
+              lit={introOpen}
+              onFrame={onFrame}
+              onReady={onReady}
+              onError={downgrade}
+            />
+          )}
+          <div className={styles.light} />
+          <div className={styles.scrim} />
+          <div className={styles.grain} />
+        </div>
+        {mode === "live" &&
+          CALLOUTS.map((c, i) => (
+            <div
+              key={c.step}
+              ref={(el) => {
+                calloutRefs.current[i] = el;
+              }}
+              aria-hidden="true"
+              className={styles.callout}
+            >
+              <span className={styles.calloutText}>
+                <span className="text-band-label">{c.step}</span> {c.text}
+              </span>
+            </div>
+          ))}
+        {children}
+      </div>
+    </div>
+  );
+}

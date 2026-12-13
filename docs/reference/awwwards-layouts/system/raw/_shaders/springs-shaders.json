@@ -1,0 +1,45 @@
+{
+ "url": "https://springs.estate/",
+ "name": "springs",
+ "dark": false,
+ "shaders": [],
+ "grads": [],
+ "uniforms": {},
+ "canvases": [
+  {
+   "y": 3957,
+   "w": 1840,
+   "h": 1000,
+   "cls": "js-wellness-canvas is-active",
+   "parent": ""
+  },
+  {
+   "y": 6957,
+   "w": 1840,
+   "h": 1000,
+   "cls": "js-nature-canvas is-active",
+   "parent": ""
+  },
+  {
+   "y": 6957,
+   "w": 1840,
+   "h": 1000,
+   "cls": "js-tree-canvas is-active",
+   "parent": "js-tree-canvas-container background"
+  },
+  {
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "cls": "js-tree-canvas is-active",
+   "parent": "l-callback__gradient background background--cover js-tree-ca"
+  },
+  {
+   "y": 0,
+   "w": 0,
+   "h": 0,
+   "cls": "js-tree-canvas is-active",
+   "parent": "background background--cover js-tree-canvas-container is-hid"
+  }
+ ]
+}

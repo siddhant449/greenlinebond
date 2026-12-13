@@ -1,0 +1,2212 @@
+[
+ {
+  "label": "TerraFirma",
+  "slug": "terrafirma",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6b0f15b594931e1777dd79a0_terrafirma-thumbnail.avif",
+  "url": "https://www.footer.design/sites/terrafirma",
+  "live": "https://terrafirma.inc",
+  "lists": [
+   "s:3d",
+   "s:animated",
+   "s:dark",
+   "s:interactive",
+   "s:large-type",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "++hellohello",
+  "slug": "hellohello",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a7c924bd271359f0ab79df2_hellohello-thumbnail.avif",
+  "url": "https://www.footer.design/sites/hellohello",
+  "live": "https://www.hellohello.is/",
+  "lists": [
+   "s:3d",
+   "s:animated",
+   "s:bold",
+   "s:dark",
+   "s:large-type",
+   "t:agency",
+   "t:technology"
+  ]
+ },
+ {
+  "label": "Victorian College of the Arts Secondary School",
+  "slug": "victorian-college-of-the-arts-secondary-school",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a5a400b7d3d219fa7b8a303_vcass-thumbnail.avif",
+  "url": "https://www.footer.design/sites/victorian-college-of-the-arts-secondary-school",
+  "live": "https://vcass.vic.edu.au/",
+  "lists": [
+   "s:3d",
+   "s:bold",
+   "s:dark",
+   "s:large-type",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "CVNT",
+  "slug": "cvnt",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69e8f03b49738b7d32ec0812_cvnt-thumbnail-avif.avif",
+  "url": "https://www.footer.design/sites/cvnt",
+  "live": "https://cvnt.in/",
+  "lists": [
+   "s:3d",
+   "s:animated",
+   "s:bold",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Solomon Rotimi",
+  "slug": "solomon-rotimi",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69986d8f2469d2dd4ac1ef00_rotimi-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/solomon-rotimi",
+  "live": "https://rotimi.cc/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "Epiminds",
+  "slug": "epiminds",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/697b7efe68bf1b6713e45912_epiminds-thumbnail.avif",
+  "url": "https://www.footer.design/sites/epiminds",
+  "live": "https://epiminds.com/",
+  "lists": [
+   "s:3d",
+   "s:typographic",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Boris Designs",
+  "slug": "boris-designs",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6978e1409c54d4338c21f1c4_borisdesigns-thumbnail.avif",
+  "url": "https://www.footer.design/sites/boris-designs",
+  "live": "https://boridesigns.me/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "Covelent",
+  "slug": "covelent",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6970f7c326957a863a99f710_covelent-thumbnail.avif",
+  "url": "https://www.footer.design/sites/covelent",
+  "live": "https://www.covelent.com/",
+  "lists": [
+   "s:3d",
+   "s:webgl",
+   "t:finance"
+  ]
+ },
+ {
+  "label": "Haley Park",
+  "slug": "haley-park",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6940264e6a86fd29a181678e_haley-park-thumbnail.avif",
+  "url": "https://www.footer.design/sites/haley-park",
+  "live": "https://www.haleypark.design",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "Auriga",
+  "slug": "auriga",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/692f39bf082e3095df33e335_auriga-thumbnail.avif",
+  "url": "https://www.footer.design/sites/auriga",
+  "live": "https://www.aurigaspace.com/",
+  "lists": [
+   "s:3d",
+   "t:technology"
+  ]
+ },
+ {
+  "label": "MotherSauce",
+  "slug": "mothersauce",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6904c95b450d72d2191d5a6f_mothersauce-thumbnail.avif",
+  "url": "https://www.footer.design/sites/mothersauce",
+  "live": "https://www.mothersauce.nyc/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "David Lubofsky",
+  "slug": "david-lubofsky",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68ff7cd3e61bc1361e097dac_davidlubofsky-thumbnail.avif",
+  "url": "https://www.footer.design/sites/david-lubofsky",
+  "live": "https://www.davidlubofsky.com/",
+  "lists": [
+   "s:3d",
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Ribbit",
+  "slug": "ribbit",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68e67da261960fc9f6c753da_ribbit-thumbnail.avif",
+  "url": "https://www.footer.design/sites/ribbit",
+  "live": "https://ribbit.dk/",
+  "lists": [
+   "s:3d",
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Brand Appart",
+  "slug": "brand-appart",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68e5260a41967009ef322b02_brandappart-thumbnail.avif",
+  "url": "https://www.footer.design/sites/brand-appart",
+  "live": "https://www.brandappart.com/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "The New Industrials",
+  "slug": "the-new-industrials",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68da918ad2ae11412cedf74b_thenewindustrials-thumbnail.avif",
+  "url": "https://www.footer.design/sites/the-new-industrials",
+  "live": "https://thenewindustrials.com/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "Air",
+  "slug": "air-inc-site",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68b06572a24fa4ebc09fd40d_airinc-thumbnail.avif",
+  "url": "https://www.footer.design/sites/air-inc-site",
+  "live": "https://air.inc/",
+  "lists": [
+   "s:3d",
+   "s:webgl",
+   "t:business"
+  ]
+ },
+ {
+  "label": "Gesture Systems",
+  "slug": "gesture-systems",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6890bd3d3ca4b93428ee10fe_hurryupandhavefun-thumbnail.avif",
+  "url": "https://www.footer.design/sites/gesture-systems",
+  "live": "https://gesturesystems.studio/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "PrimeAsia",
+  "slug": "prime-asia",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/686555b0d791a9b5dcf76f8c_primeasia-thumbnail.avif",
+  "url": "https://www.footer.design/sites/prime-asia",
+  "live": "https://www.primeasialeather.com/",
+  "lists": [
+   "s:3d",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Adaline",
+  "slug": "adaline",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6854155f099a3e185917ae8b_adaline-thumbnail.avif",
+  "url": "https://www.footer.design/sites/adaline",
+  "live": "https://www.adaline.ai/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "SVZ",
+  "slug": "svz",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6838f6777464513992d97035_svz-thumbnail.avif",
+  "url": "https://www.footer.design/sites/svz",
+  "live": "https://www.svz.io/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "Sunflower",
+  "slug": "sunflower",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6835c4fd07ffc8f3bcdb39c5_sunflower-thumbnail.avif",
+  "url": "https://www.footer.design/sites/sunflower",
+  "live": "https://sunflower.me/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "Niklas Bubori",
+  "slug": "niklas-bubori",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6810f7dff827632ecda62f94_niklasbubori-thumbnail.avif",
+  "url": "https://www.footer.design/sites/niklas-bubori",
+  "live": "https://www.niklasbubori.com/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "ForAI",
+  "slug": "forai",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67fe69018d4c93fab9b80e24_forai-thumbnail.avif",
+  "url": "https://www.footer.design/sites/forai",
+  "live": "https://forai.design/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "Euveka",
+  "slug": "euveka",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67e14e70156ba5731d751cec_euveka-thumbnail.avif",
+  "url": "https://www.footer.design/sites/euveka",
+  "live": "https://www.euveka.com/",
+  "lists": [
+   "s:3d"
+  ]
+ },
+ {
+  "label": "Lucky Air Balloon",
+  "slug": "lucky-air-balloon",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6b006dd722efbb50c5a03d34_luckyairballoon-thumbnail.avif",
+  "url": "https://www.footer.design/sites/lucky-air-balloon",
+  "live": "https://luckyairballoon.com/",
+  "lists": [
+   "s:animated",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Jimmy ZZ",
+  "slug": "jimmy-zz",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aff1183b514560321c3aab7_jimmyzz-thumbnail.avif",
+  "url": "https://www.footer.design/sites/jimmy-zz",
+  "live": "https://zzmax.icu/",
+  "lists": [
+   "s:animated"
+  ]
+ },
+ {
+  "label": "Vansita",
+  "slug": "vansita",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aeca4335a7f4ab60a703d17_vansita-thumbnail.avif",
+  "url": "https://www.footer.design/sites/vansita",
+  "live": "https://vansita.design/",
+  "lists": [
+   "s:animated"
+  ]
+ },
+ {
+  "label": "The Content Architecture",
+  "slug": "the-content-architecture",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6ad8e1832d99413b941b0f14_contentarchitecture-thumbnail.avif",
+  "url": "https://www.footer.design/sites/the-content-architecture",
+  "live": "https://www.contentarchitecture.dev/",
+  "lists": [
+   "s:animated",
+   "s:interactive",
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Aperios Design",
+  "slug": "aperios-design",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6ac79bb8d999fcb08309acd2_aperiosdesign-thumbnail.avif",
+  "url": "https://www.footer.design/sites/aperios-design",
+  "live": "https://aperios-design.co.uk/",
+  "lists": [
+   "s:animated",
+   "s:dark",
+   "s:large-type",
+   "s:typographic",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "Eclipse Space",
+  "slug": "eclipse-space",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a8f059c52fd946c3c4ab669_eclipse-space-thumbnail.avif",
+  "url": "https://www.footer.design/sites/eclipse-space",
+  "live": "https://www.eclipse.space/",
+  "lists": [
+   "s:animated",
+   "s:interactive",
+   "s:webgl",
+   "t:technology"
+  ]
+ },
+ {
+  "label": "Simile",
+  "slug": "simile",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a8dae274a31eff31425abbc_simile-thumbnail.avif",
+  "url": "https://www.footer.design/sites/simile",
+  "live": "https://www.simile.com/",
+  "lists": [
+   "s:animated",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Dirt",
+  "slug": "dirt",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a7350bb7da6aec8be4694ce_dirt-thumbnail.avif",
+  "url": "https://www.footer.design/sites/dirt",
+  "live": "https://dirtverse.co/",
+  "lists": [
+   "s:animated",
+   "s:bold",
+   "s:interactive",
+   "s:webgl",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "Bleibtgleich",
+  "slug": "bleibtgleich",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a70ab440a90f4d8e950a3f1_Bleibtgleich-thumbnail.avif",
+  "url": "https://www.footer.design/sites/bleibtgleich",
+  "live": "https://bleibtgleich.dev/",
+  "lists": [
+   "s:animated",
+   "s:bold",
+   "s:large-type",
+   "s:parallax",
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Buzz",
+  "slug": "buzz",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a622ab45a09b17b752bee00_buzz-thumbnail.avif",
+  "url": "https://www.footer.design/sites/buzz",
+  "live": "https://buzz.xyz/",
+  "lists": [
+   "s:animated",
+   "s:large-type",
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Juggle",
+  "slug": "juggle",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a5f87cf1561423b86e9971d_juggle-thumbnail.avif",
+  "url": "https://www.footer.design/sites/juggle",
+  "live": "https://www.joinjuggle.com/",
+  "lists": [
+   "s:animated",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Marina Rachello",
+  "slug": "marina-rachello",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a579f44bae89f566389c8b7_marina-rachello-thumbnail.avif",
+  "url": "https://www.footer.design/sites/marina-rachello",
+  "live": "https://www.marinarachello.com/",
+  "lists": [
+   "s:animated",
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Turion Space",
+  "slug": "turion-space",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a550cfd3c07693fbcb1dcd6_turionspace-thumbnail.avif",
+  "url": "https://www.footer.design/sites/turion-space",
+  "live": "https://www.turionspace.com/",
+  "lists": [
+   "s:animated",
+   "s:large-type",
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Digital Metal",
+  "slug": "digital-metal",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a4e666afa5808c2a0e18e60_digitalmetal-thumbnail.avif",
+  "url": "https://www.footer.design/sites/digital-metal",
+  "live": "https://www.digitalmetal.io/",
+  "lists": [
+   "s:animated",
+   "s:dark",
+   "s:grid",
+   "s:large-type",
+   "t:technology"
+  ]
+ },
+ {
+  "label": "AppIndex",
+  "slug": "appindex",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a42c3238a09b55f8a549a1d_appindex-thumbnail.avif",
+  "url": "https://www.footer.design/sites/appindex",
+  "live": "https://appindex.ai/",
+  "lists": [
+   "s:animated",
+   "s:grid",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Cofactr",
+  "slug": "cofactr",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a3403af6472a2a8e0a61be8_cofactr-thumbnail.avif",
+  "url": "https://www.footer.design/sites/cofactr",
+  "live": "https://www.cofactr.com/",
+  "lists": [
+   "s:animated",
+   "s:dark",
+   "s:grid",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Thayon",
+  "slug": "thayon",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a2acae83a4b7a30eb3ecb99_thayon-thumbnail.avif",
+  "url": "https://www.footer.design/sites/thayon",
+  "live": "https://thayon.com/",
+  "lists": [
+   "s:animated",
+   "s:bold",
+   "s:dark",
+   "s:unusual",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "Jijo",
+  "slug": "jijo",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a282afeb79798a2cd0bbc5a_jijo-thumbnail.avif",
+  "url": "https://www.footer.design/sites/jijo",
+  "live": "https://jijo.fyi/",
+  "lists": [
+   "s:animated",
+   "s:bold",
+   "s:dark",
+   "s:interactive",
+   "s:unusual",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Trionn 2026",
+  "slug": "trionn-2026",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a26d4f876e6c0ea74996402_trionn-thumbnail.avif",
+  "url": "https://www.footer.design/sites/trionn-2026",
+  "live": "https://trionn.com/",
+  "lists": [
+   "s:animated",
+   "s:dark",
+   "s:interactive",
+   "s:large-type",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Rsquare",
+  "slug": "rsquare",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a1eeed39dec517f77b6b6e2_rsquare-thumbnail.avif",
+  "url": "https://www.footer.design/sites/rsquare",
+  "live": "https://www.rsquare.work/",
+  "lists": [
+   "s:animated",
+   "s:dark",
+   "s:interactive",
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Sui",
+  "slug": "sui",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a187e44669dd17c08fc8c86_sui-thumbnail.avif",
+  "url": "https://www.footer.design/sites/sui",
+  "live": "https://www.sui.io/",
+  "lists": [
+   "s:animated",
+   "s:interactive",
+   "t:finance"
+  ]
+ },
+ {
+  "label": "Notion Dev",
+  "slug": "notion-dev",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a0f16c1de2f08e8f8f5a11e_notiondev-thumbnail.avif",
+  "url": "https://www.footer.design/sites/notion-dev",
+  "live": "https://www.notion.com/product/dev",
+  "lists": [
+   "s:animated",
+   "s:interactive",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Adarsh Bhadauria",
+  "slug": "adarsh-bhadauria",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a0c8b2300cef32635fa0f2f_Adarsh-thumbnail.avif",
+  "url": "https://www.footer.design/sites/adarsh-bhadauria",
+  "live": "https://adxy.dev/",
+  "lists": [
+   "s:animated"
+  ]
+ },
+ {
+  "label": "Dumemearts",
+  "slug": "dumemearts",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69f36e54a69f2204511f9de2_dumemearts-thumbnail.avif",
+  "url": "https://www.footer.design/sites/dumemearts",
+  "live": "https://dumemearts.com/",
+  "lists": [
+   "s:animated",
+   "s:bold",
+   "s:interactive",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Mango Media",
+  "slug": "mango-media",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69ef77a17bef8c882c927d84_alexmango-thumbnail-avif.avif",
+  "url": "https://www.footer.design/sites/mango-media",
+  "live": "https://nonsense-that-works-despite-all-known-laws-of-logic.mango-media.eu/",
+  "lists": [
+   "s:animated",
+   "s:interactive",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "fromanother",
+  "slug": "fromanother",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69e78c0b89dbb8804b0dea7f_fromanother-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/fromanother",
+  "live": "https://www.fromanother.love/",
+  "lists": [
+   "s:animated",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Evolve",
+  "slug": "evolve",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69e63a6fe502fa99e9719c71_evolve-thumbnail-zp.jpg",
+  "url": "https://www.footer.design/sites/evolve",
+  "live": "https://madeinevolve.com/",
+  "lists": [
+   "s:animated",
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Easyseller",
+  "slug": "easyseller",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69d7b70f15a9ec41088054bc_easyseller-thumbnail.png",
+  "url": "https://www.footer.design/sites/easyseller",
+  "live": "https://www.easyseller.it/",
+  "lists": [
+   "s:animated",
+   "s:typographic",
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "108 Supply",
+  "slug": "108-supply",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69d65d0a7d5cb1c2a64fb2ff_108-supply-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/108-supply",
+  "live": "https://108.supply",
+  "lists": [
+   "s:animated"
+  ]
+ },
+ {
+  "label": "Pilcrow",
+  "slug": "pilcrow",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69b71b9585426d0e7fa6bd36_pilcrow-thumbnail.png",
+  "url": "https://www.footer.design/sites/pilcrow",
+  "live": "https://pilcrow.no/",
+  "lists": [
+   "s:animated"
+  ]
+ },
+ {
+  "label": "Akash Tyagi",
+  "slug": "akash-tyagi",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69b02fbfc254a8ac16ece272_akashtyagi-thumbnail.png",
+  "url": "https://www.footer.design/sites/akash-tyagi",
+  "live": "https://akashtyagi.com/",
+  "lists": [
+   "s:animated",
+   "s:grid",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Nabhi Shah",
+  "slug": "nabhi-shah",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69a5a83e2be3c5bda124d263_nabhi-shah-thumbnail.png",
+  "url": "https://www.footer.design/sites/nabhi-shah",
+  "live": "https://nabhi.site/",
+  "lists": [
+   "s:animated"
+  ]
+ },
+ {
+  "label": "Make \u2013 Believe",
+  "slug": "make-believe",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/699f1746be8b3b9dc259a66a_make-believe-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/make-believe",
+  "live": "https://make-b.studio/",
+  "lists": [
+   "s:animated",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Inferact",
+  "slug": "inferact",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6af48f81ac62d310205fe4f7_inferact-thumbnail.avif",
+  "url": "https://www.footer.design/sites/inferact",
+  "live": "https://inferact.ai/",
+  "lists": [
+   "s:bold",
+   "s:grid"
+  ]
+ },
+ {
+  "label": "Watts",
+  "slug": "watts",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a7498a136a3b0e2f02e2c15_watts-thumbnail.avif",
+  "url": "https://www.footer.design/sites/watts",
+  "live": "https://wattspet.com?ref=footer.design",
+  "lists": [
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Artist Corporations",
+  "slug": "artist-corporations",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a58edfe1cf5e7c3ac30947a_artist-corporations-thumbnail.avif",
+  "url": "https://www.footer.design/sites/artist-corporations",
+  "live": "https://www.artistcorporations.com/",
+  "lists": [
+   "s:bold",
+   "s:dark",
+   "s:large-type",
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Bragg",
+  "slug": "bragg",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a354b5dc72c8cd15a56f20a_bragg-thumbnail.avif",
+  "url": "https://www.footer.design/sites/bragg",
+  "live": "https://www.bragg.com/",
+  "lists": [
+   "s:bold",
+   "s:grid"
+  ]
+ },
+ {
+  "label": "Modus Forma",
+  "slug": "modus-forma",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a22ec8d9619a764f4d37ba8_modusforma-thumbnail.avif",
+  "url": "https://www.footer.design/sites/modus-forma",
+  "live": "https://www.modusforma.com.au/",
+  "lists": [
+   "s:bold",
+   "s:large-type",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Breaver Studios",
+  "slug": "breaver-studios",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a15a71297cc81fce52dfba3_breaverstudios-thumbnail.avif",
+  "url": "https://www.footer.design/sites/breaver-studios",
+  "live": "https://breaverstudios.com/",
+  "lists": [
+   "s:bold",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "Agency Habitat",
+  "slug": "agency-habitat-2026",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69f8aab72477a6ed45f80cdc_agencyhabitat-thumbnail.avif",
+  "url": "https://www.footer.design/sites/agency-habitat-2026",
+  "live": "https://agencyhabitat.com/",
+  "lists": [
+   "s:bold",
+   "s:interactive",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "Maeve Chocolate",
+  "slug": "maeve-chocolate",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69f214ea4472e0ce208d5fd8_maevechocolate-thumbnail-avif.avif",
+  "url": "https://www.footer.design/sites/maeve-chocolate",
+  "live": "https://maevechocolate.com/",
+  "lists": [
+   "s:bold"
+  ]
+ },
+ {
+  "label": "BeChorus",
+  "slug": "bechorus",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69f0cd4269aedcc5f94572c8_bechorus-thumbnail-avif.avif",
+  "url": "https://www.footer.design/sites/bechorus",
+  "live": "https://bechorus.com/",
+  "lists": [
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Little Amps Coffee",
+  "slug": "little-amps-coffee",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69b71a4d20f16a2d0458b0cb_little-amps-coffee-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/little-amps-coffee",
+  "live": "https://littleampscoffee.com/",
+  "lists": [
+   "s:bold",
+   "s:typographic",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Good Fella",
+  "slug": "good-fella",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/699c6a0dd7c0433f46f26675_goodfella-thumbnail.png",
+  "url": "https://www.footer.design/sites/good-fella",
+  "live": "https://good-fella.com/",
+  "lists": [
+   "s:bold",
+   "s:typographic",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Kasturi",
+  "slug": "kasturi",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/698b5110c3f7eacf48413dcf_kasturi-thumbnail.avif",
+  "url": "https://www.footer.design/sites/kasturi",
+  "live": "https://www.kasturi.design/",
+  "lists": [
+   "s:bold",
+   "s:typographic",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Synthesis",
+  "slug": "synthesis",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6984b83b368b2566459d99a0_synthesis-thumbnail.avif",
+  "url": "https://www.footer.design/sites/synthesis",
+  "live": "https://www.synthesis.partners/",
+  "lists": [
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Brethren Design Co",
+  "slug": "brethren-design-co",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69821686cc9718ab00addab6_brethren-design-co-thumbnail.avif",
+  "url": "https://www.footer.design/sites/brethren-design-co",
+  "live": "https://www.brethrendesignco.com/",
+  "lists": [
+   "s:bold",
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Inversa",
+  "slug": "inversa",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/697a3638004ed40c1b838f0a_inversa-thumbnail.avif",
+  "url": "https://www.footer.design/sites/inversa",
+  "live": "https://inversa.com/",
+  "lists": [
+   "s:bold",
+   "s:grid",
+   "s:parallax",
+   "s:unusual",
+   "t:technology"
+  ]
+ },
+ {
+  "label": "Radar Block",
+  "slug": "radar-block",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/696a6022fea81ebf47cbbd15_radar-block-thumbnail.avif",
+  "url": "https://www.footer.design/sites/radar-block",
+  "live": "https://radarblock.xyz/",
+  "lists": [
+   "s:bold",
+   "s:typographic",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Satius",
+  "slug": "satius",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/695ff822fb7b0e0510729850_satius-thumbnail.avif",
+  "url": "https://www.footer.design/sites/satius",
+  "live": "https://www.satius.app/",
+  "lists": [
+   "s:bold"
+  ]
+ },
+ {
+  "label": "The Mainstays",
+  "slug": "the-mainstays",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/695d29eafb65a414b169bfb6_themainstays-thumbnail.avif",
+  "url": "https://www.footer.design/sites/the-mainstays",
+  "live": "https://yourmainstays.com/",
+  "lists": [
+   "s:bold",
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Stripe Dev",
+  "slug": "stripe-dev",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/694576dc67224d65f91e789a_stripedev-thumbnail.avif",
+  "url": "https://www.footer.design/sites/stripe-dev",
+  "live": "https://stripe.dev/",
+  "lists": [
+   "s:bold",
+   "s:parallax",
+   "t:finance"
+  ]
+ },
+ {
+  "label": "Danik Bartolini",
+  "slug": "danik-bartolini",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/693841e4b2a4ae8313cf6e69_danik-bartolini-thumbnail.avif",
+  "url": "https://www.footer.design/sites/danik-bartolini",
+  "live": "https://freshman.tv/directors/danik-bartolini",
+  "lists": [
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Skarlo",
+  "slug": "skarlo",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69306433deb8468849120cac_skarlo-thumbnail.avif",
+  "url": "https://www.footer.design/sites/skarlo",
+  "live": "https://skarlo.co/",
+  "lists": [
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Darkroom Engineering",
+  "slug": "darkroom-engineering",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68f64c9669c0ce2cd17c4bd9_darkroomengineering-thumbnail.avif",
+  "url": "https://www.footer.design/sites/darkroom-engineering",
+  "live": "https://darkroom.engineering/",
+  "lists": [
+   "s:bold",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Lando Norris",
+  "slug": "lando-norris",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68f2935be5ffe10ca56ae3d9_landonorris-thumbnail.avif",
+  "url": "https://www.footer.design/sites/lando-norris",
+  "live": "https://landonorris.com",
+  "lists": [
+   "s:bold",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "WaxyWeb",
+  "slug": "waxyweb",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68f142b0867b549f2200ab08_waxyweb-thumbnail.avif",
+  "url": "https://www.footer.design/sites/waxyweb",
+  "live": "https://www.waxyweb.agency/",
+  "lists": [
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Traum Club",
+  "slug": "traum-club",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68e90748f3bb80acf53eed22_traumclub-thumbnail.avif",
+  "url": "https://www.footer.design/sites/traum-club",
+  "live": "https://traumclub.com/",
+  "lists": [
+   "s:bold"
+  ]
+ },
+ {
+  "label": "Baseten",
+  "slug": "baseten",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6b04596412ef56e5e3825f6e_baseten-thumbnail.avif",
+  "url": "https://www.footer.design/sites/baseten",
+  "live": "https://www.baseten.co/",
+  "lists": [
+   "s:dark",
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Tactile UI",
+  "slug": "tactile-ui",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aeb5791c57a45fd51991336_tactileui-thumbnail.avif",
+  "url": "https://www.footer.design/sites/tactile-ui",
+  "live": "https://tactileui.dev/",
+  "lists": [
+   "s:dark",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Nothin'",
+  "slug": "nothin",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6abaacb1a4675057d6c00c7f_nothin-thumbnail.avif",
+  "url": "https://www.footer.design/sites/nothin",
+  "live": "https://www.noth.in/",
+  "lists": [
+   "s:dark",
+   "s:interactive",
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Storey Architecture",
+  "slug": "storey-architecture",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a832cd9d1da18ae10729642_storeyarchitecture-thumbnail.avif",
+  "url": "https://www.footer.design/sites/storey-architecture",
+  "live": "https://www.storeyarchitecture.co.uk/",
+  "lists": [
+   "s:dark",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "ggdesign",
+  "slug": "ggdesign",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a79e49a6df627ed987ba7b1_ggdesign-thumbnail.avif",
+  "url": "https://www.footer.design/sites/ggdesign",
+  "live": "https://www.ggdesign.it/",
+  "lists": [
+   "s:dark",
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Rafael Cespedes",
+  "slug": "rafael-cespedes",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a71faae0f28058f81e9a8e6_rafael-cespedes-thumbnail.avif",
+  "url": "https://www.footer.design/sites/rafael-cespedes",
+  "live": "https://rafaelcespedes.com/",
+  "lists": [
+   "s:dark",
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Yummygum",
+  "slug": "yummygum",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a56463da1e6c51383238118_yummygum-thumbnail.avif",
+  "url": "https://www.footer.design/sites/yummygum",
+  "live": "https://yummygum.com/",
+  "lists": [
+   "s:dark",
+   "s:large-type",
+   "s:parallax",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "Prixa",
+  "slug": "prixa",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a4d1b2c95d9b913b8133813_prixa-thumbnail.avif",
+  "url": "https://www.footer.design/sites/prixa",
+  "live": "https://prixa.digital/",
+  "lists": [
+   "s:dark",
+   "s:grid",
+   "s:large-type",
+   "s:unusual",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "GoCanopy",
+  "slug": "gocanopy",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a46a0f720fcf0645f70f39c_gocanopy-thumbnail.avif",
+  "url": "https://www.footer.design/sites/gocanopy",
+  "live": "https://gocanopy.tech/",
+  "lists": [
+   "s:dark",
+   "s:large-type",
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "Object & Archive",
+  "slug": "object-archive",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a440e602ea9fb1f73a5ad8a_objectandarchive-thumbnail.avif",
+  "url": "https://www.footer.design/sites/object-archive",
+  "live": "https://objectandarchive.com/",
+  "lists": [
+   "s:dark",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Langchain",
+  "slug": "langchain",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a3e92e5e1d5c0fa73805c93_langchain-thumbnail.avif",
+  "url": "https://www.footer.design/sites/langchain",
+  "live": "https://www.langchain.com/",
+  "lists": [
+   "s:dark",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Blake Cyze",
+  "slug": "blake-cyze",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a3a94873d32a7a6b1708c4d_blake-cyze-thumbnail.avif",
+  "url": "https://www.footer.design/sites/blake-cyze",
+  "live": "https://www.cyze.dev/",
+  "lists": [
+   "s:dark",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Wine Diplomacy",
+  "slug": "wine-diplomacy",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a2979fe06bfa6b291d9efcc_winediplomacy-thumbnail.avif",
+  "url": "https://www.footer.design/sites/wine-diplomacy",
+  "live": "https://wine-diplomacy.ro/",
+  "lists": [
+   "s:dark",
+   "s:grid",
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Harvest Hall",
+  "slug": "harvest-hall",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aa83bcb1d29a87580cbf4b5_harvest-hall-thumbnail.avif",
+  "url": "https://www.footer.design/sites/harvest-hall",
+  "live": "https://www.harvesthall.io/",
+  "lists": [
+   "s:grid"
+  ]
+ },
+ {
+  "label": "Heron AI",
+  "slug": "heron-ai",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a88639e88d1618dbb746a8d_heronai-thumbnail.avif",
+  "url": "https://www.footer.design/sites/heron-ai",
+  "live": "https://heronaiapp.com/",
+  "lists": [
+   "s:grid",
+   "s:interactive",
+   "s:large-type",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Husham Sam",
+  "slug": "husham-sam",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a85cbcadd0c867f75b7cf86_hushamsam-thumbnail.avif",
+  "url": "https://www.footer.design/sites/husham-sam",
+  "live": "https://www.hushamsam.com/",
+  "lists": [
+   "s:grid",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Eleos",
+  "slug": "eleos",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a16f86a7e01cbae8b8271e7_eleos-thumbnail.avif",
+  "url": "https://www.footer.design/sites/eleos",
+  "live": "https://www.eleos.la/",
+  "lists": [
+   "s:grid",
+   "s:large-type",
+   "s:typographic",
+   "t:agency",
+   "t:finance",
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "Kosbiotic",
+  "slug": "kosbiotic",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a07349dd63840fb064c2193_kosbiotic-thumbnail.avif",
+  "url": "https://www.footer.design/sites/kosbiotic",
+  "live": "https://kosbiotic.com/",
+  "lists": [
+   "s:grid",
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Ch\u00e1nh \u0110\u1ea1i",
+  "slug": "chanh-dai",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a01f5fff6ef1894bcb9322e_chanhdai-thumbnail.avif",
+  "url": "https://www.footer.design/sites/chanh-dai",
+  "live": "https://chanhdai.com/",
+  "lists": [
+   "s:grid",
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Luffu",
+  "slug": "luffu",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69fca755f137c995989135da_luffu-thumbnail.avif",
+  "url": "https://www.footer.design/sites/luffu",
+  "live": "https://www.luffu.com/",
+  "lists": [
+   "s:grid"
+  ]
+ },
+ {
+  "label": "TriloBio",
+  "slug": "trilobio",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69b721a7bf7946cf08bb04e2_trilobio-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/trilobio",
+  "live": "https://www.trilo.bio/",
+  "lists": [
+   "s:grid",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Diag-Nose",
+  "slug": "diag-nose",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69b44ae4915db3e1bdcfafc8_diag-nose-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/diag-nose",
+  "live": "https://www.diag-nose.io/",
+  "lists": [
+   "s:grid"
+  ]
+ },
+ {
+  "label": "Jordan Boutin",
+  "slug": "jordan-boutin",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/698ca0897e9a3dfb999897fd_jordanboutin-thumbnail.avif",
+  "url": "https://www.footer.design/sites/jordan-boutin",
+  "live": "https://www.jordanboutin.fr/",
+  "lists": [
+   "s:grid",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Letta",
+  "slug": "letta",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6961287e8c8299c89395354b_letta-thumbnail.avif",
+  "url": "https://www.footer.design/sites/letta",
+  "live": "https://www.letta.com/",
+  "lists": [
+   "s:grid"
+  ]
+ },
+ {
+  "label": "Mother Design",
+  "slug": "mother-design",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6944209e5a3b380a90819daf_motherdesign-thumbnail.avif",
+  "url": "https://www.footer.design/sites/mother-design",
+  "live": "https://www.motherdesign.com/",
+  "lists": [
+   "s:grid"
+  ]
+ },
+ {
+  "label": "Peak Performance",
+  "slug": "peak-performance",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6939a23a114bd5c42c35844a_peak-performance-thumbnail.avif",
+  "url": "https://www.footer.design/sites/peak-performance",
+  "live": "https://www.peakperformance.com/us",
+  "lists": [
+   "s:grid",
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Xavier Coulombe-Murray",
+  "slug": "xavier-coulombe-murray",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/692474522af249435420ca7d_xavierworks-thumbnail.avif",
+  "url": "https://www.footer.design/sites/xavier-coulombe-murray",
+  "live": "https://xavier.works/",
+  "lists": [
+   "s:grid"
+  ]
+ },
+ {
+  "label": "Swim Club",
+  "slug": "swim-club",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/691de06700f107b68f5bd981_swimclub-thumbnail.avif",
+  "url": "https://www.footer.design/sites/swim-club",
+  "live": "https://swimclub.co/",
+  "lists": [
+   "s:grid",
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Chaosmos",
+  "slug": "chaosmos",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6ae8bebf66256961e0976748_chaosmos-thumbnail.avif",
+  "url": "https://www.footer.design/sites/chaosmos",
+  "live": "https://chaosmos.studio/",
+  "lists": [
+   "s:interactive",
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Yash Fataniya",
+  "slug": "yash-fataniya",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aa963cca3724230407f2d85_yash-fataniya-thumbnail.avif",
+  "url": "https://www.footer.design/sites/yash-fataniya",
+  "live": "https://yashf.in/",
+  "lists": [
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "The Design Society",
+  "slug": "the-design-society",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aa2c96b24c2d36248e3681a_thedesignsociety-thumbnail.avif",
+  "url": "https://www.footer.design/sites/the-design-society",
+  "live": "https://www.thedesignsociety.fr/",
+  "lists": [
+   "s:interactive",
+   "s:large-type",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Reality Is__",
+  "slug": "reality-is",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aa16f6d6445a8b6dd9b6704_reality-is-thumbnail.avif",
+  "url": "https://www.footer.design/sites/reality-is",
+  "live": "https://www.reality-is.com/",
+  "lists": [
+   "s:interactive",
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Carolyn Lee",
+  "slug": "carolyn-lee",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aa0236f73177a9ee9b29666_carolynlee-thumbnail.avif",
+  "url": "https://www.footer.design/sites/carolyn-lee",
+  "live": "https://www.carolynlee.me/",
+  "lists": [
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "United Carriers",
+  "slug": "united-carriers",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a75ed3f110bb97151de5733_united-carriers-thumbnail.avif",
+  "url": "https://www.footer.design/sites/united-carriers",
+  "live": "https://unitedcarriers.com/",
+  "lists": [
+   "s:interactive",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Rakshit",
+  "slug": "rakshit",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a3949ce04afeecf664de56f_rakshit-thumbnail.avif",
+  "url": "https://www.footer.design/sites/rakshit",
+  "live": "https://www.rakshit.design/",
+  "lists": [
+   "s:interactive",
+   "t:finance"
+  ]
+ },
+ {
+  "label": "Madhurima Chatterjee",
+  "slug": "madhurima-chatterjee",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a32e2b5f39c3b22b14b94eb_maddyspeaks-thumbnail.avif",
+  "url": "https://www.footer.design/sites/madhurima-chatterjee",
+  "live": "https://www.madhurima.me/",
+  "lists": [
+   "s:interactive",
+   "s:large-type",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Abhishek Bariya",
+  "slug": "abhishek-bariya",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a3012d28f9bddaeccf23385_AbhishekBariya-thumbnail.avif",
+  "url": "https://www.footer.design/sites/abhishek-bariya",
+  "live": "https://www.abhishekbariya.com/",
+  "lists": [
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "Artem Yavorovskyi",
+  "slug": "artem-yavorovskyi",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a19b77c09bbdf4db76bccca_yavorovskyiartem-thumbnail.avif",
+  "url": "https://www.footer.design/sites/artem-yavorovskyi",
+  "live": "https://yavorovskyiartem.com/",
+  "lists": [
+   "s:interactive"
+  ]
+ },
+ {
+  "label": "MONOLOG",
+  "slug": "monolog",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a0b26e518714490f9f97883_monolog-thumbnail.avif",
+  "url": "https://www.footer.design/sites/monolog",
+  "live": "https://bymonolog.com/",
+  "lists": [
+   "s:interactive",
+   "s:typographic",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "Baggy Studio",
+  "slug": "baggy-studio",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69fe0ace41d8f24a9597b17f_baggy-studio-thumbnail.avif",
+  "url": "https://www.footer.design/sites/baggy-studio",
+  "live": "https://www.baggystudio.com/",
+  "lists": [
+   "s:interactive",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "Scootch",
+  "slug": "scootch",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6b16f977c2a1f8a4718af7ab_scootch-thumbnail.avif",
+  "url": "https://www.footer.design/sites/scootch",
+  "live": "https://www.scootch.dev/",
+  "lists": [
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Better Call Quang",
+  "slug": "better-call-quang",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aea33f3480b0560d7e0cf55_callquang-thumbnail.avif",
+  "url": "https://www.footer.design/sites/better-call-quang",
+  "live": "https://www.quangdinh.im/",
+  "lists": [
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Trove",
+  "slug": "trove",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6ac8ffbf613bf2d588d42e4c_trove-thumbnail.avif",
+  "url": "https://www.footer.design/sites/trove",
+  "live": "https://trove.quest/",
+  "lists": [
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Decimals",
+  "slug": "decimals",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6ab145ee7248054f3f977f18_decimals-thumbnail.avif",
+  "url": "https://www.footer.design/sites/decimals",
+  "live": "https://www.decimals.co/",
+  "lists": [
+   "s:large-type",
+   "t:business"
+  ]
+ },
+ {
+  "label": "Playfolly",
+  "slug": "playfolly",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6aabffc82e1b011e4942a0b9_playfolly-thumbnail.avif",
+  "url": "https://www.footer.design/sites/playfolly",
+  "live": "https://playfolly.com/",
+  "lists": [
+   "s:large-type",
+   "s:typographic",
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Cronicle",
+  "slug": "cronicle",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a904c71de7391070bdf5872_cronicle-thumbnail.avif",
+  "url": "https://www.footer.design/sites/cronicle",
+  "live": "https://cronicle.me/",
+  "lists": [
+   "s:large-type"
+  ]
+ },
+ {
+  "label": "Outway",
+  "slug": "outway",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a870ad5d239e7b897f24bfe_outway-thumbnail.avif",
+  "url": "https://www.footer.design/sites/outway",
+  "live": "https://outway.com/",
+  "lists": [
+   "s:large-type",
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Flexion",
+  "slug": "flexion",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a7dddafbc2c9b4159e6fd80_flexion-thumbnail.avif",
+  "url": "https://www.footer.design/sites/flexion",
+  "live": "https://flexion.ai/",
+  "lists": [
+   "s:large-type",
+   "t:technology"
+  ]
+ },
+ {
+  "label": "Linear Festivals",
+  "slug": "linear-festivals",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a3172320c7c718f5492bf5a_linearfestivals-thumbnail.avif",
+  "url": "https://www.footer.design/sites/linear-festivals",
+  "live": "https://www.linearfestivals.com/",
+  "lists": [
+   "s:large-type",
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Jack Phat",
+  "slug": "jack-phat",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a0dc81cf35f26f98d7baad3_jack-phat-thumbnail.avif",
+  "url": "https://www.footer.design/sites/jack-phat",
+  "live": "https://www.willam2003.site/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "What Matters Agency",
+  "slug": "what-matters-agency",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/699337be882bb54f4e0f08f4_whatmatters-thumbnail.avif",
+  "url": "https://www.footer.design/sites/what-matters-agency",
+  "live": "https://www.whatmattersagency.com/",
+  "lists": [
+   "s:parallax",
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Toon Boom",
+  "slug": "toon-boom",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/698df1dbcc8cde2fbed20a68_toonboom-thumbnail.avif",
+  "url": "https://www.footer.design/sites/toon-boom",
+  "live": "https://www.toonboom.com/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Nudge",
+  "slug": "nudge",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6980d00e437c005be8ecba39_nudge-thumbnail.avif",
+  "url": "https://www.footer.design/sites/nudge",
+  "live": "https://getnudge.info/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Vooma",
+  "slug": "vooma",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6927219c2238b830548dd409_vooma-thumbnail.avif",
+  "url": "https://www.footer.design/sites/vooma",
+  "live": "https://www.vooma.com/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "New Layer Capital",
+  "slug": "new-layer-capital",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68dd367d8bd5a63cae5d3302_new-layer-capital-thumbnail.avif",
+  "url": "https://www.footer.design/sites/new-layer-capital",
+  "live": "https://nlc.obys.agency/",
+  "lists": [
+   "s:parallax",
+   "t:finance"
+  ]
+ },
+ {
+  "label": "T3",
+  "slug": "t3",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68a725ca2fc74ecfabe32d14_t3-thumbnail.avif",
+  "url": "https://www.footer.design/sites/t3",
+  "live": "https://t3.tech/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Mike van der Sanden",
+  "slug": "mike-van-der-sanden",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68960be0213aecfc6cb3695e_mikevandersanden-thumbnail.avif",
+  "url": "https://www.footer.design/sites/mike-van-der-sanden",
+  "live": "https://mikevandersanden.com/",
+  "lists": [
+   "s:parallax",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Dia",
+  "slug": "dia",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/684adb94da89c599601b2cf9_dia-thumbnail.avif",
+  "url": "https://www.footer.design/sites/dia",
+  "live": "https://www.diabrowser.com/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Hero Collective",
+  "slug": "hero-collective",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6840610d02bf366759249cd3_herocollective-thumbnail.avif",
+  "url": "https://www.footer.design/sites/hero-collective",
+  "live": "https://www.herocollective.co/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Rare Days",
+  "slug": "rare-days",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67dbfb15bf481b5a845fcd69_raredays-thumbnail.avif",
+  "url": "https://www.footer.design/sites/rare-days",
+  "live": "https://www.raredays.com/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Isladjan",
+  "slug": "isladjan",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67d4613361a07e25165486e7_isladjan-thumbnail.avif",
+  "url": "https://www.footer.design/sites/isladjan",
+  "live": "https://isladjan.com/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "24/7 Artists",
+  "slug": "24-7-artists",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67d2ef31c2a096abde8a7fdf_247music-thumbnail.avif",
+  "url": "https://www.footer.design/sites/24-7-artists",
+  "live": "https://247artists.com/",
+  "lists": [
+   "s:parallax",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Non-Verbal Originals",
+  "slug": "non-verbal-originals",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67d07e41a20e7f1a5ecf01e7_nonverbal-thumbnail.avif",
+  "url": "https://www.footer.design/sites/non-verbal-originals",
+  "live": "https://www.nonverbaloriginals.com/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Inspirux",
+  "slug": "inspirux",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67cef9c87cf0f2372c2e1ff5_inspirux-thumbnail.avif",
+  "url": "https://www.footer.design/sites/inspirux",
+  "live": "https://inspirux.com/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Theseus",
+  "slug": "theseus",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67a50dfa2e2cf2d14d50416f_theseus-thumbnail.avif",
+  "url": "https://www.footer.design/sites/theseus",
+  "live": "https://www.theseus.us/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Sound Ethics",
+  "slug": "sound-ethics",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/66f2cc4c22cec9a20adbd87b_soundethics-thumbnail.avif",
+  "url": "https://www.footer.design/sites/sound-ethics",
+  "live": "https://www.soundethics.org/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "General Condition Studio",
+  "slug": "general-condition-studio",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6743d632ba11c18998ff3347_668d4dabcfbfb0017c34856c_generalcondition-thumbnail.avif",
+  "url": "https://www.footer.design/sites/general-condition-studio",
+  "live": "https://generalcondition.com/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Agency Habitat",
+  "slug": "agency-habitat",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6743d641ba11c18998ff442e_65ce28b7ec2eac8b0a681d1b_agencyhabitat-thumbnail.avif",
+  "url": "https://www.footer.design/sites/agency-habitat",
+  "live": "https://agencyhabitat.com/",
+  "lists": [
+   "s:parallax"
+  ]
+ },
+ {
+  "label": "Lantern",
+  "slug": "lantern",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6af1e43fc969e308cb3fd855_lantern-thumbnail.avif",
+  "url": "https://www.footer.design/sites/lantern",
+  "live": "https://www.lanternhq.com/",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Northeast Tomato",
+  "slug": "northeast-tomato",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6ad0f095dff0b63692e6a91e_northeasttomato-thumbnail.avif",
+  "url": "https://www.footer.design/sites/northeast-tomato",
+  "live": "https://northeasttomato.com/",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Hello World Studio",
+  "slug": "hello-world-studio",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a7b39e316b8470dcd1c286e_hello-world-studio-thumbnail.avif",
+  "url": "https://www.footer.design/sites/hello-world-studio",
+  "live": "https://www.hello-world.studio/",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Think Social",
+  "slug": "think-social",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a1d9b75c7584fa2e6b017a5_think-social-thumbnail.avif",
+  "url": "https://www.footer.design/sites/think-social",
+  "live": "https://thinksocial.co.in/",
+  "lists": [
+   "s:typographic",
+   "t:agency"
+  ]
+ },
+ {
+  "label": "WRK Timepieces",
+  "slug": "wrk-timepieces",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a05dc08dcaa6b1f472229af_wrk-thumbnail.png",
+  "url": "https://www.footer.design/sites/wrk-timepieces",
+  "live": "https://www.wrk-timepieces.com/",
+  "lists": [
+   "s:typographic",
+   "s:unusual",
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Bud",
+  "slug": "bud",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a048d4b3a9104ce2d3f6cc8_budai-thumbnail.avif",
+  "url": "https://www.footer.design/sites/bud",
+  "live": "https://bud.app/",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "47G",
+  "slug": "47g",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69fb5dfd39a9cbde1f5ac5b5_47g-thumbnail.avif",
+  "url": "https://www.footer.design/sites/47g",
+  "live": "https://www.47g.org/",
+  "lists": [
+   "s:typographic",
+   "t:technology"
+  ]
+ },
+ {
+  "label": "WeNatal",
+  "slug": "wenatal",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69fa057c35ccdd150a06c61b_wenatal-thumbnail.avif",
+  "url": "https://www.footer.design/sites/wenatal",
+  "live": "https://wenatal.com/",
+  "lists": [
+   "s:typographic",
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "SSA Home",
+  "slug": "ssa-home",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69f4be4f0532ccfd4dd1c03e_ssahome-thumbnail.avif",
+  "url": "https://www.footer.design/sites/ssa-home",
+  "live": "https://ssaarchitects.com/",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Morphic",
+  "slug": "morphic",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69d918edfa2b279d1e61e409_morphic-thumbnail.png",
+  "url": "https://www.footer.design/sites/morphic",
+  "live": "https://morphic.com/",
+  "lists": [
+   "s:typographic",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Provence Creations",
+  "slug": "provence-creations",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69d5232af2ea1fffc6fec7cc_provence-creations-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/provence-creations",
+  "live": "https://provencecreations.nl/",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Claude Type",
+  "slug": "claude-type",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69b44c2862e1c3c5275bd9c5_claude-type-thumbnail.png",
+  "url": "https://www.footer.design/sites/claude-type",
+  "live": "https://claudetype.com",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Glyphs",
+  "slug": "glyphs",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69b446a1f21a14342ac44477_glyphs-thumbnail.png",
+  "url": "https://www.footer.design/sites/glyphs",
+  "live": "https://glyphsapp.com",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Halaska Studio",
+  "slug": "halaska-studio",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69a70b0cc1c1e8b67ddbc065_halaska-studio-thumbnail.png",
+  "url": "https://www.footer.design/sites/halaska-studio",
+  "live": "https://halaskastudio.com/",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "The Colab",
+  "slug": "the-colab",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/698f4104b47a503a4c431ecc_colab-thumbnail.avif",
+  "url": "https://www.footer.design/sites/the-colab",
+  "live": "https://www.colabcomms.co/",
+  "lists": [
+   "s:typographic"
+  ]
+ },
+ {
+  "label": "Area 17",
+  "slug": "area-17",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/696e501b56d6d577c9413165_area-17-thumbnail.avif",
+  "url": "https://www.footer.design/sites/area-17",
+  "live": "https://area17.com/",
+  "lists": [
+   "s:typographic",
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "The Houses",
+  "slug": "the-houses",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/695bdd21e41211f17503c090_samuelsnider-thumbnail.avif",
+  "url": "https://www.footer.design/sites/the-houses",
+  "live": "https://www.thehouses.pt/",
+  "lists": [
+   "s:typographic",
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Samuel Snider",
+  "slug": "samuel-snider",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6958075b7cb9123c2c0fb649_samuelsnider-thumbnail.avif",
+  "url": "https://www.footer.design/sites/samuel-snider",
+  "live": "https://samuelsnider.com/",
+  "lists": [
+   "s:typographic",
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Making Today",
+  "slug": "making-today",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6967d9eb714b8712a700f2a4_making-today-thumbnail.avif",
+  "url": "https://www.footer.design/sites/making-today",
+  "live": "https://making.today/",
+  "lists": [
+   "s:unusual"
+  ]
+ },
+ {
+  "label": "Mitra",
+  "slug": "mitra",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6995dc1b6a63c7d6075ddb67_mitra-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/mitra",
+  "live": "https://www.getmitra.com/",
+  "lists": [
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Isidor",
+  "slug": "isidor",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6969087e545abe7c15badbb3_isidor-thumbnail.avif",
+  "url": "https://www.footer.design/sites/isidor",
+  "live": "https://www.isidor.ai/",
+  "lists": [
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Briefcase",
+  "slug": "briefcase",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/692db5c55f9269e5b295fd14_briefcase-thumbnail.avif",
+  "url": "https://www.footer.design/sites/briefcase",
+  "live": "https://briefcase.tech/",
+  "lists": [
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Harry Solaris",
+  "slug": "harry-solaris",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/687518807bd2e25aebd02599_harrysolaris-thumbnail.avif",
+  "url": "https://www.footer.design/sites/harry-solaris",
+  "live": "https://harrysolaris.design/",
+  "lists": [
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Github Shop",
+  "slug": "github-shop",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/678a8a86cad5a0a5ec623eaf_githubshopping-thumbnail%402x.avif",
+  "url": "https://www.footer.design/sites/github-shop",
+  "live": "https://thegithubshop.com/",
+  "lists": [
+   "s:webgl"
+  ]
+ },
+ {
+  "label": "Union",
+  "slug": "union",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68ee58e2711be2c6abee446b_union-thumbnail.avif",
+  "url": "https://www.footer.design/sites/union",
+  "live": "https://www.unionspaces.co.uk/",
+  "lists": [
+   "t:business"
+  ]
+ },
+ {
+  "label": "Cofounder",
+  "slug": "cofounder",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68c19184b5c4a4743d52885a_cofounder-thumbnail.avif",
+  "url": "https://www.footer.design/sites/cofounder",
+  "live": "https://cofounder.co/",
+  "lists": [
+   "t:business"
+  ]
+ },
+ {
+  "label": "Elevate",
+  "slug": "elevate",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/689b4c576a9c53cb6cbb92e8_elevate-thumbnail.avif",
+  "url": "https://www.footer.design/sites/elevate",
+  "live": "https://www.elevatehomescriptions.com/",
+  "lists": [
+   "t:business",
+   "t:finance",
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "Arlo",
+  "slug": "arlo",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6887bfde82228b08c421d1a9_arlo-thumbnail.avif",
+  "url": "https://www.footer.design/sites/arlo",
+  "live": "https://www.joinarlo.com/",
+  "lists": [
+   "t:business"
+  ]
+ },
+ {
+  "label": "CHCKN",
+  "slug": "chckn",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6883a1c0da50c4c1a99a043d_chckn-thumbnail.avif",
+  "url": "https://www.footer.design/sites/chckn",
+  "live": "https://chckn.app/",
+  "lists": [
+   "t:business"
+  ]
+ },
+ {
+  "label": "The Uncommon Founder",
+  "slug": "the-uncommon-founder",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68308a3961a52fb9a24722b8_theuncommonfounder-thumbnail.avif",
+  "url": "https://www.footer.design/sites/the-uncommon-founder",
+  "live": "https://www.theuncommonfounder.com/",
+  "lists": [
+   "t:business"
+  ]
+ },
+ {
+  "label": "Hestia 2008",
+  "slug": "hestia-2008",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/681a32c830aab12409d84833_hestia2008-thumbnail.avif",
+  "url": "https://www.footer.design/sites/hestia-2008",
+  "live": "https://www.hestia-2008.com/",
+  "lists": [
+   "t:business"
+  ]
+ },
+ {
+  "label": "39BC",
+  "slug": "39bc",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a8472b8c523cf8ccd0c7f68_39bc-thumbnail.avif",
+  "url": "https://www.footer.design/sites/39bc",
+  "live": "https://39-bc.com/en-us",
+  "lists": [
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Funner",
+  "slug": "funner",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a3d39e647a012d3073ff6b6_funner-thumbnail.avif",
+  "url": "https://www.footer.design/sites/funner",
+  "live": "https://www.shopfunner.com/",
+  "lists": [
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Hale Mercantile",
+  "slug": "hale-mercantile",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69b44a07c61b8ee33f54876d_halemercantile-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/hale-mercantile",
+  "live": "https://us.halemercantile.com/",
+  "lists": [
+   "t:ecommerce"
+  ]
+ },
+ {
+  "label": "Sav Gold",
+  "slug": "sav-gold",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69b4357d801ecf25a244a6aa_savgold-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/sav-gold",
+  "live": "https://gold.sav.money/",
+  "lists": [
+   "t:finance"
+  ]
+ },
+ {
+  "label": "Base",
+  "slug": "base",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69417a040baaf852c486b6b5_base-thumbnail.avif",
+  "url": "https://www.footer.design/sites/base",
+  "live": "https://www.base.org/",
+  "lists": [
+   "t:finance"
+  ]
+ },
+ {
+  "label": "TitanGate Equity",
+  "slug": "titangate-equity",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/693af095b89bf3dc5f1cb829_titangate-thumbnail.avif",
+  "url": "https://www.footer.design/sites/titangate-equity",
+  "live": "https://titangatequity.com/",
+  "lists": [
+   "t:finance"
+  ]
+ },
+ {
+  "label": "SafetyKit",
+  "slug": "safetykit",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/68a874661ed054ae052f55af_safetykit-thumbnail.avif",
+  "url": "https://www.footer.design/sites/safetykit",
+  "live": "https://www.safetykit.com/",
+  "lists": [
+   "t:finance"
+  ]
+ },
+ {
+  "label": "Solflare",
+  "slug": "solflare",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/689f4ff5cfaaa51109cd1025_solflare-thumbnail.avif",
+  "url": "https://www.footer.design/sites/solflare",
+  "live": "https://www.solflare.com/",
+  "lists": [
+   "t:finance"
+  ]
+ },
+ {
+  "label": "Desourdy",
+  "slug": "desourdy",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/693318465a1267c878c40417_desourdy-thumbnail.avif",
+  "url": "https://www.footer.design/sites/desourdy",
+  "live": "https://www.constructiondesourdy.com/en/",
+  "lists": [
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "Maple Square",
+  "slug": "maple-square",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67e4107f2c5d9fe15e85d604_maplesquare-thumbnail.avif",
+  "url": "https://www.footer.design/sites/maple-square",
+  "live": "https://livemaplesquare.com/",
+  "lists": [
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "Gettys",
+  "slug": "gettys",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/67c9b9671604f0028e62ee0b_getty-thumbnail.avif",
+  "url": "https://www.footer.design/sites/gettys",
+  "live": "https://gettys.com/",
+  "lists": [
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "Everyrate",
+  "slug": "everyrate",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6743d62cc4f529940fa86247_670ac3db2c7fa226e119f4d7_everyrate-thumbnail.avif",
+  "url": "https://www.footer.design/sites/everyrate",
+  "live": "https://everyrate.ca/",
+  "lists": [
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "Relocate Now",
+  "slug": "relocate-now",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/66ec2e02bf9e9a97fdb89413_relocatenow-thumbnail.avif",
+  "url": "https://www.footer.design/sites/relocate-now",
+  "live": "https://www.relocatenow.io/",
+  "lists": [
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "53 West 53",
+  "slug": "53-west-53",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6743d635778c41111192412d_6668682bac5b96c10723dfff_53w53-thumbnail.avif",
+  "url": "https://www.footer.design/sites/53-west-53",
+  "live": "https://53w53.com/",
+  "lists": [
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "The Mortgage Expert",
+  "slug": "the-mortgage-expert",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6743d637053f7ed2c65f21be_66574568d36205bca7f84d2f_themortgageexpert-thumbnail.avif",
+  "url": "https://www.footer.design/sites/the-mortgage-expert",
+  "live": "https://www.mortgageexpert.com/",
+  "lists": [
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "Bea",
+  "slug": "bea",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6743d638a46ec235803f6c51_664ca7588e6c989829189738_bea-thumbnail.avif",
+  "url": "https://www.footer.design/sites/bea",
+  "live": "https://www.bea.immo/",
+  "lists": [
+   "t:real-estate"
+  ]
+ },
+ {
+  "label": "Etched",
+  "slug": "etched",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a610429d7908abc51830a7e_etched-thumbnail.avif",
+  "url": "https://www.footer.design/sites/etched",
+  "live": "https://www.etched.com/",
+  "lists": [
+   "t:technology"
+  ]
+ },
+ {
+  "label": "ON Energy",
+  "slug": "on-energy",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6a039afda11ae594e5433af0_onenergy-thumbnail.avif",
+  "url": "https://www.footer.design/sites/on-energy",
+  "live": "https://www.on.energy/",
+  "lists": [
+   "t:technology"
+  ]
+ },
+ {
+  "label": "Cipher",
+  "slug": "cipher",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/69a9d17c18d9a29e55f3da5d_cipher-digital-thumbnail.png",
+  "url": "https://www.footer.design/sites/cipher",
+  "live": "https://cipherdigital.com/",
+  "lists": [
+   "t:technology"
+  ]
+ },
+ {
+  "label": "Mesh Optical",
+  "slug": "mesh-optical",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6997417ad258e17ac522c109_meshoptical-thumbnail.jpg",
+  "url": "https://www.footer.design/sites/mesh-optical",
+  "live": "https://www.meshoptical.com/",
+  "lists": [
+   "t:technology"
+  ]
+ },
+ {
+  "label": "New Genre",
+  "slug": "new-genre",
+  "src": "https://cdn.prod.website-files.com/64fe1f9c06690a6cee3471ec/6936f7549dc78a8e84b82106_new-genre-thumbnail.avif",
+  "url": "https://www.footer.design/sites/new-genre",
+  "live": "https://newgenre.studio/",
+  "lists": [
+   "t:technology"
+  ]
+ }
+]

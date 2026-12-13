@@ -1,0 +1,10 @@
+import { chromium } from "playwright-core";
+const b = await chromium.launch({ executablePath: "/opt/google/chrome/chrome" });
+const p = await b.newPage();
+const msgs = [];
+p.on("console", m => { if (["error","warning"].includes(m.type())) msgs.push(m.type()+": "+m.text().slice(0,400)); });
+p.on("pageerror", e => msgs.push("pageerror: "+e.message.slice(0,400)));
+await p.goto(process.argv[2], { waitUntil: "networkidle" });
+await p.waitForTimeout(3000);
+console.log(msgs.join("\n---\n") || "no console errors");
+await b.close();

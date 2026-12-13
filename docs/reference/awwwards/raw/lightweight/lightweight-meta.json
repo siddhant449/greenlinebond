@@ -1,0 +1,449 @@
+{
+  "title": "Lightweight",
+  "description": "Performance elevated. Precision-built carbon wheels trusted by cyclists who demand speed, control, and technical excellence.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "\"Times New Roman\""
+  },
+  "fontsByCharacters": [
+    [
+      "Times New Roman",
+      13721
+    ],
+    [
+      "abcRepro",
+      3173
+    ]
+  ],
+  "loadedFontFaces": [
+    "abcRepro 400 normal",
+    "abcRepro 500 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "THE EVOLUTION OF PERFORMANCE",
+        "family": "abcRepro",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "39.6px",
+        "letterSpacing": "-1.5px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "PERFORMANCE ENGINEERED",
+        "family": "abcRepro",
+        "weight": "400",
+        "size": "48px",
+        "lineHeight": "52.8px",
+        "letterSpacing": "-0.75px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "HANDMADE IN GERMANY",
+        "family": "abcRepro",
+        "weight": "400",
+        "size": "48px",
+        "lineHeight": "52.8px",
+        "letterSpacing": "-0.75px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "ALPHA RIB TECHNOLOGY",
+        "family": "abcRepro",
+        "weight": "400",
+        "size": "48px",
+        "lineHeight": "52.8px",
+        "letterSpacing": "-0.75px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "MEILENSTEIN ART",
+        "family": "abcRepro",
+        "weight": "400",
+        "size": "48px",
+        "lineHeight": "52.8px",
+        "letterSpacing": "-0.75px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "#RIDELIGHTWEIGHT",
+        "family": "abcRepro",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "39.6px",
+        "letterSpacing": "-1.5px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "ABOUT US",
+        "family": "abcRepro",
+        "weight": "300",
+        "size": "12px",
+        "lineHeight": "16.2px",
+        "letterSpacing": "0.857143px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "WELCOME",
+        "family": "abcRepro",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(113, 113, 112)"
+      },
+      {
+        "text": "PHILOSOPHY",
+        "family": "abcRepro",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(113, 113, 112)"
+      },
+      {
+        "text": "Performance is more than speed. It’s control in every turn, perfect balance, and confidenc",
+        "family": "abcRepro",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "18.9px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 53, 53)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "WHEELS",
+        "family": "Times New Roman",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "HPC COCKPIT",
+        "family": "Times New Roman",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "DEALER",
+        "family": "Times New Roman",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "SERVICE",
+        "family": "Times New Roman",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "LEARN MORE",
+        "family": "abcRepro",
+        "weight": "300",
+        "size": "12px",
+        "lineHeight": "16.2px",
+        "letterSpacing": "0.857143px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "LEARN MORE",
+        "family": "abcRepro",
+        "weight": "300",
+        "size": "12px",
+        "lineHeight": "16.2px",
+        "letterSpacing": "0.857143px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "PLAY",
+        "family": "abcRepro",
+        "weight": "300",
+        "size": "12px",
+        "lineHeight": "16.2px",
+        "letterSpacing": "0.857143px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "ABOUT US",
+        "family": "abcRepro",
+        "weight": "300",
+        "size": "12px",
+        "lineHeight": "16.2px",
+        "letterSpacing": "0.857143px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      14159
+    ],
+    [
+      "rgb(53, 53, 53)",
+      1734
+    ],
+    [
+      "rgb(255, 255, 255)",
+      529
+    ],
+    [
+      "rgb(113, 113, 112)",
+      401
+    ],
+    [
+      "rgba(255, 255, 255, 0.2)",
+      71
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(0, 0, 0)",
+      5184
+    ],
+    [
+      "rgb(198, 199, 207)",
+      1296
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --additional-green": "#248578",
+    ":root --additional-orange": "#cd923f",
+    ":root --additional-red": "#fd4346",
+    ":root --grey-1": "#f2f2f2",
+    ":root --grey-10": "#18181a",
+    ":root --grey-2": "#d9d9d9",
+    ":root --grey-3": "#c4c4c4",
+    ":root --grey-4": "#a3a3a3",
+    ":root --grey-5": "#868686",
+    ":root --grey-6": "#707071",
+    ":root --grey-7": "#4e4e4e",
+    ":root --grey-8": "#333335",
+    ":root --grey-9": "#29292b",
+    ":root --neutral-brand-primary": "#000",
+    ":root --neutral-brand-secondary": "#1f0e36",
+    ":root --neutral-dark": "#000",
+    ":root --neutral-form-background": "#fff",
+    ":root --neutral-light": "#fff",
+    ":root .theme-dark --theme-color-1": "#000",
+    ":root .theme-dark --theme-color-10": "#191919",
+    ":root .theme-dark --theme-color-11": "#000",
+    ":root .theme-dark --theme-color-12": "#ffffff05",
+    ":root .theme-dark --theme-color-13": "#0000",
+    ":root .theme-dark --theme-color-14": "#fff9",
+    ":root .theme-dark --theme-color-15": "#000",
+    ":root .theme-dark --theme-color-16": "#0b0b0b",
+    ":root .theme-dark --theme-color-2": "#717170",
+    ":root .theme-dark --theme-color-3": "#353535",
+    ":root .theme-dark --theme-color-4": "#717170",
+    ":root .theme-dark --theme-color-5": "#353535",
+    ":root .theme-dark --theme-color-6": "#c6c7cf",
+    ":root .theme-dark --theme-color-7": "#fff",
+    ":root .theme-dark --theme-color-8": "#ffffff1f",
+    ":root .theme-dark --theme-color-9": "#ffffff1f",
+    ":root .theme-light --theme-color-1": "#fff",
+    ":root .theme-light --theme-color-10": "#c6c7cf",
+    ":root .theme-light --theme-color-11": "#c6c7cf80",
+    ":root .theme-light --theme-color-12": "#fff",
+    ":root .theme-light --theme-color-13": "#fff0",
+    ":root .theme-light --theme-color-14": "#353535",
+    ":root .theme-light --theme-color-15": "#fff3",
+    ":root .theme-light --theme-color-16": "#fff",
+    ":root .theme-light --theme-color-2": "#fff",
+    ":root .theme-light --theme-color-3": "#e5e5e5",
+    ":root .theme-light --theme-color-4": "#717170",
+    ":root .theme-light --theme-color-5": "#353535",
+    ":root .theme-light --theme-color-6": "#191919",
+    ":root .theme-light --theme-color-7": "#000",
+    ":root .theme-light --theme-color-8": "#ffffff05",
+    ":root .theme-light --theme-color-9": "#71717033",
+    ":root form.theme-dark --background-dark": "#101010",
+    ":root form.theme-dark --background-empty": "#fff0",
+    ":root form.theme-dark --background-primary": "#ffffff0d",
+    ":root form.theme-dark --border-brand": "#fff3",
+    ":root form.theme-dark --border-empty": "#fff0",
+    ":root form.theme-dark --border-primary": "#ffffff1f",
+    ":root form.theme-dark --components-dropdown-border-expanded": "#0000001f",
+    ":root form.theme-light --background-dark": "#101010",
+    ":root form.theme-light --background-empty": "#fff0",
+    ":root form.theme-light --background-primary": "#1003210d",
+    ":root form.theme-light --border-brand": "#3c0f7633",
+    ":root form.theme-light --border-empty": "#fff0",
+    ":root form.theme-light --border-primary": "#71717033",
+    ":root .theme-dark, :root .theme-light --nav-mobile-bg": "#a76abf",
+    ":root .theme-dark, :root .theme-light --fill-gradient-end": "#fff0",
+    ":root .theme-dark, :root .theme-light --fill-gradient-start": "#fff",
+    ":root .theme-dark, :root .theme-light --fill-primary-black-fixed": "#000",
+    ":root .theme-dark, :root .theme-light --fill-primary-empty-fixed": "#fff0",
+    ":root .theme-dark, :root .theme-light --fill-primary-white-fixed": "#fff",
+    ":root .theme-dark, :root .theme-light --fill-status-error-primary-fixed": "#ef4444",
+    ":root .theme-dark, :root .theme-light --fill-status-info-primary-fixed": "#3b82f6",
+    ":root .theme-dark, :root .theme-light --fill-status-success-primary-fixed": "#22c55e",
+    ":root .theme-dark, :root .theme-light --fill-status-warning-primary-fixed": "#f97316",
+    ":root .theme-dark, :root .theme-light --stroke-gradient-end": "#401656",
+    ":root .theme-dark, :root .theme-light --stroke-gradient-start": "#40165600",
+    ":root .theme-dark, :root .theme-light --stroke-primary-black-fixed": "#000",
+    ":root .theme-dark, :root .theme-light --stroke-primary-empty-fixed": "#fff0",
+    ":root .theme-dark, :root .theme-light --stroke-primary-grey-50": "#c6c7cf80",
+    ":root .theme-dark, :root .theme-light --stroke-primary-white-fixed": "#fff",
+    ":root .theme-dark, :root .theme-light --stroke-status-error-primary-fixed": "#ef4444",
+    ":root .theme-dark, :root .theme-light --stroke-status-info-primary-fixed": "#3b82f6",
+    ":root .theme-dark, :root .theme-light --stroke-status-success-primary-fixed": "#22c55e",
+    ":root .theme-dark, :root .theme-light --stroke-status-warning-primary-fixed": "#f97316",
+    ":root --f-spinner-color-1": "rgba(0,0,0,0.1)",
+    ":root --f-spinner-color-2": "rgba(17,24,28,0.8)",
+    ":root --f-button-color": "#374151",
+    ":root --f-button-bg": "#f8f8f8",
+    ":root --f-button-hover-bg": "#e0e0e0",
+    ":root --f-button-active-bg": "#d0d0d0"
+  },
+  "headings": [
+    "H2: THE EVOLUTION OF PERFORMANCE",
+    "H2: PERFORMANCE ENGINEERED",
+    "H2: HANDMADE IN GERMANY",
+    "H2: ALPHA RIB TECHNOLOGY",
+    "H2: MEILENSTEIN ART",
+    "H2: #RIDELIGHTWEIGHT",
+    "H2: AT LIGHTWEIGHT, WE CRAFT MORE THAN WHEELS. WE SHAPE ICONS OF PERFORMANCE.",
+    "H2: SUBSCRIBE TO OUR NEWSLETTER"
+  ],
+  "navLabels": [
+    "WHEELS",
+    "HPC COCKPIT",
+    "DEALER",
+    "SERVICE",
+    "SHOP"
+  ],
+  "ctaLabels": [
+    "LEARN MORE",
+    "PLAY",
+    "ABOUT US",
+    "CONTACT US"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900",
+      "1440x900",
+      "1440x900"
+    ],
+    "videos": 0,
+    "svgs": 67,
+    "images": 16
+  },
+  "url": "https://lightweight.info/",
+  "finalUrl": "https://lightweight.info/en",
+  "capturedAt": "2026-12-11T10:15:33.657Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 16532,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    920,
+    1839,
+    2759,
+    3678,
+    4598,
+    5517,
+    6437,
+    7356,
+    8276,
+    9195,
+    10115,
+    11034,
+    11954,
+    12873,
+    13793,
+    14712,
+    15632
+  ],
+  "fontFiles": [
+    "https://lightweight.info/_next/static/media/a2a1ca11ab0599ae-s.p.woff2",
+    "https://lightweight.info/_next/static/media/74b0b497af16c820-s.p.woff2"
+  ]
+}

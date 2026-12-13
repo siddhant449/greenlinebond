@@ -1,0 +1,416 @@
+{
+  "title": "Aluminum injection molding tools manufacturing | Telkom-OT d.o.o.",
+  "description": "Telkom - OT d.o.o. | Tool shop | Die casting | Construction of plastic injection tools | Aluminum injection molding",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": " w-mod-js w-mod-ix",
+  "body": {
+    "background": "rgb(217, 217, 217)",
+    "color": "rgb(30, 30, 30)",
+    "family": "Aeonikpro, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Aeonikpro",
+      5680
+    ],
+    [
+      "Sfmono",
+      1341
+    ]
+  ],
+  "loadedFontFaces": [
+    "Aeonikpro 100 900 normal",
+    "Sfmono 500 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "High quality tools Telkom-OT©",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "125px",
+        "lineHeight": "150px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      },
+      {
+        "text": "Highest quality tools",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "147.2px",
+        "lineHeight": "147.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      },
+      {
+        "text": "for European customers",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "147.2px",
+        "lineHeight": "176.64px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "COMPLEX STRUCTURES",
+        "family": "Sfmono",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 89, 72)"
+      },
+      {
+        "text": "PRECISION MANUFACTURING",
+        "family": "Sfmono",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 89, 72)"
+      },
+      {
+        "text": "MATERIAL SELECTION AND PROCESSING",
+        "family": "Sfmono",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 89, 72)"
+      },
+      {
+        "text": "QUALITY CONTROL",
+        "family": "Sfmono",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 89, 72)"
+      },
+      {
+        "text": "Powerful tools",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      },
+      {
+        "text": "Products made with our tools",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "With our professional expertise, we help you achieve outstanding products & results.",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      },
+      {
+        "text": "Tool manufacturing often requires complex structures that must meet the specific demands o",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      },
+      {
+        "text": "High-quality tools require precise manufacturing methods and the latest technology. TELKOM",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      },
+      {
+        "text": "Depending on the application field, tools need to be crafted and processed from various ma",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "1.0 TOOLS",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "2.0 PRODUCTS",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "3.0 MACHINE PARK",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "4.0 ENGINEERING",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "EN",
+        "family": "Aeonikpro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      },
+      {
+        "text": "VIEW TOOLS GALLERY",
+        "family": "Sfmono",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "VIEW PRODUCT GALLERY",
+        "family": "Sfmono",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "LEARN MORE",
+        "family": "Sfmono",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(30, 30, 30)",
+      6157
+    ],
+    [
+      "rgb(217, 217, 217)",
+      419
+    ],
+    [
+      "rgb(255, 89, 72)",
+      184
+    ],
+    [
+      "rgb(0, 0, 0)",
+      184
+    ],
+    [
+      "rgb(130, 130, 130)",
+      77
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgba(221, 221, 221, 0)",
+      4960
+    ],
+    [
+      "rgb(255, 89, 72)",
+      2370
+    ],
+    [
+      "rgba(253, 194, 194, 0)",
+      1840
+    ],
+    [
+      "rgb(30, 30, 30)",
+      1496
+    ],
+    [
+      "rgb(217, 217, 217)",
+      1182
+    ],
+    [
+      "rgba(255, 255, 255, 0)",
+      319
+    ],
+    [
+      "rgba(252, 252, 252, 0.4)",
+      99
+    ],
+    [
+      "rgb(193, 193, 193)",
+      2
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: High quality tools Telkom-OT©",
+    "H2: COMPLEX STRUCTURES",
+    "H2: PRECISION MANUFACTURING",
+    "H2: MATERIAL SELECTION AND PROCESSING",
+    "H2: QUALITY CONTROL",
+    "H2: Powerful tools",
+    "H2: Products made with our tools",
+    "H2: Machine park",
+    "H2: ENGINEERING",
+    "H1: Highest quality tools",
+    "H1: for European customers",
+    "H1: Highest quality tools for European customers"
+  ],
+  "navLabels": [
+    "1.0 TOOLS",
+    "2.0 PRODUCTS",
+    "3.0 MACHINE PARK",
+    "4.0 ENGINEERING",
+    "5.0 ABOUT US",
+    "CONTACT"
+  ],
+  "ctaLabels": [
+    "EN",
+    "CONTACT",
+    "VIEW TOOLS GALLERY",
+    "VIEW PRODUCT GALLERY",
+    "LEARN MORE"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 70,
+    "images": 103
+  },
+  "url": "https://www.telkom-ot.si/en/home",
+  "finalUrl": "https://www.telkom-ot.si/en/home",
+  "capturedAt": "2026-12-11T19:26:05.681Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 13058,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    858,
+    1716,
+    2574,
+    3431,
+    4289,
+    5147,
+    6005,
+    6863,
+    7721,
+    8579,
+    9436,
+    10335,
+    11197,
+    12058
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/6666ea1294387394e8ca0b5d/6666f0535a9fede626f079b6_Copy%20of%20AeonikPro-Regular.ttf",
+    "https://cdn.prod.website-files.com/6666ea1294387394e8ca0b5d/6666f0440ae9c3ad6648982e_Copy%20of%20SFMono-Medium.otf"
+  ]
+}

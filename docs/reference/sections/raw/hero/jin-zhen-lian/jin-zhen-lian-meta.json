@@ -1,0 +1,107 @@
+{
+  "title": "金枕槤 (Jin Zhen Lian) - Pure Durian Joy",
+  "description": "Delight in the creamy sweetness and of the best Thai durian. Every Jin Zhen Lian treat is made with fine, fresh fruit from the famous seaside orchards of Eastern Thailand. You’ll taste the wow in every bite.So share the smiles with the durian lovers in your life. It’spure durian joy!",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(253, 222, 36)",
+    "color": "rgb(2, 8, 23)",
+    "family": "Montserrat, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Montserrat",
+      1222
+    ]
+  ],
+  "loadedFontFaces": [],
+  "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "paragraph": [],
+    "nav": [],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(2, 8, 23)",
+      1222
+    ]
+  ],
+  "backgroundsByArea": [],
+  "cssColorVariables": {},
+  "headings": [],
+  "navLabels": [],
+  "ctaLabels": [],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 0,
+    "images": 2
+  },
+  "url": "https://jinzhenlian.com/",
+  "finalUrl": "https://jinzhenlian.com/",
+  "capturedAt": "2026-12-11T09:50:10.817Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://jinzhenlian.com/_next/static/media/904be59b21bd51cb-s.p.woff2",
+    "https://jinzhenlian.com/_next/static/media/e4af272ccee01ff0-s.p.woff2"
+  ]
+}

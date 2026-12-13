@@ -1,0 +1,422 @@
+{
+  "title": "Greenline Bond – Banaye Har Jod Majboot",
+  "description": null,
+  "generator": "WordPress 7.2",
+  "themeColor": null,
+  "lang": "en-US",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(86, 88, 93)",
+    "family": "\"Open Sans\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Open Sans",
+      3198
+    ],
+    [
+      "Yantramanav",
+      749
+    ],
+    [
+      "Kanit",
+      351
+    ],
+    [
+      "Poppins",
+      240
+    ],
+    [
+      "Arial",
+      138
+    ],
+    [
+      "Kantumruy",
+      80
+    ],
+    [
+      "Sulphur Point",
+      52
+    ],
+    [
+      "IBM Plex Sans",
+      42
+    ]
+  ],
+  "loadedFontFaces": [
+    "Open Sans 400 normal",
+    "Open Sans 700 normal",
+    "IBM Plex Sans 700 normal",
+    "Kantumruy 400 normal",
+    "Kanit 400 normal",
+    "Kanit 600 normal",
+    "Yantramanav 400 normal",
+    "Yantramanav 700 normal",
+    "Poppins 400 normal",
+    "Sulphur Point 400 normal",
+    "Sulphur Point 700 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "ABOUT US",
+        "family": "Kanit",
+        "weight": "600",
+        "size": "56px",
+        "lineHeight": "56px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(31, 82, 51)"
+      },
+      {
+        "text": "PRODUCTD",
+        "family": "Kanit",
+        "weight": "600",
+        "size": "56px",
+        "lineHeight": "56px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(31, 82, 51)"
+      },
+      {
+        "text": "WHY US?",
+        "family": "Kanit",
+        "weight": "600",
+        "size": "56px",
+        "lineHeight": "56px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(31, 82, 51)"
+      },
+      {
+        "text": "WITH INDUSTRY-LEADING",
+        "family": "Kanit",
+        "weight": "600",
+        "size": "50px",
+        "lineHeight": "65px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(171, 136, 58)"
+      },
+      {
+        "text": "Events and Updates",
+        "family": "Kanit",
+        "weight": "600",
+        "size": "56px",
+        "lineHeight": "56px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(31, 82, 51)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Water Proof Formula",
+        "family": "Kanit",
+        "weight": "600",
+        "size": "28px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(31, 82, 51)"
+      },
+      {
+        "text": "Fast Bonding Strength",
+        "family": "Kanit",
+        "weight": "600",
+        "size": "28px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(31, 82, 51)"
+      },
+      {
+        "text": "Anti Termite",
+        "family": "Kanit",
+        "weight": "600",
+        "size": "28px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(31, 82, 51)"
+      },
+      {
+        "text": "GREENLINE BOND",
+        "family": "IBM Plex Sans",
+        "weight": "700",
+        "size": "11px",
+        "lineHeight": "13.2px",
+        "letterSpacing": "1.1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [],
+    "nav": [
+      {
+        "text": "Home",
+        "family": "Kanit",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.02px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "About Us",
+        "family": "Kanit",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.02px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(0, 0, 0, 0.77)"
+      },
+      {
+        "text": "Products",
+        "family": "Kanit",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.02px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(0, 0, 0, 0.77)"
+      },
+      {
+        "text": "Events and Update",
+        "family": "Kanit",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "0.02px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(0, 0, 0, 0.77)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Read More",
+        "family": "Yantramanav",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(86, 88, 93)",
+      2923
+    ],
+    [
+      "rgb(255, 255, 255)",
+      553
+    ],
+    [
+      "rgba(255, 255, 255, 0.88)",
+      370
+    ],
+    [
+      "rgb(86, 89, 105)",
+      320
+    ],
+    [
+      "rgb(31, 82, 51)",
+      283
+    ],
+    [
+      "rgb(0, 0, 0)",
+      151
+    ],
+    [
+      "rgb(217, 235, 198)",
+      52
+    ],
+    [
+      "rgba(0, 0, 0, 0.5)",
+      44
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      14440
+    ],
+    [
+      "rgb(255, 248, 235)",
+      1511
+    ],
+    [
+      "rgb(171, 136, 58)",
+      1084
+    ],
+    [
+      "rgb(31, 82, 51)",
+      825
+    ],
+    [
+      "rgb(242, 243, 245)",
+      782
+    ],
+    [
+      "rgb(27, 61, 40)",
+      96
+    ],
+    [
+      "rgb(45, 183, 66)",
+      39
+    ],
+    [
+      "rgb(245, 247, 249)",
+      23
+    ],
+    [
+      "rgb(162, 130, 56)",
+      6
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --wp--preset--color--black": "#000000",
+    ":root --wp--preset--color--cyan-bluish-gray": "#abb8c3",
+    ":root --wp--preset--color--white": "#ffffff",
+    ":root --wp--preset--color--pale-pink": "#f78da7",
+    ":root --wp--preset--color--vivid-red": "#cf2e2e",
+    ":root --wp--preset--color--luminous-vivid-orange": "#ff6900",
+    ":root --wp--preset--color--luminous-vivid-amber": "#fcb900",
+    ":root --wp--preset--color--light-green-cyan": "#7bdcb5",
+    ":root --wp--preset--color--vivid-green-cyan": "#00d084",
+    ":root --wp--preset--color--pale-cyan-blue": "#8ed1fc",
+    ":root --wp--preset--color--vivid-cyan-blue": "#0693e3",
+    ":root --wp--preset--color--vivid-purple": "#9b51e0",
+    ":root --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+    ":root --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+    ":root --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+    ":root --wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+    ":root --wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+    ":root --wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%",
+    ":root --wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 10",
+    ":root --wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) ",
+    ":root --wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+    ":root --wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+    ":root --wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+    ":root --wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+    ":root --wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+    ":root --wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+    ":root --wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+    "body --wp--preset--color--black": "#000",
+    "body --wp--preset--color--white": "#fff",
+    "body.elementor-page --color-gradient-start": "#4DAD4B",
+    "body.elementor-page --color-gradient-stop": "#4DAD4B",
+    ":root --swiper-theme-color": "#007aff",
+    "body --color-font": "var(--e-global-color-text, #626974)",
+    "body --color-primary": "var(--e-global-color-primary, #184341)",
+    "body --color-link": "#5b7bfb",
+    "body --color-link-hover": "#181b31",
+    "body --color-gradient-start": "#007fff",
+    "body --color-gradient-stop": "#ff4d54",
+    "body --lqd-cc-active-circle-color": "#fff",
+    "body --lqd-cc-active-circle-txt": "#000",
+    "body --lqd-cc-active-arrow-color": "#fff"
+  },
+  "headings": [
+    "H2: ABOUT US",
+    "H2: PRODUCTD",
+    "H2: WHY US?",
+    "H2: WITH INDUSTRY-LEADING",
+    "H2: Events and Updates"
+  ],
+  "navLabels": [
+    "Home",
+    "About Us",
+    "Products",
+    "Events and Update",
+    "Contact Us",
+    "GREENLINE BOND"
+  ],
+  "ctaLabels": [
+    "Read More"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": true,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 9,
+    "images": 26
+  },
+  "url": "https://greenlinebond.com/",
+  "finalUrl": "https://greenlinebond.com/",
+  "capturedAt": "2026-12-11T09:21:59.032Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 4926,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    805,
+    1610,
+    2416,
+    3221,
+    4026
+  ],
+  "fontFiles": [
+    "https://greenlinebond.com/wp-content/themes/hub/assets/vendors/liquid-icon/lqd-essentials/fonts/lqd-essentials.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/opensans-memvyags126mizpba-uvwbx2vvnxbbobj2ovts-muw.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/kanit-nkkz-go6g5txcravgwa.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/kantumruy-sykx-yj0m7wyvb-f4foh8vla.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/kanit-nkku-go6g5txcr5kpxwnvae.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/yantramanav-flu8rqu5zy00qepywjywn5fzxey.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/poppins-pxieyp8kv8jhgfvrjjfecg.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/ibmplexsans-zyxzkvelmyyaje8bplhncwdkr932-g7dytd-dmu1syxekyy.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/yantramanav-fluhrqu5zy00qepywjywn59iepnekbm.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/sulphurpoint-rlp5k5vv8kaycdcazwfpbj2adf4yug.woff2",
+    "https://greenlinebond.com/wp-content/uploads/elementor/google-fonts/fonts/sulphurpoint-rlpkk5vv8kaycdcazwfpbj2afuu9r64puq.woff2"
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "title": "Liquid Metal Filter • Paper",
+  "description": "Shaders for you to use in your projects, as React components or GLSL.",
+  "generator": null,
+  "themeColor": "#f0efe4",
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(34, 34, 34)",
+    "family": "Matter, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Matter",
+      3331
+    ],
+    [
+      "Paper Mono",
+      852
+    ]
+  ],
+  "loadedFontFaces": [
+    "Matter normal normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "liquid metal",
+        "family": "Matter",
+        "weight": "330",
+        "size": "28px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "normal",
+        "transform": "lowercase",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "installation",
+        "family": "Matter",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "transform": "lowercase",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      },
+      {
+        "text": "code",
+        "family": "Matter",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "transform": "lowercase",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      },
+      {
+        "text": "shader props",
+        "family": "Matter",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "transform": "lowercase",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      },
+      {
+        "text": "common props",
+        "family": "Matter",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "transform": "lowercase",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      },
+      {
+        "text": "description",
+        "family": "Matter",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "transform": "lowercase",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Futuristic liquid metal material applied to uploaded logo or abstract shape.",
+        "family": "Matter",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "23.9999px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklab(0.251963 0.0000115335 0.00000502169 / 0.7)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "copy link",
+        "family": "Matter",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "23.9999px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      },
+      {
+        "text": "Default",
+        "family": "Paper Mono",
+        "weight": "400",
+        "size": "11px",
+        "lineHeight": "14.6666px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(254, 254, 254)"
+      },
+      {
+        "text": "Noir",
+        "family": "Paper Mono",
+        "weight": "400",
+        "size": "11px",
+        "lineHeight": "14.6666px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(254, 254, 254)"
+      },
+      {
+        "text": "Backdrop",
+        "family": "Paper Mono",
+        "weight": "400",
+        "size": "11px",
+        "lineHeight": "14.6666px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(254, 254, 254)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(34, 34, 34)",
+      1856
+    ],
+    [
+      "oklab(0.251963 0.0000115335 0.00000502169 / 0.7)",
+      1838
+    ],
+    [
+      "oklab(0.251963 0.0000115335 0.00000502169 / 0.42)",
+      171
+    ],
+    [
+      "rgb(60, 122, 62)",
+      120
+    ],
+    [
+      "rgb(154, 90, 15)",
+      109
+    ],
+    [
+      "rgb(47, 99, 184)",
+      39
+    ],
+    [
+      "rgb(254, 254, 254)",
+      38
+    ],
+    [
+      "rgb(163, 56, 108)",
+      10
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      5096
+    ],
+    [
+      "oklab(0.949887 -0.00311184 0.0142975 / 0.6)",
+      2308
+    ],
+    [
+      "rgb(244, 243, 235)",
+      211
+    ],
+    [
+      "rgb(233, 232, 224)",
+      98
+    ],
+    [
+      "rgb(221, 219, 210)",
+      26
+    ],
+    [
+      "rgb(153, 153, 151)",
+      19
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: liquid metal",
+    "H2: installation",
+    "H2: code",
+    "H2: shader props",
+    "H2: common props",
+    "H2: description"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "copy link",
+    "Default",
+    "Noir",
+    "Backdrop",
+    "Stripes",
+    "Upload image"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1012x569"
+    ],
+    "videos": 0,
+    "svgs": 18,
+    "images": 0
+  },
+  "url": "https://shaders.paper.design/liquid-metal",
+  "finalUrl": "https://shaders.paper.design/liquid-metal",
+  "capturedAt": "2026-12-11T09:40:08.470Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 3537,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    2637
+  ],
+  "fontFiles": [
+    "https://paper.design/paper-mono-0.100.woff2",
+    "https://paper.design/matter.woff2"
+  ]
+}

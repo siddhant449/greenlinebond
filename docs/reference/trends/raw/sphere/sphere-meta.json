@@ -1,0 +1,489 @@
+{
+  "title": "Global Tax Compliance Software for VAT, GST & Sales Tax | Sphere",
+  "description": "Manage VAT, GST, and sales tax worldwide with Sphere’s global tax compliance software. Automate registration, calculation, and filing seamlessly.",
+  "generator": null,
+  "themeColor": "#fafafa",
+  "lang": "en",
+  "htmlClass": "scroll-smooth",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "cofoGothic, \"cofoGothic Fallback\", system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "cofoGothic",
+      32373
+    ],
+    [
+      "cambon",
+      1796
+    ]
+  ],
+  "loadedFontFaces": [
+    "cambon normal normal",
+    "cofoGothic normal normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "AI-native tax compliance for the world AI-native tax compliance for the world the world Sp",
+        "family": "cambon",
+        "weight": "300",
+        "size": "72px",
+        "lineHeight": "72px",
+        "letterSpacing": "-1.296px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Going global? We're already there.",
+        "family": "cambon",
+        "weight": "300",
+        "size": "60px",
+        "lineHeight": "64.8px",
+        "letterSpacing": "-1.08px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Sell anywhere. Never file manually again.",
+        "family": "cambon",
+        "weight": "300",
+        "size": "40px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "-0.72px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Reclaim the money hiding in your expenses",
+        "family": "cambon",
+        "weight": "300",
+        "size": "40px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "-0.72px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Mandate-ready in every format, in every country",
+        "family": "cambon",
+        "weight": "300",
+        "size": "40px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "-0.72px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "The first tax engine built on AI, not bolted on",
+        "family": "cambon",
+        "weight": "300",
+        "size": "60px",
+        "lineHeight": "64.8px",
+        "letterSpacing": "-1.08px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Keep your stack. Just add Sphere.",
+        "family": "cambon",
+        "weight": "300",
+        "size": "40px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "-0.72px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Customs",
+        "family": "cambon",
+        "weight": "300",
+        "size": "24px",
+        "lineHeight": "31.2px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Withholding Tax",
+        "family": "cambon",
+        "weight": "300",
+        "size": "24px",
+        "lineHeight": "31.2px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "The AI Research Engine",
+        "family": "cambon",
+        "weight": "300",
+        "size": "24px",
+        "lineHeight": "31.2px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Local Rails into 130+ Tax Authorities",
+        "family": "cambon",
+        "weight": "300",
+        "size": "24px",
+        "lineHeight": "31.2px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Products",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "15.4px",
+        "letterSpacing": "0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(58.8751 -2.64186 2.00905)"
+      },
+      {
+        "text": "Infrastructure",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "15.4px",
+        "letterSpacing": "0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(58.8751 -2.64186 2.00905)"
+      },
+      {
+        "text": "Solutions",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "15.4px",
+        "letterSpacing": "0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(58.8751 -2.64186 2.00905)"
+      },
+      {
+        "text": "Featured",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "15.4px",
+        "letterSpacing": "0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(58.8751 -2.64186 2.00905)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Pricing",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "17.6px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Resources",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "17.6px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Company",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "17.6px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Log in",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "17.6px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.8)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Products",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "17.6px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Solutions",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "17.6px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Log in",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "17.6px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.8)"
+      },
+      {
+        "text": "Get a demo",
+        "family": "cofoGothic",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "17.6px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      31238
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1424
+    ],
+    [
+      "lab(58.8751 -2.64186 2.00905)",
+      915
+    ],
+    [
+      "lab(3.87585 -0.446603 0.337237 / 0.5)",
+      337
+    ],
+    [
+      "lab(3.87585 -0.446603 0.337234)",
+      104
+    ],
+    [
+      "rgb(86, 86, 86)",
+      91
+    ],
+    [
+      "rgb(138, 143, 138)",
+      54
+    ],
+    [
+      "rgba(255, 255, 255, 0.8)",
+      6
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      13848
+    ],
+    [
+      "lab(3.87585 -0.446603 0.337234)",
+      7214
+    ],
+    [
+      "rgb(249, 248, 243)",
+      4620
+    ],
+    [
+      "oklab(0 0 0 / 0.4)",
+      2418
+    ],
+    [
+      "lab(97.5512 -0.303447 2.53414)",
+      2266
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.05)",
+      1591
+    ],
+    [
+      "lab(96.1596 -0.0823438 -1.13575)",
+      1508
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.04)",
+      1107
+    ],
+    [
+      "lab(13.1827 -2.66429 2.05131)",
+      918
+    ],
+    [
+      "lab(94.9309 -13.5067 11.2384)",
+      599
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: AI-native tax compliance for the world AI-native tax compliance for the world the world Spain Spain Nigeria Ni",
+    "H2: Going global? We're already there.",
+    "H2: Sell anywhere. Never file manually again.",
+    "H2: Reclaim the money hiding in your expenses",
+    "H2: Mandate-ready in every format, in every country",
+    "H2: The first tax engine built on AI, not bolted on",
+    "H2: Keep your stack. Just add Sphere.",
+    "H2: Built for everyone who crosses borders",
+    "H2: Acquire customers. Not tax advisors.",
+    "H2: Everything you need to navigate global tax compliance",
+    "H2: It shouldn't be your job to understand 190 tax systems.* It shouldn't be your job to understand 190 tax system"
+  ],
+  "navLabels": [
+    "Pricing",
+    "Resources",
+    "Company",
+    "Log in",
+    "Get a demo",
+    "AI-Native Tax Engine (TRAM)",
+    "Coverage Areas",
+    "Integrations"
+  ],
+  "ctaLabels": [
+    "Products",
+    "Solutions",
+    "Log in",
+    "Get a demo",
+    "Explore indirect tax",
+    "Start recovering",
+    "Check your mandates",
+    "Watch video",
+    "Read more",
+    "Global Businesses",
+    "Billing & Commerce Platforms",
+    "Accounting & Tax Advisory Firms",
+    "Japan",
+    "Brazil",
+    "Canada",
+    "Argentina"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "0x0",
+      "282x78",
+      "171x78",
+      "218x78",
+      "175x78",
+      "1280x400",
+      "0x0",
+      "787x583",
+      "787x583",
+      "787x583",
+      "636x583",
+      "636x583",
+      "648x450",
+      "648x450",
+      "0x0",
+      "0x0"
+    ],
+    "videos": 0,
+    "svgs": 22,
+    "images": 200
+  },
+  "url": "https://www.getsphere.com/",
+  "finalUrl": "https://www.getsphere.com/",
+  "capturedAt": "2026-12-11T09:33:43.960Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 12452,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    770,
+    1540,
+    2310,
+    3081,
+    3851,
+    4621,
+    5391,
+    6161,
+    6931,
+    7701,
+    8471,
+    9242,
+    10012,
+    10782,
+    11552
+  ],
+  "fontFiles": [
+    "https://www.getsphere.com/_next/static/immutable/media/CoFoGothic_Regular_subset-s.p.0-z_qqly9zttz.woff2",
+    "https://www.getsphere.com/_next/static/immutable/media/Cambon_Light_subset-s.p.33x5xr6pgo8ks.woff2"
+  ]
+}

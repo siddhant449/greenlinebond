@@ -1,0 +1,329 @@
+{
+  "url": "https://www.becaneparis.com/",
+  "finalUrl": "https://www.becaneparis.com/",
+  "title": "Bécane",
+  "capturedAt": "2026-12-11T11:50:05.213Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "becane-r.mp4",
+    "seconds": 91.3,
+    "frames": 357
+  },
+  "phases": {
+    "load": [
+      0,
+      12.8
+    ],
+    "scroll": [
+      12.8,
+      51
+    ],
+    "hover": [
+      55.1,
+      83.4
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.07,
+      "event": "recording-started"
+    },
+    {
+      "t": 1.03,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 1.04,
+      "event": "window-load"
+    },
+    {
+      "t": 11.01,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 12.8,
+      "event": "scroll-started",
+      "pageHeight": 1657,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 50.99,
+      "event": "scroll-ended",
+      "y": 757,
+      "pageHeight": 1657
+    },
+    {
+      "t": 55.08,
+      "event": "back-at-top"
+    },
+    {
+      "t": 65.31,
+      "event": "hover",
+      "target": "link: 14 PRODUCTS DISCOVER"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 2,
+      "infinite": 1,
+      "easings": [
+        [
+          "ease",
+          1
+        ],
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "700",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 700,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a.Header_logoLink__PrpvB",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "Header_shine__UHnJg",
+          "duration": 700,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "a.Header_logoLink__PrpvB",
+          "properties": [
+            "backgroundPositionX",
+            "backgroundPositionY"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "700",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "Header_shine__UHnJg",
+          "duration": 700,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "a.Header_logoLink__PrpvB",
+          "properties": [
+            "backgroundPositionX",
+            "backgroundPositionY"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "700",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "Header_shine__UHnJg",
+          "duration": 700,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "a.Header_logoLink__PrpvB",
+          "properties": [
+            "backgroundPositionX",
+            "backgroundPositionY"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": true,
+    "stickyElements": 4,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 6,
+    "splitTextHint": 0
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "link",
+      "text": "14 PRODUCTS DISCOVER",
+      "changed": {
+        "div.color": "rgb(10, 10, 10) -> rgb(255, 255, 255)",
+        "a(^1).color": "rgb(10, 10, 10) -> rgb(255, 255, 255)",
+        "div(^2).color": "rgb(10, 10, 10) -> rgb(255, 255, 255)",
+        "div(^2).background": "rgba(0, 0, 0, 0) -> rgb(10, 10, 10)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.23, 1, 0.32, 1)",
+          2
+        ]
+      ],
+      "namedEasings": [],
+      "transitionDurations": [
+        [
+          ".3s",
+          3
+        ],
+        [
+          ".7s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          ".7s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "Header_shine__UHnJg"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "string",
+          1
+        ],
+        [
+          "c73f0fe6770e4178933c82c42733a7850c0e6cb7",
+          1
+        ],
+        [
+          "ease",
+          1
+        ],
+        [
+          "linear",
+          1
+        ],
+        [
+          "easeOut",
+          1
+        ]
+      ],
+      "bezierEases": [
+        [
+          "[0.25, 0.1, 0.35, 1]",
+          1
+        ],
+        [
+          "[0.4, 0, 0.1, 1]",
+          1
+        ]
+      ],
+      "durationsSeconds": [
+        [
+          ".6",
+          5
+        ],
+        [
+          "0",
+          3
+        ],
+        [
+          ".8",
+          3
+        ],
+        [
+          ".3",
+          2
+        ],
+        [
+          ".25",
+          2
+        ],
+        [
+          ".75",
+          2
+        ],
+        [
+          "800",
+          1
+        ],
+        [
+          ".7",
+          1
+        ],
+        [
+          ".5",
+          1
+        ],
+        [
+          ".1",
+          1
+        ],
+        [
+          ".45",
+          1
+        ]
+      ],
+      "staggers": [],
+      "smoothScrollLerp": [],
+      "springHints": 5,
+      "libraries": [
+        "three"
+      ]
+    }
+  }
+}

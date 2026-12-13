@@ -1,0 +1,280 @@
+{
+  "title": "Carnilove | Home",
+  "description": null,
+  "generator": "Astro v4.16.19",
+  "themeColor": "#F6E1CE",
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(116, 0, 61)",
+    "color": "rgb(246, 225, 206)",
+    "family": "Matter, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Matter",
+      2464
+    ],
+    [
+      "TTBluescreens",
+      1991
+    ]
+  ],
+  "loadedFontFaces": [
+    "TTBluescreens 800 normal",
+    "Matter 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [
+      {
+        "text": "PURE PRESENCEIN MOTION",
+        "family": "TTBluescreens",
+        "weight": "400",
+        "size": "124.2px",
+        "lineHeight": "100.602px",
+        "letterSpacing": "-1.242px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(246, 225, 206)"
+      },
+      {
+        "text": "SHARPENED BYNATURAL ENERGY",
+        "family": "TTBluescreens",
+        "weight": "400",
+        "size": "124.2px",
+        "lineHeight": "100.602px",
+        "letterSpacing": "-1.242px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(74, 0, 42)"
+      },
+      {
+        "text": "FREE TO BEFIERCELY ALIVE",
+        "family": "TTBluescreens",
+        "weight": "400",
+        "size": "124.2px",
+        "lineHeight": "100.602px",
+        "letterSpacing": "-1.242px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(246, 225, 206)"
+      }
+    ],
+    "paragraph": [],
+    "nav": [
+      {
+        "text": "MISSION",
+        "family": "TTBluescreens",
+        "weight": "400",
+        "size": "23px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "0.23px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(74, 0, 42)"
+      },
+      {
+        "text": "AMBASSADORS",
+        "family": "TTBluescreens",
+        "weight": "400",
+        "size": "23px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "0.23px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(74, 0, 42)"
+      },
+      {
+        "text": "BLOG",
+        "family": "TTBluescreens",
+        "weight": "400",
+        "size": "23px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "0.23px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(74, 0, 42)"
+      },
+      {
+        "text": "CONTACT",
+        "family": "TTBluescreens",
+        "weight": "400",
+        "size": "23px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "0.23px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(74, 0, 42)"
+      }
+    ],
+    "button": [
+      {
+        "text": "EXPLORE DOG FOOD EXPLORE DOG FOOD",
+        "family": "Matter",
+        "weight": "400",
+        "size": "17.25px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "-0.1725px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(246, 225, 206)"
+      },
+      {
+        "text": "EXPLORE CAT FOOD EXPLORE CAT FOOD",
+        "family": "Matter",
+        "weight": "400",
+        "size": "17.25px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "-0.1725px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(246, 225, 206)"
+      },
+      {
+        "text": "OUR MISSION OUR MISSION",
+        "family": "TTBluescreens",
+        "weight": "400",
+        "size": "23px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "0.23px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(246, 225, 206)"
+      },
+      {
+        "text": "OUR AMBASSADORS OUR AMBASSADORS",
+        "family": "TTBluescreens",
+        "weight": "400",
+        "size": "23px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "0.23px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(74, 0, 42)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(74, 0, 42)",
+      2591
+    ],
+    [
+      "rgb(246, 225, 206)",
+      1678
+    ],
+    [
+      "rgb(255, 243, 228)",
+      141
+    ],
+    [
+      "rgb(240, 0, 55)",
+      45
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(246, 225, 206)",
+      20119
+    ],
+    [
+      "rgb(116, 0, 61)",
+      17169
+    ],
+    [
+      "oklab(0 0 0 / 0.7)",
+      5520
+    ],
+    [
+      "rgb(255, 243, 228)",
+      4364
+    ],
+    [
+      "rgb(240, 0, 55)",
+      3774
+    ],
+    [
+      "rgb(0, 0, 0)",
+      3508
+    ],
+    [
+      "rgb(74, 0, 42)",
+      6
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [],
+  "navLabels": [
+    "MISSION",
+    "AMBASSADORS",
+    "BLOG",
+    "CONTACT"
+  ],
+  "ctaLabels": [
+    "EXPLORE DOG FOOD EXPLORE DOG FOOD",
+    "EXPLORE CAT FOOD EXPLORE CAT FOOD",
+    "OUR MISSION OUR MISSION",
+    "OUR AMBASSADORS OUR AMBASSADORS",
+    "TAKE THE QUIZ TAKE THE QUIZ"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": true,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1840x1000"
+    ],
+    "videos": 2,
+    "svgs": 158,
+    "images": 26
+  },
+  "url": "https://carnilove.ashfall.studio/",
+  "finalUrl": "https://carnilove.ashfall.studio/",
+  "capturedAt": "2026-12-11T19:10:33.150Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 10648,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    877,
+    1754,
+    2631,
+    3508,
+    4385,
+    5263,
+    6140,
+    7017,
+    7894,
+    8771,
+    9648
+  ],
+  "fontFiles": [
+    "https://carnilove.ashfall.studio/fonts/Matter-Regular.woff",
+    "https://carnilove.ashfall.studio/fonts/TTBluescreens-ExtraBold.woff"
+  ]
+}

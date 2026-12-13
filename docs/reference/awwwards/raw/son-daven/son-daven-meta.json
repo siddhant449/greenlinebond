@@ -1,0 +1,473 @@
+{
+  "title": "Son Daven — Design Resort Hotel in Yaremche",
+  "description": "Investment project by blago in the heart of the Carpathians.",
+  "generator": "Webflow",
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "w-mod-js lenis",
+  "body": {
+    "background": "rgb(168, 148, 116)",
+    "color": "rgb(44, 40, 36)",
+    "family": "\"KTF Metro Blueline\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "KTF Metro Blueline",
+      14043
+    ],
+    [
+      "KTF Metro Roman",
+      1927
+    ]
+  ],
+  "loadedFontFaces": [
+    "KTF Metro Roman 400 normal",
+    "KTF Metro Blueline 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "INVESTMENT PROJECT",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "19.92px",
+        "letterSpacing": "0.96px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      },
+      {
+        "text": "(?)",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "UP TO 10%",
+        "family": "KTF Metro Roman",
+        "weight": "400",
+        "size": "56px",
+        "lineHeight": "56px",
+        "letterSpacing": "-3.584px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      },
+      {
+        "text": "UP TO 30%",
+        "family": "KTF Metro Roman",
+        "weight": "400",
+        "size": "56px",
+        "lineHeight": "56px",
+        "letterSpacing": "-3.584px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      },
+      {
+        "text": "RESORT DESIGN HOTEL IN YAREMCHE",
+        "family": "KTF Metro Roman",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "40px",
+        "letterSpacing": "-2.56px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "PROLOGUE",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      },
+      {
+        "text": "SON DAVEN",
+        "family": "KTF Metro Roman",
+        "weight": "400",
+        "size": "144px",
+        "lineHeight": "119.52px",
+        "letterSpacing": "-9.216px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      },
+      {
+        "text": "WHERE THE MOUNTAINS SPEAK",
+        "family": "KTF Metro Roman",
+        "weight": "400",
+        "size": "144px",
+        "lineHeight": "119.52px",
+        "letterSpacing": "-9.216px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "EXPECTED ANNUAL RETURN",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      },
+      {
+        "text": "CAPITALISATION POTENTIAL",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      },
+      {
+        "text": "YAREMCHE IVANO-FRANKIVSK",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "DEVELOPMENT BY BLAGO",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "BY BLAGO",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "24px",
+        "letterSpacing": "1.6px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      },
+      {
+        "text": "SON DAVEN IS A NEW PLACE OF POWER IN THE CARPATHIANS, WHERE HUTSUL CULTURE IS REINTERPRETE",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      },
+      {
+        "text": "THE ARCHITECTURE OF THE COMPLEX GROWS FROM THE MOUNTAINS, PRESERVING THEIR STRENGTH IN STO",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      },
+      {
+        "text": "SON DAVEN IS LOCATED AT THE FOOTHILLS OF THE CARPATHIAN MOUNTAINS, IN THE VERY HEART OF YA",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "1.28px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "MENU MENU",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      },
+      {
+        "text": "AEROTOUR AEROTOUR",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      },
+      {
+        "text": "UA UA",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      },
+      {
+        "text": "CONSULTATION",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      }
+    ],
+    "button": [
+      {
+        "text": "CONSULTATION",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      },
+      {
+        "text": "INVEST IN SON DAVEN",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "DOWNLOAD THE PDF PRESENTATION",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(168, 148, 116)"
+      },
+      {
+        "text": "CONSULTATION",
+        "family": "KTF Metro Blueline",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(44, 40, 36)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(44, 40, 36)",
+      7844
+    ],
+    [
+      "rgb(168, 148, 116)",
+      7694
+    ],
+    [
+      "rgb(255, 255, 255)",
+      362
+    ],
+    [
+      "rgba(168, 148, 116, 0.5)",
+      70
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(44, 40, 36)",
+      42079
+    ],
+    [
+      "rgb(168, 148, 116)",
+      8545
+    ],
+    [
+      "rgba(0, 0, 0, 0.1)",
+      117
+    ],
+    [
+      "rgb(0, 0, 0)",
+      59
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --_colors---base-0--100": "#a89474",
+    ":root --_colors---base-1000--100": "#2c2824",
+    ":root --_colors---base-1000--50": "#2c282480",
+    ":root --_colors---additional--success": "#1ba64b",
+    ":root --_colors---additional--alert": "#ffa800",
+    ":root --_colors---additional--error": "#e23d3d",
+    ":root --_colors---white--0": "#0000",
+    ":root --_colors---base-1000--10": "#2c28241a",
+    ":root --_colors---base-0--50": "#a8947480",
+    ":root --_colors---base-0--10": "#a894741a",
+    ":root --_colors---white--60": "#fff9",
+    ":root --_colors---white--20": "#fff3"
+  },
+  "headings": [
+    "H1: INVESTMENT PROJECT",
+    "H2: UP TO 10%",
+    "H2: UP TO 30%",
+    "H2: RESORT DESIGN HOTEL IN YAREMCHE",
+    "H2: PROLOGUE",
+    "H2: SON DAVEN",
+    "H2: WHERE THE MOUNTAINS SPEAK",
+    "H2: WATERFALL BREAKDOWN",
+    "H2: PARK OF LEGENDS “GEDZO”",
+    "H2: HUTSULSHCHYNA (RESTAURANT AND ARCHITECTURAL MONUMENT)",
+    "H2: DOVBUCHA ROCKS",
+    "H2: PARK “CARPATHIANS IN MINIATURE”",
+    "H2: HUTSUL SOUVENIR MARKET",
+    "H1: 6min.",
+    "H1: 5min.",
+    "H1: 7min.",
+    "H1: 31min.",
+    "H1: 15min.",
+    "H2: UNIQUENESS",
+    "H2: CONSTRUCTION TIMELINE",
+    "H2: APARTMENTS",
+    "H2: FINANCIAL INDICATORS",
+    "H1: (?)",
+    "H2: OUR FORECAST"
+  ],
+  "navLabels": [
+    "MENU MENU",
+    "AEROTOUR AEROTOUR",
+    "UA UA",
+    "CONSULTATION"
+  ],
+  "ctaLabels": [
+    "CONSULTATION",
+    "INVEST IN SON DAVEN",
+    "DOWNLOAD THE PDF PRESENTATION",
+    "INQUIRE ABOUT PRICING",
+    "[ X X ]"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "432x270",
+      "1440x1800",
+      "1440x1800",
+      "1440x1020",
+      "1440x1998",
+      "1440x1224",
+      "1440x900",
+      "0x0",
+      "1440x1051",
+      "1440x1020",
+      "1440x600",
+      "1440x2045",
+      "1440x960",
+      "1440x900",
+      "1440x900",
+      "0x0"
+    ],
+    "videos": 3,
+    "svgs": 172,
+    "images": 78
+  },
+  "url": "https://sondaven.com/en",
+  "finalUrl": "https://sondaven.com/en",
+  "capturedAt": "2026-12-11T10:07:30.725Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 33203,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1900,
+    3800,
+    5701,
+    7601,
+    9501,
+    11401,
+    13301,
+    15201,
+    17102,
+    19002,
+    20902,
+    22802,
+    24702,
+    26602,
+    28503,
+    30403,
+    32303
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3357_KTFMetro-Blueline.otf",
+    "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3354_KTFMetro-Roman.otf"
+  ]
+}

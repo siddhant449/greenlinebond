@@ -1,0 +1,580 @@
+{
+  "title": "Strategies for Squeeze-out - FineWoodworking",
+  "description": "Expert tips and tricks for cleaning up glue",
+  "generator": null,
+  "themeColor": "#FFFFFF",
+  "lang": "en-US",
+  "htmlClass": "no-js finewoodworking user-level- wf-merriweather-i4-active wf-robotocondensed-n7-active wf-merriweather-n7-active wf-robotocondensed-n4-active wf-merriweather-i7-active wf-merriweather-n4-active wf-a",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(36, 33, 33)",
+    "family": "merriweather, Georgia, serif"
+  },
+  "fontsByCharacters": [
+    [
+      "merriweather",
+      13496
+    ],
+    [
+      "roboto-condensed",
+      2679
+    ],
+    [
+      "Arial",
+      708
+    ],
+    [
+      "arial",
+      638
+    ],
+    [
+      "roboto",
+      126
+    ],
+    [
+      "ff-enzo-web",
+      27
+    ],
+    [
+      "Roboto",
+      12
+    ]
+  ],
+  "loadedFontFaces": [
+    "merriweather 700 normal",
+    "merriweather 400 normal",
+    "merriweather 400 italic",
+    "merriweather 700 italic",
+    "roboto-condensed 400 normal",
+    "roboto-condensed 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Strategies for Squeeze-out",
+        "family": "merriweather",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "48.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "UP NEXT",
+        "family": "roboto-condensed",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "23.994px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(85, 85, 85)"
+      },
+      {
+        "text": "DISCUSSION FORUM",
+        "family": "roboto-condensed",
+        "weight": "600",
+        "size": "30px",
+        "lineHeight": "39.99px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(85, 85, 85)"
+      },
+      {
+        "text": "Get the latest from Fine Woodworking Magazine",
+        "family": "merriweather",
+        "weight": "700",
+        "size": "36px",
+        "lineHeight": "47.988px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Recent Posts and Replies",
+        "family": "roboto-condensed",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(74, 74, 74)"
+      },
+      {
+        "text": "#327-Jan/Feb 2027",
+        "family": "roboto-condensed",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "19.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "#326-Tools & Shops 2027",
+        "family": "roboto-condensed",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "19.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "#325-October/November 2026",
+        "family": "roboto-condensed",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "19.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "#324-September 2026",
+        "family": "roboto-condensed",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "19.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "#323-May/June 2026",
+        "family": "roboto-condensed",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "19.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Featured Workshop",
+        "family": "roboto-condensed",
+        "weight": "600",
+        "size": "22px",
+        "lineHeight": "29.326px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 85, 85)"
+      },
+      {
+        "text": "Featured Projects & Plans",
+        "family": "roboto-condensed",
+        "weight": "600",
+        "size": "22px",
+        "lineHeight": "29.326px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 85, 85)"
+      },
+      {
+        "text": "Related Stories",
+        "family": "roboto-condensed",
+        "weight": "600",
+        "size": "22px",
+        "lineHeight": "29.326px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 85, 85)"
+      },
+      {
+        "text": "Woodtek table saw",
+        "family": "merriweather",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "23.94px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Synopis: Squeeze-out is inevitable. And if your philosophy, like Tim Rousseau’s, is to err",
+        "family": "merriweather",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "I’ve been teaching furniture making for more than 15 years. I’m a fairly relaxed person, s",
+        "family": "merriweather",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "When I learned to make furniture, the emphasis was placed on not using too much glue. As t",
+        "family": "merriweather",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "Three approaches For panels. Panel glue-ups offer some latitude because they are accessibl",
+        "family": "merriweather",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Fine Woodworking",
+        "family": "roboto-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "21.328px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "Subscribe",
+        "family": "roboto-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Projects & Plans",
+        "family": "roboto",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "21.328px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "How-To",
+        "family": "roboto",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "21.328px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      }
+    ],
+    "button": [
+      {
+        "text": "SEARCH",
+        "family": "ff-enzo-web",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "18.662px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(36, 33, 33)"
+      },
+      {
+        "text": "Subscribe",
+        "family": "roboto-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Log In",
+        "family": "Roboto",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 85, 85)"
+      },
+      {
+        "text": "SUBMIT",
+        "family": "roboto-condensed",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(36, 33, 33)",
+      13028
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1608
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1383
+    ],
+    [
+      "rgb(85, 85, 85)",
+      575
+    ],
+    [
+      "rgb(74, 74, 74)",
+      356
+    ],
+    [
+      "rgb(114, 119, 124)",
+      200
+    ],
+    [
+      "rgb(230, 156, 59)",
+      79
+    ],
+    [
+      "rgb(67, 105, 117)",
+      77
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgba(0, 0, 0, 0.4)",
+      1296
+    ],
+    [
+      "rgb(246, 246, 246)",
+      982
+    ],
+    [
+      "rgb(66, 59, 53)",
+      951
+    ],
+    [
+      "rgb(215, 207, 190)",
+      838
+    ],
+    [
+      "rgb(239, 239, 239)",
+      759
+    ],
+    [
+      "rgb(229, 228, 211)",
+      721
+    ],
+    [
+      "rgb(255, 255, 255)",
+      693
+    ],
+    [
+      "rgb(0, 0, 0)",
+      363
+    ],
+    [
+      "rgb(226, 226, 226)",
+      351
+    ],
+    [
+      "rgb(87, 66, 53)",
+      160
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --wp--preset--color--black": "#000000",
+    ":root --wp--preset--color--cyan-bluish-gray": "#abb8c3",
+    ":root --wp--preset--color--white": "#ffffff",
+    ":root --wp--preset--color--pale-pink": "#f78da7",
+    ":root --wp--preset--color--vivid-red": "#cf2e2e",
+    ":root --wp--preset--color--luminous-vivid-orange": "#ff6900",
+    ":root --wp--preset--color--luminous-vivid-amber": "#fcb900",
+    ":root --wp--preset--color--light-green-cyan": "#7bdcb5",
+    ":root --wp--preset--color--vivid-green-cyan": "#00d084",
+    ":root --wp--preset--color--pale-cyan-blue": "#8ed1fc",
+    ":root --wp--preset--color--vivid-cyan-blue": "#0693e3",
+    ":root --wp--preset--color--vivid-purple": "#9b51e0",
+    ":root --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%)",
+    ":root --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%)",
+    ":root --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+    ":root --wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+    ":root --wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+    ":root --wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%",
+    ":root --wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 10",
+    ":root --wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) ",
+    ":root --wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+    ":root --wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+    ":root --wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+    ":root --wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--outlined": "6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1)",
+    ":root --wp--preset--shadow--crisp": "6px 6px 0px rgba(0, 0, 0, 1)",
+    ":root --account-panel-color-black": "#000",
+    ":root --account-panel-color-white": "#fff",
+    ":root --account-panel-color-bg-button-primary-rest": "#21272C",
+    ":root --account-panel-color-bg-button-primary-hover": "#2e363d",
+    ":root --account-panel-color-bg-error": "#f2d0d0",
+    ":root --account-panel-color-bg-info": "#F5F5F5",
+    ":root --account-panel-color-border-alert": "#B2AAAA",
+    ":root --account-panel-color-border-button-ghost-rest": "#bbb5b5",
+    ":root --account-panel-color-border-button-ghost-hover": "#212121",
+    ":root --account-panel-color-border-info": "#dee2e6",
+    ":root --account-panel-color-border-error": "#f2d0d0",
+    ":root --account-panel-color-border-divider": "#DFDFDF",
+    ":root --account-panel-color-label": "#6C6B6B",
+    ":root --account-panel-color-link-rest": "#14161a",
+    ":root --account-panel-color-link-hover": "#054580",
+    ":root --account-panel-color-text-button-ghost": "#555",
+    ":root --account-panel-color-text-button-primary-rest": "#fff",
+    ":root --account-panel-color-text-alert": "#BA2020",
+    ":root --gallery-modal-button-bg-color-rest": "#fff",
+    ":root --gallery-modal-button-bg-color-disabled": "#ddd",
+    ":root --gallery-modal-button-bg-color-hover": "rgba(0, 0, 0, 0.1)",
+    ":root --gallery-modal-button-border-color-rest": "#555",
+    ":root --gallery-modal-button-border-color-hover": "#555",
+    ":root --gallery-modal-button-border-color-disabled": "#555"
+  },
+  "headings": [
+    "H1: Strategies for Squeeze-out",
+    "H2: Fine Woodworking Forums",
+    "H1: UP NEXT",
+    "H1: DISCUSSION FORUM",
+    "H2: Recent Posts and Replies",
+    "H1: Get the latest from Fine Woodworking Magazine",
+    "H2: #327-Jan/Feb 2027",
+    "H2: #326-Tools & Shops 2027",
+    "H2: #325-October/November 2026",
+    "H2: #324-September 2026",
+    "H2: #323-May/June 2026"
+  ],
+  "navLabels": [
+    "Fine Woodworking",
+    "Subscribe",
+    "Projects & Plans",
+    "How-To",
+    "Shop Tips",
+    "Tools & Materials",
+    "Videos",
+    "Magazine",
+    "Video Workshops",
+    "Project Guides",
+    "More",
+    "Log In"
+  ],
+  "ctaLabels": [
+    "SEARCH",
+    "Subscribe",
+    "Log In",
+    "SUBMIT",
+    "View 1 comment",
+    "Become a Member Today",
+    "View More",
+    "Create Post",
+    "Sign Up",
+    "Learn More",
+    "Buy Now",
+    "GO",
+    "More AIM Sites []",
+    "Accept Settings & Close"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 35,
+    "images": 42
+  },
+  "url": "https://www.finewoodworking.com/2016/09/29/strategies-for-squeeze-out",
+  "finalUrl": "https://www.finewoodworking.com/2016/09/29/strategies-for-squeeze-out",
+  "capturedAt": "2026-12-11T12:08:47.369Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7014,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1210,
+    2419,
+    3668,
+    4891,
+    6114
+  ],
+  "fontFiles": [
+    "https://use.typekit.net/af/59af34/000000000000000000014a3d/27/l",
+    "https://use.typekit.net/af/0de5aa/00000000000000003b9ad062/27/l",
+    "https://use.typekit.net/af/dacbbb/000000000000000000014a3f/27/l",
+    "https://use.typekit.net/af/fb2975/00000000000000003b9ad05c/27/l",
+    "https://use.typekit.net/af/143f81/000000000000000000014a40/27/l",
+    "https://use.typekit.net/af/5e5e35/000000000000000000014a3e/27/l",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "title": "Chorley Builders | Extensions & Renovations | DC Carpentry",
+  "description": "Family-run builders in Chorley. House extensions, wall and chimney breast removals, kitchens and bespoke staircases across Lancashire. Free site visit.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en-GB",
+  "htmlClass": "js",
+  "body": {
+    "background": "rgb(244, 241, 233)",
+    "color": "rgb(52, 54, 49)",
+    "family": "Satoshi, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Satoshi",
+      12063
+    ]
+  ],
+  "loadedFontFaces": [
+    "Satoshi 400 normal",
+    "Satoshi 500 normal",
+    "Satoshi 700 normal",
+    "Satoshi 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Building & Renovation Specialists Across Chorley & Lancashire",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "73.6px",
+        "lineHeight": "73.6px",
+        "letterSpacing": "-3.312px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Everything your house needs, from one team",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "56px",
+        "lineHeight": "57.12px",
+        "letterSpacing": "-2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "Love where you live, but running out of room?",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "56px",
+        "lineHeight": "57.12px",
+        "letterSpacing": "-2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "See the whole build, not just the finish",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "56px",
+        "lineHeight": "57.12px",
+        "letterSpacing": "-2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "Why Choose Us?",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "56px",
+        "lineHeight": "57.12px",
+        "letterSpacing": "-2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "What our customers say",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "56px",
+        "lineHeight": "57.12px",
+        "letterSpacing": "-2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "Builders in Chorley, and right across Lancashire",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "56px",
+        "lineHeight": "57.12px",
+        "letterSpacing": "-2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Home Extensions",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "31.2px",
+        "lineHeight": "31.824px",
+        "letterSpacing": "-0.9984px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "Loft Conversions",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "21.12px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.67584px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "Garage Conversions",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "21.12px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.67584px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "Structural Wall Removal",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "21.12px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.67584px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "CRAFTING UNIQUE SPACES",
+        "family": "Satoshi",
+        "weight": "700",
+        "size": "12.16px",
+        "lineHeight": "19.456px",
+        "letterSpacing": "1.824px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.72)"
+      },
+      {
+        "text": "Whether you’re planning a home extension, full renovation, loft conversion or structural a",
+        "family": "Satoshi",
+        "weight": "400",
+        "size": "18.56px",
+        "lineHeight": "29.696px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.8)"
+      },
+      {
+        "text": "As a family-run business, we combine skilled craftsmanship with professional project manag",
+        "family": "Satoshi",
+        "weight": "400",
+        "size": "17.6px",
+        "lineHeight": "28.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "From planning and building regulations through to the final finishing touches, we take car",
+        "family": "Satoshi",
+        "weight": "400",
+        "size": "17.6px",
+        "lineHeight": "28.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Home",
+        "family": "Satoshi",
+        "weight": "500",
+        "size": "15.2px",
+        "lineHeight": "24.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 54, 49)"
+      },
+      {
+        "text": "About",
+        "family": "Satoshi",
+        "weight": "500",
+        "size": "15.2px",
+        "lineHeight": "24.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(79, 81, 74)"
+      },
+      {
+        "text": "Projects",
+        "family": "Satoshi",
+        "weight": "500",
+        "size": "15.2px",
+        "lineHeight": "24.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(79, 81, 74)"
+      },
+      {
+        "text": "Reviews",
+        "family": "Satoshi",
+        "weight": "500",
+        "size": "15.2px",
+        "lineHeight": "24.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(79, 81, 74)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Services",
+        "family": "Satoshi",
+        "weight": "500",
+        "size": "15.2px",
+        "lineHeight": "24.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(79, 81, 74)"
+      },
+      {
+        "text": "Free quote",
+        "family": "Satoshi",
+        "weight": "500",
+        "size": "14.72px",
+        "lineHeight": "23.552px",
+        "letterSpacing": "-0.17664px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "View our services",
+        "family": "Satoshi",
+        "weight": "500",
+        "size": "15.52px",
+        "lineHeight": "24.832px",
+        "letterSpacing": "-0.18624px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(52, 76, 58)"
+      },
+      {
+        "text": "Get a free quote",
+        "family": "Satoshi",
+        "weight": "500",
+        "size": "15.52px",
+        "lineHeight": "24.832px",
+        "letterSpacing": "-0.18624px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(52, 54, 49)",
+      9404
+    ],
+    [
+      "rgb(79, 81, 74)",
+      727
+    ],
+    [
+      "rgba(255, 255, 255, 0.66)",
+      588
+    ],
+    [
+      "rgb(52, 76, 58)",
+      556
+    ],
+    [
+      "rgb(255, 255, 255)",
+      301
+    ],
+    [
+      "rgba(255, 255, 255, 0.78)",
+      223
+    ],
+    [
+      "rgba(255, 255, 255, 0.8)",
+      201
+    ],
+    [
+      "rgba(255, 255, 255, 0.9)",
+      41
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      5009
+    ],
+    [
+      "rgb(220, 227, 216)",
+      2657
+    ],
+    [
+      "rgb(244, 241, 233)",
+      2007
+    ],
+    [
+      "rgb(52, 54, 49)",
+      1426
+    ],
+    [
+      "rgb(52, 76, 58)",
+      1320
+    ],
+    [
+      "rgb(216, 203, 183)",
+      1034
+    ],
+    [
+      "rgba(255, 255, 255, 0.1)",
+      12
+    ],
+    [
+      "rgba(255, 255, 255, 0.18)",
+      6
+    ],
+    [
+      "rgba(52, 76, 58, 0.09)",
+      6
+    ],
+    [
+      "rgba(255, 255, 255, 0.94)",
+      6
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --cc-ink": "#14161a",
+    ":root --cc-green": "#344c3a",
+    ":root --cc-forest": "#2e432f",
+    ":root --cc-sage": "#dfe5dc",
+    ":root --cc-sand": "#e8e2d4",
+    ":root --cc-paper": "#f2f1ed",
+    ":root --cc-deep": "#14161a",
+    ":root --cc-on-deep": "#ffffff",
+    ":root --ink": "#343631",
+    ":root --ink-2": "#4F514A",
+    ":root --ink-3": "#5F6159",
+    ":root --paper": "#F4F1E9",
+    ":root --paper-2": "#DCE3D8",
+    ":root --white": "#FFFFFF",
+    ":root --line": "rgba(52,54,49,.10)",
+    ":root --line-2": "rgba(52,54,49,.18)",
+    ":root --shadow": "0 1px 2px rgba(20,22,26,.04), 0 10px 30px -14px rgba(20,22,26,.14)",
+    ":root --shadow-lg": "0 2px 6px rgba(20,22,26,.05), 0 30px 70px -28px rgba(20,22,26,.30)",
+    ":root --brand": "#344C3A",
+    ":root --brand-2": "#829A80",
+    ":root --brand-tint": "#DCE3D8",
+    ":root --sand": "#D8CBB7"
+  },
+  "headings": [
+    "H1: Building & Renovation Specialists Across Chorley & Lancashire",
+    "H2: Everything your house needs, from one team",
+    "H2: Love where you live, but running out of room?",
+    "H2: See the whole build, not just the finish",
+    "H2: Why Choose Us?",
+    "H2: What our customers say",
+    "H2: Builders in Chorley, and right across Lancashire",
+    "H2: Questions people ask us",
+    "H2: Discover who we are, how we work, and why homeowners across Lancashire trust us with their home.",
+    "H2: Got a project in mind?"
+  ],
+  "navLabels": [
+    "Home",
+    "About",
+    "Projects",
+    "Reviews",
+    "Areas",
+    "Contact",
+    "01257 543082",
+    "Free quote"
+  ],
+  "ctaLabels": [
+    "Services",
+    "Free quote",
+    "View our services",
+    "Get a free quote",
+    "Book a site visit",
+    "Book a free site visit",
+    "See all our projects",
+    "Read our reviews",
+    "See every area we cover",
+    "About us",
+    "Call 01257 543082",
+    "WhatsApp us",
+    "Accept analytics",
+    "Essential only"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": true,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 38,
+    "images": 19
+  },
+  "url": "https://dcspaces.co.uk/",
+  "finalUrl": "https://dcspaces.co.uk/",
+  "capturedAt": "2026-12-11T19:10:53.223Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 11310,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    859,
+    1718,
+    2578,
+    3437,
+    4296,
+    5155,
+    6014,
+    6873,
+    7733,
+    8592,
+    9451,
+    10310
+  ],
+  "fontFiles": [
+    "https://dcspaces.co.uk/wp-content/plugins/dcc-core/assets/fonts/satoshi-400.woff2",
+    "https://dcspaces.co.uk/wp-content/plugins/dcc-core/assets/fonts/satoshi-900.woff2",
+    "https://dcspaces.co.uk/wp-content/plugins/dcc-core/assets/fonts/satoshi-500.woff2",
+    "https://dcspaces.co.uk/wp-content/plugins/dcc-core/assets/fonts/satoshi-700.woff2"
+  ]
+}

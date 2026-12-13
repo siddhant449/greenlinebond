@@ -1,0 +1,434 @@
+{
+  "title": "Luxury Custom Home Builder, Eastern Townships | Désourdy",
+  "description": "General contractor based in Bromont, Québec. Désourdy builds, renovates and expands high-end custom homes in the Eastern Townships, alongside your architect.",
+  "generator": "Astro v5.6.1",
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "is-first-loaded is-ready swup-enabled is-font-loaded lenis",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(20, 20, 21)",
+    "family": "\"GT America\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "GT America",
+      2766
+    ]
+  ],
+  "loadedFontFaces": [
+    "GT America 900 normal",
+    "GT America 500 normal",
+    "GT America 400 normal",
+    "GT America 300 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Désourdy Construction",
+        "family": "GT America",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Specializing in residential construction, Désourdy creates sustainable homes that combine ",
+        "family": "GT America",
+        "weight": "300",
+        "size": "42px",
+        "lineHeight": "50.4px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Nos réalisations",
+        "family": "GT America",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Explore our projects",
+        "family": "GT America",
+        "weight": "900",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-0.64px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "The art of building Unique homes",
+        "family": "GT America",
+        "weight": "900",
+        "size": "47.9952px",
+        "lineHeight": "47.9952px",
+        "letterSpacing": "-0.64px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Your vision, our mission",
+        "family": "GT America",
+        "weight": "900",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-0.64px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "A history of trust and knowledge",
+        "family": "GT America",
+        "weight": "900",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-0.64px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "MaisonArt 02",
+        "family": "GT America",
+        "weight": "900",
+        "size": "14px",
+        "lineHeight": "19.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Wilson 01",
+        "family": "GT America",
+        "weight": "900",
+        "size": "14px",
+        "lineHeight": "19.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "New construction",
+        "family": "GT America",
+        "weight": "300",
+        "size": "24px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Complete renovation",
+        "family": "GT America",
+        "weight": "300",
+        "size": "24px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "2024 New house",
+        "family": "GT America",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "19.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "2026 New House",
+        "family": "GT America",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "19.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Be inspired by homes designed to stand the test of time, combining design, quality and dur",
+        "family": "GT America",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Immerse yourself in the built environment as much as in the natural one, find inspiration ",
+        "family": "GT America",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Gallery",
+        "family": "GT America",
+        "weight": "300",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Projects",
+        "family": "GT America",
+        "weight": "300",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Services",
+        "family": "GT America",
+        "weight": "300",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "About",
+        "family": "GT America",
+        "weight": "300",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Contact",
+        "family": "GT America",
+        "weight": "300",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 21)"
+      },
+      {
+        "text": "Close contact window",
+        "family": "GT America",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 236, 232)"
+      },
+      {
+        "text": "Copy phone number",
+        "family": "GT America",
+        "weight": "100",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 236, 232)"
+      },
+      {
+        "text": "Copy email address",
+        "family": "GT America",
+        "weight": "100",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 236, 232)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(20, 20, 21)",
+      2441
+    ],
+    [
+      "rgb(241, 236, 232)",
+      282
+    ],
+    [
+      "rgb(255, 255, 255)",
+      43
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(20, 20, 21)",
+      4806
+    ],
+    [
+      "rgb(241, 236, 232)",
+      1260
+    ],
+    [
+      "rgb(255, 255, 255)",
+      145
+    ],
+    [
+      "rgba(20, 20, 21, 0.1)",
+      3
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --cc-bg": "#fff",
+    ":root --cc-primary-color": "#2c2f31",
+    ":root --cc-secondary-color": "#5e6266",
+    ":root --cc-btn-primary-bg": "#30363c",
+    ":root --cc-btn-primary-color": "#fff",
+    ":root --cc-btn-primary-hover-bg": "#000",
+    ":root --cc-btn-primary-hover-color": "#fff",
+    ":root --cc-btn-secondary-bg": "#eaeff2",
+    ":root --cc-btn-secondary-hover-bg": "#d4dae0",
+    ":root --cc-btn-secondary-hover-color": "#000",
+    ":root --cc-btn-secondary-hover-border-color": "#d4dae0",
+    ":root --cc-separator-border-color": "#f0f4f7",
+    ":root --cc-toggle-off-bg": "#667481",
+    ":root --cc-toggle-on-knob-bg": "#fff",
+    ":root --cc-toggle-readonly-bg": "#d5dee2",
+    ":root --cc-toggle-readonly-knob-bg": "#fff",
+    ":root --cc-cookie-category-block-bg": "#f0f4f7",
+    ":root --cc-cookie-category-block-border": "#f0f4f7",
+    ":root --cc-cookie-category-block-hover-bg": "#e9eff4",
+    ":root --cc-cookie-category-block-hover-border": "#e9eff4",
+    ":root --cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+    ":root --cc-overlay-bg": "#000000a6",
+    ":root --cc-footer-border-color": "#e4eaed"
+  },
+  "headings": [
+    "H1: Désourdy Construction",
+    "H2: Specializing in residential construction, Désourdy creates sustainable homes that combine quality, innovation,",
+    "H2: Nos réalisations",
+    "H2: Explore our projects",
+    "H2: The art of building Unique homes",
+    "H2: Your vision, our mission",
+    "H2: A history of trust and knowledge"
+  ],
+  "navLabels": [
+    "Gallery",
+    "Projects",
+    "Services",
+    "About"
+  ],
+  "ctaLabels": [
+    "Contact",
+    "Close contact window",
+    "Copy phone number",
+    "Copy email address",
+    "Copy postal address",
+    "PLAY",
+    "ABOUT US",
+    "DISCOVER",
+    "GALLERY",
+    "SERVICES",
+    "Cookies preferences"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": true,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 11,
+    "images": 14
+  },
+  "url": "https://www.constructiondesourdy.com/en/",
+  "finalUrl": "https://www.constructiondesourdy.com/en",
+  "capturedAt": "2026-12-11T09:40:04.654Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8772,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    787,
+    1574,
+    2362,
+    3149,
+    3936,
+    4723,
+    5510,
+    6298,
+    7085,
+    7872
+  ],
+  "fontFiles": [
+    "https://www.constructiondesourdy.com/fonts/GT-America-Standard-Light.woff2",
+    "https://www.constructiondesourdy.com/fonts/GT-America-Standard-Regular.woff2",
+    "https://www.constructiondesourdy.com/fonts/GT-America-Extended-Black.woff2",
+    "https://www.constructiondesourdy.com/fonts/GT-America-Standard-Medium.woff2"
+  ]
+}

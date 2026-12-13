@@ -1,0 +1,301 @@
+{
+  "title": "Modus Fōrma | A boutique architecture and urban design studio",
+  "description": "Modus Forma is a boutique architecture and urban design studio based in Melbourne, Australia.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "NeueHaasGrotesk, \"NeueHaasGrotesk Fallback\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "NeueHaasGrotesk",
+      1334
+    ]
+  ],
+  "loadedFontFaces": [
+    "NeueHaasGrotesk 400 normal",
+    "NeueHaasGrotesk 700 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [
+      {
+        "text": "Modus Fōrma acknowledges the Traditional Custodians of Country where we work; the Wurundje",
+        "family": "NeueHaasGrotesk",
+        "weight": "700",
+        "size": "25px",
+        "lineHeight": "29px",
+        "letterSpacing": "-0.25px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Modus Fōrma acknowledges the Traditional Custodians of Country where we work; the Wurundje",
+        "family": "NeueHaasGrotesk",
+        "weight": "700",
+        "size": "25px",
+        "lineHeight": "29px",
+        "letterSpacing": "-0.25px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "20:36:53 AEST Friday 11 Dec 2026",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(187, 187, 187)"
+      },
+      {
+        "text": "Little Palmerston Street House",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Residential",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(187, 187, 187)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Modus Fōrma",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 89, 255)"
+      },
+      {
+        "text": "Explore",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(187, 187, 187)"
+      },
+      {
+        "text": "Projects",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(187, 187, 187)"
+      },
+      {
+        "text": "Journal",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(187, 187, 187)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Continue to Website",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Little Palmerston Street House",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Walter Gropius Bathroom Competition",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Ison Road",
+        "family": "NeueHaasGrotesk",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      1196
+    ],
+    [
+      "rgb(187, 187, 187)",
+      127
+    ],
+    [
+      "rgb(0, 89, 255)",
+      11
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgba(234, 253, 45, 0.95)",
+      1296
+    ],
+    [
+      "rgb(75, 84, 55)",
+      385
+    ],
+    [
+      "rgb(68, 39, 32)",
+      323
+    ],
+    [
+      "rgb(65, 66, 60)",
+      282
+    ],
+    [
+      "rgb(45, 45, 45)",
+      282
+    ],
+    [
+      "rgb(164, 150, 140)",
+      265
+    ],
+    [
+      "rgb(234, 253, 45)",
+      217
+    ],
+    [
+      "rgb(61, 57, 49)",
+      146
+    ],
+    [
+      "rgb(159, 146, 139)",
+      146
+    ],
+    [
+      "rgb(255, 255, 255)",
+      58
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [],
+  "navLabels": [
+    "Modus Fōrma",
+    "Explore",
+    "Projects",
+    "Journal",
+    "Origin",
+    "Contact"
+  ],
+  "ctaLabels": [
+    "Continue to Website",
+    "Little Palmerston Street House",
+    "Walter Gropius Bathroom Competition",
+    "Ison Road",
+    "Subscribe"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 66,
+    "images": 7
+  },
+  "url": "https://www.modusforma.com.au/",
+  "finalUrl": "https://www.modusforma.com.au/",
+  "capturedAt": "2026-12-11T09:36:54.246Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 4451,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    710,
+    1420,
+    2131,
+    2841,
+    3551
+  ],
+  "fontFiles": [
+    "https://www.modusforma.com.au/_next/static/media/NeueHaasGroteskText_75Bold_Web-s.p.356f93bc.woff2",
+    "https://www.modusforma.com.au/_next/static/media/NeueHaasGroteskText_65Medium_Web-s.p.cf72e8d9.woff2"
+  ]
+}

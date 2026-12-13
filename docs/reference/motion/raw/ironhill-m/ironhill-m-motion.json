@@ -1,0 +1,462 @@
+{
+  "url": "https://ironhill.au/",
+  "finalUrl": "https://ironhill.au/",
+  "title": "Ironhill | A place the maps don’t show",
+  "capturedAt": "2026-12-11T13:46:27.335Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "video": {
+    "file": "ironhill-m.mp4",
+    "seconds": 75.1,
+    "frames": 1822
+  },
+  "phases": {
+    "load": [
+      0,
+      20.1
+    ],
+    "scroll": [
+      20.1,
+      65.2
+    ],
+    "hover": [
+      66.8,
+      69.1
+    ],
+    "menu": [
+      70.5,
+      75.1
+    ]
+  },
+  "timeline": [
+    {
+      "t": 2.01,
+      "event": "recording-started"
+    },
+    {
+      "t": 2.53,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 2.82,
+      "event": "window-load"
+    },
+    {
+      "t": 19.24,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 20.13,
+      "event": "scroll-started",
+      "pageHeight": 15879,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 25.38,
+      "event": "scroll-position",
+      "y": 1305
+    },
+    {
+      "t": 28.91,
+      "event": "scroll-position",
+      "y": 2610
+    },
+    {
+      "t": 32.47,
+      "event": "scroll-position",
+      "y": 3915
+    },
+    {
+      "t": 36.07,
+      "event": "scroll-position",
+      "y": 5220
+    },
+    {
+      "t": 39.86,
+      "event": "scroll-position",
+      "y": 6525
+    },
+    {
+      "t": 43.37,
+      "event": "scroll-position",
+      "y": 7830
+    },
+    {
+      "t": 46.91,
+      "event": "scroll-position",
+      "y": 9135
+    },
+    {
+      "t": 50.44,
+      "event": "scroll-position",
+      "y": 10440
+    },
+    {
+      "t": 54.35,
+      "event": "scroll-position",
+      "y": 11745
+    },
+    {
+      "t": 58.23,
+      "event": "scroll-position",
+      "y": 13050
+    },
+    {
+      "t": 62.4,
+      "event": "scroll-position",
+      "y": 14355
+    },
+    {
+      "t": 65.24,
+      "event": "scroll-ended",
+      "y": 15035,
+      "pageHeight": 15879
+    },
+    {
+      "t": 66.83,
+      "event": "back-at-top"
+    },
+    {
+      "t": 67.65,
+      "event": "hover",
+      "target": "button: Toggle main menu"
+    },
+    {
+      "t": 70.46,
+      "event": "menu-click",
+      "label": ""
+    },
+    {
+      "t": 74.82,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "linearMove",
+          "duration": 2000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.line-inner",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "linearMove",
+          "duration": 2000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.line-inner",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "linearMove",
+          "duration": 2000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.line-inner",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 24,
+    "splitTextHint": 3
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Toggle main menu",
+      "changed": {},
+      "transition": "opacity 0.3s",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": {
+    "label": "",
+    "animations": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "linearMove",
+          "duration": 2000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.line-inner",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.33, 1, 0.68, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.65, 0, 0.35, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease-in-out",
+          6
+        ],
+        [
+          "ease",
+          3
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          9
+        ],
+        [
+          ".5s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "2s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "linearMove"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "power3.inOut",
+          58
+        ],
+        [
+          "power2.inOut",
+          27
+        ],
+        [
+          "power2.InOut",
+          19
+        ],
+        [
+          "power2.out",
+          14
+        ],
+        [
+          "power3.out",
+          11
+        ],
+        [
+          "none",
+          3
+        ],
+        [
+          "power2.in",
+          2
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "1",
+          27
+        ],
+        [
+          "1.1",
+          18
+        ],
+        [
+          ".6",
+          15
+        ],
+        [
+          ".5",
+          13
+        ],
+        [
+          "2",
+          6
+        ],
+        [
+          "1.2",
+          6
+        ],
+        [
+          ".3",
+          5
+        ],
+        [
+          "1.4",
+          4
+        ],
+        [
+          ".8",
+          4
+        ],
+        [
+          ".18",
+          4
+        ],
+        [
+          ".22",
+          4
+        ],
+        [
+          ".4",
+          3
+        ]
+      ],
+      "staggers": [
+        [
+          ".05",
+          6
+        ],
+        [
+          ".3",
+          6
+        ],
+        [
+          ".65",
+          5
+        ],
+        [
+          ".5",
+          4
+        ],
+        [
+          ".08",
+          3
+        ],
+        [
+          ".15",
+          3
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          "1",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "gsap",
+        "three"
+      ]
+    }
+  }
+}

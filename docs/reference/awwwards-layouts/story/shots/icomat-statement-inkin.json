@@ -1,0 +1,93 @@
+{
+ "url": "https://www.icomat.co.uk/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "How we operate",
+ "note": "word-by-word opacity scrub; ghost words rgba(248,248,248,.44) or opacity .2",
+ "scrollY": 3818,
+ "elements": [
+  {
+   "tag": "div",
+   "x": 0,
+   "y": 408,
+   "w": 1840,
+   "h": 1134,
+   "bg": "rgb(8, 8, 8)",
+   "flex": "column",
+   "gap": "29.3597px",
+   "pad": "0px 21.7479px"
+  },
+  {
+   "tag": "div",
+   "x": 22,
+   "y": 408,
+   "w": 381,
+   "h": 54,
+   "text": "How we operate.",
+   "font": "400 52.1951px/51.1512px LayGrotesk-Semibold",
+   "ls": "-0.521951px",
+   "color": "rgba(248, 248, 248, 0.44)"
+  },
+  {
+   "tag": "div",
+   "x": 412,
+   "y": 408,
+   "w": 1102,
+   "h": 54,
+   "text": "We build fully integrated factories for composite parts. Using proprietary hardware and software, we automate and control the entire process. From a roll of carbon fiber through a finished, painted, and",
+   "font": "400 52.1951px/51.1512px LayGrotesk-Semibold",
+   "ls": "-0.521951px",
+   "color": "rgb(207, 217, 224)"
+  },
+  {
+   "tag": "div",
+   "x": 1523,
+   "y": 516,
+   "w": -634,
+   "h": 54,
+   "text": "inspected product, including design and analysis.",
+   "font": "400 52.1951px/51.1512px LayGrotesk-Semibold",
+   "ls": "-0.521951px",
+   "color": "rgb(207, 217, 224)",
+   "opacity": "0.8358"
+  },
+  {
+   "tag": "div",
+   "x": 22,
+   "y": 654,
+   "w": 887,
+   "h": 887,
+   "radius": "10.874px"
+  },
+  {
+   "tag": "img",
+   "x": -111,
+   "y": 437,
+   "w": 1154,
+   "h": 1154,
+   "transform": "matrix(1.3, 0, 0, 1.3, 0, -84.3317)",
+   "media": "full-resolution-2.jpg%3Fauto%3Dformat%2Ccompress&w=1080&q=75",
+   "fit": "cover"
+  },
+  {
+   "tag": "div",
+   "x": 931,
+   "y": 654,
+   "w": 887,
+   "h": 887,
+   "radius": "10.874px"
+  },
+  {
+   "tag": "img",
+   "x": 798,
+   "y": 437,
+   "w": 1154,
+   "h": 1154,
+   "transform": "matrix(1.3, 0, 0, 1.3, 0, -84.3317)",
+   "media": "full-resolution-3.jpg%3Fauto%3Dformat%2Ccompress&w=1080&q=75",
+   "fit": "cover"
+  }
+ ]
+}

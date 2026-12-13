@@ -1,0 +1,387 @@
+{
+  "title": "Greenline Bond · Home page direction board",
+  "description": null,
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(245, 242, 233)",
+    "color": "rgb(26, 30, 25)",
+    "family": "Geist, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Geist",
+      17119
+    ],
+    [
+      "Geist Mono",
+      5244
+    ],
+    [
+      "Newsreader Display",
+      1325
+    ],
+    [
+      "Noto Serif Devanagari",
+      38
+    ]
+  ],
+  "loadedFontFaces": [
+    "Newsreader Display 200 800 normal",
+    "Newsreader Display 200 800 italic",
+    "Geist 100 900 normal",
+    "Geist Mono 100 900 normal",
+    "Noto Serif Devanagari 100 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "The seam.",
+        "family": "Newsreader Display",
+        "weight": "300",
+        "size": "132px",
+        "lineHeight": "121.44px",
+        "letterSpacing": "-5.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 30, 25)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Intro · Bonding, Bonded.",
+        "family": "Newsreader Display",
+        "weight": "300",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-1.62px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 30, 25)"
+      },
+      {
+        "text": "Hero · the seam stage",
+        "family": "Newsreader Display",
+        "weight": "300",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-1.62px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 30, 25)"
+      },
+      {
+        "text": "Header, menu, theme",
+        "family": "Newsreader Display",
+        "weight": "300",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-1.62px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 30, 25)"
+      },
+      {
+        "text": "Brand statement · ink-in",
+        "family": "Newsreader Display",
+        "weight": "300",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-1.62px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 30, 25)"
+      },
+      {
+        "text": "Story · the part between the parts",
+        "family": "Newsreader Display",
+        "weight": "300",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-1.62px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 30, 25)"
+      },
+      {
+        "text": "Range · a range you can keep in your head",
+        "family": "Newsreader Display",
+        "weight": "300",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-1.62px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 30, 25)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "PALETTE · GREEN HOLDS, GOLD TRAVELS AS LIGHT",
+        "family": "Geist Mono",
+        "weight": "500",
+        "size": "11px",
+        "lineHeight": "16.5px",
+        "letterSpacing": "0.88px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(88, 92, 82)"
+      },
+      {
+        "text": "TYPE · NEWSREADER DISPLAY 300 + ITALIC · GEIST · GEIST MONO · NOTO SERIF DEVANAGARI",
+        "family": "Geist Mono",
+        "weight": "500",
+        "size": "11px",
+        "lineHeight": "16.5px",
+        "letterSpacing": "0.88px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(88, 92, 82)"
+      },
+      {
+        "text": "MOTION · NAMED EASINGS (MERGED SPEC)",
+        "family": "Geist Mono",
+        "weight": "500",
+        "size": "11px",
+        "lineHeight": "16.5px",
+        "letterSpacing": "0.88px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(88, 92, 82)"
+      },
+      {
+        "text": "SECTION RHYTHM · LIGHT / DARK",
+        "family": "Geist Mono",
+        "weight": "500",
+        "size": "11px",
+        "lineHeight": "16.5px",
+        "letterSpacing": "0.88px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(88, 92, 82)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Paper and green are the two surfaces; gold is only ever the light at the joint. Greenline ",
+        "family": "Geist",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(58, 62, 55)"
+      },
+      {
+        "text": "The motion has one gesture. Parts arrive separately, close on a firm in-out curve (ease.jo",
+        "family": "Geist",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(58, 62, 55)"
+      },
+      {
+        "text": "Nothing wobbles, nothing glows for decoration, nothing is cartoon-bright. It should feel l",
+        "family": "Geist",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(58, 62, 55)"
+      }
+    ],
+    "nav": [],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(58, 62, 55)",
+      13714
+    ],
+    [
+      "rgb(26, 30, 25)",
+      4228
+    ],
+    [
+      "rgb(88, 92, 82)",
+      2581
+    ],
+    [
+      "rgb(197, 206, 194)",
+      787
+    ],
+    [
+      "rgb(125, 98, 36)",
+      727
+    ],
+    [
+      "rgb(245, 242, 233)",
+      516
+    ],
+    [
+      "rgb(212, 180, 106)",
+      510
+    ],
+    [
+      "rgb(238, 234, 223)",
+      251
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      4120
+    ],
+    [
+      "rgb(245, 242, 233)",
+      2580
+    ],
+    [
+      "rgb(31, 82, 51)",
+      881
+    ],
+    [
+      "rgb(234, 230, 219)",
+      821
+    ],
+    [
+      "rgb(20, 22, 19)",
+      419
+    ],
+    [
+      "rgb(235, 233, 228)",
+      328
+    ],
+    [
+      "rgb(252, 250, 244)",
+      126
+    ],
+    [
+      "rgba(245, 242, 233, 0.92)",
+      54
+    ],
+    [
+      "rgb(224, 233, 238)",
+      50
+    ],
+    [
+      "rgb(249, 235, 215)",
+      46
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --ground": "#F5F2E9",
+    ":root --surface": "#EAE6DB",
+    ":root --elevated": "#FCFAF4",
+    ":root --ink": "#1A1E19",
+    ":root --ink-2": "#585C52",
+    ":root --hairline": "#D8D1C2",
+    ":root --control": "#7F7A6C",
+    ":root --brand": "#1F5233",
+    ":root --brand-text": "#1F5233",
+    ":root --cta": "#1F5233",
+    ":root --cta-ink": "#F5F2E9",
+    ":root --band": "#1F5233",
+    ":root --band-ink": "#F5F2E9",
+    ":root --band-ink-2": "#C5CEC2",
+    ":root --accent": "#A07E34",
+    ":root --accent-text": "#7D6224",
+    ":root --band-label": "#D4B46A",
+    ":root --gold": "linear-gradient(100deg,#8C6E2C,#D4B46A 45%,#F1DFA4 55%,#AB883A)",
+    ":root --stage": "radial-gradient(120% 90% at 62% 42%,#1F5233 0%,#163a25 32%,#0E120F 78%)"
+  },
+  "headings": [
+    "H1: The seam.",
+    "H2: Intro · Bonding, Bonded.",
+    "H2: Hero · the seam stage",
+    "H2: Header, menu, theme",
+    "H2: Brand statement · ink-in",
+    "H2: Story · the part between the parts",
+    "H2: Range · a range you can keep in your head",
+    "H2: Selector · name the material",
+    "H2: Benefits · water, deadlines, termites",
+    "H2: Numbers · measured, not described",
+    "H2: Film · 51 tons a day looks like this",
+    "H2: How to use · clean, spread, join, press, tape",
+    "H2: Market · from Ahmedabad, outward",
+    "H2: News · workshop notes",
+    "H2: Closing CTA + footer · a joint takes two sides"
+  ],
+  "navLabels": [],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 11,
+    "images": 57
+  },
+  "url": "http://localhost:3000/research/direction/index.html",
+  "finalUrl": "http://localhost:3000/research/direction/index.html",
+  "capturedAt": "2026-12-11T13:54:10.324Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 16171,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    804,
+    1607,
+    2411,
+    3215,
+    4019,
+    4822,
+    5626,
+    6430,
+    7234,
+    8037,
+    8841,
+    9645,
+    10449,
+    11252,
+    12056,
+    12860,
+    13664,
+    14467,
+    15271
+  ],
+  "fontFiles": [
+    "http://localhost:3000/research/reference/type/specimens/fonts/geist-mono-latin-normal-100_900.woff2",
+    "http://localhost:3000/research/reference/type/build/NewsreaderDisplay-wght.woff2",
+    "http://localhost:3000/research/reference/type/build/NewsreaderDisplay-Italic-wght.woff2",
+    "http://localhost:3000/research/reference/type/specimens/fonts/geist-latin-normal-100_900.woff2",
+    "http://localhost:3000/research/reference/type/specimens/fonts/noto-serif-devanagari-w-devanagari-normal-100_900.woff2"
+  ]
+}

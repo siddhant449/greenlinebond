@@ -1,0 +1,211 @@
+{
+ "url": "https://www.jonite.com/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "Slip resistant",
+ "note": "icon cells 383x414 each (4.8 per viewport) in a continuously scrolling marquee; 82px solid icons; mono label 15.3 uppercase; 1px rgba(13,13,13,.2) dividers",
+ "scrollY": 5459,
+ "elements": [
+  {
+   "tag": "section",
+   "x": 0,
+   "y": -444,
+   "w": 1840,
+   "h": 893
+  },
+  {
+   "tag": "div",
+   "x": 0,
+   "y": -444,
+   "w": 1840,
+   "h": 397,
+   "grid": "120.109px 120.109px 120.109px 120.109px 120.109px 120.125px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px",
+   "gap": "normal 30.6667px",
+   "pad": "0px 30.6667px"
+  },
+  {
+   "tag": "span",
+   "x": 31,
+   "y": -441,
+   "w": 12,
+   "h": 12,
+   "font": "400 20.4444px/30.6667px \"PP Neue Montreal\"",
+   "ls": "normal",
+   "color": "rgb(14, 14, 14)",
+   "bg": "rgb(14, 14, 14)",
+   "radius": "12776.5px"
+  },
+  {
+   "tag": "span",
+   "x": 52,
+   "y": -444,
+   "w": 115,
+   "h": 17,
+   "text": "Why Jonite?",
+   "font": "400 15.3333px/16.8667px \"Silka Mono\"",
+   "ls": "normal",
+   "color": "rgb(14, 14, 14)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "h3",
+   "x": 31,
+   "y": -396,
+   "w": 874,
+   "h": 196,
+   "text": "We\u2019re changing the way the world sees engineered stone archi",
+   "font": "400 40.8889px/49.0667px \"PP Neue Montreal\"",
+   "ls": "normal",
+   "color": "rgb(14, 14, 14)",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)"
+  },
+  {
+   "tag": "span",
+   "x": 31,
+   "y": -167,
+   "w": 679,
+   "h": 117,
+   "text": "Over the years, we\u2019ve evolved and enhanced the way we work w",
+   "font": "400 20.4444px/30.6667px \"PP Neue Montreal\"",
+   "ls": "normal",
+   "color": "rgba(13, 13, 13, 0.6)"
+  },
+  {
+   "tag": "div",
+   "x": -4217,
+   "y": 35,
+   "w": 383,
+   "h": 414,
+   "flex": "column",
+   "gap": "23px normal",
+   "pad": "0px 30.6667px",
+   "border": "0px 0px 1px rgba(13, 13, 13, 0.2)"
+  },
+  {
+   "tag": "picture",
+   "x": -4065,
+   "y": 181,
+   "w": 82,
+   "h": 82
+  },
+  {
+   "tag": "img",
+   "x": -4065,
+   "y": 181,
+   "w": 82,
+   "h": 82,
+   "media": "ons/Corrosion-Proof_2025-02-19-163611_snsm.svg?dm=1774263805",
+   "fit": "fill"
+  },
+  {
+   "tag": "span",
+   "x": -4103,
+   "y": 286,
+   "w": 156,
+   "h": 17,
+   "text": "Corrosion proof",
+   "font": "400 15.3333px/16.8667px \"Silka Mono\"",
+   "ls": "normal",
+   "color": "rgb(14, 14, 14)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "div",
+   "x": -3833,
+   "y": 35,
+   "w": 383,
+   "h": 414,
+   "flex": "column",
+   "gap": "23px normal",
+   "pad": "0px 30.6667px",
+   "border": "0px 0px 1px rgba(13, 13, 13, 0.2)"
+  },
+  {
+   "tag": "picture",
+   "x": -3682,
+   "y": 181,
+   "w": 82,
+   "h": 82
+  },
+  {
+   "tag": "img",
+   "x": -3682,
+   "y": 181,
+   "w": 82,
+   "h": 82,
+   "media": "ur-Icons/Fire-rated_2025-02-19-163614_tobq.svg?dm=1774263807",
+   "fit": "fill"
+  },
+  {
+   "tag": "span",
+   "x": -3693,
+   "y": 286,
+   "w": 104,
+   "h": 17,
+   "text": "Fire-rated",
+   "font": "400 15.3333px/16.8667px \"Silka Mono\"",
+   "ls": "normal",
+   "color": "rgb(14, 14, 14)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "div",
+   "x": -3450,
+   "y": 35,
+   "w": 383,
+   "h": 414,
+   "flex": "column",
+   "gap": "23px normal",
+   "pad": "0px 30.6667px",
+   "border": "0px 0px 1px rgba(13, 13, 13, 0.2)"
+  },
+  {
+   "tag": "picture",
+   "x": -3299,
+   "y": 181,
+   "w": 82,
+   "h": 82
+  },
+  {
+   "tag": "img",
+   "x": -3299,
+   "y": 181,
+   "w": 82,
+   "h": 82,
+   "media": "ons/Stone-Aesthetic_2025-02-19-163618_qzge.svg?dm=1774263822",
+   "fit": "fill"
+  },
+  {
+   "tag": "span",
+   "x": -3341,
+   "y": 286,
+   "w": 167,
+   "h": 17,
+   "text": "Stone Aesthetics",
+   "font": "400 15.3333px/16.8667px \"Silka Mono\"",
+   "ls": "normal",
+   "color": "rgb(14, 14, 14)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "div",
+   "x": -3067,
+   "y": 35,
+   "w": 383,
+   "h": 414,
+   "flex": "column",
+   "gap": "23px normal",
+   "pad": "0px 30.6667px",
+   "border": "0px 0px 1px rgba(13, 13, 13, 0.2)"
+  },
+  {
+   "tag": "picture",
+   "x": -2915,
+   "y": 181,
+   "w": 82,
+   "h": 82
+  }
+ ]
+}

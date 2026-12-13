@@ -1,0 +1,427 @@
+{
+  "title": "H.B. Fuller: Connecting what matters | Innovative Adhesives & Sealants | Adhesives manufacturing company",
+  "description": "H.B. Fuller leverages global adhesive manufacturing to innovate and share expertise, ensuring tailored solutions meet regional demands.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "js no-applicationcache audio audio-ogg audio-mp3 audio-opus audio-wav audio-m4a canvas canvastext geolocation hashchange history inputformnovalidate input-formnovalidate inputtypes-search inputtypes-t",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(51, 51, 51)",
+    "family": "\"Roboto Condensed\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Roboto Condensed",
+      8515
+    ],
+    [
+      "Lato",
+      774
+    ]
+  ],
+  "loadedFontFaces": [
+    "Roboto Condensed 100 900 normal",
+    "Font Awesome 6 Brands 400 normal",
+    "Font Awesome 6 Pro 400 normal",
+    "Font Awesome 6 Pro 900 normal",
+    "Lato normal normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "Connecting what matters.",
+        "family": "Roboto Condensed",
+        "weight": "500",
+        "size": "42px",
+        "lineHeight": "49.014px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "Contact a Specialist",
+        "family": "Roboto Condensed",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "42.012px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Request a Quote",
+        "family": "Roboto Condensed",
+        "weight": "500",
+        "size": "28px",
+        "lineHeight": "32.676px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Spotlight Innovations | View our Markets",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "28px",
+        "lineHeight": "50.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "At H.B. Fuller, our global reach enables us to share technical knowledge and innovate in a",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Product Finder",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(6, 57, 166)"
+      },
+      {
+        "text": "Technical Documents",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(6, 57, 166)"
+      },
+      {
+        "text": "Training Academy",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(6, 57, 166)"
+      },
+      {
+        "text": "Investors",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(6, 57, 166)"
+      }
+    ],
+    "button": [
+      {
+        "text": "READ MORE",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "READ MORE",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "READ BLOG",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "BACK TO TOP",
+        "family": "Roboto Condensed",
+        "weight": "400",
+        "size": "0px",
+        "lineHeight": "0px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(51, 51, 51)",
+      5796
+    ],
+    [
+      "rgb(255, 255, 255)",
+      957
+    ],
+    [
+      "rgb(6, 57, 166)",
+      906
+    ],
+    [
+      "rgb(119, 111, 101)",
+      745
+    ],
+    [
+      "rgb(49, 58, 69)",
+      720
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      96
+    ],
+    [
+      "rgb(13, 110, 253)",
+      48
+    ],
+    [
+      "rgb(29, 79, 118)",
+      21
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(119, 111, 101)",
+      485
+    ],
+    [
+      "rgb(255, 255, 255)",
+      256
+    ],
+    [
+      "rgb(6, 57, 166)",
+      205
+    ],
+    [
+      "rgb(222, 221, 220)",
+      96
+    ],
+    [
+      "rgba(0, 0, 0, 0.5)",
+      93
+    ],
+    [
+      "rgb(121, 187, 48)",
+      87
+    ],
+    [
+      "rgba(0, 57, 166, 0.75)",
+      61
+    ],
+    [
+      "rgb(173, 170, 168)",
+      15
+    ],
+    [
+      "rgba(0, 51, 153, 0.55)",
+      1
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --bs-blue": "#0d6efd",
+    ":root --bs-indigo": "#6610f2",
+    ":root --bs-purple": "#6f42c1",
+    ":root --bs-pink": "#d63384",
+    ":root --bs-red": "#dc3545",
+    ":root --bs-orange": "#fd7e14",
+    ":root --bs-yellow": "#ffc107",
+    ":root --bs-green": "#198754",
+    ":root --bs-teal": "#20c997",
+    ":root --bs-cyan": "#0dcaf0",
+    ":root --bs-white": "#fff",
+    ":root --bs-gray": "#6c757d",
+    ":root --bs-gray-dark": "#343a40",
+    ":root --bs-primary": "#0d6efd",
+    ":root --bs-secondary": "#6c757d",
+    ":root --bs-success": "#198754",
+    ":root --bs-info": "#0dcaf0",
+    ":root --bs-warning": "#ffc107",
+    ":root --bs-danger": "#dc3545",
+    ":root --bs-light": "#f8f9fa",
+    ":root --bs-dark": "#212529",
+    ":root --bs-gradient": "linear-gradient(180deg,rgba(255,255,255,.15),rgba(255,255,255,0))",
+    ":root, [data-bs-theme=\"light\"] --bs-blue": "#0d6efd",
+    ":root, [data-bs-theme=\"light\"] --bs-indigo": "#6610f2",
+    ":root, [data-bs-theme=\"light\"] --bs-purple": "#6f42c1",
+    ":root, [data-bs-theme=\"light\"] --bs-pink": "#d63384",
+    ":root, [data-bs-theme=\"light\"] --bs-red": "#dc3545",
+    ":root, [data-bs-theme=\"light\"] --bs-orange": "#fd7e14",
+    ":root, [data-bs-theme=\"light\"] --bs-yellow": "#ffc107",
+    ":root, [data-bs-theme=\"light\"] --bs-green": "#198754",
+    ":root, [data-bs-theme=\"light\"] --bs-teal": "#20c997",
+    ":root, [data-bs-theme=\"light\"] --bs-cyan": "#0dcaf0",
+    ":root, [data-bs-theme=\"light\"] --bs-gray": "#6c757d",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-dark": "#343a40",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-100": "#f8f9fa",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-200": "#e9ecef",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-300": "#dee2e6",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-400": "#ced4da",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-500": "#adb5bd",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-600": "#6c757d",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-700": "#495057",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-800": "#343a40",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-900": "#212529",
+    ":root, [data-bs-theme=\"light\"] --bs-white": "#fff",
+    ":root, [data-bs-theme=\"light\"] --bs-subtle": "#fbfbfb",
+    ":root, [data-bs-theme=\"light\"] --bs-subtle-2": "#f8f8f8",
+    ":root, [data-bs-theme=\"light\"] --bs-base": "#0639A6",
+    ":root, [data-bs-theme=\"light\"] --bs-medium": "#042875",
+    ":root, [data-bs-theme=\"light\"] --bs-bright": "#79BB30",
+    ":root, [data-bs-theme=\"light\"] --bs-dark": "#333333",
+    ":root, [data-bs-theme=\"light\"] --bs-black": "#000",
+    ":root, [data-bs-theme=\"light\"] --bs-primary-text-emphasis": "#021742",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-text-emphasis": "#304b13",
+    ":root, [data-bs-theme=\"light\"] --bs-success-text-emphasis": "#0a3622",
+    ":root, [data-bs-theme=\"light\"] --bs-info-text-emphasis": "#055160",
+    ":root, [data-bs-theme=\"light\"] --bs-warning-text-emphasis": "#664d03",
+    ":root, [data-bs-theme=\"light\"] --bs-danger-text-emphasis": "#58151c",
+    ":root, [data-bs-theme=\"light\"] --bs-light-text-emphasis": "#495057",
+    ":root, [data-bs-theme=\"light\"] --bs-dark-text-emphasis": "#495057",
+    ":root, [data-bs-theme=\"light\"] --bs-primary-bg-subtle": "#cdd7ed",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-bg-subtle": "#e4f1d6",
+    ":root, [data-bs-theme=\"light\"] --bs-success-bg-subtle": "#d1e7dd",
+    ":root, [data-bs-theme=\"light\"] --bs-info-bg-subtle": "#cff4fc",
+    ":root, [data-bs-theme=\"light\"] --bs-warning-bg-subtle": "#fff3cd",
+    ":root, [data-bs-theme=\"light\"] --bs-danger-bg-subtle": "#f8d7da",
+    ":root, [data-bs-theme=\"light\"] --bs-light-bg-subtle": "#fcfcfd",
+    ":root, [data-bs-theme=\"light\"] --bs-dark-bg-subtle": "#ced4da",
+    ":root, [data-bs-theme=\"light\"] --bs-primary-border-subtle": "#9bb0db",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-border-subtle": "#c9e4ac",
+    ":root, [data-bs-theme=\"light\"] --bs-success-border-subtle": "#a3cfbb",
+    ":root, [data-bs-theme=\"light\"] --bs-info-border-subtle": "#9eeaf9",
+    ":root, [data-bs-theme=\"light\"] --bs-warning-border-subtle": "#ffe69c",
+    ":root, [data-bs-theme=\"light\"] --bs-danger-border-subtle": "#f1aeb5",
+    ":root, [data-bs-theme=\"light\"] --bs-light-border-subtle": "#e9ecef",
+    ":root, [data-bs-theme=\"light\"] --bs-dark-border-subtle": "#adb5bd",
+    ":root, [data-bs-theme=\"light\"] --bs-gradient": "linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0))",
+    ":root, [data-bs-theme=\"light\"] --bs-body-color": "#000",
+    ":root, [data-bs-theme=\"light\"] --bs-body-bg": "#fff",
+    ":root, [data-bs-theme=\"light\"] --bs-emphasis-color": "#000",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-color": "rgba(0, 0, 0, 0.75)",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-bg": "#e9ecef",
+    ":root, [data-bs-theme=\"light\"] --bs-tertiary-color": "rgba(0, 0, 0, 0.5)",
+    ":root, [data-bs-theme=\"light\"] --bs-tertiary-bg": "#f8f9fa",
+    ":root, [data-bs-theme=\"light\"] --bs-link-color": "#0639A6",
+    ":root, [data-bs-theme=\"light\"] --bs-link-hover-color": "#052e85",
+    ":root, [data-bs-theme=\"light\"] --bs-code-color": "#d63384",
+    ":root, [data-bs-theme=\"light\"] --bs-highlight-color": "#000",
+    ":root, [data-bs-theme=\"light\"] --bs-highlight-bg": "#fff3cd",
+    ":root, [data-bs-theme=\"light\"] --bs-border-color": "#dee2e6",
+    ":root, [data-bs-theme=\"light\"] --bs-border-color-translucent": "rgba(0, 0, 0, 0.175)"
+  },
+  "headings": [
+    "H2: Connecting what matters.",
+    "H2: Contact a Specialist"
+  ],
+  "navLabels": [
+    "Product Finder",
+    "Technical Documents",
+    "Training Academy",
+    "Investors",
+    "Careers",
+    "English",
+    "Products",
+    "Industries",
+    "Sustainability",
+    "Resources",
+    "About Us"
+  ],
+  "ctaLabels": [
+    "READ MORE",
+    "READ BLOG",
+    "BACK TO TOP"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 9,
+    "images": 14
+  },
+  "url": "https://www.hbfuller.com/en",
+  "finalUrl": "https://www.hbfuller.com/en",
+  "capturedAt": "2026-12-11T09:37:05.253Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 2741,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    614,
+    1227,
+    1841
+  ],
+  "fontFiles": [
+    "https://www.hbfuller.com/-/media/themes/hbfuller/hbfuller/hbfuller/fonts/roboto-condensed/RobotoCondensed-VariableFont_wght.ttf",
+    "https://ka-p.fontawesome.com/releases/v6.7.2/webfonts/pro-fa-solid-900-1.woff2",
+    "https://ka-p.fontawesome.com/releases/v6.7.2/webfonts/pro-fa-regular-400-1.woff2",
+    "https://ka-p.fontawesome.com/releases/v6.7.2/webfonts/pro-fa-regular-400-0.woff2",
+    "https://ka-p.fontawesome.com/releases/v6.7.2/webfonts/pro-fa-brands-400-0.woff2",
+    "https://ka-p.fontawesome.com/releases/v6.7.2/webfonts/pro-fa-brands-400-1.woff2",
+    "https://ka-p.fontawesome.com/releases/v6.7.2/webfonts/pro-fa-regular-400-12.woff2",
+    "https://ka-p.fontawesome.com/releases/v6.7.2/webfonts/pro-fa-regular-400-14.woff2",
+    "https://static.cloud.coveo.com/searchui/v2.10110/0/fonts/lato.woff2"
+  ]
+}

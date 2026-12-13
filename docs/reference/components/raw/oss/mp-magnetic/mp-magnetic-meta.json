@@ -1,0 +1,422 @@
+{
+  "title": "Magnetic - Motion-Primitives",
+  "description": "A magnetic effect for elements that allows them to be attracted to the mouse cursor. Built for React, Next.js, and Tailwind CSS.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "light",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(9, 9, 11)",
+    "family": "Inter, \"Inter Fallback\""
+  },
+  "fontsByCharacters": [
+    [
+      "Inter",
+      7262
+    ],
+    [
+      "__GeistMono_c1e5c9",
+      41
+    ],
+    [
+      "GeistMono",
+      19
+    ]
+  ],
+  "loadedFontFaces": [
+    "Inter 100 900 normal",
+    "GeistMono 100 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Magnetic",
+        "family": "Inter",
+        "weight": "600",
+        "size": "24px",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.21 0.006 285.885)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Examples",
+        "family": "Inter",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.21 0.006 285.885)"
+      },
+      {
+        "text": "Installation",
+        "family": "Inter",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.21 0.006 285.885)"
+      },
+      {
+        "text": "Component API",
+        "family": "Inter",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.21 0.006 285.885)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Magnetic Basic",
+        "family": "Inter",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.21 0.006 285.885)"
+      },
+      {
+        "text": "Magnetic Nested",
+        "family": "Inter",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.21 0.006 285.885)"
+      },
+      {
+        "text": "Magnetic",
+        "family": "Inter",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.21 0.006 285.885)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "A magnetic effect for elements that allows them to be attracted to the mouse cursor.",
+        "family": "Inter",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.37 0.013 285.805)"
+      },
+      {
+        "text": "You can nest the Magnetic component to create a more complex effect. Here we use actionAre",
+        "family": "Inter",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.37 0.013 285.805)"
+      },
+      {
+        "text": "On this page",
+        "family": "Inter",
+        "weight": "450",
+        "size": "14px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "motion-primitives beta",
+        "family": "Inter",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(9, 9, 11)"
+      },
+      {
+        "text": "AI",
+        "family": "Inter",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.37 0.013 285.805)"
+      },
+      {
+        "text": "Advanced",
+        "family": "Inter",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.37 0.013 285.805)"
+      },
+      {
+        "text": "Build with Mesurer",
+        "family": "Inter",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.37 0.013 285.805)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Toggle theme",
+        "family": "Inter",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(9, 9, 11)"
+      },
+      {
+        "text": "Preview",
+        "family": "Inter",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.141 0.005 285.823)"
+      },
+      {
+        "text": "Code",
+        "family": "Inter",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.552 0.016 285.938)"
+      },
+      {
+        "text": "Submit",
+        "family": "Inter",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklch(0.141 0.005 285.823)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(9, 9, 11)",
+      5238
+    ],
+    [
+      "oklch(0.37 0.013 285.805)",
+      1713
+    ],
+    [
+      "oklch(0.141 0.005 285.823)",
+      171
+    ],
+    [
+      "oklch(0.21 0.006 285.885)",
+      123
+    ],
+    [
+      "oklch(0.985 0 0)",
+      45
+    ],
+    [
+      "oklch(0.552 0.016 285.938)",
+      20
+    ],
+    [
+      "rgb(0, 0, 0)",
+      12
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      178
+    ],
+    [
+      "rgb(24, 24, 27)",
+      35
+    ],
+    [
+      "oklch(0.967 0.001 286.375)",
+      30
+    ],
+    [
+      "rgb(244, 244, 245)",
+      28
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --background": "#fff",
+    ":root --foreground": "#09090b",
+    ":root --card": "#fff",
+    ":root --card-foreground": "#09090b",
+    ":root --popover": "#fff",
+    ":root --popover-foreground": "#09090b",
+    ":root --primary": "#18181b",
+    ":root --primary-foreground": "#fafafa",
+    ":root --secondary": "#f4f4f5",
+    ":root --secondary-foreground": "#18181b",
+    ":root --muted": "#f4f4f5",
+    ":root --muted-foreground": "#71717a",
+    ":root --accent": "#f4f4f5",
+    ":root --accent-foreground": "#18181b",
+    ":root --destructive": "#ef4444",
+    ":root --destructive-foreground": "#fafafa",
+    ":root --border": "#e4e4e7",
+    ":root --input": "#e4e4e7",
+    ":root --ring": "#09090b",
+    ":root --chart-1": "#e76e50",
+    ":root --chart-2": "#2a9d90",
+    ":root --chart-3": "#274754",
+    ":root --chart-4": "#e8c468",
+    ":root --chart-5": "#f4a462",
+    ".dark --background": "#09090b",
+    ".dark --foreground": "#fafafa",
+    ".dark --card": "#09090b",
+    ".dark --card-foreground": "#fafafa",
+    ".dark --popover": "#09090b",
+    ".dark --popover-foreground": "#fafafa",
+    ".dark --primary": "#fafafa",
+    ".dark --primary-foreground": "#18181b",
+    ".dark --secondary": "#27272a",
+    ".dark --secondary-foreground": "#fafafa",
+    ".dark --muted": "#27272a",
+    ".dark --muted-foreground": "#a1a1aa",
+    ".dark --accent": "#27272a",
+    ".dark --accent-foreground": "#fafafa",
+    ".dark --destructive": "#7f1d1d",
+    ".dark --destructive-foreground": "#fafafa",
+    ".dark --border": "#27272a",
+    ".dark --input": "#27272a",
+    ".dark --ring": "#d4d4d8",
+    ".dark --chart-1": "#2662d9",
+    ".dark --chart-2": "#2eb88a",
+    ".dark --chart-3": "#e88c30",
+    ".dark --chart-4": "#af57db",
+    ".dark --chart-5": "#e23670"
+  },
+  "headings": [
+    "H1: Magnetic",
+    "H2: Examples",
+    "H2: Installation",
+    "H2: Component API"
+  ],
+  "navLabels": [
+    "motion-primitives beta",
+    "AI",
+    "Advanced",
+    "Build with Mesurer",
+    "Components",
+    "Introduction",
+    "Installation",
+    "Accordion",
+    "Animated Background",
+    "Animated Group",
+    "Border Trail",
+    "Carousel",
+    "Cursor",
+    "Dialog",
+    "Disclosure",
+    "In View"
+  ],
+  "ctaLabels": [
+    "Toggle theme",
+    "Preview",
+    "Code",
+    "Submit",
+    "CLI",
+    "Manual",
+    "motion-primitives",
+    "shadcn"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 10,
+    "images": 0
+  },
+  "url": "https://motion-primitives.com/docs/magnetic",
+  "finalUrl": "https://motion-primitives.com/docs/magnetic",
+  "capturedAt": "2026-12-11T09:45:43.012Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 2179,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    640,
+    1279
+  ],
+  "fontFiles": [
+    "https://motion-primitives.com/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+    "https://motion-primitives.com/_next/static/media/66f30814ff6d7cdf.p.woff2"
+  ]
+}

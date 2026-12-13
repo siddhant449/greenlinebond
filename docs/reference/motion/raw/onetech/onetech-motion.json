@@ -1,0 +1,548 @@
+{
+  "url": "https://onetech-tools.com/",
+  "finalUrl": "https://onetech-tools.com/",
+  "title": "Home — OneTech",
+  "capturedAt": "2026-12-11T10:27:50.194Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "onetech.mp4",
+    "seconds": 81.4,
+    "frames": 800
+  },
+  "phases": {
+    "load": [
+      0,
+      8.5
+    ],
+    "scroll": [
+      8.5,
+      76.1
+    ],
+    "hover": [
+      77.7,
+      80.8
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.04,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.11,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 1.18,
+      "event": "window-load"
+    },
+    {
+      "t": 8.06,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.49,
+      "event": "scroll-started",
+      "pageHeight": 15788,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 13.83,
+      "event": "scroll-position",
+      "y": 1349
+    },
+    {
+      "t": 20.9,
+      "event": "scroll-position",
+      "y": 2699
+    },
+    {
+      "t": 27.57,
+      "event": "scroll-position",
+      "y": 4049
+    },
+    {
+      "t": 32.08,
+      "event": "scroll-position",
+      "y": 5399
+    },
+    {
+      "t": 37.26,
+      "event": "scroll-position",
+      "y": 6749
+    },
+    {
+      "t": 42.56,
+      "event": "scroll-position",
+      "y": 8099
+    },
+    {
+      "t": 48.14,
+      "event": "scroll-position",
+      "y": 9449
+    },
+    {
+      "t": 54.53,
+      "event": "scroll-position",
+      "y": 10799
+    },
+    {
+      "t": 59.96,
+      "event": "scroll-position",
+      "y": 12149
+    },
+    {
+      "t": 69.12,
+      "event": "scroll-position",
+      "y": 13499
+    },
+    {
+      "t": 74.85,
+      "event": "scroll-position",
+      "y": 14849
+    },
+    {
+      "t": 76.13,
+      "event": "scroll-ended",
+      "y": 14888,
+      "pageHeight": 15788
+    },
+    {
+      "t": 77.72,
+      "event": "back-at-top"
+    },
+    {
+      "t": 78.28,
+      "event": "hover",
+      "target": "button: Download Catalog"
+    },
+    {
+      "t": 79.81,
+      "event": "hover",
+      "target": "button: Explore Projects"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 2,
+      "infinite": 2,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "25000",
+          1
+        ],
+        [
+          "28000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 25000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.marquee_track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 28000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.marquee_track_2",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 2,
+      "infinite": 2,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "25000",
+          1
+        ],
+        [
+          "28000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 25000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.marquee_track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 28000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.marquee_track_2",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 4,
+      "infinite": 2,
+      "easings": [
+        [
+          "ease",
+          2
+        ],
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "450",
+          2
+        ],
+        [
+          "25000",
+          1
+        ],
+        [
+          "28000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 450,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a.project_box.one",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "outline-width",
+          "duration": 450,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a.project_box.one",
+          "properties": [
+            "outlineWidth"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 25000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.marquee_track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 28000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.marquee_track_2",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.11.3",
+      "tweens": 2,
+      "eases": [
+        [
+          "custom-function",
+          1
+        ],
+        [
+          "power1.out",
+          1
+        ]
+      ],
+      "durations": [
+        [
+          "0",
+          1
+        ],
+        [
+          "1",
+          1
+        ]
+      ],
+      "staggered": 1,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        },
+        {
+          "target": "span.word",
+          "targets": 3,
+          "duration": 1,
+          "ease": "power1.out",
+          "delay": 0,
+          "stagger": "object",
+          "props": [
+            "opacity",
+            "parent",
+            "runBackwards"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 1,
+      "pinned": 0,
+      "scrubbed": 1,
+      "scrubValues": [
+        "true"
+      ],
+      "samples": [
+        {
+          "trigger": "h2.h2.super_big",
+          "pin": false,
+          "scrub": true,
+          "start": 5893,
+          "end": 6507,
+          "length": 614
+        }
+      ]
+    },
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 1,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 34,
+    "splitTextHint": 20
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Download Catalog",
+      "changed": {
+        "div(^1).opacity": "1 -> 0.75",
+        "div(^2).color": "rgb(251, 170, 25) -> rgb(13, 13, 13)",
+        "div(^2).background": "rgba(0, 0, 0, 0) -> rgba(251, 170, 25, 0)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Explore Projects",
+      "changed": {
+        "div.color": "rgb(13, 13, 13) -> rgb(251, 170, 25)",
+        "a(^1).color": "rgb(13, 13, 13) -> rgb(251, 170, 25)",
+        "a(^1).background": "rgb(251, 170, 25) -> rgba(251, 170, 25, 0)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease-in-out",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".45s",
+          17
+        ],
+        [
+          ".4s",
+          5
+        ],
+        [
+          ".1s",
+          2
+        ],
+        [
+          ".3s",
+          2
+        ],
+        [
+          "1ms",
+          1
+        ],
+        [
+          ".2s",
+          1
+        ],
+        [
+          ".75s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "2s",
+          2
+        ],
+        [
+          "1s",
+          1
+        ],
+        [
+          ".8s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "splide-loading",
+        "spin",
+        "mapboxgl-spin",
+        "mapboxgl-user-location-dot-pulse"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ],
+        [
+          "none",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "0",
+          48
+        ],
+        [
+          "500",
+          25
+        ],
+        [
+          "600",
+          22
+        ],
+        [
+          "300",
+          5
+        ],
+        [
+          "700",
+          4
+        ],
+        [
+          ".5",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [
+        [
+          "1",
+          2
+        ]
+      ],
+      "springHints": 0,
+      "libraries": [
+        "lenis",
+        "gsap",
+        "split-type",
+        "lottie"
+      ]
+    }
+  }
+}

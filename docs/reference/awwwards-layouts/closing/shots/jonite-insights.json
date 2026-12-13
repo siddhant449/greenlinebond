@@ -1,0 +1,881 @@
+{
+ "source": "https://www.jonite.com/",
+ "viewport": {
+  "w": 1840,
+  "h": 1000
+ },
+ "pageHeight": 19466,
+ "note": "Computed styles read with playwright-core at the viewport above; rect = document coordinates in CSS px.",
+ "blocks": [
+  {
+   "tag": "section",
+   "cls": "site-grid container mt-[48px] mdm:mt-[200px] overflow-hidden",
+   "rect": {
+    "x": 0,
+    "y": 17240,
+    "w": 1840,
+    "h": 1075
+   },
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(14, 14, 14)",
+   "pad": "0px 30.6667px 0px 30.6667px",
+   "margin": "255.556px 0px",
+   "text": "LATEST INSIGHTS View all ARTICLE 6 MIN READ Hotel, Resort, and Arrival-Court Landscapes: Where Tree Grates Need to Be More Than Functional ARTICLE 8 MIN READ En",
+   "type": [
+    {
+     "tag": "span",
+     "text": "LATEST INSIGHTS",
+     "font": "Silka Mono",
+     "size": "15.3333px",
+     "weight": "400",
+     "lh": "16.8667px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(14, 14, 14)",
+     "rect": {
+      "x": 52,
+      "y": 17334,
+      "w": 156,
+      "h": 17
+     }
+    },
+    {
+     "tag": "span",
+     "text": "View all",
+     "font": "PP Neue Montreal",
+     "size": "19.1769px",
+     "weight": "400",
+     "lh": "21.0946px",
+     "ls": "normal",
+     "color": "rgb(230, 231, 232)",
+     "rect": {
+      "x": 1699,
+      "y": 17331,
+      "w": 62,
+      "h": 21
+     }
+    },
+    {
+     "tag": "a",
+     "text": "Hotel, Resort, and Arrival-Court Landscapes: Where Tree Grat",
+     "font": "PP Neue Montreal",
+     "size": "30.6667px",
+     "weight": "400",
+     "lh": "39.8667px",
+     "ls": "normal",
+     "color": "rgb(14, 14, 14)",
+     "rect": {
+      "x": 31,
+      "y": 17945,
+      "w": 409,
+      "h": 156
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px solid rgb(14, 14, 14) / bottom 0px rgb(14, 14, 14)",
+     "radius": "0px",
+     "pad": "0px",
+     "h": 156
+    }
+   ],
+   "layout": [
+    {
+     "tag": "section",
+     "cls": "site-grid container mt-[48px] mdm:mt-[200px] overflow-hidden",
+     "display": "grid",
+     "cols": "120.109px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px",
+     "gap": "normal / 30.6667px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px 30.6667px",
+     "children": 3,
+     "rect": {
+      "x": 0,
+      "y": 17240,
+      "w": 1840,
+      "h": 1075
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "col-span-full flex flex-row items-center justify-between gap",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 30.6667px",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "81.7778px 0px",
+     "children": 2,
+     "rect": {
+      "x": 31,
+      "y": 17241,
+      "w": 1779,
+      "h": 204
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "col-span-full max-mdm:snap-x max-mdm:snap-always max-mdm:mx-",
+     "display": "grid",
+     "cols": "421.672px 421.688px 421.672px 421.688px",
+     "gap": "30.6667px / 30.6667px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 4,
+     "rect": {
+      "x": 31,
+      "y": 17445,
+      "w": 1779,
+      "h": 870
+     }
+    },
+    {
+     "tag": "article",
+     "cls": "relative flex flex-col gap-[16px] mdm:gap-[24px] group/artic",
+     "display": "flex",
+     "cols": "column",
+     "gap": "30.6667px / 30.6667px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 31,
+      "y": 17445,
+      "w": 422,
+      "h": 659
+     }
+    },
+    {
+     "tag": "article",
+     "cls": "relative flex flex-col gap-[16px] mdm:gap-[24px] group/artic",
+     "display": "flex",
+     "cols": "column",
+     "gap": "30.6667px / 30.6667px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 483,
+      "y": 17445,
+      "w": 422,
+      "h": 870
+     }
+    },
+    {
+     "tag": "article",
+     "cls": "relative flex flex-col gap-[16px] mdm:gap-[24px] group/artic",
+     "display": "flex",
+     "cols": "column",
+     "gap": "30.6667px / 30.6667px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 935,
+      "y": 17445,
+      "w": 422,
+      "h": 619
+     }
+    },
+    {
+     "tag": "article",
+     "cls": "relative flex flex-col gap-[16px] mdm:gap-[24px] group/artic",
+     "display": "flex",
+     "cols": "column",
+     "gap": "30.6667px / 30.6667px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 1388,
+      "y": 17445,
+      "w": 422,
+      "h": 830
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": 31,
+      "y": 17445,
+      "w": 422,
+      "h": 422
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "h=500&q=90&auto=format&fit=crop&dm=1795136327&s=e453c104229342d73bdd2414a4e49bbb",
+     "rect": {
+      "x": -12,
+      "y": 17402,
+      "w": 506,
+      "h": 506
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": 483,
+      "y": 17445,
+      "w": 422,
+      "h": 629
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "h=746&q=90&auto=format&fit=crop&dm=1795135108&s=3927f785a6eb5e0cc826127a4c7f2007",
+     "rect": {
+      "x": 441,
+      "y": 17382,
+      "w": 506,
+      "h": 755
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": 935,
+      "y": 17445,
+      "w": 422,
+      "h": 422
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "h=500&q=90&auto=format&fit=crop&dm=1793144612&s=45f1efdd546ebd9ff797a0f0c18ac400",
+     "rect": {
+      "x": 893,
+      "y": 17402,
+      "w": 506,
+      "h": 506
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": 1388,
+      "y": 17445,
+      "w": 422,
+      "h": 629
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "h=746&q=90&auto=format&fit=crop&dm=1793144324&s=c6eb1f0e7a6e1de0868950e15233018e",
+     "rect": {
+      "x": 1345,
+      "y": 17382,
+      "w": 506,
+      "h": 755
+     },
+     "fit": "fill"
+    }
+   ],
+   "radii": {
+    "12776.5px": 1,
+    "51.1111px": 1
+   }
+  },
+  {
+   "tag": "div",
+   "cls": "site-grid items-stretch container",
+   "rect": {
+    "x": 0,
+    "y": 11728,
+    "w": 1840,
+    "h": 639
+   },
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(14, 14, 14)",
+   "pad": "0px 30.6667px 0px 30.6667px",
+   "margin": "0px 0px",
+   "text": "SAMPLES See for yourself. Request a sample box. Order a sample pack",
+   "type": [
+    {
+     "tag": "span",
+     "text": "SAMPLES",
+     "font": "Silka Mono",
+     "size": "15.3333px",
+     "weight": "400",
+     "lh": "16.8667px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(14, 14, 14)",
+     "rect": {
+      "x": 52,
+      "y": 11728,
+      "w": 73,
+      "h": 17
+     }
+    },
+    {
+     "tag": "h3",
+     "text": "See for yourself. Request a sample box.",
+     "font": "PP Neue Montreal",
+     "size": "61.3333px",
+     "weight": "400",
+     "lh": "73.6px",
+     "ls": "normal",
+     "color": "rgb(14, 14, 14)",
+     "rect": {
+      "x": 31,
+      "y": 11776,
+      "w": 610,
+      "h": 147
+     }
+    },
+    {
+     "tag": "span",
+     "text": "Order a sample pack",
+     "font": "PP Neue Montreal",
+     "size": "40.8889px",
+     "weight": "400",
+     "lh": "49.0667px",
+     "ls": "normal",
+     "color": "rgb(14, 14, 14)",
+     "rect": {
+      "x": 319,
+      "y": 12267,
+      "w": 227,
+      "h": 100
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "site-grid items-stretch container",
+     "display": "grid",
+     "cols": "117.562px 117.562px 117.562px 117.562px 117.562px 117.562px 117.562px 117.562px 117.562px 117.562px 117.562px 117.562px 0px",
+     "gap": "normal / 30.6667px",
+     "justify": "normal",
+     "align": "stretch",
+     "pad": "0px 30.6667px",
+     "children": 3,
+     "rect": {
+      "x": 0,
+      "y": 11728,
+      "w": 1840,
+      "h": 639
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "col-start-1 mdm:col-start-1 col-span-full mdm:col-span-5 mdm",
+     "display": "flex",
+     "cols": "column",
+     "gap": "30.6667px / normal",
+     "justify": "normal",
+     "align": "flex-start",
+     "pad": "0px 100.955px 0px 0px",
+     "children": 3,
+     "rect": {
+      "x": 31,
+      "y": 11728,
+      "w": 710,
+      "h": 639
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "w-[251px] h-auto flex flex-row items-end gap-x-[24px] group/",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 30.6667px",
+     "justify": "normal",
+     "align": "flex-end",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 319,
+      "y": 12267,
+      "w": 321,
+      "h": 100
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "swiper-wrapper",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 16,
+     "rect": {
+      "x": -4204,
+      "y": 11728,
+      "w": 1840,
+      "h": 639
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 578,
+      "y": 12306,
+      "w": 63,
+      "h": 61
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": -4204,
+      "y": 11728,
+      "w": 422,
+      "h": 639
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "=3030&q=90&auto=format&fit=crop&dm=1774263923&s=3c82942dba488ef3b9fe8d7c60668918",
+     "rect": {
+      "x": -4246,
+      "y": 11664,
+      "w": 506,
+      "h": 767
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": -3751,
+      "y": 11728,
+      "w": 422,
+      "h": 639
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "=3030&q=90&auto=format&fit=crop&dm=1774263922&s=b335ad7550118b4f41b85b41b021d811",
+     "rect": {
+      "x": -3794,
+      "y": 11664,
+      "w": 506,
+      "h": 767
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": -3299,
+      "y": 11728,
+      "w": 422,
+      "h": 639
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "=3030&q=90&auto=format&fit=crop&dm=1774263925&s=962d75046e275fa16e01257fda17786e",
+     "rect": {
+      "x": -3341,
+      "y": 11664,
+      "w": 506,
+      "h": 767
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": -2847,
+      "y": 11728,
+      "w": 422,
+      "h": 639
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "=3030&q=90&auto=format&fit=crop&dm=1774263915&s=f4fbd280b9d99de5b2b1e4eba1abe2cf",
+     "rect": {
+      "x": -2889,
+      "y": 11664,
+      "w": 506,
+      "h": 767
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": -2395,
+      "y": 11728,
+      "w": 422,
+      "h": 639
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "=3030&q=90&auto=format&fit=crop&dm=1774263917&s=553f5d136db78b17db7a563dad36a3a2",
+     "rect": {
+      "x": -2437,
+      "y": 11664,
+      "w": 506,
+      "h": 767
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": -1942,
+      "y": 11728,
+      "w": 422,
+      "h": 639
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "h=606&q=90&auto=format&fit=crop&dm=1774263918&s=7c68d4ca576701e26ffb67476e412dd8",
+     "rect": {
+      "x": -1984,
+      "y": 11664,
+      "w": 506,
+      "h": 767
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "picture",
+     "src": "",
+     "rect": {
+      "x": -1490,
+      "y": 11728,
+      "w": 422,
+      "h": 639
+     },
+     "fit": "fill"
+    }
+   ],
+   "radii": {
+    "12776.5px": 1
+   }
+  },
+  {
+   "tag": "footer",
+   "cls": "bg-stone dark:bg-off-white/[0.08] text-off-white pt-[48px] mdm:pt-[64px] pb-[24px] mdm:pb-[18px] overflow-hidden relativ",
+   "rect": {
+    "x": 0,
+    "y": 18603,
+    "w": 1840,
+    "h": 863
+   },
+   "bg": "rgb(104, 101, 99)",
+   "color": "rgb(230, 231, 232)",
+   "pad": "81.7778px 0px 23px 0px",
+   "margin": "81.7778px 0px",
+   "position": "relative",
+   "z": "50",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "text": "We empower architects, landscape designers, and developers to build better places. Places that don\u2019t just enrich everyday lives, but are part of them; built wit",
+   "type": [
+    {
+     "tag": "div",
+     "text": "We empower architects, landscape designers, and developers t",
+     "font": "PP Neue Montreal",
+     "size": "25.5556px",
+     "weight": "400",
+     "lh": "35.7778px",
+     "ls": "normal",
+     "color": "rgb(230, 231, 232)",
+     "rect": {
+      "x": 31,
+      "y": 18685,
+      "w": 422,
+      "h": 305
+     }
+    },
+    {
+     "tag": "button",
+     "text": "PRODUCTS",
+     "font": "Silka Mono",
+     "size": "15.3333px",
+     "weight": "400",
+     "lh": "16.8667px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(230, 231, 232)",
+     "rect": {
+      "x": 634,
+      "y": 18694,
+      "w": 136,
+      "h": 17
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px solid rgb(230, 231, 232) / bottom 0px rgb(230, 231, 232)",
+     "radius": "0px",
+     "pad": "0px",
+     "h": 17
+    },
+    {
+     "tag": "span",
+     "text": "Trench grates",
+     "font": "PP Neue Montreal",
+     "size": "19.1769px",
+     "weight": "400",
+     "lh": "21.0946px",
+     "ls": "normal",
+     "color": "rgb(230, 231, 232)",
+     "rect": {
+      "x": 634,
+      "y": 18736,
+      "w": 112,
+      "h": 21
+     }
+    },
+    {
+     "tag": "span",
+     "text": "Go to homepage",
+     "font": "PP Neue Montreal",
+     "size": "20.4444px",
+     "weight": "400",
+     "lh": "30.6667px",
+     "ls": "normal",
+     "color": "rgb(230, 231, 232)",
+     "rect": {
+      "x": 29,
+      "y": 19358,
+      "w": 1,
+      "h": 1
+     }
+    },
+    {
+     "tag": "span",
+     "text": "UNITED STATES",
+     "font": "Silka Mono",
+     "size": "15.3333px",
+     "weight": "400",
+     "lh": "19.9333px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(230, 231, 232)",
+     "rect": {
+      "x": 1156,
+      "y": 19297,
+      "w": 135,
+      "h": 20
+     }
+    },
+    {
+     "tag": "a",
+     "text": "+1-484-224-2972",
+     "font": "Silka Mono",
+     "size": "15.3333px",
+     "weight": "400",
+     "lh": "19.9333px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(230, 231, 232)",
+     "rect": {
+      "x": 1156,
+      "y": 19337,
+      "w": 156,
+      "h": 22
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px solid rgba(0, 0, 0, 0) / bottom 2px rgba(0, 0, 0, 0)",
+     "radius": "0px",
+     "pad": "0px",
+     "h": 22
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "container site-grid",
+     "display": "grid",
+     "cols": "120.109px 120.109px 120.109px 120.125px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px 120.109px",
+     "gap": "normal / 30.6667px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px 30.6667px",
+     "children": 5,
+     "rect": {
+      "x": 0,
+      "y": 18685,
+      "w": 1840,
+      "h": 674
+     }
+    },
+    {
+     "tag": "nav",
+     "cls": "col-start-1 mdm:col-start-5 col-span-full mdm:col-span-8 fle",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 5,
+     "rect": {
+      "x": 634,
+      "y": 18685,
+      "w": 1176,
+      "h": 305
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "max-mdm:hidden col-span-full mdm:col-span-12 mdm:flex flex-r",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 31,
+      "y": 18989,
+      "w": 1779,
+      "h": 370
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "flex-1 flex flex-row items-end mt-[40px]",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "flex-end",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 888,
+      "y": 19286,
+      "w": 921,
+      "h": 73
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "flex-1 flex flex-row items-end justify-between",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 888,
+      "y": 19297,
+      "w": 668,
+      "h": 62
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "button button--has-arrow button--offwhiteOutline",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 10.2222px",
+     "justify": "normal",
+     "align": "center",
+     "pad": "7.66667px 15.3333px 8.95467px 20.4444px",
+     "children": 2,
+     "rect": {
+      "x": 888,
+      "y": 19319,
+      "w": 159,
+      "h": 40
+     },
+     "radius": "51.1111px"
+    },
+    {
+     "tag": "div",
+     "cls": "flex flex-col items-start all-caps-paragraph",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 1156,
+      "y": 19297,
+      "w": 156,
+      "h": 62
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "img",
+     "src": "//jonite-stone.files.svdcdn.com/production/images/jonite-light.svg?dm=1774263902",
+     "rect": {
+      "x": 31,
+      "y": 19245,
+      "w": 722,
+      "h": 114
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1735,
+      "y": 19286,
+      "w": 74,
+      "h": 73
+     },
+     "fit": "fill"
+    }
+   ],
+   "radii": {
+    "51.1111px": 2
+   }
+  }
+ ],
+ "crops": [
+  "jonite-insights.jpg",
+  "jonite-footer.jpg"
+ ],
+ "colours": {
+  "ground": "#E6E7E8",
+  "ink": "#0E0E0E",
+  "footer_bg": "#686563",
+  "footer_ink": "#E6E7E8"
+ },
+ "observations": "Insights: 4 equal columns 422 px with 30.7 px gutters inside 30.7 px margins; cards alternate square 1:1 and portrait 2:3 so the row staggers; images are 1.2x oversize inside the frame (parallax). Footer: statement 25.6/35.8 left, five mono-labelled link columns, wordmark 722x114 bottom-left, Contact us pill, two office clocks with phone numbers, mono legal row with slashes."
+}

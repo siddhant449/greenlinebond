@@ -1,0 +1,10 @@
+{
+ "url": "https://cal.com/",
+ "name": "cal-com-2",
+ "viewport": {
+  "W": 1840,
+  "H": 1000
+ },
+ "dark": true,
+ "error": "Error: page.goto: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - navigating to \"https://cal.com/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+}

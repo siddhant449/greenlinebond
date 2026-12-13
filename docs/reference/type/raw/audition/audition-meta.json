@@ -1,0 +1,174 @@
+{
+  "title": "Devanagari audition",
+  "description": null,
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(246, 243, 236)",
+    "color": "rgb(22, 21, 19)",
+    "family": "system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "ui-monospace",
+      744
+    ],
+    [
+      "system-ui",
+      91
+    ],
+    [
+      "NSerD",
+      76
+    ],
+    [
+      "Martel",
+      76
+    ],
+    [
+      "Eczar",
+      76
+    ],
+    [
+      "Halant",
+      76
+    ],
+    [
+      "Karma",
+      76
+    ],
+    [
+      "Anek",
+      76
+    ]
+  ],
+  "loadedFontFaces": [
+    "NSerD 100 900 normal",
+    "Tiro 400 normal",
+    "Martel 300 normal",
+    "Martel 700 normal",
+    "Eczar 400 800 normal",
+    "Rozha 400 normal",
+    "Halant 300 normal",
+    "Halant 600 normal",
+    "Karma 300 normal",
+    "Karma 600 normal",
+    "Anek 100 800 normal",
+    "NSanD 100 900 normal",
+    "Mukta 300 normal",
+    "Mukta 600 normal",
+    "Hind 300 normal",
+    "Hind 600 normal",
+    "Plex 300 normal",
+    "Plex 600 normal",
+    "Kripa 100 900 normal",
+    "Matangi 300 900 normal",
+    "Akshar 300 700 normal",
+    "GSans 400 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Devanagari audition: both brand lines at 54px, every free candidate (all OFL, Google Fonts",
+        "family": "system-ui",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(22, 21, 19)"
+      }
+    ],
+    "h2": [],
+    "h3": [],
+    "paragraph": [],
+    "nav": [],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(22, 21, 19)",
+      1231
+    ],
+    [
+      "rgb(107, 103, 94)",
+      744
+    ]
+  ],
+  "backgroundsByArea": [],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: Devanagari audition: both brand lines at 54px, every free candidate (all OFL, Google Fonts)"
+  ],
+  "navLabels": [],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 0,
+    "images": 0
+  },
+  "url": "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/devanagari-audition.html",
+  "finalUrl": "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/devanagari-audition.html",
+  "capturedAt": "2026-12-11T10:07:37.664Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 3595,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    2695
+  ],
+  "fontFiles": [
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/noto-serif-devanagari-w-devanagari-normal-100_900.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/tiro-devanagari-hindi-devanagari-normal-400.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/martel-devanagari-normal-300.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/martel-devanagari-normal-700.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/eczar-devanagari-normal-400_800.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/rozha-one-devanagari-normal-400.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/halant-devanagari-normal-300.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/halant-devanagari-normal-600.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/karma-devanagari-normal-300.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/karma-devanagari-normal-600.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/anek-devanagari-w-devanagari-normal-100_800.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/noto-sans-devanagari-w-devanagari-normal-100_900.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/mukta-devanagari-normal-300.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/mukta-devanagari-normal-600.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/hind-devanagari-normal-300.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/hind-devanagari-normal-600.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/ibm-plex-sans-devanagari-devanagari-normal-300.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/ibm-plex-sans-devanagari-devanagari-normal-600.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/kripa-devanagari-normal-100_900.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/matangi-devanagari-normal-300_900.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/akshar-devanagari-normal-300_700.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/google-sans-devanagari-normal-400_700.woff2"
+  ]
+}

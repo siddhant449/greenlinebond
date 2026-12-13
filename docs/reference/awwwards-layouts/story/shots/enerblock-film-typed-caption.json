@@ -1,0 +1,40 @@
+{
+ "url": "https://enerblock.net/en/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "THE INDUSTRIALIZED AND DIGITAL",
+ "note": "caption typed per character (each char a div), white 600 23px uppercase, over full-bleed mp4 1840x1200 object-fit cover",
+ "scrollY": 0,
+ "elements": [
+  {
+   "tag": "div",
+   "x": 0,
+   "y": 717,
+   "w": 1840,
+   "h": 1000
+  },
+  {
+   "tag": "video",
+   "x": 0,
+   "y": 562,
+   "w": 1840,
+   "h": 1200,
+   "media": ".dev/videos/2026/07/d47f1ac9-edb1-4d45-b046-6f80df622162.mp4",
+   "fit": "cover"
+  },
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 1000,
+   "w": 491,
+   "h": 23,
+   "text": "T h e i n d u s t r i a l i z e d a n d d i g i t a l s y s t e m t h a t b r i n g s c e r t a i n t y t o c o n s t r u c t i o n a n d e n s u r e s m e a s u r a b l e r e s",
+   "font": "600 23px/23px \"Neue Corp\"",
+   "ls": "0.23px",
+   "color": "rgb(255, 255, 255)",
+   "tt": "uppercase"
+  }
+ ]
+}

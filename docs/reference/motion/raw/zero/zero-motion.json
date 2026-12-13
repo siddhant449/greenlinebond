@@ -1,0 +1,1218 @@
+{
+  "url": "https://zero.inc/",
+  "finalUrl": "https://zero.inc/",
+  "title": "Zero – AI-native CRM for Startups",
+  "capturedAt": "2026-12-11T10:59:32.302Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "zero.mp4",
+    "seconds": 304.7,
+    "frames": 638
+  },
+  "phases": {
+    "load": [
+      0,
+      19.7
+    ],
+    "scroll": [
+      19.7,
+      162.2
+    ],
+    "hover": [
+      165.3,
+      284.3
+    ],
+    "menu": [
+      295.6,
+      304.7
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0.07,
+      "event": "recording-started"
+    },
+    {
+      "t": 1.45,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 1.78,
+      "event": "window-load"
+    },
+    {
+      "t": 14.29,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 19.74,
+      "event": "scroll-started",
+      "pageHeight": 13231,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 55.12,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 107.32,
+      "event": "scroll-position",
+      "y": 2700
+    },
+    {
+      "t": 134.25,
+      "event": "scroll-position",
+      "y": 4050
+    },
+    {
+      "t": 139.32,
+      "event": "scroll-position",
+      "y": 5400
+    },
+    {
+      "t": 144.35,
+      "event": "scroll-position",
+      "y": 6750
+    },
+    {
+      "t": 148.49,
+      "event": "scroll-position",
+      "y": 8100
+    },
+    {
+      "t": 151.91,
+      "event": "scroll-position",
+      "y": 9450
+    },
+    {
+      "t": 156.57,
+      "event": "scroll-position",
+      "y": 10800
+    },
+    {
+      "t": 160.25,
+      "event": "scroll-position",
+      "y": 12150
+    },
+    {
+      "t": 162.17,
+      "event": "scroll-ended",
+      "y": 12330,
+      "pageHeight": 13230
+    },
+    {
+      "t": 165.27,
+      "event": "back-at-top"
+    },
+    {
+      "t": 174.24,
+      "event": "hover",
+      "target": "button: Zero raises $10.3M Seed led by Primary"
+    },
+    {
+      "t": 195.63,
+      "event": "hover",
+      "target": "nav-link: Zero home"
+    },
+    {
+      "t": 215.24,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 235.36,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 254.07,
+      "event": "hover",
+      "target": "link: News Zero raises $10.3M Seed led by Prim"
+    },
+    {
+      "t": 273.42,
+      "event": "hover",
+      "target": "link: Start for free"
+    },
+    {
+      "t": 295.62,
+      "event": "menu-click",
+      "label": "Product"
+    },
+    {
+      "t": 306.01,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 39,
+      "infinite": 4,
+      "easings": [
+        [
+          "linear",
+          39
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2023",
+          9
+        ],
+        [
+          "1922",
+          5
+        ],
+        [
+          "380",
+          4
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          "42000",
+          2
+        ],
+        [
+          "420",
+          1
+        ],
+        [
+          "1000",
+          1
+        ],
+        [
+          "1060",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-fade",
+          "duration": 2023,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.site-nav__Brand-sc-a174d270-5.cHRYFw",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-fade",
+          "duration": 2023,
+          "delay": 60,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "nav.site-nav__DesktopNav-sc-a174d270-7.hdBQev",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-fade",
+          "duration": 2023,
+          "delay": 120,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.site-nav__Actions-sc-a174d270-24.gluwFc",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-fade",
+          "duration": 2023,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-lift",
+          "duration": 1922,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div",
+          "properties": [
+            "translate"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-fade",
+          "duration": 2023,
+          "delay": 80,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-lift",
+          "duration": 1922,
+          "delay": 80,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span",
+          "properties": [
+            "translate"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-fade",
+          "duration": 2023,
+          "delay": 280,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-lift",
+          "duration": 1922,
+          "delay": 280,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div",
+          "properties": [
+            "translate"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-fade",
+          "duration": 2023,
+          "delay": 380,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-lift",
+          "duration": 1922,
+          "delay": 380,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div",
+          "properties": [
+            "translate"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-fade",
+          "duration": 2023,
+          "delay": 520,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.tab-strip__Strip-sc-f77ccf88-0.iTcIpN",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-lift",
+          "duration": 1922,
+          "delay": 520,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.tab-strip__Strip-sc-f77ccf88-0.iTcIpN",
+          "properties": [
+            "translate"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "enter-fade",
+          "duration": 2023,
+          "delay": 80,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.hero__MockGlass-sc-546b16c7-33.eQDKqd",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 25,
+      "infinite": 4,
+      "easings": [
+        [
+          "linear",
+          24
+        ],
+        [
+          "ease-out",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "380",
+          4
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          "42000",
+          2
+        ],
+        [
+          "150",
+          1
+        ],
+        [
+          "420",
+          1
+        ],
+        [
+          "1000",
+          1
+        ],
+        [
+          "1060",
+          1
+        ],
+        [
+          "1400",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 150,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "div.metal-fx-root",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "hQFWTd",
+          "duration": 380,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "li.prospect-chat__ReasonStep-sc-3a270ea6-14.iesCgv",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "hQFWTd",
+          "duration": 380,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "li.prospect-chat__ReasonStep-sc-3a270ea6-14.iesCgv",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "hQFWTd",
+          "duration": 380,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "li.prospect-chat__ReasonStep-sc-3a270ea6-14.iesCgv",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "hQFWTd",
+          "duration": 380,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "li.prospect-chat__ReasonStep-sc-3a270ea6-14.iesCgv",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "iPvUeB",
+          "duration": 42000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "ul.social-proof__Logos-sc-54ceab01-2.ihXnso",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "iPvUeB",
+          "duration": 42000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "ul.social-proof__Logos-sc-54ceab01-2.ihXnso",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "gFMWSC",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.story-block__SequenceSticky-sc-f2e85377-2.evhCGE",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dPZEaJ",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "bfHqBh",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "cwJztx",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "iFCmUR",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "fGIUCZ",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "bGtXNh",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 151,
+      "infinite": 7,
+      "easings": [
+        [
+          "linear",
+          102
+        ],
+        [
+          "ease",
+          31
+        ],
+        [
+          "cubic-bezier(0.34, 1.45, 0.5, 1)",
+          14
+        ],
+        [
+          "cubic-bezier(0.37, 0, 0.2, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.18, 1)",
+          1
+        ],
+        [
+          "steps(1)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "300",
+          54
+        ],
+        [
+          "0",
+          26
+        ],
+        [
+          "460",
+          17
+        ],
+        [
+          "200",
+          14
+        ],
+        [
+          "160",
+          7
+        ],
+        [
+          "380",
+          4
+        ],
+        [
+          "1280",
+          4
+        ],
+        [
+          "900",
+          3
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 160,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.lead-search-demo__ResultRow-sc-e046f332-15.jxDNzy",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 200,
+          "delay": 60,
+          "easing": "cubic-bezier(0.34, 1.45, 0.5, 1)",
+          "iterations": 1,
+          "target": "button.lead-search-demo__Check-sc-e046f332-10.hJranp",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 200,
+          "delay": 60,
+          "easing": "cubic-bezier(0.34, 1.45, 0.5, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 160,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.lead-search-demo__ResultRow-sc-e046f332-15.jxDNzy",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-bottom-color",
+          "duration": 0,
+          "delay": 110,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "button.lead-search-demo__Check-sc-e046f332-10.hJranp",
+          "properties": [
+            "borderBottomColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-left-color",
+          "duration": 0,
+          "delay": 110,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "button.lead-search-demo__Check-sc-e046f332-10.hJranp",
+          "properties": [
+            "borderLeftColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-right-color",
+          "duration": 0,
+          "delay": 110,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "button.lead-search-demo__Check-sc-e046f332-10.hJranp",
+          "properties": [
+            "borderRightColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-top-color",
+          "duration": 0,
+          "delay": 110,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "button.lead-search-demo__Check-sc-e046f332-10.hJranp",
+          "properties": [
+            "borderTopColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 200,
+          "delay": 110,
+          "easing": "cubic-bezier(0.34, 1.45, 0.5, 1)",
+          "iterations": 1,
+          "target": "button.lead-search-demo__Check-sc-e046f332-10.hJranp",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 200,
+          "delay": 110,
+          "easing": "cubic-bezier(0.34, 1.45, 0.5, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 160,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.lead-search-demo__ResultRow-sc-e046f332-15.jxDNzy",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-bottom-color",
+          "duration": 0,
+          "delay": 160,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "button.lead-search-demo__Check-sc-e046f332-10.hJranp",
+          "properties": [
+            "borderBottomColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-left-color",
+          "duration": 0,
+          "delay": 160,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "button.lead-search-demo__Check-sc-e046f332-10.hJranp",
+          "properties": [
+            "borderLeftColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-right-color",
+          "duration": 0,
+          "delay": 160,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "button.lead-search-demo__Check-sc-e046f332-10.hJranp",
+          "properties": [
+            "borderRightColor"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "smooth",
+    "scrollSnap": false,
+    "stickyElements": 5,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 55,
+    "splitTextHint": 30
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Zero raises $10.3M Seed led by Primary",
+      "changed": {
+        "a(^1).boxShadow": "rgba(56, 5, 5, 0.04) 0px 2px 8px 0px -> rgba(56, 5, 5, 0.1) 0px 3px 12px 0px"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "nav-link",
+      "text": "Zero home",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 5,
+      "kind": "link",
+      "text": "News Zero raises $10.3M Seed led by Prim",
+      "changed": {
+        "a(^1).boxShadow": "rgba(56, 5, 5, 0.04) 0px 2px 8px 0px -> rgba(56, 5, 5, 0.1) 0px 3px 12px 0px"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "link",
+      "text": "Start for free",
+      "changed": {
+        "a.background": "rgb(46, 0, 0) -> oklab(0.166437 0.0596025 0.033358)"
+      },
+      "transition": "background-color 0.16s",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": {
+    "label": "Product",
+    "animations": {
+      "count": 103,
+      "infinite": 4,
+      "easings": [
+        [
+          "linear",
+          103
+        ]
+      ],
+      "durationsMs": [
+        [
+          "300",
+          54
+        ],
+        [
+          "460",
+          17
+        ],
+        [
+          "380",
+          8
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          "320",
+          2
+        ],
+        [
+          "420",
+          2
+        ],
+        [
+          "42000",
+          2
+        ],
+        [
+          "280",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "hQFWTd",
+          "duration": 380,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "li.prospect-chat__ReasonStep-sc-3a270ea6-14.iesCgv",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "hQFWTd",
+          "duration": 380,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "li.prospect-chat__ReasonStep-sc-3a270ea6-14.iesCgv",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "hQFWTd",
+          "duration": 380,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "li.prospect-chat__ReasonStep-sc-3a270ea6-14.iesCgv",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "hQFWTd",
+          "duration": 380,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "li.prospect-chat__ReasonStep-sc-3a270ea6-14.iesCgv",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "iPvUeB",
+          "duration": 42000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "ul.social-proof__Logos-sc-54ceab01-2.ihXnso",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "iPvUeB",
+          "duration": 42000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "ul.social-proof__Logos-sc-54ceab01-2.ihXnso",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "gFMWSC",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.story-block__SequenceSticky-sc-f2e85377-2.evhCGE",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dPZEaJ",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "bfHqBh",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "cwJztx",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "iFCmUR",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "fGIUCZ",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "bGtXNh",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Container-sc-7a7ac271-1.duKasZ",
+          "properties": []
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "gcXpRH",
+          "duration": 0,
+          "delay": 1000,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.product-sections__Grid-sc-7a7ac271-2.kLAizG",
+          "properties": []
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [],
+      "namedEasings": [],
+      "transitionDurations": [],
+      "animationDurations": [
+        [
+          "2.023s",
+          1
+        ],
+        [
+          "10s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "enter-fade",
+        "enter-lift",
+        "drift",
+        "star-glow",
+        "star-flash"
+      ],
+      "linearEasingFunctions": 1,
+      "easeVariables": {
+        "--enter-ease": "linear(0, .01 0.8%, .065 2.5%, .172 4.8%, .308 7.6%, .447 10.9%, .574"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "easeOut",
+          18
+        ],
+        [
+          "easeIn",
+          4
+        ],
+        [
+          "ease",
+          1
+        ],
+        [
+          "power4.out",
+          1
+        ]
+      ],
+      "bezierEases": [
+        [
+          "[0.4, 0, 1, 1]",
+          4
+        ],
+        [
+          "[0.22, 1, 0.36, 1]",
+          4
+        ],
+        [
+          "[0.25, 0.1, 0.35, 1]",
+          1
+        ],
+        [
+          "[0.4, 0, 0.1, 1]",
+          1
+        ],
+        [
+          "[0.32, 0, 0.67, 0]",
+          1
+        ]
+      ],
+      "durationsSeconds": [
+        [
+          ".12",
+          18
+        ],
+        [
+          "0",
+          6
+        ],
+        [
+          "1",
+          4
+        ],
+        [
+          ".16",
+          4
+        ],
+        [
+          ".24",
+          4
+        ],
+        [
+          ".14",
+          4
+        ],
+        [
+          "280",
+          3
+        ],
+        [
+          "220",
+          1
+        ],
+        [
+          "240",
+          1
+        ],
+        [
+          "460",
+          1
+        ],
+        [
+          "680",
+          1
+        ],
+        [
+          "760",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0.08",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 31,
+      "libraries": [
+        "three",
+        "rive",
+        "gsap"
+      ]
+    }
+  }
+}

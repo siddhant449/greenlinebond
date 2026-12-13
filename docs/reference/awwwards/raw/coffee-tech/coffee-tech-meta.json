@@ -1,0 +1,352 @@
+{
+  "title": "CoffeeTech® - Advanced Commercial Coffee Roasters",
+  "description": "Coffee-Tech produce the most advanced commercial coffee roasting, shop & lab roasters. We are setting the gold standard for coffee roasting technology.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "w-mod-js cft-audit-lab",
+  "body": {
+    "background": "rgb(13, 14, 19)",
+    "color": "rgb(243, 237, 227)",
+    "family": "Inter, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Inter",
+      13640
+    ]
+  ],
+  "loadedFontFaces": [
+    "Inter 400 normal",
+    "Inter 500 normal",
+    "Inter 600 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Coffee Roasting Reinvented",
+        "family": "Inter",
+        "weight": "500",
+        "size": "216px",
+        "lineHeight": "205.2px",
+        "letterSpacing": "-15.12px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 237, 227)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "See all products",
+        "family": "Inter",
+        "weight": "600",
+        "size": "63.36px",
+        "lineHeight": "61.4592px",
+        "letterSpacing": "-4.1184px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 14, 19)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Technology",
+        "family": "Inter",
+        "weight": "600",
+        "size": "50.616px",
+        "lineHeight": "50.616px",
+        "letterSpacing": "-3.03696px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 14, 19)"
+      },
+      {
+        "text": "Efficiency",
+        "family": "Inter",
+        "weight": "600",
+        "size": "50.616px",
+        "lineHeight": "50.616px",
+        "letterSpacing": "-3.03696px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 14, 19)"
+      },
+      {
+        "text": "Sustainability",
+        "family": "Inter",
+        "weight": "600",
+        "size": "50.616px",
+        "lineHeight": "50.616px",
+        "letterSpacing": "-3.03696px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 14, 19)"
+      },
+      {
+        "text": "Stay tuned with all recent updates",
+        "family": "Inter",
+        "weight": "600",
+        "size": "50.616px",
+        "lineHeight": "50.616px",
+        "letterSpacing": "-3.03696px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 14, 19)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Mass, Extraction, and the Foundational Error in the Roasting Industry",
+        "family": "Inter",
+        "weight": "450",
+        "size": "14.4px",
+        "lineHeight": "20.16px",
+        "letterSpacing": "-0.288px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(103, 98, 94)"
+      },
+      {
+        "text": "Is roasting your own coffee worth it? Learn how to increase margins, build a unique brand ",
+        "family": "Inter",
+        "weight": "450",
+        "size": "14.4px",
+        "lineHeight": "20.16px",
+        "letterSpacing": "-0.288px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(103, 98, 94)"
+      },
+      {
+        "text": "Fathom Coffee Roasters is a Nano Roaster of premium coffee beans located in the vibrant ci",
+        "family": "Inter",
+        "weight": "450",
+        "size": "14.4px",
+        "lineHeight": "20.16px",
+        "letterSpacing": "-0.288px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(103, 98, 94)"
+      },
+      {
+        "text": "Discover how Mighty Oak Roasters in Queens, NY, uses the Ghibli R15 Firewood Roaster to cr",
+        "family": "Inter",
+        "weight": "450",
+        "size": "14.4px",
+        "lineHeight": "20.16px",
+        "letterSpacing": "-0.288px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(103, 98, 94)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "About",
+        "family": "Inter",
+        "weight": "450",
+        "size": "14.4px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.288px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 237, 227)"
+      },
+      {
+        "text": "Technology",
+        "family": "Inter",
+        "weight": "450",
+        "size": "14.4px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.288px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 237, 227)"
+      },
+      {
+        "text": "Efficiency",
+        "family": "Inter",
+        "weight": "450",
+        "size": "14.4px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.288px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 237, 227)"
+      },
+      {
+        "text": "Sustainability",
+        "family": "Inter",
+        "weight": "450",
+        "size": "14.4px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.288px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 237, 227)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Products",
+        "family": "Inter",
+        "weight": "600",
+        "size": "12.96px",
+        "lineHeight": "12.96px",
+        "letterSpacing": "-0.2592px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(251, 248, 243)"
+      },
+      {
+        "text": "Contact Us",
+        "family": "Inter",
+        "weight": "600",
+        "size": "12.96px",
+        "lineHeight": "12.96px",
+        "letterSpacing": "-0.2592px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(251, 248, 243)"
+      },
+      {
+        "text": "Products Catalog",
+        "family": "Inter",
+        "weight": "450",
+        "size": "15.552px",
+        "lineHeight": "15.552px",
+        "letterSpacing": "-0.46656px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 14, 19)"
+      },
+      {
+        "text": "Contact Us",
+        "family": "Inter",
+        "weight": "450",
+        "size": "15.552px",
+        "lineHeight": "15.552px",
+        "letterSpacing": "-0.46656px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(251, 248, 243)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(13, 14, 19)",
+      9383
+    ],
+    [
+      "rgb(103, 98, 94)",
+      3671
+    ],
+    [
+      "rgb(111, 111, 115)",
+      288
+    ],
+    [
+      "rgb(243, 237, 227)",
+      225
+    ],
+    [
+      "rgb(251, 248, 243)",
+      73
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(229, 226, 221)",
+      19572
+    ],
+    [
+      "rgb(13, 14, 19)",
+      6840
+    ],
+    [
+      "rgb(251, 248, 243)",
+      492
+    ],
+    [
+      "rgb(220, 216, 211)",
+      472
+    ],
+    [
+      "rgb(200, 96, 61)",
+      12
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: Coffee Roasting Reinvented",
+    "H2: See all products"
+  ],
+  "navLabels": [
+    "About",
+    "Technology",
+    "Efficiency",
+    "Sustainability",
+    "Products",
+    "Contact Us"
+  ],
+  "ctaLabels": [
+    "Products",
+    "Contact Us",
+    "Products Catalog"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 0,
+    "images": 44
+  },
+  "url": "https://coffee-tech.com/",
+  "finalUrl": "https://www.coffee-tech.com/",
+  "capturedAt": "2026-12-11T09:54:40.006Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8374,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    741,
+    1495,
+    2242,
+    2990,
+    3737,
+    4484,
+    5232,
+    5979,
+    6727,
+    7474
+  ],
+  "fontFiles": [
+    "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2"
+  ]
+}

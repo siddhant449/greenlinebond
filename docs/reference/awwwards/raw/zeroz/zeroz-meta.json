@@ -1,0 +1,439 @@
+{
+  "title": "/zeroz（ゼロズ）公式サイト | 大塚製薬",
+  "description": "大塚製薬は、からだ本来の力を呼び覚ます、“Active Inner Resource”という思想にたどり着きました。その思想を形にしたのが、酸素を活かす成分「ケンフェロール」を含有したセルフコンディショニングフード「/zeroz（ゼロズ）」です。",
+  "generator": null,
+  "themeColor": null,
+  "lang": "ja",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgb(17, 19, 18)",
+    "color": "rgb(0, 0, 0)",
+    "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  "fontsByCharacters": [
+    [
+      "ui-sans-serif",
+      8747
+    ],
+    [
+      "TazuganeGothicStdN-Regular",
+      1467
+    ],
+    [
+      "HelveticaNowDisplay-Regular",
+      1125
+    ],
+    [
+      "TazuganeGothicStdN-Medium",
+      624
+    ],
+    [
+      "IwaOGoPro-Db",
+      8
+    ]
+  ],
+  "loadedFontFaces": [
+    "fpbf_ac93d8111 normal normal",
+    "TazuganeGothicStdN-Regular bold normal",
+    "HelveticaNowDisplay-Regular bold normal",
+    "TazuganeGothicStdN-Medium bold normal",
+    "IwaOGoPro-Db bold normal",
+    "TazuganeGothicStdN-Bold bold normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "/zeroz（ゼロズ）公式サイト | 大塚製薬",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "生命エネルギーは、健やかさの源。",
+        "family": "TazuganeGothicStdN-Medium",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "54px",
+        "letterSpacing": "6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "酸素を利用する力は、年齢や生活習慣で変化する。",
+        "family": "TazuganeGothicStdN-Medium",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "54px",
+        "letterSpacing": "6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "長年の研究が導き出した、酸素を活用する鍵。 植物由来の成分「ケンフェロール」",
+        "family": "TazuganeGothicStdN-Medium",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "54px",
+        "letterSpacing": "6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "酸素を活かし、本来の自分の力を。 Active Inner Resource 「/zeroz（ゼロズ）」",
+        "family": "TazuganeGothicStdN-Medium",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "54px",
+        "letterSpacing": "6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "各界の識者・トップランナーも注目する、 革新的アプローチ。",
+        "family": "TazuganeGothicStdN-Medium",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "54px",
+        "letterSpacing": "6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "すべての人が、すべてのシーンで、 自分らしく健やかであるために。",
+        "family": "TazuganeGothicStdN-Medium",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "54px",
+        "letterSpacing": "6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "About",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "About",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "Science & Technology",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "Science & Technology",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Online store",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Online store",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Awaken",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "80px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Energy,",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "80px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "About",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "Science & Technology",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "Product",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      },
+      {
+        "text": "Interview",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(17, 19, 18)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Online store Online store",
+        "family": "HelveticaNowDisplay-Regular",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "About / Concept Interview Science & Technology Product About / Oxygen & Energy",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "About / Concept",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Interview",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      10651
+    ],
+    [
+      "rgb(255, 255, 255)",
+      746
+    ],
+    [
+      "rgb(17, 19, 18)",
+      557
+    ],
+    [
+      "rgb(0, 168, 82)",
+      17
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(0, 168, 82)",
+      2389
+    ],
+    [
+      "rgb(255, 255, 255)",
+      805
+    ],
+    [
+      "rgb(169, 177, 174)",
+      168
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --header-color": "#ffffff",
+    ":root --progress-bar-color": "#ffffff"
+  },
+  "headings": [
+    "H1: /zeroz（ゼロズ）公式サイト | 大塚製薬",
+    "H2: 生命エネルギーは、健やかさの源。",
+    "H2: 酸素を利用する力は、年齢や生活習慣で変化する。",
+    "H2: 長年の研究が導き出した、酸素を活用する鍵。 植物由来の成分「ケンフェロール」",
+    "H2: 酸素を活かし、本来の自分の力を。 Active Inner Resource 「/zeroz（ゼロズ）」",
+    "H2: 各界の識者・トップランナーも注目する、 革新的アプローチ。",
+    "H2: すべての人が、すべてのシーンで、 自分らしく健やかであるために。"
+  ],
+  "navLabels": [
+    "About",
+    "Science & Technology",
+    "Product",
+    "Interview",
+    "Online store Online store"
+  ],
+  "ctaLabels": [
+    "Online store Online store",
+    "About / Concept",
+    "Interview",
+    "Science & Technology",
+    "Product",
+    "About / Oxygen & Energy",
+    "/zeroz"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900"
+    ],
+    "videos": 8,
+    "svgs": 61,
+    "images": 66
+  },
+  "url": "https://otsuka-air.jp/",
+  "finalUrl": "https://otsuka-air.jp/",
+  "capturedAt": "2026-12-11T10:11:01.338Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 44335,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    2555,
+    5110,
+    7665,
+    10220,
+    12775,
+    15330,
+    17885,
+    20440,
+    22995,
+    25550,
+    28105,
+    30660,
+    33215,
+    35770,
+    38325,
+    40880,
+    43435
+  ],
+  "fontFiles": [
+    "https://webfont.fontplus.jp/accessor/reqf/con=fp_b67497f476516f26770b2a4b8bdf05bc&cha=UTF-8&dmode=&aa=1&ab=2&l=aHR0cHMlM0ElMkYlMkZvdHN1a2EtYWlyLmpwJTJG&chws=&fa=SXdhT0dvUHJvLURi&lst=0&lsc=0&s=5aGa5aSn6Jas6KO9&ivs=0",
+    "https://webfont.fontplus.jp/accessor/reqf/con=fp_b67497f476516f26770b2a4b8bdf05bc&cha=UTF-8&dmode=&aa=1&ab=2&l=aHR0cHMlM0ElMkYlMkZvdHN1a2EtYWlyLmpwJTJG&chws=&fa=VGF6dWdhbmVHb3RoaWNTdGROLUJvbGQ&lst=0&lsc=0&s=44CB44CC44GL44Gu44KJ44KS5LuK5YiG5Yqb5pel5pys5p2l6Ieq&ivs=0",
+    "https://webfont.fontplus.jp/accessor/reqf/con=fp_b67497f476516f26770b2a4b8bdf05bc&cha=UTF-8&dmode=&aa=1&ab=2&l=aHR0cHMlM0ElMkYlMkZvdHN1a2EtYWlyLmpwJTJG&chws=&fa=VGF6dWdhbmVHb3RoaWNTdGROLU1lZGl1bQ&lst=0&lsc=0&s=KCkvQUNFR0lLTk9SU1RaYWNlaWtub3JzdHV2euKAnOKAneOAgeOAguOAheOAjOOAjeOBguOBhOOBhuOBiOOBi-OBjOOBjeOBj-OBkeOBleOBl-OBmeOBm-OBneOBn-OBoOOBo-OBpuOBp-OBqOOBqeOBquOBq-OBruOBr-OBs-OBueOBvuOBv-OCgeOCguOChOOCieOCiuOCi-OCj-OCkuOCouOCo-OCpOOCpuOCp-OCqOOCrOOCruOCr-OCsOOCseOCs-OCteOCt-OCueOCuuOCu-OCvOOCv-ODgOODgeODg-ODhuODh-ODiOODieODiuODi-ODjeODkOODkeODleODluODl-ODnuODouODp-ODqOODqeODquODq-ODrOODreODr-ODs-ODu-ODvOS4h-S4ieS4reS5n-S6leS6uuS7iuS7o-S8keS8muWBpeWCmeWDjeWFg-WHuuWIhuWIqeWKm-WLleWMluWPluWQhOWQieWQq-WRvOWRveWSjOWbsuWbveWcn-WhmuWjq-WkieWkj-Wkp-Wlj-WtkOWuieWwjuWxseWys-W3neW4guW4q-W5tOW7o-W8j-W9ouW9ueaAneaBr-aCoOaDs-aFjuaFo-aIkOaUr-aWsOaXpeaYjOaYjuaZguacieacrOadpeadvuagquaji-akjeanmOaoueasoOawkeaxn-azqOa0u-a1qea6kOa7i-eArOeJqeeUn-eUqOeUsOeUseeVjOeahOebruebtOedgOeekeeglOeigeekvueptue0gOe0oOe3oOe_kuiAheiHquiKseiWrOihqOijveimmuism-itmOiwt-i8nemDqOmFuOmHjumNi-mNtemVt-mZtemZvemahumam-mdqemmmem9ou-8iO-8ie-8jw&ivs=0",
+    "https://webfont.fontplus.jp/accessor/reqf/con=fp_b67497f476516f26770b2a4b8bdf05bc&cha=UTF-8&dmode=&aa=1&ab=2&l=aHR0cHMlM0ElMkYlMkZvdHN1a2EtYWlyLmpwJTJG&chws=&fa=SGVsdmV0aWNhTm93RGlzcGxheS1SZWd1bGFy&lst=0&lsc=0&s=IiYoKSwuLzAxMjM0NUFCQ0RFRkhJS0xNTk9QUlNUVVZXWVphYmNkZWZnaGlqa2xtbm9wcnN0dXZ3eHl6wqnigJzigJ3jgIHjgILjgIzjgI3jgYTjgYbjgYvjgZnjgZ_jgajjga7jgbLjgb7jgoLjgoTjgonjgpLjgpnjgqPjgqfjgq_jgrHjgrPjgrfjgrrjgrvjgrzjg4bjg4jjg4vjg5Xjg6fjg6vjg63jg7Pjg7zku4rliIblipvlkITlkbzlrrblsILmgJ3mg7PmiJDml6XmnKzmnaXms6jmtLvnlYznm67ntKDogIXoh6ropprorZjphbjploDvvIjvvIk&ivs=0",
+    "https://s3-ap-northeast-1.amazonaws.com/fp-bf/3d4c80e6",
+    "https://webfont.fontplus.jp/accessor/reqf/con=fp_b67497f476516f26770b2a4b8bdf05bc&cha=UTF-8&dmode=&aa=1&ab=2&l=aHR0cHMlM0ElMkYlMkZvdHN1a2EtYWlyLmpwJTJG&chws=&fa=VGF6dWdhbmVHb3RoaWNTdGROLVJlZ3VsYXI&lst=0&lsc=0&s=Ii4vMDE5QUlSY2Vpbm9yc3R1dnrigJ3jgIHjgILjgIXjgIzjgI3jgYLjgYTjgYbjgYjjgYrjgYvjgYzjgY3jgY7jgY_jgZHjgZLjgZPjgZTjgZXjgZbjgZfjgZjjgZnjgZrjgZvjgZ3jgZ7jgZ_jgaDjgaHjgaPjgaTjgaXjgabjgafjgajjganjgarjgavjga7jga_jgbDjgbLjgbjjgbnjgb7jgb_jgoDjgoHjgoLjgoTjgojjgonjgorjgovjgozjgo3jgo_jgpLjgpPjgpnjgqLjgqPjgqTjgqbjgqfjgqjjgqnjgqvjgqzjgq3jgq7jgq_jgrDjgrHjgrPjgrXjgrfjgrjjgrnjgrrjgrvjgrzjgr_jg4Djg4Hjg4Pjg4Tjg4bjg4fjg4jjg4njg4rjg4vjg43jg5Djg5Hjg5Pjg5Xjg5bjg5fjg5njg5rjg5vjg53jg57jg6Djg6Pjg6fjg6jjg6njg6rjg6vjg6zjg63jg6_jg7Pjg7zkuIDkuI3kuI7kuJbkuovkuozkuqTkurrku4rkvJHkvJrkvJ3kvZPlgIvlgaXlgpnlg43lhYXlhYjlhaXlhajlhoXlh7rliIbliKnliY3lipvlip_li5XljJbljYHlj47lj5blj6Plj6_lkITlkIjlkJHlkKvlkLjlkbPlkbzlkb3lk6HllY_lm7LlnLDln4vloLHloZrlpInlpJrlpJzlpKflq4zlrojlronlrp_lrrblsILlsI7lsL3lsbHluLjlubTluoPluqblurflvLXlvaLlvpPlv4Xlv5nmgJ3mgKfmga_mg4Xmg7PmhI_mhaPmiJDmibHmioDmip7mi6DmjIHmj5vmj67mkoPmlLnmlL7mlbDmlrDmlrnmlr3ml6XmmYLmma_mnIDmnInmnKzmnaXmoITmpI3mpa3mpb3mp5jmqLnmqZ_mrKDmrLLmrbPmr47msJfmsLTmsYLms6jmtLvmtYHmtojmt7HmuoDmupDmupbngrnnhLbnhrHnianni4Lni6znj77nkIPnlJ_nlKjnlLHnlYznmbrnmoTnm6Tnm67nnKDnnYDnnaHnn63nooHnp4Hnp5Lnq4vntKDntYLntYTntYzntbbntprntq3nt5rnuZTnv5LogIPogIXogqLog73oh6roia_oibLokL3olqzooZPooZ3oo73opIfopoHopobopprop6PoqJjoqK3orZjosrvotbDotqPouI_ouo3ovrzov73pgJrpgYvpgbjphbjpjLLplbfploDplovplpPpmZDpm4bpnaLpnanppIrpqJPprYXpvaLvvIjvvIk&ivs=0"
+  ]
+}

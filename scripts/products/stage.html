@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Greenline Bond tub: product render stage</title>
+    <style>
+      html, body { margin: 0; background: #888; }
+      canvas { display: block; }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/node_modules/three/build/three.module.js",
+          "three/addons/": "/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <script type="module">
+      import { createStage } from "./tub.js";
+      const q = new URLSearchParams(location.search);
+      const stage = await createStage();
+      window.__tub = stage;
+      if (q.has("product")) {
+        const url = await stage.render({
+          products: [q.get("product")],
+          view: q.get("view") || "hero",
+          width: Number(q.get("w") || 800),
+          height: Number(q.get("h") || 960),
+          ground: q.get("ground") || "paper",
+          mode: "composite",
+        });
+        const img = new Image();
+        img.src = url;
+        img.style.maxWidth = "100%";
+        document.body.append(img);
+      }
+    </script>
+  </body>
+</html>

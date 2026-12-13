@@ -1,0 +1,485 @@
+{
+  "title": "Polpharma Biologics | Global Biosimilar Developer & Manufacturer",
+  "description": "Polpharma Biologics is a global biosimilar developer and manufacturer, taking biosimilars from cell to sell with an international track record.",
+  "generator": "Webflow",
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "w-mod-js lenis lenis-smooth",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 84, 83)",
+    "family": "Seasonsans, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Seasonsans",
+      16285
+    ],
+    [
+      "Concrettem",
+      1110
+    ]
+  ],
+  "loadedFontFaces": [
+    "Seasonsans 500 normal",
+    "Concrettem 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Biosimilarity isn’t discovered. It’s engineered.",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "80px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "A pure-play biosimilar company with an international track record.",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "60px",
+        "lineHeight": "64.8px",
+        "letterSpacing": "-2.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Our goal",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "44.8px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 84, 83)"
+      },
+      {
+        "text": "Swiss engineered, supplied globally",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "80px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 84, 83)"
+      },
+      {
+        "text": "One point, full orchestration",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "44.8px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 84, 83)"
+      },
+      {
+        "text": "From concept to commercial supply",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "80px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "We cover the full biosimilar lifecycle",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "44.8px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "We produce impact-driven biosimilars. From concept to commercial supply.",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "44.8px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Development",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "29.76px",
+        "letterSpacing": "-0.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Regulatory",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "29.76px",
+        "letterSpacing": "-0.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Commercial supply",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "29.76px",
+        "letterSpacing": "-0.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Precision in every molecule.",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(230, 239, 239, 0.9)"
+      },
+      {
+        "text": "Built to accelerate biosimilars development – cell to sell.",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.55)"
+      },
+      {
+        "text": "WHAT WE DO",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "18px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "as programs pass through various stages of development, they need specific experience and ",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "44.8px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 84, 83)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Company",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Pipeline",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Partnerships",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Insights",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Contact",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Get in touch",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 84, 83)"
+      },
+      {
+        "text": "Work with us",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "MARKET REACH",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 84, 83)",
+      8857
+    ],
+    [
+      "rgb(255, 255, 255)",
+      3348
+    ],
+    [
+      "rgba(22, 21, 23, 0.5)",
+      1763
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1188
+    ],
+    [
+      "rgb(22, 21, 23)",
+      1087
+    ],
+    [
+      "rgb(128, 128, 128)",
+      316
+    ],
+    [
+      "rgb(198, 236, 235)",
+      240
+    ],
+    [
+      "rgba(230, 239, 239, 0.9)",
+      138
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      19188
+    ],
+    [
+      "rgb(0, 84, 83)",
+      15633
+    ],
+    [
+      "rgba(0, 0, 0, 0.5)",
+      8337
+    ],
+    [
+      "rgb(230, 239, 239)",
+      2917
+    ],
+    [
+      "rgb(3, 48, 48)",
+      2566
+    ],
+    [
+      "rgb(32, 29, 29)",
+      2566
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1283
+    ],
+    [
+      "rgb(0, 26, 26)",
+      1283
+    ],
+    [
+      "rgb(198, 236, 235)",
+      1283
+    ],
+    [
+      "rgba(0, 84, 83, 0.05)",
+      548
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --_🟢-colors---primary--deep-green": "#005453",
+    ":root --_rich---rich-body--body-font-color": "#16151780",
+    ":root --_🟢-colors---primary--pure-black": "#000",
+    ":root --_🟢-colors---primary--light-green": "#c6eceb",
+    ":root --_🟢-colors---primary--mist": "#e6efef",
+    ":root --_🟢-colors---primary--red": "#f55d5d",
+    ":root --_🟢-colors---primary--black": "#161517",
+    ":root --_🟢-colors---primary--vibrant-green": "#16aba9",
+    ":root --_🟢-colors---stroke--stroke": "#0000001f",
+    ":root --_🟢-colors---primary--transparent": "#fff0",
+    ":root --_🟢-colors---stroke--inverse-stroke": "#fff3"
+  },
+  "headings": [
+    "H1: Biosimilarity isn’t discovered. It’s engineered.",
+    "H2: A pure-play biosimilar company with an international track record.",
+    "H2: Our goal",
+    "H2: Swiss engineered, supplied globally",
+    "H2: One point, full orchestration",
+    "H2: From concept to commercial supply",
+    "H2: We cover the full biosimilar lifecycle",
+    "H2: Biosimilars pipeline",
+    "H2: Meet the team of experts behind every program",
+    "H2: Insights",
+    "H2: Want to move Biosimilars from lab to patient access – from development to in market",
+    "H2: The right partner changes everything"
+  ],
+  "navLabels": [
+    "Company",
+    "Pipeline",
+    "Partnerships",
+    "Insights",
+    "Careers",
+    "Contact"
+  ],
+  "ctaLabels": [
+    "Contact",
+    "Get in touch",
+    "Work with us",
+    "MARKET REACH",
+    "REGULATORY, IP & QUALITY",
+    "SUPPLY RELIABILITY",
+    "PARTNERSHIP MODEL",
+    "More",
+    "Linkedin",
+    "View open positions",
+    "Join us",
+    "Let’s build together"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": true,
+    "canvases": [
+      "1425x900",
+      "1425x900",
+      "0x0"
+    ],
+    "videos": 5,
+    "svgs": 76,
+    "images": 42
+  },
+  "url": "https://www.polpharmabiologics.com/",
+  "finalUrl": "https://www.polpharmabiologics.com/",
+  "capturedAt": "2026-12-11T09:59:46.308Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 26105,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1481,
+    2963,
+    4446,
+    5867,
+    7411,
+    8894,
+    10377,
+    11859,
+    13342,
+    14824,
+    16307,
+    17790,
+    19273,
+    20755,
+    22238,
+    23720,
+    25205
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a562851e0cba8ff010a77aa_SeasonSans-Medium.woff2",
+    "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a56288e040d41e82f9462ea_ConcretteM-Regular.woff2"
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "title": "Floema® — Spaces for people, made for life.",
+  "description": "Signage, furniture, and equipment for building functional and sustainable spaces that are open to communities and promote a fulfilling way of life.",
+  "generator": null,
+  "themeColor": "transparent",
+  "lang": "en",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgb(242, 239, 234)",
+    "color": "rgb(36, 31, 33)",
+    "family": "sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "sans-serif",
+      5536
+    ],
+    [
+      "Zimula",
+      2646
+    ]
+  ],
+  "loadedFontFaces": [
+    "Zimula normal normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Spaces for people, made for life.",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "32px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Going beyond the expected is our calling. True sustainability demands creativity to be ali",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "33px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      },
+      {
+        "text": "\"We think outdoor furniture should look and feel good while doing good for our planet\"",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "32px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(233, 231, 120)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Urban",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "32px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      },
+      {
+        "text": "(51)",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "32px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      },
+      {
+        "text": "Nature",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "32px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      },
+      {
+        "text": "(41)",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "32px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "EN",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "-0.24px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      },
+      {
+        "text": "05",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "19.6px",
+        "letterSpacing": "-0.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Details",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "19.6px",
+        "letterSpacing": "-0.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      },
+      {
+        "text": "Details Catalogue",
+        "family": "Zimula",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20.8px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "SEE DETAILS PRODUCTS",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Download Now",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      },
+      {
+        "text": "EXPLORE",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      },
+      {
+        "text": "EXPLORE",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(36, 31, 33)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(36, 31, 33)",
+      7200
+    ],
+    [
+      "rgb(233, 231, 120)",
+      364
+    ],
+    [
+      "rgb(255, 255, 255)",
+      324
+    ],
+    [
+      "rgb(152, 143, 139)",
+      215
+    ],
+    [
+      "rgba(36, 31, 33, 0.5)",
+      42
+    ],
+    [
+      "rgb(235, 231, 223)",
+      37
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(242, 239, 234)",
+      929
+    ],
+    [
+      "rgb(235, 231, 223)",
+      852
+    ],
+    [
+      "rgb(233, 231, 120)",
+      848
+    ],
+    [
+      "rgb(4, 45, 43)",
+      410
+    ],
+    [
+      "rgba(36, 31, 33, 0.4)",
+      329
+    ],
+    [
+      "rgba(36, 31, 33, 0.2)",
+      329
+    ],
+    [
+      "rgb(0, 0, 0)",
+      329
+    ],
+    [
+      "rgb(228, 222, 211)",
+      203
+    ],
+    [
+      "rgb(255, 255, 255)",
+      92
+    ],
+    [
+      "rgb(36, 31, 33)",
+      54
+    ]
+  ],
+  "cssColorVariables": {
+    "body[data-v-d647055d] --color-black": "#000",
+    "body[data-v-d647055d] --color-white": "#fff",
+    "body[data-v-d647055d] --color-red": "#ff004d",
+    "body[data-v-d647055d] --color-creme": "#f4efd7",
+    "body[data-v-d647055d] --color-flourYellow": "#e9e778",
+    "body[data-v-d647055d] --color-brightIvory25": "#f9f8f6",
+    "body[data-v-d647055d] --color-brightIvory50": "#f2efea",
+    "body[data-v-d647055d] --color-brightIvory100": "#ebe7df",
+    "body[data-v-d647055d] --color-brightIvory200": "#e4ded3",
+    "body[data-v-d647055d] --color-brightIvory300": "#d2cdc4",
+    "body[data-v-d647055d] --color-brightIvory400": "#beb9b0",
+    "body[data-v-d647055d] --color-stoneBrown100": "#e2dede",
+    "body[data-v-d647055d] --color-stoneBrown300": "#c3bcbb",
+    "body[data-v-d647055d] --color-stoneBrown500": "#988f8b",
+    "body[data-v-d647055d] --color-stoneBrown600": "#7a716d",
+    "body[data-v-d647055d] --color-stoneBrown700": "#524945",
+    "body[data-v-d647055d] --color-stoneBrown800": "#241f21",
+    "body[data-v-d647055d] --color-forestGreen600": "#042d2b",
+    "body[data-v-d647055d] --color-natureKraft": "#c6af88",
+    "body[data-v-d647055d] --color-urbanCoral": "#f76c46",
+    "body[data-v-d647055d] --color-golfCeladon": "#bacfa3",
+    "body[data-v-d647055d] --color-replasticVistaBlue": "#85a1c5",
+    "body[data-v-2f2f7c07] --color-black": "#000",
+    "body[data-v-2f2f7c07] --color-white": "#fff",
+    "body[data-v-2f2f7c07] --color-red": "#ff004d",
+    "body[data-v-2f2f7c07] --color-creme": "#f4efd7",
+    "body[data-v-2f2f7c07] --color-flourYellow": "#e9e778",
+    "body[data-v-2f2f7c07] --color-brightIvory25": "#f9f8f6",
+    "body[data-v-2f2f7c07] --color-brightIvory50": "#f2efea",
+    "body[data-v-2f2f7c07] --color-brightIvory100": "#ebe7df",
+    "body[data-v-2f2f7c07] --color-brightIvory200": "#e4ded3",
+    "body[data-v-2f2f7c07] --color-brightIvory300": "#d2cdc4",
+    "body[data-v-2f2f7c07] --color-brightIvory400": "#beb9b0",
+    "body[data-v-2f2f7c07] --color-stoneBrown100": "#e2dede",
+    "body[data-v-2f2f7c07] --color-stoneBrown300": "#c3bcbb",
+    "body[data-v-2f2f7c07] --color-stoneBrown500": "#988f8b",
+    "body[data-v-2f2f7c07] --color-stoneBrown600": "#7a716d",
+    "body[data-v-2f2f7c07] --color-stoneBrown700": "#524945",
+    "body[data-v-2f2f7c07] --color-stoneBrown800": "#241f21",
+    "body[data-v-2f2f7c07] --color-forestGreen600": "#042d2b",
+    "body[data-v-2f2f7c07] --color-natureKraft": "#c6af88",
+    "body[data-v-2f2f7c07] --color-urbanCoral": "#f76c46",
+    "body[data-v-2f2f7c07] --color-golfCeladon": "#bacfa3",
+    "body[data-v-2f2f7c07] --color-replasticVistaBlue": "#85a1c5",
+    "body[data-v-f0546160] --color-black": "#000",
+    "body[data-v-f0546160] --color-white": "#fff",
+    "body[data-v-f0546160] --color-red": "#ff004d",
+    "body[data-v-f0546160] --color-creme": "#f4efd7",
+    "body[data-v-f0546160] --color-flourYellow": "#e9e778",
+    "body[data-v-f0546160] --color-brightIvory25": "#f9f8f6",
+    "body[data-v-f0546160] --color-brightIvory50": "#f2efea",
+    "body[data-v-f0546160] --color-brightIvory100": "#ebe7df",
+    "body[data-v-f0546160] --color-brightIvory200": "#e4ded3",
+    "body[data-v-f0546160] --color-brightIvory300": "#d2cdc4",
+    "body[data-v-f0546160] --color-brightIvory400": "#beb9b0",
+    "body[data-v-f0546160] --color-stoneBrown100": "#e2dede",
+    "body[data-v-f0546160] --color-stoneBrown300": "#c3bcbb",
+    "body[data-v-f0546160] --color-stoneBrown500": "#988f8b",
+    "body[data-v-f0546160] --color-stoneBrown600": "#7a716d",
+    "body[data-v-f0546160] --color-stoneBrown700": "#524945",
+    "body[data-v-f0546160] --color-stoneBrown800": "#241f21",
+    "body[data-v-f0546160] --color-forestGreen600": "#042d2b",
+    "body[data-v-f0546160] --color-natureKraft": "#c6af88",
+    "body[data-v-f0546160] --color-urbanCoral": "#f76c46",
+    "body[data-v-f0546160] --color-golfCeladon": "#bacfa3",
+    "body[data-v-f0546160] --color-replasticVistaBlue": "#85a1c5",
+    "body[data-v-ea1a5779] --color-black": "#000",
+    "body[data-v-ea1a5779] --color-white": "#fff",
+    "body[data-v-ea1a5779] --color-red": "#ff004d",
+    "body[data-v-ea1a5779] --color-creme": "#f4efd7",
+    "body[data-v-ea1a5779] --color-flourYellow": "#e9e778",
+    "body[data-v-ea1a5779] --color-brightIvory25": "#f9f8f6",
+    "body[data-v-ea1a5779] --color-brightIvory50": "#f2efea",
+    "body[data-v-ea1a5779] --color-brightIvory100": "#ebe7df",
+    "body[data-v-ea1a5779] --color-brightIvory200": "#e4ded3",
+    "body[data-v-ea1a5779] --color-brightIvory300": "#d2cdc4",
+    "body[data-v-ea1a5779] --color-brightIvory400": "#beb9b0",
+    "body[data-v-ea1a5779] --color-stoneBrown100": "#e2dede",
+    "body[data-v-ea1a5779] --color-stoneBrown300": "#c3bcbb",
+    "body[data-v-ea1a5779] --color-stoneBrown500": "#988f8b",
+    "body[data-v-ea1a5779] --color-stoneBrown600": "#7a716d",
+    "body[data-v-ea1a5779] --color-stoneBrown700": "#524945",
+    "body[data-v-ea1a5779] --color-stoneBrown800": "#241f21",
+    "body[data-v-ea1a5779] --color-forestGreen600": "#042d2b",
+    "body[data-v-ea1a5779] --color-natureKraft": "#c6af88",
+    "body[data-v-ea1a5779] --color-urbanCoral": "#f76c46",
+    "body[data-v-ea1a5779] --color-golfCeladon": "#bacfa3",
+    "body[data-v-ea1a5779] --color-replasticVistaBlue": "#85a1c5",
+    "body[data-v-a0b03b1e] --color-black": "#000",
+    "body[data-v-a0b03b1e] --color-white": "#fff"
+  },
+  "headings": [
+    "H1: Spaces for people, made for life.",
+    "H2: Going beyond the expected is our calling. True sustainability demands creativity to be aligned with strict pri",
+    "H2: \"We think outdoor furniture should look and feel good while doing good for our planet\""
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "SEE DETAILS PRODUCTS",
+    "Download Now",
+    "EXPLORE"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "390x844",
+      "390x823",
+      "390x422"
+    ],
+    "videos": 0,
+    "svgs": 59,
+    "images": 66
+  },
+  "url": "https://www.floema.com/en",
+  "finalUrl": "https://floema.com/en",
+  "capturedAt": "2026-12-11T10:26:00.968Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 15890,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    885,
+    1770,
+    2655,
+    3540,
+    4425,
+    5310,
+    6195,
+    7080,
+    7966,
+    8851,
+    9736,
+    10621,
+    11506,
+    12391,
+    13276,
+    14161,
+    15046
+  ],
+  "fontFiles": [
+    "https://floema.com/_nuxt/Zimula-Variable.Cb2n2uX-.ttf"
+  ]
+}

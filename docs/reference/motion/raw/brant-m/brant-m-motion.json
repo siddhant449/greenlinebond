@@ -1,0 +1,487 @@
+{
+  "url": "https://brant-paints.webflow.io/",
+  "finalUrl": "https://brant-paints.webflow.io/",
+  "title": "BRANT — Tailored to enhance the beauty and durability of wood in Furniture, and Doors.",
+  "capturedAt": "2026-12-11T10:58:38.226Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "video": {
+    "file": "brant-m.mp4",
+    "seconds": 43.5,
+    "frames": 853
+  },
+  "phases": {
+    "load": [
+      0,
+      8.5
+    ],
+    "scroll": [
+      8.5,
+      39.1
+    ],
+    "hover": [
+      40.7,
+      43.5
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.05,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.27,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.45,
+      "event": "window-load"
+    },
+    {
+      "t": 8.08,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.51,
+      "event": "scroll-started",
+      "pageHeight": 11266,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 11.91,
+      "event": "scroll-position",
+      "y": 1303
+    },
+    {
+      "t": 15.49,
+      "event": "scroll-position",
+      "y": 2609
+    },
+    {
+      "t": 19.21,
+      "event": "scroll-position",
+      "y": 3914
+    },
+    {
+      "t": 23.23,
+      "event": "scroll-position",
+      "y": 5219
+    },
+    {
+      "t": 26.86,
+      "event": "scroll-position",
+      "y": 6523
+    },
+    {
+      "t": 30.86,
+      "event": "scroll-position",
+      "y": 7829
+    },
+    {
+      "t": 34.36,
+      "event": "scroll-position",
+      "y": 9134
+    },
+    {
+      "t": 39.13,
+      "event": "scroll-ended",
+      "y": 10285,
+      "pageHeight": 11129
+    },
+    {
+      "t": 40.71,
+      "event": "back-at-top"
+    },
+    {
+      "t": 41.16,
+      "event": "hover",
+      "target": "button: Explore Products"
+    },
+    {
+      "t": 42.52,
+      "event": "hover",
+      "target": "nav-link: "
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "after-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "mid-scroll": {
+      "count": 2,
+      "infinite": 0,
+      "easings": [
+        [
+          "ease",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "450",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 450,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a.product_content.biege",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "outline-width",
+          "duration": 450,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "a.product_content.biege",
+          "properties": [
+            "outlineWidth"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.12.5",
+      "tweens": 2,
+      "eases": [
+        [
+          "custom-function",
+          1
+        ],
+        [
+          "ease-ease",
+          1
+        ]
+      ],
+      "durations": [
+        [
+          "0",
+          1
+        ],
+        [
+          "0.5",
+          1
+        ]
+      ],
+      "staggered": 0,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        },
+        {
+          "target": "div.product_card.w-dyn-item",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "ease-ease",
+          "delay": 0,
+          "props": [
+            "marginTop"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 11,
+      "pinned": 0,
+      "scrubbed": 1,
+      "scrubValues": [
+        "true"
+      ],
+      "samples": [
+        {
+          "trigger": "div.lg_txt",
+          "pin": false,
+          "start": 98,
+          "end": 1046,
+          "length": 948
+        },
+        {
+          "trigger": "div.lg_txt",
+          "pin": false,
+          "start": 266,
+          "end": 1046,
+          "length": 780
+        },
+        {
+          "trigger": "h2.h2",
+          "pin": false,
+          "start": 1454,
+          "end": 2340,
+          "length": 886
+        },
+        {
+          "trigger": "h2.h2",
+          "pin": false,
+          "start": 1623,
+          "end": 2340,
+          "length": 717
+        },
+        {
+          "trigger": "h2.h2",
+          "pin": false,
+          "start": 4648,
+          "end": 5534,
+          "length": 886
+        },
+        {
+          "trigger": "h2.h2",
+          "pin": false,
+          "start": 4817,
+          "end": 5534,
+          "length": 717
+        },
+        {
+          "trigger": "h2.h2",
+          "pin": false,
+          "start": 8479,
+          "end": 9365,
+          "length": 886
+        },
+        {
+          "trigger": "h2.h2",
+          "pin": false,
+          "start": 8647,
+          "end": 9365,
+          "length": 718
+        },
+        {
+          "trigger": "h2.h2.biege",
+          "pin": false,
+          "start": 9344,
+          "end": 10257,
+          "length": 913
+        },
+        {
+          "trigger": "h2.h2.biege",
+          "pin": false,
+          "start": 9512,
+          "end": 10257,
+          "length": 745
+        },
+        {
+          "trigger": "div.product_card.w-dyn-item",
+          "pin": false,
+          "scrub": true,
+          "start": 5379,
+          "end": 5801,
+          "length": 422
+        }
+      ]
+    },
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 6,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 7,
+    "splitTextHint": 184
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Explore Products",
+      "changed": {
+        "a(^1).background": "rgb(212, 38, 51) -> rgb(186, 33, 45)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          2
+        ]
+      ],
+      "namedEasings": [],
+      "transitionDurations": [
+        [
+          ".4s",
+          28
+        ],
+        [
+          ".45s",
+          8
+        ],
+        [
+          ".3s",
+          4
+        ],
+        [
+          ".1s",
+          1
+        ],
+        [
+          ".42s",
+          1
+        ],
+        [
+          ".55s",
+          1
+        ],
+        [
+          ".5s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "1s",
+          1
+        ],
+        [
+          ".8s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "splide-loading",
+        "spin"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ],
+        [
+          "none",
+          1
+        ],
+        [
+          "ease",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "0",
+          88
+        ],
+        [
+          "500",
+          78
+        ],
+        [
+          "600",
+          53
+        ],
+        [
+          "700",
+          10
+        ],
+        [
+          "750",
+          5
+        ],
+        [
+          "450",
+          4
+        ],
+        [
+          "800",
+          3
+        ],
+        [
+          "350",
+          2
+        ],
+        [
+          "650",
+          2
+        ],
+        [
+          "1200",
+          2
+        ],
+        [
+          "400",
+          1
+        ],
+        [
+          "1250",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "lenis",
+        "gsap",
+        "split-type",
+        "lottie"
+      ]
+    }
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "title": "AHAPL",
+  "description": "AHS Hotel Assets is a hotel and resort asset lease-holding management and consultancy company founded by the Dharkar Family in India. They are partners with Absolute Hotel Services in India, South Asia, the Middle East, and Africa. AHAPL operates as a third-party manager for multiple brands within its management structure.",
+  "generator": null,
+  "themeColor": "#111111",
+  "lang": "en",
+  "htmlClass": "is-dark js-has-global-canvas  js-smooth-scrollbar-enabled lenis",
+  "body": {
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(10, 10, 10)",
+    "family": "InstrumentSans"
+  },
+  "fontsByCharacters": [
+    [
+      "InstrumentSans",
+      2224
+    ],
+    [
+      "CopperplateGothic",
+      330
+    ]
+  ],
+  "loadedFontFaces": [
+    "InstrumentSans 400 normal",
+    "InstrumentSans 500 normal",
+    "InstrumentSans 600 normal",
+    "CopperplateGothic 300 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "CRAFTING",
+        "family": "CopperplateGothic",
+        "weight": "500",
+        "size": "201.6px",
+        "lineHeight": "161.28px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "EXPERIENCES",
+        "family": "CopperplateGothic",
+        "weight": "500",
+        "size": "158.4px",
+        "lineHeight": "126.72px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Where Hospitality Meets Legacy,Every Stay Tells a Story",
+        "family": "CopperplateGothic",
+        "weight": "500",
+        "size": "70.56px",
+        "lineHeight": "70.56px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "UNRAVEL THE STORY OF AHAPL",
+        "family": "CopperplateGothic",
+        "weight": "500",
+        "size": "43.2px",
+        "lineHeight": "34.56px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "Diverse Destinations,Unified Excellence",
+        "family": "CopperplateGothic",
+        "weight": "500",
+        "size": "76.32px",
+        "lineHeight": "76.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "U Rivergate Karjat U Rivergate Karjat",
+        "family": "CopperplateGothic",
+        "weight": "500",
+        "size": "72px",
+        "lineHeight": "108px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "Where Every PropertyTells a Story",
+        "family": "CopperplateGothic",
+        "weight": "500",
+        "size": "76.32px",
+        "lineHeight": "76.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "Let's Connect",
+        "family": "CopperplateGothic",
+        "weight": "500",
+        "size": "86.4px",
+        "lineHeight": "86.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(161, 108, 68)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "INVESTMENT OPPORTUNITIES >",
+        "family": "InstrumentSans",
+        "weight": "600",
+        "size": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(161, 108, 68)"
+      },
+      {
+        "text": "STEP INTO A WORLD OF UNPARALLELED HOSPITALITY WITH AHAPL, WHERE EVERY PROPERTY IS A CANVAS",
+        "family": "InstrumentSans",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Hover over each piece to learn more about our elements.",
+        "family": "InstrumentSans",
+        "weight": "500",
+        "size": "14.4px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Skip",
+        "family": "InstrumentSans",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(208, 164, 118)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "EXPLORE OPPORTUNITIES",
+        "family": "InstrumentSans",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(161, 108, 68)"
+      },
+      {
+        "text": "LEARN MORE ABOUT US",
+        "family": "InstrumentSans",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(161, 108, 68)"
+      },
+      {
+        "text": "🇮🇳 IND (+91)",
+        "family": "InstrumentSans",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "LEASING LEASING",
+        "family": "InstrumentSans",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(17, 17, 17)",
+      906
+    ],
+    [
+      "rgb(255, 255, 255)",
+      873
+    ],
+    [
+      "rgb(10, 10, 10)",
+      302
+    ],
+    [
+      "rgb(161, 108, 68)",
+      299
+    ],
+    [
+      "rgb(208, 164, 118)",
+      91
+    ],
+    [
+      "rgb(252, 173, 83)",
+      22
+    ],
+    [
+      "rgb(250, 84, 86)",
+      21
+    ],
+    [
+      "rgb(62, 181, 95)",
+      19
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(161, 108, 68)",
+      3851
+    ],
+    [
+      "rgb(0, 0, 0)",
+      2856
+    ],
+    [
+      "rgb(17, 17, 17)",
+      718
+    ],
+    [
+      "rgb(255, 255, 255)",
+      6
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --light-teal": "#067090",
+    ":root --teal": "#033848",
+    ":root --light-gold": "#D0A476",
+    ":root --gold": "#A16C44",
+    ":root --white": "#FFFFFF",
+    ":root --dark-white": "#EEEEEE",
+    ":root --black": "#111111",
+    ":root --dark-black": "#000000",
+    ":root --rg-page": "#ffffff",
+    ":root --rg-ink": "#033848",
+    ":root --rg-body": "#444444",
+    ":root --rg-heading": "#033848",
+    ":root --rg-link": "#033848",
+    ":root --rg-mist": "#f3f6f5",
+    ":root --rg-card": "#ffffff",
+    ":root --rg-line": "#c8d6d9",
+    ":root --rg-fill": "#033848",
+    ":root --rg-on-fill": "#ffffff",
+    ":root --rg-footer": "#033848",
+    ":root --rg-footer-text": "#ffffff",
+    ":root --rg-marquee": "#067090",
+    "html.is-dark --rg-page": "#111111",
+    "html.is-dark --rg-ink": "#ffffff",
+    "html.is-dark --rg-body": "#ffffff",
+    "html.is-dark --rg-heading": "#d0a476",
+    "html.is-dark --rg-link": "#d0a476",
+    "html.is-dark --rg-mist": "#1a1816",
+    "html.is-dark --rg-card": "#141210",
+    "html.is-dark --rg-line": "rgba(255, 255, 255, .22)",
+    "html.is-dark --rg-fill": "#d0a476",
+    "html.is-dark --rg-on-fill": "#1a120c",
+    "html.is-dark --rg-footer": "#100e0c",
+    "html.is-dark --rg-footer-text": "#ffffff",
+    "html.is-dark --rg-marquee": "#d0a476",
+    "html.is-dark .rivergate .rg-contact-icon --teal": "#8f6b4a",
+    "html.is-dark .rivergate .rg-contact-icon --light-teal": "#d0a476"
+  },
+  "headings": [
+    "H1: CRAFTING",
+    "H1: EXPERIENCES",
+    "H2: Where Hospitality Meets Legacy,Every Stay Tells a Story",
+    "H2: UNRAVEL THE STORY OF AHAPL",
+    "H2: Diverse Destinations,Unified Excellence",
+    "H2: U Rivergate Karjat U Rivergate Karjat",
+    "H2: Where Every PropertyTells a Story",
+    "H2: Let's Connect",
+    "H2: Frequently Asked Questions"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "EXPLORE OPPORTUNITIES",
+    "LEARN MORE ABOUT US",
+    "←",
+    "→",
+    "🇮🇳 IND (+91)",
+    "LEASING LEASING",
+    "SUBMIT"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900"
+    ],
+    "videos": 0,
+    "svgs": 38,
+    "images": 16
+  },
+  "url": "https://www.ahshotelassets.com/",
+  "finalUrl": "https://www.ahshotelassets.com/",
+  "capturedAt": "2026-12-11T09:52:01.153Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8466,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1513,
+    2791,
+    4514,
+    6030,
+    7543
+  ],
+  "fontFiles": [
+    "https://www.ahshotelassets.com/fonts/InstrumentSans/InstrumentSans-Medium.ttf",
+    "https://www.ahshotelassets.com/fonts/Copperplate-Gothic/Light-Regular.ttf",
+    "https://www.ahshotelassets.com/fonts/InstrumentSans/InstrumentSans-SemiBold.ttf",
+    "https://www.ahshotelassets.com/fonts/InstrumentSans/InstrumentSans-Regular.ttf"
+  ]
+}

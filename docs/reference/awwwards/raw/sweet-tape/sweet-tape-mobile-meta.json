@@ -1,0 +1,399 @@
+{
+  "title": "SweetTape — Stick By You | Cloth, Masking & OPP Tapes",
+  "description": "Six tapes made in Malaysia, one for every job — cloth, masking, stationery, double-sided and more. Three generations of tape; meet the one who sticks.",
+  "generator": null,
+  "themeColor": "#034102",
+  "lang": "en",
+  "htmlClass": "nothing_you_could_do_60426c0e-module__2N4bAa__variable lenis",
+  "body": {
+    "background": "rgb(3, 65, 2)",
+    "color": "rgb(0, 0, 0)",
+    "family": "\"Inter Tight Variable\", \"Inter Tight\", Inter, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Inter Tight Variable",
+      10514
+    ],
+    [
+      "futura-pt-condensed",
+      479
+    ]
+  ],
+  "loadedFontFaces": [
+    "Nothing You Could Do 400 normal",
+    "Inter Tight Variable 100 900 normal",
+    "futura-pt-condensed 400 normal",
+    "futura-pt-condensed 700 normal",
+    "futura-pt-condensed 800 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "S T I C K B Y Y O U",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "124.8px",
+        "lineHeight": "89.856px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "THE CREATIVE",
+        "family": "futura-pt-condensed",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "W E ’ R E H E R E F O R T H E E V E R Y D A Y M O M E N T S .",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "54.6px",
+        "lineHeight": "42.042px",
+        "letterSpacing": "-1.56px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "T O C R E A T E",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "357.513px",
+        "lineHeight": "293.161px",
+        "letterSpacing": "-1.78756px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "T O F I X",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "357.513px",
+        "lineHeight": "293.161px",
+        "letterSpacing": "-1.78756px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "T O P R O T E C T",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "357.513px",
+        "lineHeight": "293.161px",
+        "letterSpacing": "-1.78756px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "L E T ’ S M A K E I T S T I C K !",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "85.8px",
+        "lineHeight": "71.214px",
+        "letterSpacing": "-1.95px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(182, 254, 0)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "STICK WITH YOU THROUGH THREE GENERATIONS S T I C K W I T H Y O U T H R O U G H T H R E E G",
+        "family": "futura-pt-condensed",
+        "weight": "700",
+        "size": "14.82px",
+        "lineHeight": "14.04px",
+        "letterSpacing": "-0.468px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "WE'RE HERE TO W E ' R E H E R E T O",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "24.96px",
+        "lineHeight": "17.7216px",
+        "letterSpacing": "-0.936px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "For everything that matters. For everything that matters.",
+        "family": "Inter Tight Variable",
+        "weight": "700",
+        "size": "16.38px",
+        "lineHeight": "22.932px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(182, 254, 0)"
+      },
+      {
+        "text": "Copyright © 2026. SB Tape Group Sdn Bhd",
+        "family": "Inter Tight Variable",
+        "weight": "500",
+        "size": "10.14px",
+        "lineHeight": "10.14px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(182, 254, 0)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "A B O U T",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "O U R F A M I L Y",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "N E W S",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "C O N T A C T",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "PULL ME",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "EXPLORE",
+        "family": "Inter Tight Variable",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      10584
+    ],
+    [
+      "rgb(182, 254, 0)",
+      172
+    ],
+    [
+      "rgb(255, 220, 19)",
+      98
+    ],
+    [
+      "rgb(1, 57, 0)",
+      67
+    ],
+    [
+      "rgb(215, 121, 26)",
+      49
+    ],
+    [
+      "rgb(22, 17, 10)",
+      23
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(182, 254, 0)",
+      1289
+    ],
+    [
+      "rgb(3, 65, 2)",
+      802
+    ],
+    [
+      "rgb(250, 128, 5)",
+      667
+    ],
+    [
+      "rgb(255, 123, 95)",
+      345
+    ],
+    [
+      "rgb(247, 208, 0)",
+      345
+    ],
+    [
+      "rgb(80, 203, 255)",
+      345
+    ],
+    [
+      "rgb(46, 62, 172)",
+      345
+    ],
+    [
+      "rgb(1, 57, 0)",
+      121
+    ],
+    [
+      "rgb(252, 216, 5)",
+      77
+    ],
+    [
+      "rgb(255, 255, 255)",
+      15
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --stage-bg": "#ff7e00",
+    ":root --sb-track": "#013900",
+    ":root --sb-thumb": "#b6fe00",
+    ":root --drop-ink": "#00000057",
+    ":root --path-line": "#ffffff8c",
+    ":root --tag-bg": "#fcd805",
+    ":root --tag-ink": "#16110a",
+    ":root --ink": "#16110a",
+    ":root --word-colour": "#fcd805",
+    ":root --nav-face": "#fff1a2",
+    ":root --nav-ink": "#fcd805",
+    ":root --about-bg": "#034102",
+    ":root --about-ink": "#b6fe00"
+  },
+  "headings": [
+    "H1: S T I C K B Y Y O U",
+    "H2: DIY FAIL, MOVING DAY CHAOS, SCHOOL PROJECT EMERGENCY,LAST-MINUTES FIXES. WE ALWAYS STICK BY YOU.",
+    "H2: THE CREATIVE",
+    "H2: W E ’ R E H E R E F O R T H E E V E R Y D A Y M O M E N T S .",
+    "H2: T O C R E A T E",
+    "H2: T O F I X",
+    "H2: T O P R O T E C T",
+    "H2: L E T ’ S M A K E I T S T I C K !",
+    "H2: S T I C K B Y Y O U"
+  ],
+  "navLabels": [
+    "A B O U T",
+    "O U R F A M I L Y",
+    "N E W S",
+    "C O N T A C T"
+  ],
+  "ctaLabels": [
+    "PULL ME",
+    "EXPLORE"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "226x1010",
+      "225x213",
+      "390x605",
+      "274x274"
+    ],
+    "videos": 0,
+    "svgs": 23,
+    "images": 77
+  },
+  "url": "https://sweet-tape.com/",
+  "finalUrl": "https://sweet-tape.com/",
+  "capturedAt": "2026-12-11T10:13:37.270Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 9635,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    732,
+    1463,
+    2195,
+    2926,
+    3658,
+    4390,
+    5121,
+    5853,
+    6584,
+    7316,
+    8047,
+    8779
+  ],
+  "fontFiles": [
+    "https://sweet-tape.com/_next/static/media/4317bd468b03db68-s.p.2iw_c-zuq9o4-.woff2",
+    "https://use.typekit.net/af/ec3396/0000000000000000775e42a2/31/l",
+    "https://use.typekit.net/af/a04fc5/00000000000000007758da46/31/l",
+    "https://use.typekit.net/af/e249d7/00000000000000007758da4c/31/l",
+    "https://sweet-tape.com/_next/static/media/inter-tight-latin-wght-normal.1_fsb17gxmapx.woff2"
+  ]
+}

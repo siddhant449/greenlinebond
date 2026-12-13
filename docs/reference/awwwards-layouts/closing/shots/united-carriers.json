@@ -1,0 +1,1264 @@
+{
+ "source": "https://unitedcarriers.com/",
+ "viewport": {
+  "w": 1840,
+  "h": 1000
+ },
+ "pageHeight": 33168,
+ "note": "Computed styles read with playwright-core at the viewport above; rect = document coordinates in CSS px.",
+ "blocks": [
+  {
+   "tag": "div",
+   "cls": "home-ins-wrap",
+   "rect": {
+    "x": 0,
+    "y": 29430,
+    "w": 1840,
+    "h": 1036
+   },
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px -1px",
+   "text": "WHAT'S MOVING IN YOUR INDUSTRY Stay ahead of the shifts shaping trade across APAC \u2014 from regulatory changes to new shipping routes and supply chain trends. VIEW",
+   "type": [
+    {
+     "tag": "h2",
+     "text": "WHAT'S MOVING IN YOUR INDUSTRY",
+     "font": "BT Steinhart",
+     "size": "76.6667px",
+     "weight": "700",
+     "lh": "80.5px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 487,
+      "y": 29605,
+      "w": 852,
+      "h": 161
+     }
+    },
+    {
+     "tag": "span",
+     "text": "WHAT'S MOVING",
+     "font": "BT Steinhart",
+     "size": "76.6667px",
+     "weight": "700",
+     "lh": "80.5px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgba(255, 255, 255, 0.24)",
+     "rect": {
+      "x": 487,
+      "y": 29587,
+      "w": 709,
+      "h": 115
+     }
+    },
+    {
+     "tag": "div",
+     "text": "Stay ahead of the shifts shaping trade across APAC \u2014 from re",
+     "font": "Helvetica Neue",
+     "size": "17.037px",
+     "weight": "400",
+     "lh": "20.4444px",
+     "ls": "normal",
+     "color": "rgba(255, 255, 255, 0.7)",
+     "rect": {
+      "x": 1486,
+      "y": 29600,
+      "w": 317,
+      "h": 82
+     }
+    },
+    {
+     "tag": "div",
+     "text": "VIEW ALL",
+     "font": "BT Steinhart Mono",
+     "size": "12.7778px",
+     "weight": "400",
+     "lh": "17.8889px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 1516,
+      "y": 29737,
+      "w": 71,
+      "h": 10
+     }
+    },
+    {
+     "tag": "div",
+     "text": "DECEMBER 10, 2026",
+     "font": "BT Steinhart Mono",
+     "size": "10.6481px",
+     "weight": "400",
+     "lh": "14.9074px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgba(255, 255, 255, 0.6)",
+     "rect": {
+      "x": 487,
+      "y": 29890,
+      "w": 123,
+      "h": 8
+     }
+    },
+    {
+     "tag": "div",
+     "text": "72-Tonne Modular Building Transport from Central Victoria to",
+     "font": "Helvetica Neue",
+     "size": "17.037px",
+     "weight": "500",
+     "lh": "20.4444px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 487,
+      "y": 29905,
+      "w": 552,
+      "h": 20
+     }
+    },
+    {
+     "tag": "div",
+     "text": "CASE STUDIES",
+     "font": "BT Steinhart Mono",
+     "size": "10.6481px",
+     "weight": "400",
+     "lh": "14.9074px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgba(255, 255, 255, 0.7)",
+     "rect": {
+      "x": 1156,
+      "y": 29903,
+      "w": 87,
+      "h": 8
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "w-layout-blockcontainer container grid w-container",
+     "display": "grid",
+     "cols": "[full-width-start] 21.4844px [content-start] 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px [content-end] 21.4844px [full-width-end]",
+     "gap": "0px / 21.2963px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 0,
+      "y": 29600,
+      "w": 1840,
+      "h": 695
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "home-ins-text-wrap",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 487,
+      "y": 29600,
+      "w": 1311,
+      "h": 166
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "home-ins-main-wrap",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "normal",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 487,
+      "y": 29873,
+      "w": 1311,
+      "h": 422
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "home-ins-cms-item-inner w-inline-block",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 21.2963px",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "17.037px 0px",
+     "children": 3,
+     "rect": {
+      "x": 487,
+      "y": 29873,
+      "w": 756,
+      "h": 69
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "home-ins-cms-item-inner w-inline-block",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 21.2963px",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "17.037px 0px",
+     "children": 3,
+     "rect": {
+      "x": 487,
+      "y": 29943,
+      "w": 756,
+      "h": 69
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "home-ins-cms-item-inner w-inline-block",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 21.2963px",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "17.037px 0px",
+     "children": 3,
+     "rect": {
+      "x": 487,
+      "y": 30014,
+      "w": 756,
+      "h": 69
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "home-ins-cms-item-inner w-inline-block",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 21.2963px",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "17.037px 0px",
+     "children": 3,
+     "rect": {
+      "x": 487,
+      "y": 30084,
+      "w": 756,
+      "h": 69
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "home-ins-cms-item-inner w-inline-block",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 21.2963px",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "17.037px 0px",
+     "children": 3,
+     "rect": {
+      "x": 487,
+      "y": 30154,
+      "w": 756,
+      "h": 69
+     }
+    },
+    {
+     "tag": "a",
+     "cls": "home-ins-cms-item-inner w-inline-block",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 21.2963px",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "17.037px 0px",
+     "children": 3,
+     "rect": {
+      "x": 487,
+      "y": 30225,
+      "w": 756,
+      "h": 69
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "img",
+     "src": "/6b1a1531531d544a210ca62a_Slate%20gray%20modular%20building%20on%20trailer-2.jpg",
+     "rect": {
+      "x": 1485,
+      "y": 30085,
+      "w": 312,
+      "h": 209
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "ed1af2c4c403df68/6b18b5028eafb67c075e1ab6_Market%20update%20Thumbnail-p-1080.jpg",
+     "rect": {
+      "x": 1485,
+      "y": 30085,
+      "w": 312,
+      "h": 209
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "files.com/6a44eec1ed1af2c4c403df68/6b18c090ec9135f8ffa36d05_IMG_0286-p-1080.jpeg",
+     "rect": {
+      "x": 1485,
+      "y": 30085,
+      "w": 312,
+      "h": 209
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "403df68/6b1761599b207c6226062599_Reefer%20Container%20Yard%20Corridor-p-1080.png",
+     "rect": {
+      "x": 1485,
+      "y": 30085,
+      "w": 312,
+      "h": 209
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "CF%86%CE%BF%CE%B4%CE%B9%CE%B1%CF%83%CE%BC%CE%BF%CF%85%CC%81-cleaned-1536x864.jpg",
+     "rect": {
+      "x": 1485,
+      "y": 30085,
+      "w": 312,
+      "h": 209
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "website-files.com/6a44eec1ed1af2c4c403df68/6afa301fc6c1b9b1adcc63eb_16%20nov.jpg",
+     "rect": {
+      "x": 1485,
+      "y": 30085,
+      "w": 312,
+      "h": 209
+     },
+     "fit": "cover"
+    }
+   ],
+   "radii": {
+    "1840px": 1
+   }
+  },
+  {
+   "tag": "div",
+   "cls": "home-cta-wrap",
+   "rect": {
+    "x": 0,
+    "y": 31374,
+    "w": 1840,
+    "h": 690
+   },
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(17, 17, 17)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px 0px",
+   "text": "READY TO MOVE SMARTER? We are here to help you grow without hassle. No call centres. No runaround. Just experienced people ready to help.",
+   "type": [
+    {
+     "tag": "h2",
+     "text": "READY TO MOVE SMARTER?",
+     "font": "BT Steinhart",
+     "size": "76.6667px",
+     "weight": "700",
+     "lh": "80.5px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": 680,
+      "y": 31557,
+      "w": 484,
+      "h": 242
+     }
+    },
+    {
+     "tag": "div",
+     "text": "We are here to help you grow without hassle. No call centres",
+     "font": "Helvetica Neue",
+     "size": "17.037px",
+     "weight": "400",
+     "lh": "20.4444px",
+     "ls": "normal",
+     "color": "rgba(255, 255, 255, 0.7)",
+     "rect": {
+      "x": 744,
+      "y": 31820,
+      "w": 356,
+      "h": 61
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "w-layout-blockcontainer container grid w-container",
+     "display": "grid",
+     "cols": "[full-width-start] 21.4844px [content-start] 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px [content-end] 21.4844px [full-width-end]",
+     "gap": "0px / 21.2963px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 0,
+      "y": 31374,
+      "w": 1840,
+      "h": 690
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "cta-text-wrap",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "center",
+     "align": "center",
+     "pad": "181.019px 0px",
+     "children": 3,
+     "rect": {
+      "x": 598,
+      "y": 31374,
+      "w": 645,
+      "h": 690
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "cta-circs",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "center",
+     "align": "center",
+     "pad": "0px",
+     "children": 6,
+     "rect": {
+      "x": 654,
+      "y": 31453,
+      "w": 532,
+      "h": 532
+     }
+    }
+   ],
+   "media": [],
+   "radii": {
+    "1840px": 1,
+    "50%": 6
+   }
+  },
+  {
+   "tag": "div",
+   "id": "w-node-_0e256e74-1667-c06f-27cd-83dda0c65bd9-a0c65bd9",
+   "cls": "footer-wrap",
+   "rect": {
+    "x": 0,
+    "y": 32064,
+    "w": 1840,
+    "h": 1097
+   },
+   "bg": "rgb(255, 255, 255)",
+   "color": "rgb(17, 17, 17)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px 0px",
+   "position": "relative",
+   "z": "3",
+   "text": "One operator. Every leg of the journey. SOCIALS COMPANY Home Home Insights Insights Industries Industries About us About us Merchandise Merchandise Services Ser",
+   "type": [
+    {
+     "tag": "div",
+     "text": "One operator. Every leg of the journey.",
+     "font": "Helvetica Neue",
+     "size": "14.9074px",
+     "weight": "500",
+     "lh": "19.3796px",
+     "ls": "normal",
+     "color": "rgba(17, 17, 17, 0.72)",
+     "rect": {
+      "x": 43,
+      "y": 32115,
+      "w": 170,
+      "h": 39
+     }
+    },
+    {
+     "tag": "div",
+     "text": "SOCIALS",
+     "font": "BT Steinhart Mono",
+     "size": "10.6481px",
+     "weight": "400",
+     "lh": "14.9074px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgba(17, 17, 17, 0.72)",
+     "rect": {
+      "x": 43,
+      "y": 32255,
+      "w": 56,
+      "h": 8
+     }
+    },
+    {
+     "tag": "div",
+     "text": "Home",
+     "font": "Helvetica Neue",
+     "size": "17.037px",
+     "weight": "500",
+     "lh": "20.4444px",
+     "ls": "normal",
+     "color": "rgb(0, 22, 203)",
+     "rect": {
+      "x": 487,
+      "y": 32277,
+      "w": 52,
+      "h": 20
+     }
+    },
+    {
+     "tag": "div",
+     "text": "Insights",
+     "font": "Helvetica Neue",
+     "size": "17.037px",
+     "weight": "500",
+     "lh": "20.4444px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "rect": {
+      "x": 709,
+      "y": 32277,
+      "w": 67,
+      "h": 20
+     }
+    },
+    {
+     "tag": "div",
+     "text": "Fashion & Footwear",
+     "font": "Helvetica Neue",
+     "size": "34.0741px",
+     "weight": "500",
+     "lh": "40.8889px",
+     "ls": "normal",
+     "color": "rgba(17, 17, 17, 0.16)",
+     "rect": {
+      "x": 151,
+      "y": 32506,
+      "w": 319,
+      "h": 41
+     }
+    },
+    {
+     "tag": "p",
+     "text": "2A International Square, Tullamarine VIC 3043, Australia.",
+     "font": "Helvetica Neue",
+     "size": "17.037px",
+     "weight": "500",
+     "lh": "20.4444px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "rect": {
+      "x": 487,
+      "y": 32646,
+      "w": 252,
+      "h": 41
+     }
+    },
+    {
+     "tag": "div",
+     "text": "Direction on Google",
+     "font": "Helvetica Neue",
+     "size": "14.9074px",
+     "weight": "400",
+     "lh": "19.3796px",
+     "ls": "normal",
+     "color": "rgb(17, 17, 17)",
+     "rect": {
+      "x": 508,
+      "y": 32700,
+      "w": 133,
+      "h": 19
+     }
+    },
+    {
+     "tag": "p",
+     "text": "\u00a9 2026 UNITED CARRIERS APAC PTY LTD. CRAFTED BY BEARPLUS",
+     "font": "BT Steinhart Mono",
+     "size": "9.58333px",
+     "weight": "400",
+     "lh": "13.4167px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgba(17, 17, 17, 0.72)",
+     "rect": {
+      "x": 43,
+      "y": 32915,
+      "w": 444,
+      "h": 13
+     }
+    },
+    {
+     "tag": "a",
+     "text": "BEARPLUS",
+     "font": "BT Steinhart Mono",
+     "size": "9.58333px",
+     "weight": "400",
+     "lh": "13.4167px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(17, 17, 17)",
+     "rect": {
+      "x": 355,
+      "y": 32913,
+      "w": 52,
+      "h": 18
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(17, 17, 17) / bottom 0px rgb(17, 17, 17)",
+     "radius": "0px",
+     "pad": "2.12963px 0px",
+     "h": 18
+    },
+    {
+     "tag": "div",
+     "text": "QHSE",
+     "font": "BT Steinhart Mono",
+     "size": "9.58333px",
+     "weight": "400",
+     "lh": "13.4167px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgba(17, 17, 17, 0.72)",
+     "rect": {
+      "x": 487,
+      "y": 32918,
+      "w": 33,
+      "h": 8
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "w-layout-blockcontainer container grid w-container",
+     "display": "grid",
+     "cols": "[full-width-start] 21.4844px [content-start] 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px 89.7031px [content-end] 21.4844px [full-width-end]",
+     "gap": "0px / 21.2963px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 9,
+     "rect": {
+      "x": 0,
+      "y": 32115,
+      "w": 1840,
+      "h": 1001
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-item item-align-right",
+     "display": "flex",
+     "cols": "column",
+     "gap": "12.7778px / normal",
+     "justify": "flex-start",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 43,
+      "y": 32255,
+      "w": 312,
+      "h": 64
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-item-wrap",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 487,
+      "y": 32255,
+      "w": 1311,
+      "h": 108
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-item",
+     "display": "flex",
+     "cols": "column",
+     "gap": "12.7778px / normal",
+     "justify": "flex-start",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 487,
+      "y": 32255,
+      "w": 888,
+      "h": 108
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-menu-list",
+     "display": "grid",
+     "cols": "200.719px 200.719px 200.719px",
+     "gap": "12.7778px / 21.2963px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 9,
+     "rect": {
+      "x": 487,
+      "y": 32277,
+      "w": 645,
+      "h": 87
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-payment",
+     "display": "flex",
+     "cols": "column",
+     "gap": "12.7778px / normal",
+     "justify": "flex-start",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 1375,
+      "y": 32255,
+      "w": 423,
+      "h": 108
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-payment-content",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "stretch",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 1375,
+      "y": 32277,
+      "w": 365,
+      "h": 87
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-info",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "flex-start",
+     "align": "flex-start",
+     "pad": "25.5556px 0px",
+     "children": 3,
+     "rect": {
+      "x": 487,
+      "y": 32432,
+      "w": 1311,
+      "h": 141
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-info-switch",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "center",
+     "align": "center",
+     "pad": "4.25926px",
+     "children": 2,
+     "rect": {
+      "x": 487,
+      "y": 32457,
+      "w": 196,
+      "h": 38
+     },
+     "bg": "rgba(17, 17, 17, 0.05)",
+     "radius": "1840px"
+    },
+    {
+     "tag": "div",
+     "cls": "footer-info-text",
+     "display": "grid",
+     "cols": "1353.11px",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px 0px 0px 10.6481px",
+     "children": 2,
+     "rect": {
+      "x": 476,
+      "y": 32506,
+      "w": 1364,
+      "h": 41
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-info-text-inner active w-dyn-list",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 487,
+      "y": 32506,
+      "w": 1353,
+      "h": 41
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-info-text-list w-dyn-items anim-marquee",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 12.7778px",
+     "justify": "flex-start",
+     "align": "center",
+     "pad": "0px 12.7778px 0px 0px",
+     "children": 12,
+     "rect": {
+      "x": 151,
+      "y": 32506,
+      "w": 4547,
+      "h": 41
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-info-text-list w-dyn-items anim-marquee",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 12.7778px",
+     "justify": "flex-start",
+     "align": "center",
+     "pad": "0px 12.7778px 0px 0px",
+     "children": 12,
+     "rect": {
+      "x": 4698,
+      "y": 32506,
+      "w": 4547,
+      "h": 41
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-info-text-inner w-dyn-list",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 487,
+      "y": 32506,
+      "w": 1353,
+      "h": 41
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-info-text-list w-dyn-items anim-marquee",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 12.7778px",
+     "justify": "flex-start",
+     "align": "center",
+     "pad": "0px 12.7778px 0px 0px",
+     "children": 12,
+     "rect": {
+      "x": 151,
+      "y": 32506,
+      "w": 4786,
+      "h": 41
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-info-text-list w-dyn-items anim-marquee",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / 12.7778px",
+     "justify": "flex-start",
+     "align": "center",
+     "pad": "0px 12.7778px 0px 0px",
+     "children": 12,
+     "rect": {
+      "x": 4937,
+      "y": 32506,
+      "w": 4786,
+      "h": 41
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-main",
+     "display": "grid",
+     "cols": "422.656px 422.656px 422.656px",
+     "gap": "0px / 21.2963px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px 0px 51.1111px",
+     "children": 5,
+     "rect": {
+      "x": 487,
+      "y": 32572,
+      "w": 1311,
+      "h": 320
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-main-address",
+     "display": "grid",
+     "cols": "422.656px",
+     "gap": "68.1481px / normal",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 487,
+      "y": 32625,
+      "w": 423,
+      "h": 217
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-item item-border-top",
+     "display": "flex",
+     "cols": "column",
+     "gap": "12.7778px / normal",
+     "justify": "flex-start",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 487,
+      "y": 32625,
+      "w": 423,
+      "h": 100
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-item",
+     "display": "flex",
+     "cols": "column",
+     "gap": "12.7778px / normal",
+     "justify": "flex-start",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 487,
+      "y": 32793,
+      "w": 423,
+      "h": 48
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-main-contact",
+     "display": "flex",
+     "cols": "column",
+     "gap": "34.0741px / normal",
+     "justify": "space-between",
+     "align": "normal",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 931,
+      "y": 32625,
+      "w": 423,
+      "h": 217
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-item",
+     "display": "flex",
+     "cols": "column",
+     "gap": "12.7778px / normal",
+     "justify": "flex-start",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 931,
+      "y": 32625,
+      "w": 423,
+      "h": 49
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-item",
+     "display": "flex",
+     "cols": "column",
+     "gap": "12.7778px / normal",
+     "justify": "flex-start",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 931,
+      "y": 32708,
+      "w": 423,
+      "h": 49
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-content-item",
+     "display": "flex",
+     "cols": "column",
+     "gap": "12.7778px / normal",
+     "justify": "flex-start",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 931,
+      "y": 32792,
+      "w": 423,
+      "h": 49
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-main-map",
+     "display": "grid",
+     "cols": "421.656px",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 8,
+     "rect": {
+      "x": 1375,
+      "y": 32625,
+      "w": 422,
+      "h": 217
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "footer-gb-bot-inner",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "21.2963px 0px",
+     "children": 2,
+     "rect": {
+      "x": 43,
+      "y": 32893,
+      "w": 1754,
+      "h": 56
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "img",
+     "src": "ite-files.com/6a44eec1ed1af2c4c403df6b/6a44eec1ed1af2c4c403dfc3_footer-thumb.jpg",
+     "rect": {
+      "x": 43,
+      "y": 32624,
+      "w": 312,
+      "h": 198
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "prod.website-files.com/6a44eec1ed1af2c4c403df6b/6a44eec1ed1af2c4c403dfc5_map.png",
+     "rect": {
+      "x": 1375,
+      "y": 32625,
+      "w": 422,
+      "h": 207
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1375,
+      "y": 32625,
+      "w": 422,
+      "h": 217
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1375,
+      "y": 32625,
+      "w": 422,
+      "h": 217
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1375,
+      "y": 32625,
+      "w": 422,
+      "h": 217
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1375,
+      "y": 32625,
+      "w": 422,
+      "h": 217
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1375,
+      "y": 32625,
+      "w": 422,
+      "h": 217
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1375,
+      "y": 32625,
+      "w": 422,
+      "h": 217
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1375,
+      "y": 32625,
+      "w": 422,
+      "h": 217
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "img",
+     "src": "website-files.com/6a44eec1ed1af2c4c403df6b/6a44eec1ed1af2c4c403dfc2_logo-dot.png",
+     "rect": {
+      "x": 43,
+      "y": 32979,
+      "w": 1754,
+      "h": 136
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "rod.website-files.com/6a44eec1ed1af2c4c403df6b/6a44eec1ed1af2c4c403df9b_Logo.svg",
+     "rect": {
+      "x": 43,
+      "y": 32979,
+      "w": 1754,
+      "h": 137
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "canvas",
+     "src": "",
+     "rect": {
+      "x": -395,
+      "y": 32843,
+      "w": 2631,
+      "h": 408
+     },
+     "fit": "fill"
+    }
+   ],
+   "radii": {
+    "50%": 3,
+    "1840px": 2
+   }
+  }
+ ],
+ "crops": [
+  "united-carriers-news.jpg",
+  "united-carriers-cta.jpg",
+  "united-carriers-footer-map.jpg"
+ ],
+ "colours": {
+  "dark_ground": "#111111",
+  "ink_on_dark": "#FFFFFF, secondary rgba(255,255,255,0.7), dates 0.6, ghost headline line 0.24",
+  "footer_ground": "#FFFFFF",
+  "accent": "#0016CB (active link, map office dots)"
+ },
+ "grid": "named-line grid: 21.5 px outer margin + 12 x 89.7 px columns with 21.3 px gutters at 1840 viewport; content starts at column 4 (x 487) for news list and footer columns"
+}

@@ -1,0 +1,63 @@
+{
+ "url": "https://www.caeli-energie.com/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "Notre mission",
+ "note": "pinned 100vh panel bg #002E1D; statements swap per scroll step, characters fade in/out (opacity 0 -> 1) left to right; eyebrow 15.3 uppercase +2px tracking; statement Altform 900 108.6/108.6 uppercase -2px #F9F7E7; two 1567x837 thin arc SVG lines behind",
+ "scrollY": 0,
+ "elements": [
+  {
+   "tag": "div",
+   "x": 0,
+   "y": -50,
+   "w": 1840,
+   "h": 1000,
+   "bg": "rgb(0, 46, 29)",
+   "flex": "row",
+   "gap": "normal",
+   "transform": "matrix(1, 0, 0, 1, 0, 16.75)"
+  },
+  {
+   "tag": "svg",
+   "x": -700,
+   "y": -89,
+   "w": 1567,
+   "h": 837
+  },
+  {
+   "tag": "svg",
+   "x": 974,
+   "y": 151,
+   "w": 1567,
+   "h": 837
+  },
+  {
+   "tag": "div",
+   "x": 848,
+   "y": 310,
+   "w": 143,
+   "h": 19,
+   "text": "Notre mission",
+   "font": "400 15.3333px/18.5533px Altform",
+   "ls": "2px",
+   "color": "rgb(249, 247, 231)",
+   "tt": "uppercase",
+   "transform": "matrix(1, 0, 0, 1, -71.6094, -18.5469)"
+  },
+  {
+   "tag": "span",
+   "x": 611,
+   "y": 329,
+   "w": 599,
+   "h": 131,
+   "text": "F a b r i q u e r l o c a l e m e n t d e s s o l u t i o n s d e r a f r a \u00ee c h i s s e m e n t d u r a b l e s",
+   "font": "900 108.611px/108.611px Altform",
+   "ls": "-2px",
+   "color": "rgb(249, 247, 231)",
+   "tt": "uppercase",
+   "opacity": "0"
+  }
+ ]
+}

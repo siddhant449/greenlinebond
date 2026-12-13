@@ -1,0 +1,370 @@
+{
+  "title": "INVERSA - Home",
+  "description": "As a humane byproduct of ecosystem restoration that addresses the harm caused by non-native species, INVERSA™ ethical exotics restore balance to nature.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en-US",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(19, 20, 14)",
+    "color": "rgb(244, 243, 232)",
+    "family": "\"JetBrains Mono\""
+  },
+  "fontsByCharacters": [
+    [
+      "NB International Pro",
+      2205
+    ],
+    [
+      "JetBrains Mono",
+      845
+    ]
+  ],
+  "loadedFontFaces": [
+    "JetBrains Mono 700 normal",
+    "JetBrains Mono 400 normal",
+    "JetBrains Mono 300 normal",
+    "NB International Pro 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Home",
+        "family": "JetBrains Mono",
+        "weight": "700",
+        "size": "28.8px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Invasions move fast. Be faster.",
+        "family": "NB International Pro",
+        "weight": "400",
+        "size": "72px",
+        "lineHeight": "64.8px",
+        "letterSpacing": "-2.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      },
+      {
+        "text": "Inversa is where economics, ecology, and efficiency meet.",
+        "family": "NB International Pro",
+        "weight": "400",
+        "size": "57.6px",
+        "lineHeight": "61.056px",
+        "letterSpacing": "-1.728px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(19, 20, 14)"
+      },
+      {
+        "text": "Creating the modern invasive management workforce",
+        "family": "NB International Pro",
+        "weight": "400",
+        "size": "72px",
+        "lineHeight": "64.8px",
+        "letterSpacing": "-2.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "DAMAGED ECOSYSTEMS",
+        "family": "JetBrains Mono",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(235, 252, 114)"
+      },
+      {
+        "text": "ONE CLICK INVASIVE MANAGEMENT",
+        "family": "JetBrains Mono",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(235, 252, 114)"
+      },
+      {
+        "text": "RESTORATION",
+        "family": "JetBrains Mono",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(235, 252, 114)"
+      },
+      {
+        "text": "ECONOMICS",
+        "family": "JetBrains Mono",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(19, 20, 14)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Invasive species degrade ecosystems by overwhelming native wildlife and systems that drive",
+        "family": "NB International Pro",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      },
+      {
+        "text": "Origin, Inversa's digital command center, deploys field specialists and management tools, ",
+        "family": "NB International Pro",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      },
+      {
+        "text": "With invasives controlled, habitats rebound. Wildlife thrives, lands regenerate, and commu",
+        "family": "NB International Pro",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      },
+      {
+        "text": "Our invasion management approach leverages private capital to reduce taxpayer costs and ma",
+        "family": "NB International Pro",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(19, 20, 14)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "INVERSA",
+        "family": "NB International Pro",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Menu",
+        "family": "NB International Pro",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      },
+      {
+        "text": "EXPLORE ORIGIN",
+        "family": "JetBrains Mono",
+        "weight": "300",
+        "size": "12.6px",
+        "lineHeight": "16.128px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(19, 20, 14)"
+      },
+      {
+        "text": "INVERSA LEATHERS",
+        "family": "JetBrains Mono",
+        "weight": "300",
+        "size": "12.6px",
+        "lineHeight": "16.128px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      },
+      {
+        "text": "CASE STUDY",
+        "family": "JetBrains Mono",
+        "weight": "300",
+        "size": "12.6px",
+        "lineHeight": "16.128px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(244, 243, 232)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(244, 243, 232)",
+      1463
+    ],
+    [
+      "rgb(19, 20, 14)",
+      1461
+    ],
+    [
+      "rgb(235, 252, 114)",
+      126
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(19, 20, 14)",
+      5471
+    ],
+    [
+      "rgb(18, 18, 12)",
+      4669
+    ],
+    [
+      "rgb(244, 243, 232)",
+      4171
+    ],
+    [
+      "rgb(235, 252, 114)",
+      1410
+    ],
+    [
+      "rgb(176, 179, 180)",
+      1296
+    ],
+    [
+      "rgb(241, 102, 77)",
+      74
+    ],
+    [
+      "rgb(89, 90, 81)",
+      39
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-white": "#fff",
+    ":root --color-creme": "#f4f3e8",
+    ":root --color-grey": "#595a51",
+    ":root --color-grey-2": "#404040",
+    ":root --color-black": "#13140e",
+    ":root --color-black-2": "#181813",
+    ":root --color-black-3": "#171717",
+    ":root --color-black-4": "#181815",
+    ":root --color-yellow": "#ebfc72",
+    ":root --color-yellow-2": "#bacd31",
+    ":root --color-red": "#f1664d",
+    ":root --color-green": "#00d399",
+    ":root --color-purple": "#c084fc"
+  },
+  "headings": [
+    "H1: Home",
+    "H2: Invasions move fast. Be faster.",
+    "H2: Inversa is where economics, ecology, and efficiency meet.",
+    "H2: Creating the modern invasive management workforce"
+  ],
+  "navLabels": [
+    "INVERSA"
+  ],
+  "ctaLabels": [
+    "Menu",
+    "EXPLORE ORIGIN",
+    "INVERSA LEATHERS",
+    "CASE STUDY"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 21,
+    "images": 17
+  },
+  "url": "https://inversa.com/",
+  "finalUrl": "https://inversa.com/",
+  "capturedAt": "2026-12-11T09:45:12.642Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://inversa.com/_nuxt/JetBrainsMono-Bold.BFft3162.woff2",
+    "https://inversa.com/_nuxt/JetBrainsMono-Regular.o6vPBvWI.woff2",
+    "https://inversa.com/_nuxt/JetBrainsMono-Light.D3PdubXo.woff2",
+    "https://inversa.com/_nuxt/NBInternationalPro-Regular.CvxoQnKR.woff2"
+  ]
+}

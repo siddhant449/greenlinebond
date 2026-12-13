@@ -1,0 +1,449 @@
+{
+  "title": "tesa – global manufacturer of tapes and self-adhesive solutions - tesa",
+  "description": "tesa creates adhesive solutions that improve the work, products and lives of our customers. We support industry partners, craftspeople and consumer.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "os-windows has-hover -loaded",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(51, 51, 51)",
+    "family": "ProximaNova, \"Open Sans\", \"Gill Sans MT\", \"Gill Sans\", Corbel, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "ProximaNova",
+      37461
+    ]
+  ],
+  "loadedFontFaces": [
+    "ProximaNova 100 1000 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Holding the world together",
+        "family": "ProximaNova",
+        "weight": "300",
+        "size": "52px",
+        "lineHeight": "56px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Sustainability at tesa",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "60px",
+        "lineHeight": "61.4286px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Cool Tapes: Performance across extremes",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "60px",
+        "lineHeight": "61.4286px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Adhesive innovations that solve real problems are closer than you think",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "60px",
+        "lineHeight": "61.4286px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Integrating circular strategies at every step of our value chain",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "60px",
+        "lineHeight": "61.4286px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Debonding on Demand",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "60px",
+        "lineHeight": "61.4286px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Our solutions",
+        "family": "ProximaNova",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Automotive",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "Home & Office",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "Craftsmen",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      },
+      {
+        "text": "Electronics",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 51, 51)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "This page is also available in a language that may suit you better:",
+        "family": "ProximaNova",
+        "weight": "700",
+        "size": "19px",
+        "lineHeight": "25.3333px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Helping to create a more sustainable future is our most important task – as an internation",
+        "family": "ProximaNova",
+        "weight": "700",
+        "size": "20px",
+        "lineHeight": "26.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Tapes that master challenges that seem impossible.",
+        "family": "ProximaNova",
+        "weight": "700",
+        "size": "20px",
+        "lineHeight": "26.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Designed to boost performance, reduce waste, and solve industry challenges.",
+        "family": "ProximaNova",
+        "weight": "700",
+        "size": "20px",
+        "lineHeight": "26.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "family": "ProximaNova",
+        "weight": "700",
+        "size": "19px",
+        "lineHeight": "25.3333px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 151, 212)"
+      },
+      {
+        "text": "Home & Office",
+        "family": "ProximaNova",
+        "weight": "700",
+        "size": "19px",
+        "lineHeight": "25.3333px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Industry",
+        "family": "ProximaNova",
+        "weight": "700",
+        "size": "19px",
+        "lineHeight": "25.3333px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Industry",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 55, 127)"
+      }
+    ],
+    "button": [
+      {
+        "text": "SKIP TO MAIN CONTENT",
+        "family": "ProximaNova",
+        "weight": "700",
+        "size": "19px",
+        "lineHeight": "25.3333px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 151, 212)"
+      },
+      {
+        "text": "Close",
+        "family": "ProximaNova",
+        "weight": "700",
+        "size": "19px",
+        "lineHeight": "25.3333px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "SEARCH",
+        "family": "ProximaNova",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "18.6667px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(15, 55, 127)"
+      },
+      {
+        "text": "EN",
+        "family": "ProximaNova",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 55, 127)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(51, 51, 51)",
+      34350
+    ],
+    [
+      "rgb(0, 151, 212)",
+      1672
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1109
+    ],
+    [
+      "rgb(15, 55, 127)",
+      306
+    ],
+    [
+      "rgb(116, 118, 118)",
+      24
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      5193
+    ],
+    [
+      "rgb(245, 245, 245)",
+      1835
+    ],
+    [
+      "rgb(0, 151, 212)",
+      1562
+    ],
+    [
+      "rgb(236, 236, 237)",
+      726
+    ],
+    [
+      "rgb(15, 55, 127)",
+      714
+    ],
+    [
+      "rgb(227, 0, 15)",
+      298
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --tesa-primary-brand-blue": "#0097d4",
+    ":root --tesa-text-grey": "#747676",
+    ":root --tesa-text-grey-dark": "#747676",
+    ":root.-prefers-contrast--more --tesa-primary-brand-blue": "#0f377f",
+    ":root.-prefers-contrast--more --tesa-text-grey": "#333",
+    ":root.-prefers-contrast--more --tesa-text-grey-dark": "#333"
+  },
+  "headings": [
+    "H2: Sustainability at tesa",
+    "H2: Cool Tapes: Performance across extremes",
+    "H2: Adhesive innovations that solve real problems are closer than you think",
+    "H2: Integrating circular strategies at every step of our value chain",
+    "H2: Debonding on Demand",
+    "H1: Holding the world together",
+    "H2: Our solutions",
+    "H2: Our large industrial assortment for any purpose",
+    "H2: Latest news",
+    "H2: More about us",
+    "H2: Here you can find us",
+    "H2: Didn't find what you are looking for?"
+  ],
+  "navLabels": [
+    "SKIP TO MAIN CONTENT",
+    "Home & Office",
+    "Industry",
+    "About tesa",
+    "Sustainability",
+    "Career",
+    "Press & Insights",
+    "Hamburg, Global Headquarter",
+    "tesa plant Offenburg",
+    "tesa Plant Hamburg",
+    "tesa Plant Suzhou",
+    "tesa Plant Sparta",
+    "tesa Plant Concagno",
+    "tesa site Haiphong",
+    "Hamburg, Europe",
+    "Shanghai, China"
+  ],
+  "ctaLabels": [
+    "SKIP TO MAIN CONTENT",
+    "Close",
+    "SEARCH",
+    "EN",
+    "READ MORE",
+    "Bonding",
+    "Bundling",
+    "Insulation",
+    "Marking",
+    "Masking",
+    "Mounting",
+    "Packaging",
+    "Protection",
+    "Repairing",
+    "Sealing",
+    "CONTACT US"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 7,
+    "svgs": 87,
+    "images": 221
+  },
+  "url": "https://www.tesa.com/en",
+  "finalUrl": "https://www.tesa.com/en",
+  "capturedAt": "2026-12-11T09:31:26.851Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7263,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    738,
+    1476,
+    2214,
+    2952,
+    3689,
+    4427,
+    4949,
+    5656,
+    6363
+  ],
+  "fontFiles": [
+    "https://www.tesa.com/relaunch2020/build/fonts/proxima_vara-latin.ee979448.woff2",
+    "https://www.tesa.com/relaunch2020/build/fonts/proxima_vara-rest.0033dd25.woff2"
+  ]
+}

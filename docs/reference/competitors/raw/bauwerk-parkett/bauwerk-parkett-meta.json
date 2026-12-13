@@ -1,0 +1,252 @@
+{
+  "title": "Bauwerk Parkett",
+  "description": "Every Bauwerk Parkett plank is crafted with precision and attention to detail. A perfect interplay of Swiss engineering and the power of nature.",
+  "generator": null,
+  "themeColor": "#ffffff",
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "\"BauwerkParkett Monument Grotesk\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "sans-serif",
+      6971
+    ],
+    [
+      "BauwerkParkett Monument Grotesk",
+      3821
+    ],
+    [
+      "Minion Pro",
+      19
+    ]
+  ],
+  "loadedFontFaces": [
+    "BauwerkParkett Monument Grotesk 400 normal",
+    "BauwerkParkett Monument Grotesk 700 normal",
+    "Minion Pro 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "BUILT FOR A LIFETIME",
+        "family": "Minion Pro",
+        "weight": "400",
+        "size": "112px",
+        "lineHeight": "112px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Breathe at ease with natural wood",
+        "family": "BauwerkParkett Monument Grotesk",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "26.1px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Meticulous and responsible in manufacturing",
+        "family": "BauwerkParkett Monument Grotesk",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "26.1px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Real wood and unique pieces full of character",
+        "family": "BauwerkParkett Monument Grotesk",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "26.1px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Longevity and robustness: for a floor that lasts a life",
+        "family": "BauwerkParkett Monument Grotesk",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "26.1px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "Customize",
+        "family": "sans-serif",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "0.1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Allow all",
+        "family": "sans-serif",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "0.1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Discover parquet",
+        "family": "BauwerkParkett Monument Grotesk",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "26.1px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "View assortment",
+        "family": "BauwerkParkett Monument Grotesk",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "26.1px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      9993
+    ],
+    [
+      "rgb(255, 255, 255)",
+      444
+    ],
+    [
+      "rgb(217, 217, 217)",
+      195
+    ],
+    [
+      "rgb(13, 117, 255)",
+      179
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      1317
+    ],
+    [
+      "rgb(0, 0, 0)",
+      980
+    ],
+    [
+      "rgb(197, 197, 197)",
+      2
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --atlas-global-color": "#222"
+  },
+  "headings": [
+    "H1: BUILT FOR A LIFETIME"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Customize",
+    "Allow all",
+    "Discover parquet",
+    "View assortment",
+    "Discover B-Resist",
+    "All references",
+    "Read more",
+    "Find a showroom",
+    "Order magazine",
+    "Contact",
+    "Careers",
+    "Download center",
+    "Media",
+    "Legal notice",
+    "Privacy policy",
+    "Cookie policy"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 1,
+    "images": 23
+  },
+  "url": "https://www.bauwerk-parkett.com/en",
+  "finalUrl": "https://www.bauwerk-parkett.com/en",
+  "capturedAt": "2026-12-11T09:50:01.993Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 6368,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    711,
+    0,
+    2343,
+    3125,
+    3906,
+    4687,
+    5468
+  ],
+  "fontFiles": [
+    "https://www.bauwerk-parkett.com/_nuxt/BauwerkParkettMonumentGrotesk-Bold.rSSMcq4C.woff2",
+    "https://www.bauwerk-parkett.com/_nuxt/BauwerkParkettMonumentGrotesk-Regular.t0bRDW1j.woff2",
+    "https://www.bauwerk-parkett.com/_nuxt/MinionPro-Regular.CFr2C-0q.woff2"
+  ]
+}

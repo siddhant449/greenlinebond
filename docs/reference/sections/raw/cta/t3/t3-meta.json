@@ -1,0 +1,472 @@
+{
+  "title": "Construction Fleet Management Software | T3.tech",
+  "description": "Optimize construction fleet management with T3.tech, the OS for Construction. Gain total visibility, reduce downtime, and make data-driven decisions.",
+  "generator": null,
+  "themeColor": "#FFF5EB",
+  "lang": "en",
+  "htmlClass": "w-mod-js w-mod-ix wf-ibmplexmono-n5-active wf-ibmplexmono-n3-active wf-ibmplexmono-n4-active wf-ibmplexmono-n6-active wf-ibmplexmono-n7-active wf-active  w-mod-ix3 lenis",
+  "body": {
+    "background": "rgb(255, 245, 235)",
+    "color": "rgb(13, 10, 8)",
+    "family": "Inter, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Inter",
+      8582
+    ],
+    [
+      "IBM Plex Mono",
+      744
+    ]
+  ],
+  "loadedFontFaces": [
+    "Inter 100 900 normal",
+    "IBM Plex Mono 300 normal",
+    "IBM Plex Mono 400 normal",
+    "IBM Plex Mono 500 normal",
+    "IBM Plex Mono 600 normal",
+    "IBM Plex Mono 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "T3: The OS for Construction",
+        "family": "Inter",
+        "weight": "300",
+        "size": "89.92px",
+        "lineHeight": "107.904px",
+        "letterSpacing": "-1.7984px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 245, 235)"
+      },
+      {
+        "text": "CONSTRUCTION FLEET MANAGEMENT SOFTWARE",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(82, 75, 68)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Real-world solutions for modern day fleet managers.",
+        "family": "Inter",
+        "weight": "400",
+        "size": "19.2px",
+        "lineHeight": "28.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 245, 235)"
+      },
+      {
+        "text": "T3 is construction fleet management built for vehicles, all equipment types, and any OEM",
+        "family": "Inter",
+        "weight": "300",
+        "size": "19.2px",
+        "lineHeight": "23.04px",
+        "letterSpacing": "-0.576px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 245, 235)"
+      },
+      {
+        "text": "Everything your fleet needs, in one construction fleet management platform",
+        "family": "Inter",
+        "weight": "300",
+        "size": "56px",
+        "lineHeight": "67.2px",
+        "letterSpacing": "-1.12px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      },
+      {
+        "text": "WHY WE WERE BUILT",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(82, 75, 68)"
+      },
+      {
+        "text": "ALL-IN-ONE PLATFORM",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(186, 180, 173)"
+      },
+      {
+        "text": "WHY T3",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(82, 75, 68)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "FLEET MANAGEMENT",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 245, 235)"
+      },
+      {
+        "text": "AI DASH CAMS",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 245, 235)"
+      },
+      {
+        "text": "SAFETY & ACCOUNTABILITY",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 245, 235)"
+      },
+      {
+        "text": "COMPLIANCE & REPORTING",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 245, 235)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "T3 is the operating system for construction, bringing construction fleet management softwa",
+        "family": "Inter",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(82, 75, 68)"
+      },
+      {
+        "text": "T3: The OS for Construction was built by contractors who lived the same challenges fleet m",
+        "family": "Inter",
+        "weight": "300",
+        "size": "32px",
+        "lineHeight": "38.4px",
+        "letterSpacing": "-0.64px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      },
+      {
+        "text": "Today, EquipmentShare operates one of the nation’s largest and most complex mixed fleets w",
+        "family": "Inter",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(82, 75, 68)"
+      },
+      {
+        "text": "We push T3 to the limit. If it can handle our scale, it can handle yours, bringing control",
+        "family": "Inter",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(82, 75, 68)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "T3: The OS for Construction",
+        "family": "Inter",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      },
+      {
+        "text": "INDUSTRIES",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      },
+      {
+        "text": "SUPPORT",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      },
+      {
+        "text": "ARTICLES",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      }
+    ],
+    "button": [
+      {
+        "text": "SOLUTIONS",
+        "family": "Inter",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      },
+      {
+        "text": "REQUEST DEMO",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      },
+      {
+        "text": "REQUEST DEMO",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      },
+      {
+        "text": "EXPLORE SOLUTIONS",
+        "family": "IBM Plex Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 10, 8)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(82, 75, 68)",
+      3397
+    ],
+    [
+      "rgb(255, 245, 235)",
+      3392
+    ],
+    [
+      "rgb(13, 10, 8)",
+      2409
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      80
+    ],
+    [
+      "rgb(186, 180, 173)",
+      48
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(13, 10, 8)",
+      3987
+    ],
+    [
+      "rgb(235, 224, 213)",
+      1788
+    ],
+    [
+      "rgb(31, 27, 22)",
+      1515
+    ],
+    [
+      "rgb(255, 245, 235)",
+      864
+    ],
+    [
+      "color(srgb 0 0 0 / 0)",
+      5
+    ],
+    [
+      "rgb(186, 180, 173)",
+      5
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --_colors---all--secondary--blue-600": "#355698",
+    ":root --button-secondary--background": "color-mix(in hsl,var(--background--brand)0%,transparent 100%)",
+    ":root --_colors---all--neutral--900": "#0d0a08",
+    ":root --_colors---all--secondary--es-orange": "#f06824",
+    ":root --_colors---all--neutral--100": "#fff5eb",
+    ":root --colors-all--light-gray<deleted|variable-f16457a0>": "#dfddd6",
+    ":root --colors-all--mid-gray<deleted|variable-65f33ecd>": "#888680",
+    ":root --_colors---all--secondary--orange-300": "#ffa958",
+    ":root --text-selection--background": "color-mix(in hsl,var(--background--brand)70%,var(--_colors---all--neutral--trans",
+    ":root --_colors---all--neutral--800": "#1f1b16",
+    ":root --_colors---all--neutral--700": "#524b44",
+    ":root --_colors---all--neutral--500": "#bab4ad",
+    ":root --_colors---all--neutral--200": "#ebe0d5",
+    ":root --_colors---all--secondary--blue-300": "#2565e5"
+  },
+  "headings": [
+    "H1: T3: The OS for Construction",
+    "H2: Real-world solutions for modern day fleet managers.",
+    "H2: T3 is construction fleet management built for vehicles, all equipment types, and any OEM",
+    "H1: CONSTRUCTION FLEET MANAGEMENT SOFTWARE",
+    "H2: Everything your fleet needs, in one construction fleet management platform",
+    "H2: WHY WE WERE BUILT",
+    "H2: ALL-IN-ONE PLATFORM",
+    "H2: WHY T3",
+    "H2: HOW T3 WORKS",
+    "H2: Frequently asked questions",
+    "H2: Tell us about your fleet, and our team will reach out to discuss your needs."
+  ],
+  "navLabels": [
+    "T3: The OS for Construction",
+    "INDUSTRIES",
+    "SUPPORT",
+    "ARTICLES",
+    "LOGIN",
+    "REQUEST DEMO"
+  ],
+  "ctaLabels": [
+    "SOLUTIONS",
+    "REQUEST DEMO",
+    "EXPLORE SOLUTIONS",
+    "REQUEST A PERSONALIZED DEMO",
+    "Fleet Management",
+    "T3 Dash Cams",
+    "Safety & Accountability",
+    "Service & Maintenance",
+    "T3 Mobile App",
+    "Compliance & Reporting",
+    "Security & Theft Prevention",
+    "Integrations",
+    "Hardware ‍",
+    "Industries & Roles",
+    "Onboarding Guide",
+    "Customer Support"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 42,
+    "images": 37
+  },
+  "url": "https://t3.tech/",
+  "finalUrl": "https://www.t3.tech/",
+  "capturedAt": "2026-12-11T09:46:18.796Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 10125,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    745,
+    1490,
+    2378,
+    3171,
+    4164,
+    4997,
+    5830,
+    6663,
+    7495,
+    8386,
+    9225
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/684c931b23f5e66868c268c1/684c931b23f5e66868c268d9_InterVariable.woff2",
+    "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3oQIwlBFgg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2",
+    "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlBFgg.woff2",
+    "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3pQPwlBFgg.woff2"
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "title": "Pref Digi Hub | Digital Growth, Engineered",
+  "description": "SEO, AI Search Visibility, Social Media, Performance Marketing, Email, Web Development and Lead Generation. One growth system that gets you found, chosen and paid.",
+  "generator": null,
+  "themeColor": "#F5F6F8",
+  "lang": "en",
+  "htmlClass": "e4b_eG_variable _17udjq_variable dxZAtG_variable _NGx9a_variable intro-reveal intro-seen lenis",
+  "body": {
+    "background": "rgb(6, 22, 63)",
+    "color": "rgb(11, 18, 32)",
+    "family": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Geist",
+      19949
+    ],
+    [
+      "general",
+      1669
+    ],
+    [
+      "Geist Mono",
+      1343
+    ],
+    [
+      "Instrument Serif",
+      324
+    ]
+  ],
+  "loadedFontFaces": [
+    "general 500 normal",
+    "general 600 normal",
+    "Geist 100 900 normal",
+    "Geist Mono 100 900 normal",
+    "Instrument Serif 400 italic"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Get found. Get chosen. Get more customers. Get found. Get chosen. Get more customers.",
+        "family": "general",
+        "weight": "500",
+        "size": "110px",
+        "lineHeight": "105.6px",
+        "letterSpacing": "-4.95px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Everything you need to build digital growth Everything you need to build digital growth",
+        "family": "general",
+        "weight": "500",
+        "size": "80px",
+        "lineHeight": "81.6px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "AI search is changing how people find businesses. AI search is changing how people find bu",
+        "family": "general",
+        "weight": "500",
+        "size": "80px",
+        "lineHeight": "80px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "How digital ads connect people with businesses. How digital ads connect people with busine",
+        "family": "general",
+        "weight": "500",
+        "size": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "-2.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "We focus on what matters most: business outcomes We focus on what matters most: business o",
+        "family": "general",
+        "weight": "500",
+        "size": "80px",
+        "lineHeight": "81.6px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "See the difference: traditional search vs. AI search visibility See the difference: tradit",
+        "family": "general",
+        "weight": "500",
+        "size": "80px",
+        "lineHeight": "81.6px",
+        "letterSpacing": "-3.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "Is your brand showing up where your customers search? Is your brand showing up where your ",
+        "family": "general",
+        "weight": "500",
+        "size": "110px",
+        "lineHeight": "103.4px",
+        "letterSpacing": "-5.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "(01) SEO Sustainable organic visibility that compounds over time.",
+        "family": "general",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "17.34px",
+        "letterSpacing": "-0.595px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "(02) AI Search Visibility Make your business easy to discover in AI-powered experiences.",
+        "family": "general",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "17.34px",
+        "letterSpacing": "-0.595px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "(03) Social Media Marketing Build your brand, engage your audience, grow real relationship",
+        "family": "general",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "17.34px",
+        "letterSpacing": "-0.595px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "(04) Performance Marketing Run data-driven ad campaigns that deliver measurable results.",
+        "family": "general",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "17.34px",
+        "letterSpacing": "-0.595px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Your customers are searching on Google, asking ChatGPT, scrolling Instagram and checking M",
+        "family": "Geist",
+        "weight": "400",
+        "size": "19.2px",
+        "lineHeight": "31.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)"
+      },
+      {
+        "text": "Your logistics company",
+        "family": "general",
+        "weight": "600",
+        "size": "17px",
+        "lineHeight": "21.25px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "4.9 rating, open now",
+        "family": "Geist",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 65, 85)"
+      },
+      {
+        "text": "enquiries this month +38%",
+        "family": "Geist",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 65, 85)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "About Us",
+        "family": "Geist",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "Case Studies",
+        "family": "Geist",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "Insights",
+        "family": "Geist",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "Contact Us",
+        "family": "Geist",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Services",
+        "family": "Geist",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "Free growth audit",
+        "family": "Geist",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Get a free growth audit Get a free growth audit",
+        "family": "Geist",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      },
+      {
+        "text": "(01) SEO Sustainable organic visibility that compounds over time.",
+        "family": "general",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "17.34px",
+        "letterSpacing": "-0.595px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(11, 18, 32)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(51, 65, 85)",
+      10058
+    ],
+    [
+      "rgb(11, 18, 32)",
+      5888
+    ],
+    [
+      "rgb(255, 255, 255)",
+      4043
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.85)",
+      625
+    ],
+    [
+      "rgb(167, 227, 242)",
+      536
+    ],
+    [
+      "rgb(26, 13, 171)",
+      394
+    ],
+    [
+      "rgb(31, 95, 166)",
+      378
+    ],
+    [
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+      376
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(245, 246, 248)",
+      22573
+    ],
+    [
+      "rgb(6, 22, 63)",
+      10477
+    ],
+    [
+      "rgb(255, 255, 255)",
+      5029
+    ],
+    [
+      "rgb(11, 37, 87)",
+      1831
+    ],
+    [
+      "rgb(238, 242, 246)",
+      259
+    ],
+    [
+      "rgb(11, 18, 32)",
+      176
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.06)",
+      71
+    ],
+    [
+      "rgb(31, 95, 166)",
+      67
+    ],
+    [
+      "rgb(167, 227, 242)",
+      52
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+      31
+    ]
+  ],
+  "cssColorVariables": {
+    "html.night --color-mist": "#070b16",
+    "html.night --color-ink": "#e8edf5",
+    "html.night --color-slate": "#a1acc0",
+    "html.night --color-line": "#1d2841",
+    "html.night --color-surface": "#0e1629",
+    "html.night --color-on-ink": "#0b1220",
+    "html.night --shadow-card": "0 18px 40px -24px #000000b3",
+    "html.night --shadow-soft": "0 30px 60px -30px #000000b3",
+    "html.night :is([data-surface=\"dark\"], .k --color-mist": "#f5f6f8",
+    "html.night :is([data-surface=\"dark\"], .k --color-ink": "#0b1220",
+    "html.night :is([data-surface=\"dark\"], .k --color-slate": "#334155",
+    "html.night :is([data-surface=\"dark\"], .k --color-line": "#e3e7ed",
+    "html.night :is([data-surface=\"dark\"], .k --color-surface": "#fff",
+    "html.night :is([data-surface=\"dark\"], .k --color-on-ink": "#fff"
+  },
+  "headings": [
+    "H1: Get found. Get chosen. Get more customers. Get found. Get chosen. Get more customers.",
+    "H2: Everything you need to build digital growth Everything you need to build digital growth",
+    "H2: AI search is changing how people find businesses. AI search is changing how people find businesses.",
+    "H2: How digital ads connect people with businesses.How digital ads connectpeople with businesses.",
+    "H2: How digital ads connect people with businesses. How digital ads connect people with businesses.",
+    "H2: We focus on what matters most: business outcomes We focus on what matters most: business outcomes",
+    "H2: See the difference: traditional search vs. AI search visibility See the difference: traditional search vs. AI ",
+    "H2: Is your brand showing up where your customers search? Is your brand showing up where your customers search?"
+  ],
+  "navLabels": [
+    "About Us",
+    "Case Studies",
+    "Insights",
+    "Contact Us",
+    "+91 94094 94170"
+  ],
+  "ctaLabels": [
+    "Services",
+    "Free growth audit",
+    "(01) Useful Content",
+    "(03) Higher Authority",
+    "(04) Structured Knowledge",
+    "(05) Digital Authority",
+    "(06) Connect & Integration",
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Google AI Mode",
+    "(01) Intent THE NEED",
+    "(02) Search SPONSORED ADS",
+    "(04) Visit MAPS TO THE DOOR",
+    "(05) Conversion BOTH SIDES WIN",
+    "(06) Our role WHAT WE DO"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1663x835",
+      "1663x835"
+    ],
+    "videos": 0,
+    "svgs": 80,
+    "images": 46
+  },
+  "url": "https://prefdigihub-v2.vercel.app/",
+  "finalUrl": "https://prefdigihub-v2.vercel.app/",
+  "capturedAt": "2026-12-11T16:32:08.425Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 16066,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    886,
+    1772,
+    2659,
+    3545,
+    4431,
+    5317,
+    6204,
+    7090,
+    7976,
+    8862,
+    9749,
+    10635,
+    11521,
+    12407,
+    13294,
+    14180,
+    15066
+  ],
+  "fontFiles": [
+    "https://prefdigihub-v2.vercel.app/_next/static/immutable/media/GeneralSans_600-s.p.43ayu7ok-ea8v.woff2",
+    "https://prefdigihub-v2.vercel.app/_next/static/immutable/media/e63b65bb308a9351-s.p.3strvg7o-g5v2.woff2",
+    "https://prefdigihub-v2.vercel.app/_next/static/immutable/media/d902bc2bfdd0a4cb-s.p.2rlzm4mj5kw8e.woff2",
+    "https://prefdigihub-v2.vercel.app/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+    "https://prefdigihub-v2.vercel.app/_next/static/immutable/media/07a39a8a4660cc7c-s.p.1v5bejj26fx9h.woff2",
+    "https://prefdigihub-v2.vercel.app/_next/static/immutable/media/GeneralSans_500-s.p.0k_79f4guym1z.woff2"
+  ]
+}

@@ -1,0 +1,1110 @@
+{
+  "url": "https://www.waxyweb.agency/",
+  "finalUrl": "https://waxyweb.com/",
+  "title": "WaxyWeb",
+  "capturedAt": "2026-12-11T11:29:56.103Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "waxyweb.mp4",
+    "seconds": 46,
+    "frames": 517
+  },
+  "phases": {
+    "load": [
+      0,
+      8.6
+    ],
+    "scroll": [
+      8.6,
+      42.5
+    ],
+    "hover": [
+      44.6,
+      44.6
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.1,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.32,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.32,
+      "event": "window-load"
+    },
+    {
+      "t": 8.13,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.62,
+      "event": "scroll-started",
+      "pageHeight": 7731,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 14.45,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 20.41,
+      "event": "scroll-position",
+      "y": 2699
+    },
+    {
+      "t": 25.82,
+      "event": "scroll-position",
+      "y": 4049
+    },
+    {
+      "t": 31.71,
+      "event": "scroll-position",
+      "y": 5399
+    },
+    {
+      "t": 40.83,
+      "event": "scroll-position",
+      "y": 6749
+    },
+    {
+      "t": 42.55,
+      "event": "scroll-ended",
+      "y": 6831,
+      "pageHeight": 7731
+    },
+    {
+      "t": 44.61,
+      "event": "back-at-top"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 21,
+      "infinite": 21,
+      "easings": [
+        [
+          "linear",
+          14
+        ],
+        [
+          "steps(31, jump-start)",
+          6
+        ],
+        [
+          "steps(9, jump-start)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2000",
+          7
+        ],
+        [
+          "20000",
+          4
+        ],
+        [
+          "40000",
+          4
+        ],
+        [
+          "70000",
+          4
+        ],
+        [
+          "5000",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "floating",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider-contact-btn",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.group",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.group",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "floating",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider-contact-btn",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.tires",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.tires",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 21,
+      "infinite": 21,
+      "easings": [
+        [
+          "linear",
+          14
+        ],
+        [
+          "steps(31, jump-start)",
+          6
+        ],
+        [
+          "steps(9, jump-start)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2000",
+          7
+        ],
+        [
+          "20000",
+          4
+        ],
+        [
+          "40000",
+          4
+        ],
+        [
+          "70000",
+          4
+        ],
+        [
+          "5000",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "floating",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider-contact-btn",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.group",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.group",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "floating",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider-contact-btn",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.tires",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.tires",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 22,
+      "infinite": 21,
+      "easings": [
+        [
+          "linear",
+          14
+        ],
+        [
+          "steps(31, jump-start)",
+          6
+        ],
+        [
+          "ease",
+          1
+        ],
+        [
+          "steps(9, jump-start)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2000",
+          7
+        ],
+        [
+          "20000",
+          4
+        ],
+        [
+          "40000",
+          4
+        ],
+        [
+          "70000",
+          4
+        ],
+        [
+          "5000",
+          2
+        ],
+        [
+          "200",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 200,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.arrow",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "floating",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider-contact-btn",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.group",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.group",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 70000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "floating",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.slider-contact-btn",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.tires",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 20000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.tires",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "slide",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.inner",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.12.2",
+      "tweens": 13,
+      "eases": [
+        [
+          "custom-function",
+          13
+        ]
+      ],
+      "durations": [
+        [
+          "1",
+          4
+        ],
+        [
+          "0.4",
+          4
+        ],
+        [
+          "0.5",
+          4
+        ],
+        [
+          "0",
+          1
+        ]
+      ],
+      "staggered": 0,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        },
+        {
+          "target": "div.review.r2",
+          "targets": 1,
+          "duration": 0.4,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "opacity",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r2",
+          "targets": 1,
+          "duration": 1,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r2",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "opacity",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r3",
+          "targets": 1,
+          "duration": 0.4,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "opacity",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r3",
+          "targets": 1,
+          "duration": 1,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r3",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "opacity",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r2",
+          "targets": 1,
+          "duration": 0.4,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "opacity",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r2",
+          "targets": 1,
+          "duration": 1,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r2",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "opacity",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r1",
+          "targets": 1,
+          "duration": 0.4,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "opacity",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r1",
+          "targets": 1,
+          "duration": 1,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.review.r1",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "x",
+            "y",
+            "opacity",
+            "rotate",
+            "parent"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 1,
+      "pinned": 0,
+      "scrubbed": 0,
+      "scrubValues": [],
+      "samples": [
+        {
+          "trigger": "?",
+          "pin": false,
+          "start": 0,
+          "end": 6831,
+          "length": 6831
+        }
+      ]
+    },
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "smooth",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 0,
+    "splitTextHint": 0
+  },
+  "cursor": null,
+  "hovers": [],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [],
+      "namedEasings": [
+        [
+          "ease-out",
+          1
+        ]
+      ],
+      "transitionDurations": [
+        [
+          "0.2s",
+          9
+        ],
+        [
+          "0.3s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "2s",
+          2
+        ],
+        [
+          "40s",
+          2
+        ],
+        [
+          "20s",
+          2
+        ],
+        [
+          "0.5s",
+          2
+        ],
+        [
+          "70s",
+          1
+        ],
+        [
+          "0.4s",
+          1
+        ],
+        [
+          "5s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "spin",
+        "slide",
+        "scaleUp",
+        "floating",
+        "shake"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "elastic.out(1, 0.3)",
+          6
+        ],
+        [
+          "power4.inOut",
+          3
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ],
+        [
+          "none",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "0.1",
+          10
+        ],
+        [
+          "1.5",
+          7
+        ],
+        [
+          "0.2",
+          4
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          ".5",
+          2
+        ],
+        [
+          "2.5",
+          2
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          "250",
+          1
+        ],
+        [
+          "0.4",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [
+        [
+          "0.1",
+          1
+        ]
+      ],
+      "springHints": 0,
+      "libraries": [
+        "lenis",
+        "gsap"
+      ]
+    }
+  }
+}

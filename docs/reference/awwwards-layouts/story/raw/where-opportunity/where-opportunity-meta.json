@@ -1,0 +1,482 @@
+{
+  "title": "Access to Opportunity: Gallup Research | Walton Family Foundation",
+  "description": "Explore Walton Family Foundation and Gallup research on opportunity. See how investments in education, nature, and communities help opportunity flourish.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "antialiased lenis",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(18, 17, 14)",
+    "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  "fontsByCharacters": [
+    [
+      "ui-sans-serif",
+      10664
+    ],
+    [
+      "Serrif",
+      7915
+    ],
+    [
+      "Mona Sans",
+      1431
+    ],
+    [
+      "SerrifCompressed",
+      166
+    ]
+  ],
+  "loadedFontFaces": [
+    "Serrif 400 normal",
+    "Serrif 400 italic",
+    "SerrifCompressed 400 normal",
+    "SerrifCompressed 400 italic",
+    "Mona Sans 200 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "WHERE OPPORTUNITY TAKES ROOT",
+        "family": "SerrifCompressed",
+        "weight": "400",
+        "size": "236.028px",
+        "lineHeight": "212.425px",
+        "letterSpacing": "-4.79465px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Opportunity enables people to fulfill their highest potential. Opportunity enables people ",
+        "family": "Serrif",
+        "weight": "400",
+        "size": "42.3368px",
+        "lineHeight": "50.8042px",
+        "letterSpacing": "-0.847143px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "What does opportunity mean today? What does opportunity mean today?",
+        "family": "Serrif",
+        "weight": "400",
+        "size": "42.3368px",
+        "lineHeight": "50.8042px",
+        "letterSpacing": "-0.847143px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "Lets go deeper... Lets go deeper...",
+        "family": "Serrif",
+        "weight": "400",
+        "size": "22.5875px",
+        "lineHeight": "36.14px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "Americans remain hopeful about the future Americans remain hopeful about the future",
+        "family": "Serrif",
+        "weight": "400",
+        "size": "42.3368px",
+        "lineHeight": "50.8042px",
+        "letterSpacing": "-0.847143px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "50% of adults 50% of adults",
+        "family": "Mona Sans",
+        "weight": "400",
+        "size": "52.6735px",
+        "lineHeight": "52.6735px",
+        "letterSpacing": "-0.96px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "64% of adults 64% of adults",
+        "family": "Mona Sans",
+        "weight": "400",
+        "size": "52.6735px",
+        "lineHeight": "52.6735px",
+        "letterSpacing": "-0.96px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "67% of Americans 67% of Americans",
+        "family": "Mona Sans",
+        "weight": "400",
+        "size": "52.6735px",
+        "lineHeight": "52.6735px",
+        "letterSpacing": "-0.96px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(231, 231, 43)"
+      },
+      {
+        "text": "About 7 in 10 adults About 7 in 10 adults",
+        "family": "Mona Sans",
+        "weight": "400",
+        "size": "52.6735px",
+        "lineHeight": "52.6735px",
+        "letterSpacing": "-0.96px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(231, 231, 43)"
+      },
+      {
+        "text": "Agency is uneven Agency is uneven",
+        "family": "Serrif",
+        "weight": "500",
+        "size": "16.5875px",
+        "lineHeight": "23.2225px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "Participation gap Participation gap",
+        "family": "Serrif",
+        "weight": "500",
+        "size": "16.5875px",
+        "lineHeight": "23.2225px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "To build choice-filled lives. Our work helps create access to opportunity so people and co",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "The conditions that shape opportunity change over time. So we asked the question:",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "Our partners at Gallup asked the American people to share their insights and experience ab",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "feel they can shape their own path, even when things are difficult.",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "MENU",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "About Gallup",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "Share Share",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      },
+      {
+        "text": "Share Share",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(18, 17, 14)",
+      14178
+    ],
+    [
+      "rgb(255, 255, 255)",
+      2750
+    ],
+    [
+      "rgb(153, 153, 153)",
+      1770
+    ],
+    [
+      "rgb(110, 110, 110)",
+      702
+    ],
+    [
+      "rgb(141, 141, 141)",
+      321
+    ],
+    [
+      "rgb(231, 231, 43)",
+      204
+    ],
+    [
+      "rgb(255, 252, 248)",
+      185
+    ],
+    [
+      "rgb(155, 139, 115)",
+      66
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 252, 248)",
+      80357
+    ],
+    [
+      "rgb(0, 0, 0)",
+      11924
+    ],
+    [
+      "rgb(18, 17, 14)",
+      3534
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.3)",
+      1840
+    ],
+    [
+      "rgb(253, 253, 252)",
+      280
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+      97
+    ],
+    [
+      "rgb(255, 255, 255)",
+      55
+    ],
+    [
+      "rgb(218, 216, 206)",
+      25
+    ],
+    [
+      "oklab(0.963312 -0.00108376 0.00383174 / 0.7)",
+      24
+    ],
+    [
+      "rgb(95, 135, 99)",
+      16
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --background": "#fff",
+    ":root --foreground": "#12110e",
+    ":root --green": "#5f8763",
+    ":root --teal": "#337c83",
+    ":root --blue": "#5a7580",
+    ":root --yellow": "#cb9a56",
+    ":root --brown": "#9b8b73",
+    ":root --red": "#a3867d",
+    ":root --white-100": "#fffcf8",
+    ":root --gold": "#9b8b73",
+    ":root --sand": "#d0c4b1",
+    ":root --grey": "#6e6e6e",
+    ":root --grey-100": "#999",
+    ":root --grey-200": "#d1cfcc",
+    ":root --grey-400": "#8d8d8d",
+    ":root --grey-800": "#4b4b4b",
+    ":root --yellow-100": "#fbf3e6",
+    ":root --mustard": "#d69b3e",
+    ":root --ocean-blue": "#005b94",
+    ":root --lime": "#e7e72b",
+    ":root --light-beige": "#f3f3f0",
+    ":root --cream": "#e0ded5"
+  },
+  "headings": [
+    "H1: WHERE OPPORTUNITY TAKES ROOT",
+    "H2: Opportunity enables people to fulfill their highest potential. Opportunity enables people to fulfill their hig",
+    "H2: What does opportunity mean today? What does opportunity mean today?",
+    "H2: Lets go deeper... Lets go deeper...",
+    "H2: Americans remain hopeful about the future Americans remain hopeful about the future",
+    "H2: 50% of adults 50% of adults",
+    "H2: 64% of adults 64% of adults",
+    "H2: What creates or limits opportunity? What creates or limits opportunity?",
+    "H2: EDUCATION",
+    "H2: 57% of adults",
+    "H2: 80% of adults",
+    "H2: 61% of adults",
+    "H2: ENVIRONMENT",
+    "H2: Roughly 8 in 10",
+    "H2: 2 in 3 U.S. adults",
+    "H2: HOME REGION",
+    "H2: 44% of non-metro",
+    "H2: Fewer than 1 in 4",
+    "H2: Meeting the moment Meeting the moment",
+    "H2: Explore related content"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "MENU",
+    "About Gallup",
+    "Share Share"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "600x600",
+      "750x750",
+      "600x600",
+      "499x780",
+      "499x780",
+      "627x398",
+      "627x439",
+      "627x398",
+      "627x439",
+      "627x439",
+      "627x439",
+      "627x398",
+      "627x474",
+      "627x439",
+      "1840x1000"
+    ],
+    "videos": 0,
+    "svgs": 31,
+    "images": 96
+  },
+  "url": "https://opportunity.waltonfamilyfoundation.org/",
+  "finalUrl": "https://opportunity.waltonfamilyfoundation.org/",
+  "capturedAt": "2026-12-11T19:39:11.135Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 43791,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1476,
+    2951,
+    4427,
+    5902,
+    7378,
+    8853,
+    10329,
+    11804,
+    13280,
+    14756,
+    16231,
+    17707,
+    19182,
+    20658,
+    22133,
+    23609,
+    25084,
+    26560,
+    28035,
+    29511,
+    30987,
+    32462,
+    33938,
+    35413,
+    36889,
+    38364,
+    39840,
+    41315,
+    42791
+  ],
+  "fontFiles": [
+    "https://opportunity.waltonfamilyfoundation.org/_next/static/media/671921b99e4f15ea-s.p.144u-zwhc_ekt.woff2",
+    "https://opportunity.waltonfamilyfoundation.org/_next/static/media/Serrif_RegularItalic-s.p.0vfqnw23c5lc5.woff2",
+    "https://opportunity.waltonfamilyfoundation.org/_next/static/media/SerrifCompressed_Regular-s.p.0ris51cati2fy.woff2",
+    "https://opportunity.waltonfamilyfoundation.org/_next/static/media/Serrif_Regular-s.p.0r1n1wkd.6akm.woff2",
+    "https://opportunity.waltonfamilyfoundation.org/_next/static/media/SerrifCompressed_RegularItalic-s.p.125ze9qr3jcs~.woff2",
+    "https://opportunity.waltonfamilyfoundation.org/_next/static/media/Serrif_SemiBold-s.p.05.ng_3bqthl3.woff2"
+  ]
+}

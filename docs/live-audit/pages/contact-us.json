@@ -1,0 +1,282 @@
+{
+  "url": "https://greenlinebond.com/contact-us/",
+  "title": "Contact Us – Greenline Bond",
+  "metaDescription": null,
+  "ogImage": null,
+  "sections": [
+    {
+      "id": null,
+      "background": "rgb(31, 82, 51)",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "Contact Us"
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Get in touch"
+        },
+        {
+          "tag": "p",
+          "text": "We are here to answer any question you may have. Feel free to reach via contact form."
+        },
+        {
+          "tag": "h3",
+          "text": "Ruhi Resins and Adhesives"
+        },
+        {
+          "tag": "h3",
+          "text": "18, Subhlaxmi Estate,"
+        },
+        {
+          "tag": "h3",
+          "text": "Opposite Gopinath Estate,"
+        },
+        {
+          "tag": "h3",
+          "text": "NH. Road 8, Besides Sukhram Estate,"
+        },
+        {
+          "tag": "h3",
+          "text": "Rakhial, Ahmedabad"
+        },
+        {
+          "tag": "p",
+          "text": "info@greenlinedecor.com"
+        },
+        {
+          "tag": "p",
+          "text": "+91 95125 33333"
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/08/Map-1536x360.jpg",
+          "alt": "",
+          "width": 1920,
+          "height": 450
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Gujarat"
+        },
+        {
+          "tag": "h2",
+          "text": "Maharashtra"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2025/12/map.png",
+          "alt": "map",
+          "width": 1087,
+          "height": 543
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    }
+  ],
+  "forms": [
+    {
+      "action": "/contact-us/#wpcf7-f10287-p10278-o1",
+      "fields": [
+        {
+          "name": "name-775",
+          "type": "text",
+          "placeholder": "Your name"
+        },
+        {
+          "name": "email-550",
+          "type": "email",
+          "placeholder": "Your Email Address"
+        },
+        {
+          "name": "message-138",
+          "type": "textarea",
+          "placeholder": "Your message"
+        },
+        {
+          "name": "",
+          "type": "submit",
+          "placeholder": null
+        }
+      ]
+    }
+  ],
+  "header": [
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    },
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    }
+  ],
+  "footer": {
+    "id": "footer",
+    "background": "rgba(0, 0, 0, 0)",
+    "blocks": [
+      {
+        "tag": "div",
+        "text": "Unleash the power of enduring strength with Greenline Bond by your side - let's create lasting bonds and strong connections together."
+      },
+      {
+        "tag": "a",
+        "text": "Facebook-square",
+        "href": "https://www.facebook.com/profile.php?id=61559093140269"
+      },
+      {
+        "tag": "a",
+        "text": "Instagram",
+        "href": "https://www.instagram.com/greenlinebond/"
+      },
+      {
+        "tag": "h3",
+        "text": "Quick Links"
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "https://greenlinebond.com/"
+      },
+      {
+        "tag": "a",
+        "text": "About Us",
+        "href": "https://greenlinebond.com/about-us/"
+      },
+      {
+        "tag": "a",
+        "text": "Products",
+        "href": "https://greenlinebond.com/products/"
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "https://greenlinebond.com/contact-us/"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Address"
+      },
+      {
+        "tag": "b",
+        "text": "Ruhi Resins and Adhesives"
+      },
+      {
+        "tag": "span",
+        "text": "18, Subhlaxmi Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "Opposite Gopinath Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "NH. Road 8, Besides Sukhram Estate, Rakhial, Ahmedabad"
+      },
+      {
+        "tag": "a",
+        "text": "+91 95125 33333",
+        "href": "tel:919512533333"
+      },
+      {
+        "tag": "a",
+        "text": "info@greenlinedecor.com",
+        "href": "mailto:info@greenlinedecor.com"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Locations​"
+      },
+      {
+        "tag": "div",
+        "text": "© 2025 Greenline Bond"
+      },
+      {
+        "tag": "div",
+        "text": "Developed & Manage By :"
+      },
+      {
+        "tag": "a",
+        "text": "Astriver",
+        "href": "http://www.astriver.com/"
+      }
+    ],
+    "images": [
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/Greenline-Bond-logo-White.jpg",
+        "alt": "",
+        "width": 225,
+        "height": 110
+      },
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/footer-img.png",
+        "alt": "",
+        "width": 800,
+        "height": 455
+      }
+    ],
+    "backgroundImages": [],
+    "videos": []
+  },
+  "status": 200
+}

@@ -1,0 +1,7 @@
+# Local research and tooling: not needed to build or serve the site.
+.cache
+.playwright-mcp
+docs
+scripts
+public/research
+*.log

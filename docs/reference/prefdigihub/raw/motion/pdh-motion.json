@@ -1,0 +1,945 @@
+{
+  "url": "https://prefdigihub-v2.vercel.app/",
+  "finalUrl": "https://prefdigihub-v2.vercel.app/",
+  "title": "Pref Digi Hub | Digital Growth, Engineered",
+  "capturedAt": "2026-12-11T16:32:19.015Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "pdh.mp4",
+    "seconds": 81.8,
+    "frames": 1148
+  },
+  "phases": {
+    "load": [
+      0,
+      8.6
+    ],
+    "scroll": [
+      8.6,
+      70.9
+    ],
+    "hover": [
+      72.6,
+      81.1
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.03,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.03,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.03,
+      "event": "window-load"
+    },
+    {
+      "t": 8.08,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.58,
+      "event": "scroll-started",
+      "pageHeight": 14802,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 15.26,
+      "event": "scroll-position",
+      "y": 1348
+    },
+    {
+      "t": 19.19,
+      "event": "scroll-position",
+      "y": 2698
+    },
+    {
+      "t": 23.76,
+      "event": "scroll-position",
+      "y": 4048
+    },
+    {
+      "t": 33.85,
+      "event": "scroll-position",
+      "y": 5400
+    },
+    {
+      "t": 42.24,
+      "event": "scroll-position",
+      "y": 6748
+    },
+    {
+      "t": 48.04,
+      "event": "scroll-position",
+      "y": 8099
+    },
+    {
+      "t": 52.82,
+      "event": "scroll-position",
+      "y": 9448
+    },
+    {
+      "t": 57.6,
+      "event": "scroll-position",
+      "y": 10798
+    },
+    {
+      "t": 63.83,
+      "event": "scroll-position",
+      "y": 12149
+    },
+    {
+      "t": 68.37,
+      "event": "scroll-position",
+      "y": 13499
+    },
+    {
+      "t": 70.92,
+      "event": "scroll-ended",
+      "y": 13902,
+      "pageHeight": 14802
+    },
+    {
+      "t": 72.56,
+      "event": "back-at-top"
+    },
+    {
+      "t": 72.95,
+      "event": "hover",
+      "target": "button: Explore our services Explore our service"
+    },
+    {
+      "t": 74.33,
+      "event": "hover",
+      "target": "nav-link: Pref Digi Hub, home"
+    },
+    {
+      "t": 75.68,
+      "event": "hover",
+      "target": "nav-link: About Us"
+    },
+    {
+      "t": 77.01,
+      "event": "hover",
+      "target": "nav-link: Case Studies"
+    },
+    {
+      "t": 78.45,
+      "event": "hover",
+      "target": "link: Explore our services Explore our service"
+    },
+    {
+      "t": 79.99,
+      "event": "hover",
+      "target": "link: Chat on WhatsApp"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 15,
+      "infinite": 6,
+      "easings": [
+        [
+          "linear(0 0%, 0.0252 1.3513513513513513%, 0.0945 2.7027027027",
+          6
+        ],
+        [
+          "linear",
+          3
+        ],
+        [
+          "ease-out",
+          3
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          2
+        ],
+        [
+          "linear(0 0%, 0.0101 1.0101010101010102%, 0.0202 2.0202020202",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "750",
+          6
+        ],
+        [
+          "1500",
+          3
+        ],
+        [
+          "500",
+          2
+        ],
+        [
+          "1000",
+          2
+        ],
+        [
+          "40000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "color",
+          "duration": 500,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "iterations": 1,
+          "target": "li.group/pl.mono-label",
+          "properties": [
+            "color"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 500,
+          "delay": 0,
+          "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "iterations": 1,
+          "target": "span.size-1.5.rounded-full",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.logo-track.flex",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.ml-0.5.inline-block",
+          "properties": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.ml-0.5.inline-block",
+          "properties": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 750,
+          "delay": 410,
+          "easing": "linear(0 0%, 0.0252 1.3513513513513513%, 0.0945 2.7027027027",
+          "iterations": 1,
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 750,
+          "delay": 500,
+          "easing": "linear(0 0%, 0.0252 1.3513513513513513%, 0.0945 2.7027027027",
+          "iterations": 1,
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 750,
+          "delay": 590,
+          "easing": "linear(0 0%, 0.0252 1.3513513513513513%, 0.0945 2.7027027027",
+          "iterations": 1,
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 750,
+          "delay": 410,
+          "easing": "linear(0 0%, 0.0252 1.3513513513513513%, 0.0945 2.7027027027",
+          "iterations": 1,
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 750,
+          "delay": 500,
+          "easing": "linear(0 0%, 0.0252 1.3513513513513513%, 0.0945 2.7027027027",
+          "iterations": 1,
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 750,
+          "delay": 590,
+          "easing": "linear(0 0%, 0.0252 1.3513513513513513%, 0.0945 2.7027027027",
+          "iterations": 1,
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear(0 0%, 0.0101 1.0101010101010102%, 0.0202 2.0202020202",
+          "iterations": 1,
+          "target": "div",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1500,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": "infinite",
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1500,
+          "delay": 300,
+          "easing": "ease-out",
+          "iterations": "infinite",
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 7,
+      "infinite": 6,
+      "easings": [
+        [
+          "linear",
+          3
+        ],
+        [
+          "ease-out",
+          3
+        ],
+        [
+          "linear(0 0%, 0.0101 1.0101010101010102%, 0.0202 2.0202020202",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1500",
+          3
+        ],
+        [
+          "1000",
+          2
+        ],
+        [
+          "40000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.logo-track.flex",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.ml-0.5.inline-block",
+          "properties": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.ml-0.5.inline-block",
+          "properties": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear(0 0%, 0.0101 1.0101010101010102%, 0.0202 2.0202020202",
+          "iterations": 1,
+          "target": "div",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1500,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": "infinite",
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1500,
+          "delay": 300,
+          "easing": "ease-out",
+          "iterations": "infinite",
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1500,
+          "delay": 600,
+          "easing": "ease-out",
+          "iterations": "infinite",
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 5,
+      "infinite": 4,
+      "easings": [
+        [
+          "linear",
+          4
+        ],
+        [
+          "linear(0 0%, 0.0101 1.0101010101010102%, 0.0202 2.0202020202",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          2
+        ],
+        [
+          "1400",
+          1
+        ],
+        [
+          "40000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.logo-track.flex",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.ml-0.5.inline-block",
+          "properties": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "blink",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.ml-0.5.inline-block",
+          "properties": [
+            "visibility"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear(0 0%, 0.0101 1.0101010101010102%, 0.0202 2.0202020202",
+          "iterations": 1,
+          "target": "div",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "path",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": true,
+    "stickyElements": 3,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 0,
+    "splitTextHint": 415
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Explore our services Explore our service",
+      "changed": {
+        "span.color": "rgb(255, 255, 255) -> rgb(11, 18, 32)",
+        "span(^1).color": "rgb(255, 255, 255) -> rgb(11, 18, 32)",
+        "a(^2).color": "rgb(255, 255, 255) -> rgb(11, 18, 32)"
+      },
+      "transition": "transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), translate 0.5s cubic-bezier(0.16, 1, 0.3, 1), scale 0.5s cubic-bezier(0.16, 1, 0.3, 1), rotate 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "nav-link",
+      "text": "Pref Digi Hub, home",
+      "changed": {
+        "a(^1).opacity": "1 -> 0.85"
+      },
+      "transition": "opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "nav-link",
+      "text": "About Us",
+      "changed": {
+        "a.color": "rgb(11, 18, 32) -> rgb(255, 255, 255)",
+        "a.background": "rgba(0, 0, 0, 0) -> rgb(11, 18, 32)"
+      },
+      "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), text-decor",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "Case Studies",
+      "changed": {
+        "a.color": "rgb(11, 18, 32) -> rgb(255, 255, 255)",
+        "a.background": "rgba(0, 0, 0, 0) -> rgb(11, 18, 32)"
+      },
+      "transition": "color 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), text-decor",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "link",
+      "text": "Explore our services Explore our service",
+      "changed": {
+        "span.color": "rgb(255, 255, 255) -> rgb(11, 18, 32)",
+        "span(^1).color": "rgb(255, 255, 255) -> rgb(11, 18, 32)",
+        "a(^2).color": "rgb(255, 255, 255) -> rgb(11, 18, 32)"
+      },
+      "transition": "transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), translate 0.5s cubic-bezier(0.16, 1, 0.3, 1), scale 0.5s cubic-bezier(0.16, 1, 0.3, 1), rotate 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "link",
+      "text": "Chat on WhatsApp",
+      "changed": {
+        "a.color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.9) -> rgb(167, 227, 242)"
+      },
+      "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-d",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.16, 1, 0.3, 1)",
+          4
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.19, 1, 0.22, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.25, 1, 0.5, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0, 0, 0.2, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.65, 0, 0.35, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.76, 0, 0.24, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          19
+        ],
+        [
+          "ease-out",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".15s",
+          1
+        ],
+        [
+          ".2s",
+          1
+        ],
+        [
+          ".3s",
+          1
+        ],
+        [
+          ".5s",
+          1
+        ],
+        [
+          ".7s",
+          1
+        ],
+        [
+          "1.2s",
+          1
+        ],
+        [
+          ".25s",
+          1
+        ],
+        [
+          "1.15s",
+          1
+        ],
+        [
+          ".8s",
+          1
+        ],
+        [
+          ".9s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "1s",
+          1
+        ],
+        [
+          "14s",
+          1
+        ],
+        [
+          "22s",
+          1
+        ],
+        [
+          ".9s",
+          1
+        ],
+        [
+          ".001ms",
+          1
+        ]
+      ],
+      "keyframes": [
+        "theme-wipe",
+        "fade-in",
+        "scroll-cue",
+        "spin",
+        "marquee",
+        "blink",
+        "glow-breathe"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--tw-duration": ".25s",
+        "--tw-ease": "var(--ease-out)",
+        "--ease-out": "cubic-bezier(0, 0, .2, 1)",
+        "--default-transition-duration": ".15s",
+        "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "easeOut",
+          16
+        ],
+        [
+          "easeInOut",
+          12
+        ],
+        [
+          "linear",
+          9
+        ],
+        [
+          "easeIn",
+          2
+        ],
+        [
+          "ease",
+          1
+        ]
+      ],
+      "bezierEases": [
+        [
+          "[0.16, 1, 0.3, 1]",
+          41
+        ],
+        [
+          "[0.165, 0.84, 0.44, 1]",
+          7
+        ],
+        [
+          "[0.52, 0, 0, 1]",
+          7
+        ],
+        [
+          "[0.215, 0.61, 0.355, 1]",
+          6
+        ],
+        [
+          "[0.65, 0, 0.35, 1]",
+          6
+        ],
+        [
+          "[0.76, 0, 0.24, 1]",
+          3
+        ],
+        [
+          "[0.645, 0.045, 0.355, 1]",
+          3
+        ],
+        [
+          "[0.7, 0, 0.2, 1]",
+          1
+        ],
+        [
+          "[0.4, 0, 0.1, 1]",
+          1
+        ],
+        [
+          "[0.25, 0.1, 0.35, 1]",
+          1
+        ]
+      ],
+      "durationsSeconds": [
+        [
+          "1",
+          22
+        ],
+        [
+          ".9",
+          19
+        ],
+        [
+          ".6",
+          19
+        ],
+        [
+          ".5",
+          18
+        ],
+        [
+          ".8",
+          18
+        ],
+        [
+          ".7",
+          14
+        ],
+        [
+          ".3",
+          13
+        ],
+        [
+          ".4",
+          11
+        ],
+        [
+          "2.2",
+          11
+        ],
+        [
+          "0",
+          10
+        ],
+        [
+          ".55",
+          8
+        ],
+        [
+          ".45",
+          8
+        ]
+      ],
+      "staggers": [
+        [
+          ".05",
+          4
+        ],
+        [
+          ".12",
+          1
+        ],
+        [
+          ".04",
+          1
+        ],
+        [
+          ".03",
+          1
+        ],
+        [
+          ".02",
+          1
+        ],
+        [
+          ".06",
+          1
+        ],
+        [
+          ".012",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [
+        [
+          ".09",
+          1
+        ]
+      ],
+      "springHints": 43,
+      "libraries": [
+        "lenis"
+      ]
+    }
+  }
+}

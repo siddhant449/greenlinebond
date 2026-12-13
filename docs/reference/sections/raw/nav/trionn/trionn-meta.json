@@ -1,0 +1,443 @@
+{
+  "title": "TRIONN | AI-Powered Creative Design & Development Studio in India",
+  "description": "TRIONN is an independent AI-powered digital studio crafting meaningful brand experiences through strategy, design, and technology. Based in Rajkot, Gujarat, India, we create premium websites, immersive digital products, and interactive experiences for ambitious brands worldwide.",
+  "generator": null,
+  "themeColor": "#040508",
+  "lang": "en",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgb(4, 5, 8)",
+    "color": "rgb(216, 216, 216)",
+    "family": "neueHaas, \"neueHaas Fallback\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "neueHaas",
+      4285
+    ],
+    [
+      "familjen",
+      1758
+    ],
+    [
+      "martianMono",
+      21
+    ]
+  ],
+  "loadedFontFaces": [
+    "neueHaas normal normal",
+    "martianMono normal normal",
+    "familjen normal normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Designed to",
+        "family": "familjen",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "81px",
+        "letterSpacing": "-5.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(216, 216, 216)"
+      },
+      {
+        "text": "mean intention.",
+        "family": "familjen",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "81px",
+        "letterSpacing": "-5.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(216, 216, 216)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Trionn is an independent digitalstudio crafting meaningful brandexperiences through strate",
+        "family": "familjen",
+        "weight": "400",
+        "size": "85.5072px",
+        "lineHeight": "81px",
+        "letterSpacing": "-5.13043px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(216, 216, 216, 0.1)"
+      },
+      {
+        "text": "Key facts",
+        "family": "familjen",
+        "weight": "400",
+        "size": "85.5072px",
+        "lineHeight": "81px",
+        "letterSpacing": "-5.13043px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      },
+      {
+        "text": "Selected work & explorations",
+        "family": "familjen",
+        "weight": "500",
+        "size": "85.5072px",
+        "lineHeight": "81px",
+        "letterSpacing": "-5.13043px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      },
+      {
+        "text": "Client stories",
+        "family": "familjen",
+        "weight": "400",
+        "size": "85.5072px",
+        "lineHeight": "81px",
+        "letterSpacing": "-5.13043px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      },
+      {
+        "text": "DESIGN IN",
+        "family": "familjen",
+        "weight": "400",
+        "size": "131.962px",
+        "lineHeight": "105.569px",
+        "letterSpacing": "-10.5569px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      },
+      {
+        "text": "MOTION",
+        "family": "familjen",
+        "weight": "400",
+        "size": "131.962px",
+        "lineHeight": "105.569px",
+        "letterSpacing": "-10.5569px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "MyWorker AI",
+        "family": "familjen",
+        "weight": "400",
+        "size": "32.4px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-1.296px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      },
+      {
+        "text": "Pulse Studio",
+        "family": "familjen",
+        "weight": "400",
+        "size": "32.4px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-1.296px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      },
+      {
+        "text": "Loftloom",
+        "family": "familjen",
+        "weight": "400",
+        "size": "32.4px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-1.296px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      },
+      {
+        "text": "Discover our complete collection of digital experiences, brands, and platforms.",
+        "family": "familjen",
+        "weight": "400",
+        "size": "32.4px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-1.296px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Websites, AI products, brands, and systems built for clarity, scale and impact.",
+        "family": "neueHaas",
+        "weight": "400",
+        "size": "16.2px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(216, 216, 216)"
+      },
+      {
+        "text": "Our mission is to make technology feel human by designing digital products that are intuit",
+        "family": "neueHaas",
+        "weight": "400",
+        "size": "16.2px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(216, 216, 216)"
+      },
+      {
+        "text": "A snapshot of our experience and impact.",
+        "family": "neueHaas",
+        "weight": "400",
+        "size": "16.2px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(67, 67, 67)"
+      },
+      {
+        "text": "Featured on top design platforms worldwide.",
+        "family": "neueHaas",
+        "weight": "400",
+        "size": "16.2px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(216, 216, 216)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "L E T ' S T A L K L E T ' S T A L K",
+        "family": "familjen",
+        "weight": "400",
+        "size": "15.3072px",
+        "lineHeight": "15.3072px",
+        "letterSpacing": "-0.306144px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(216, 216, 216)"
+      },
+      {
+        "text": "D I S C U S S Y O U R P R O J E C T",
+        "family": "martianMono",
+        "weight": "400",
+        "size": "12.6px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.756px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(216, 216, 216)"
+      },
+      {
+        "text": "B O O K A 3 0 - M I N U T E C A L L",
+        "family": "martianMono",
+        "weight": "400",
+        "size": "12.6px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.756px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(216, 216, 216)"
+      },
+      {
+        "text": "M O R E A B O U T U S",
+        "family": "martianMono",
+        "weight": "400",
+        "size": "12.6px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.756px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(216, 216, 216)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(216, 216, 216)",
+      3501
+    ],
+    [
+      "rgb(67, 67, 67)",
+      2136
+    ],
+    [
+      "rgb(255, 255, 255)",
+      137
+    ],
+    [
+      "rgb(217, 67, 43)",
+      86
+    ],
+    [
+      "oklab(0.882233 0.0000403523 0.000017643 / 0.5)",
+      68
+    ],
+    [
+      "oklab(0.382876 0.0000174642 0.0000076592 / 0.6)",
+      57
+    ],
+    [
+      "oklab(0.882233 0.0000403523 0.000017643 / 0.6)",
+      30
+    ],
+    [
+      "oklab(0.382876 0.0000174642 0.0000076592 / 0.5)",
+      26
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(12, 12, 12)",
+      6480
+    ],
+    [
+      "rgb(255, 255, 255)",
+      4771
+    ],
+    [
+      "rgb(4, 5, 8)",
+      2646
+    ],
+    [
+      "rgb(210, 210, 210)",
+      1364
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1296
+    ],
+    [
+      "rgb(195, 195, 195)",
+      1296
+    ],
+    [
+      "lab(0 0 0 / 0.2)",
+      960
+    ],
+    [
+      "rgb(230, 228, 226)",
+      178
+    ],
+    [
+      "rgb(39, 39, 39)",
+      162
+    ],
+    [
+      "rgb(47, 49, 53)",
+      157
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --pl-black": "#000",
+    ":root --pl-white": "#fff",
+    ":root --pl-panel-gray": "#c8c8c8",
+    ":root --pl-line-gray": "#434343",
+    ":root --bg": "#040508",
+    ":root --white": "#fff",
+    ":root --ink-soft": "#0a0a0a8c",
+    ":root --glass-line": "#ffffff2e",
+    ":root --ts-color-bg": "#040508",
+    ":root --ts-color-hint": "#d8d8d8bf",
+    ":root --ts-color-name": "#c8c8c8",
+    ":root --ts-color-role": "#d8d8d880",
+    ":root --ts-color-scan-id": "#d8d8d8bf",
+    ":root --ts-color-detected": "#d8d8d8eb",
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [
+    "H1: Designed to",
+    "H1: mean intention.",
+    "H2: Trionn is an independent digitalstudio crafting meaningful brandexperiences through strategy, design,and techn",
+    "H2: Key facts",
+    "H2: Selected work & explorations",
+    "H2: Client stories",
+    "H2: DESIGN IN",
+    "H2: MOTION",
+    "H2: Ready to build something bold?"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "L E T ' S T A L K L E T ' S T A L K",
+    "D I S C U S S Y O U R P R O J E C T",
+    "B O O K A 3 0 - M I N U T E C A L L",
+    "M O R E A B O U T U S",
+    "V I E W A L L P R O J E C T S",
+    "E X P L O R E P R O J E C T",
+    "V I E W S E R V I C E S",
+    "LUXURY PRESENCE",
+    "CREDIBLE",
+    "FAST RESUME",
+    "TECHNIS",
+    "VENTIGENCE",
+    "B E C O M E A C L I E N T",
+    "V I E W O N D R I B B B L E"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "0x0",
+      "1440x900",
+      "1440x935"
+    ],
+    "videos": 6,
+    "svgs": 95,
+    "images": 31
+  },
+  "url": "https://trionn.com/",
+  "finalUrl": "https://trionn.com/",
+  "capturedAt": "2026-12-11T09:52:03.488Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 24597,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    4919,
+    9477,
+    14216,
+    18956,
+    23695
+  ],
+  "fontFiles": [
+    "https://trionn.com/_next/static/media/MartianMono_Light-s.p.0htes.s6weu9-.woff2",
+    "https://trionn.com/_next/static/media/NeueHaasDisplay_Roman-s.p.0ykdwddnvy5f_.woff2",
+    "https://trionn.com/_next/static/media/PPEditorialNew_Ultralight-s.p.0qe_2frr_fmiu.woff2",
+    "https://trionn.com/_next/static/media/FamiljenGroteskVariable_Regular-s.p.04jxz-d23sc_e.woff2",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  ]
+}

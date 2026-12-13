@@ -1,0 +1,420 @@
+{
+  "title": "McLaren Formula 1 Driver — Lando Norris",
+  "description": "Official hub for British racing star Lando Norris: breaking news, 2025 race wins, exclusive merch, videos and behind-the-scenes access.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "w-mod-js lenis",
+  "body": {
+    "background": "rgb(244, 244, 237)",
+    "color": "rgb(244, 244, 237)",
+    "family": "\"Mona Sans Variable\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Mona Sans Variable",
+      6116
+    ],
+    [
+      "Brier",
+      421
+    ]
+  ],
+  "loadedFontFaces": [
+    "Brier 700 normal",
+    "Mona Sans Variable 200 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "LANDO NORRIS",
+        "family": "Mona Sans Variable",
+        "weight": "700",
+        "size": "38px",
+        "lineHeight": "44px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(17, 17, 18)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "2025 MCLAREN FORMULA 1 DRIVER",
+        "family": "Mona Sans Variable",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(17, 17, 18)"
+      },
+      {
+        "text": "ON",
+        "family": "Mona Sans Variable",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "ON",
+        "family": "Brier",
+        "weight": "700",
+        "size": "97.5px",
+        "lineHeight": "78.975px",
+        "letterSpacing": "-2.91667px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "TRACK",
+        "family": "Mona Sans Variable",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "TRACK",
+        "family": "Mona Sans Variable",
+        "weight": "700",
+        "size": "93.3333px",
+        "lineHeight": "79.3333px",
+        "letterSpacing": "-3.33333px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "OFF",
+        "family": "Mona Sans Variable",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Season",
+        "family": "Mona Sans Variable",
+        "weight": "600",
+        "size": "12px",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 244, 237)"
+      },
+      {
+        "text": "Discoball",
+        "family": "Mona Sans Variable",
+        "weight": "600",
+        "size": "12px",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 244, 237)"
+      },
+      {
+        "text": "Dark Glitter",
+        "family": "Mona Sans Variable",
+        "weight": "600",
+        "size": "12px",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 244, 237)"
+      },
+      {
+        "text": "Season",
+        "family": "Mona Sans Variable",
+        "weight": "600",
+        "size": "12px",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 244, 237)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Most recent results, career stats and photos from trackside.",
+        "family": "Mona Sans Variable",
+        "weight": "400",
+        "size": "16.6667px",
+        "lineHeight": "20.8333px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "Most recent results, career stats and photos from trackside.",
+        "family": "Mona Sans Variable",
+        "weight": "400",
+        "size": "16.6667px",
+        "lineHeight": "20.8333px",
+        "letterSpacing": "-0.166667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "Campaigns, shoots and other such promotional materials for fans",
+        "family": "Mona Sans Variable",
+        "weight": "400",
+        "size": "16.6667px",
+        "lineHeight": "20.8333px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "Campaigns, shoots and other such promotional materials for fans",
+        "family": "Mona Sans Variable",
+        "weight": "400",
+        "size": "16.6667px",
+        "lineHeight": "20.8333px",
+        "letterSpacing": "-0.166667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "Store STORE",
+        "family": "Mona Sans Variable",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "view on track VIEW ON TRACK",
+        "family": "Mona Sans Variable",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "Visit the store VISIT THE STORE",
+        "family": "Mona Sans Variable",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      },
+      {
+        "text": "business enquiries BUSINESS ENQUIRIES",
+        "family": "Mona Sans Variable",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 44, 32)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(244, 244, 237)",
+      3968
+    ],
+    [
+      "rgb(40, 44, 32)",
+      1044
+    ],
+    [
+      "rgb(83, 84, 80)",
+      351
+    ],
+    [
+      "rgb(221, 225, 210)",
+      288
+    ],
+    [
+      "rgb(185, 187, 173)",
+      267
+    ],
+    [
+      "rgb(180, 184, 165)",
+      259
+    ],
+    [
+      "rgb(17, 17, 18)",
+      214
+    ],
+    [
+      "rgb(210, 255, 0)",
+      76
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(17, 17, 18)",
+      3282
+    ],
+    [
+      "rgb(244, 244, 237)",
+      1392
+    ],
+    [
+      "rgb(40, 44, 32)",
+      1050
+    ],
+    [
+      "rgb(0, 0, 0)",
+      946
+    ],
+    [
+      "rgb(210, 255, 0)",
+      30
+    ],
+    [
+      "rgba(255, 255, 255, 0)",
+      4
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color--dark-green": "#282c20",
+    ":root --color--white": "#f4f4ed",
+    ":root --color--black": "#111112",
+    ":root --color--lime-off": "#b2c73a",
+    ":root --color--lime": "#d2ff00",
+    ":root --color--green-off-white-1": "#dde1d2",
+    ":root --color--lime-zero": "#d2ff0000",
+    ":root --color--green-off-white-2": "#b4b8a5",
+    ":root --color--dark-green-tint-2": "#535450",
+    ":root --color--grey-on-track": "#b9bbad",
+    ":root --color--dark-green-tint-1": "#3b3c38",
+    ":root --color--grey-1": "#ebeee0",
+    ":root --color--green-light": "#ebeee0",
+    ":root --color--cream": "#efefe5",
+    ":root --color--grey-2": "#c8cbbd",
+    ":root --color--orange": "#ff6b00"
+  },
+  "headings": [
+    "H1: LANDO NORRIS",
+    "H2: 2025 MCLAREN FORMULA 1 DRIVER",
+    "H2: ON",
+    "H2: TRACK",
+    "H2: OFF",
+    "H2: HELMETS",
+    "H2: HALL OF FAME",
+    "H2: WORLD DRIVERS' CHAMPION",
+    "H2: PARTNERS",
+    "H2: &CAMPAIGNS",
+    "H2: WHAT’S UPON SOCIALS",
+    "H2: WHAT’S UP ON SOCIALS",
+    "H2: ALWAYS BRINGING THE FIGHT."
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Store STORE",
+    "view on track VIEW ON TRACK",
+    "Visit the store VISIT THE STORE"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "50x50",
+      "37x37",
+      "0x0",
+      "0x0",
+      "1440x900",
+      "73x63",
+      "81x43",
+      "800x571",
+      "81x43",
+      "213x162",
+      "13x13",
+      "13x13",
+      "75x37",
+      "10x10",
+      "10x10",
+      "0x0",
+      "1062x665",
+      "47x47",
+      "174x113",
+      "10x10",
+      "1440x900"
+    ],
+    "videos": 0,
+    "svgs": 109,
+    "images": 198
+  },
+  "url": "https://landonorris.com/",
+  "finalUrl": "https://landonorris.com/",
+  "capturedAt": "2026-12-11T09:49:26.861Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 13577,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    2535,
+    5071,
+    7606,
+    10142,
+    12677
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/67bc6274c5b4108b123aa4d5_MonaSans-VariableFont_wdth%2Cwght.woff2",
+    "https://cdn.prod.website-files.com/67b5a02dc5d338960b17a7e9/67b6113a220f85ad6497495a_Brier-Bold.woff2"
+  ]
+}

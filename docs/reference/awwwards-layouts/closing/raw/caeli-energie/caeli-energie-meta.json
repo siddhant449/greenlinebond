@@ -1,0 +1,366 @@
+{
+  "title": "Caeli Energie - Accueil",
+  "description": "CAELI ENERGIE est une startup technologique développant des systèmes innovants de climatisation bas carbone.",
+  "generator": "WordPress 7.1.3",
+  "themeColor": "#ffffff",
+  "lang": "fr-FR",
+  "htmlClass": "html",
+  "body": {
+    "background": "rgb(250, 247, 240)",
+    "color": "rgb(0, 0, 0)",
+    "family": "Altform, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Altform",
+      5155
+    ]
+  ],
+  "loadedFontFaces": [
+    "Altform 400 normal",
+    "Altform 700 normal",
+    "Altform 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "LA RÉVOLUTION FRAÎCHE",
+        "family": "Altform",
+        "weight": "900",
+        "size": "178.889px",
+        "lineHeight": "168.156px",
+        "letterSpacing": "-2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 93, 59)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "DÉCOUVREZ CAELI ONE",
+        "family": "Altform",
+        "weight": "400",
+        "size": "23px",
+        "lineHeight": "35.65px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "FABRIQUER LOCALEMENT DES SOLUTIONS DE RAFRAÎCHISSEMENT DURABLES",
+        "family": "Altform",
+        "weight": "900",
+        "size": "108.611px",
+        "lineHeight": "108.611px",
+        "letterSpacing": "-2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(249, 247, 231)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Professionnels",
+        "family": "Altform",
+        "weight": "900",
+        "size": "51.1111px",
+        "lineHeight": "51.1111px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 93, 59)"
+      },
+      {
+        "text": "Particuliers",
+        "family": "Altform",
+        "weight": "900",
+        "size": "51.1111px",
+        "lineHeight": "51.1111px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 93, 59)"
+      },
+      {
+        "text": "Collectivités",
+        "family": "Altform",
+        "weight": "900",
+        "size": "51.1111px",
+        "lineHeight": "51.1111px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 93, 59)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Nos modules affichent un coefficient de performance (COP) de 16 : pour chaque watt consomm",
+        "family": "Altform",
+        "weight": "400",
+        "size": "23px",
+        "lineHeight": "35.65px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(108, 140, 129)"
+      },
+      {
+        "text": "En faisant le choix d’une fabrication française et l’utilisation de matériaux recyclés, la",
+        "family": "Altform",
+        "weight": "400",
+        "size": "23px",
+        "lineHeight": "35.65px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(108, 140, 129)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Caeli One",
+        "family": "Altform",
+        "weight": "700",
+        "size": "20.4444px",
+        "lineHeight": "25.5556px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(5, 55, 37)"
+      },
+      {
+        "text": "Simuler mon projet",
+        "family": "Altform",
+        "weight": "700",
+        "size": "20.4444px",
+        "lineHeight": "25.5556px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(5, 55, 37)"
+      },
+      {
+        "text": "FAQ Pro",
+        "family": "Altform",
+        "weight": "700",
+        "size": "20.4444px",
+        "lineHeight": "25.5556px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(5, 55, 37)"
+      },
+      {
+        "text": "Nous rejoindre",
+        "family": "Altform",
+        "weight": "700",
+        "size": "20.4444px",
+        "lineHeight": "25.5556px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(5, 55, 37)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Nous contacter",
+        "family": "Altform",
+        "weight": "700",
+        "size": "20.4444px",
+        "lineHeight": "25.5556px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(249, 247, 231)"
+      },
+      {
+        "text": "En savoir plus",
+        "family": "Altform",
+        "weight": "700",
+        "size": "20.4444px",
+        "lineHeight": "25.5556px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(249, 247, 231)"
+      },
+      {
+        "text": "Révolution Caeli",
+        "family": "Altform",
+        "weight": "700",
+        "size": "20.4444px",
+        "lineHeight": "25.5556px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(5, 55, 37)"
+      },
+      {
+        "text": "Contactez-nous",
+        "family": "Altform",
+        "weight": "700",
+        "size": "20.4444px",
+        "lineHeight": "25.5556px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(5, 55, 37)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(5, 55, 37)",
+      1909
+    ],
+    [
+      "rgb(108, 140, 129)",
+      1896
+    ],
+    [
+      "rgb(0, 0, 0)",
+      960
+    ],
+    [
+      "rgb(249, 247, 231)",
+      250
+    ],
+    [
+      "rgb(51, 51, 51)",
+      70
+    ],
+    [
+      "rgb(255, 255, 255)",
+      61
+    ],
+    [
+      "rgb(0, 93, 59)",
+      9
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(250, 247, 240)",
+      2817
+    ],
+    [
+      "rgb(5, 55, 37)",
+      2123
+    ],
+    [
+      "rgba(5, 55, 37, 0.3)",
+      1840
+    ],
+    [
+      "rgb(0, 46, 29)",
+      1840
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1628
+    ],
+    [
+      "rgb(242, 247, 245)",
+      579
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: LA RÉVOLUTION FRAÎCHE",
+    "H2: DÉCOUVREZ CAELI ONE",
+    "H2: FABRIQUER LOCALEMENT DES SOLUTIONS DE RAFRAÎCHISSEMENT DURABLES"
+  ],
+  "navLabels": [
+    "Caeli One",
+    "Simuler mon projet",
+    "FAQ Pro",
+    "Nous rejoindre",
+    "Nous contacter"
+  ],
+  "ctaLabels": [
+    "Nous contacter",
+    "En savoir plus",
+    "Révolution Caeli",
+    "Contactez-nous",
+    "Accepter",
+    "Préférences"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": true,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 29,
+    "images": 32
+  },
+  "url": "https://www.caeli-energie.com/",
+  "finalUrl": "https://www.caeli-energie.com/",
+  "capturedAt": "2026-12-11T16:51:42.720Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 1000,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://www.caeli-energie.com/wp-content/themes/beaucoup/public/fonts/Altform-Bold.b0efc8.woff2",
+    "https://www.caeli-energie.com/wp-content/themes/beaucoup/public/fonts/Altform-Black.dca46a.woff2",
+    "https://www.caeli-energie.com/wp-content/themes/beaucoup/public/fonts/Altform-Regular.c72948.woff2"
+  ]
+}

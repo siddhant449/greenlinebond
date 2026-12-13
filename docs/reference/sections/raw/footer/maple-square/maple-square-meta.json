@@ -1,0 +1,401 @@
+{
+  "title": "Maple Square | Home",
+  "description": "Welcome to a new standard of living on the North Shore. These modern apartmentsbring a taste of downtown Boston to charming downtown Danvers.",
+  "generator": "SEOmatic",
+  "themeColor": "#000000",
+  "lang": "en",
+  "htmlClass": "scrollbar",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(5, 5, 5)",
+    "family": "franklin-gothic-urw, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "franklin-gothic-urw",
+      5844
+    ],
+    [
+      "franklin-gothic-urw-cond",
+      1291
+    ]
+  ],
+  "loadedFontFaces": [
+    "franklin-gothic-urw 400 normal",
+    "franklin-gothic-urw-cond 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "A NEW STANDARD ON THE NORTH SHORE",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "96px",
+        "lineHeight": "105.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(236, 230, 226)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "A UNIQUELY MODERN PLACE IN THE NORTH SHORE",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "64px",
+        "lineHeight": "73.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 67, 80)"
+      },
+      {
+        "text": "THE KIND OF PLACE WHERE YOU WANT TO LIVE",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "64px",
+        "lineHeight": "73.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 67, 80)"
+      },
+      {
+        "text": "STUDIO",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "36px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 67, 80)"
+      },
+      {
+        "text": "ONE BEDROOM",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "36px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 67, 80)"
+      },
+      {
+        "text": "TWO BEDROOM",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "36px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 67, 80)"
+      },
+      {
+        "text": "THREE BEDROOM",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "36px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(13, 67, 80)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Welcome to a new standard of living on the North Shore. These pet-friendly apartments, con",
+        "family": "franklin-gothic-urw",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 230, 226)"
+      },
+      {
+        "text": "The North Shore is a place where historic heritage meets contemporary style, and Maple Squ",
+        "family": "franklin-gothic-urw",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 67, 80)"
+      },
+      {
+        "text": "A location in historic downtown Danvers. A variety of thoughtful floor plans. State-of-the",
+        "family": "franklin-gothic-urw",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 67, 80)"
+      },
+      {
+        "text": "Designed for comfort and efficiency, each studio features high-end finishes that let you f",
+        "family": "franklin-gothic-urw",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 67, 80)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "NEIGHBORHOOD",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(246, 244, 242)"
+      },
+      {
+        "text": "GALLERY",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(246, 244, 242)"
+      },
+      {
+        "text": "APPLY NOW",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(246, 244, 242)"
+      },
+      {
+        "text": "FLOOR PLANS",
+        "family": "franklin-gothic-urw-cond",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(246, 244, 242)"
+      }
+    ],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(236, 230, 226)",
+      3891
+    ],
+    [
+      "rgb(13, 67, 80)",
+      1704
+    ],
+    [
+      "rgb(5, 5, 5)",
+      1342
+    ],
+    [
+      "rgb(246, 244, 242)",
+      102
+    ],
+    [
+      "rgb(115, 25, 36)",
+      47
+    ],
+    [
+      "rgb(93, 129, 138)",
+      31
+    ],
+    [
+      "rgb(255, 255, 255)",
+      12
+    ],
+    [
+      "rgb(5, 28, 34)",
+      6
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(246, 244, 242)",
+      11966
+    ],
+    [
+      "rgb(9, 48, 57)",
+      4662
+    ],
+    [
+      "rgb(5, 28, 34)",
+      4391
+    ],
+    [
+      "rgb(253, 253, 252)",
+      3676
+    ],
+    [
+      "rgb(255, 255, 255)",
+      2686
+    ],
+    [
+      "rgba(255, 255, 255, 0.5)",
+      1296
+    ],
+    [
+      "rgba(5, 5, 5, 0.5)",
+      1296
+    ],
+    [
+      "rgba(237, 231, 227, 0.75)",
+      14
+    ],
+    [
+      "rgba(13, 67, 80, 0.75)",
+      12
+    ],
+    [
+      "rgb(13, 67, 80)",
+      6
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --swiper-theme-color": "#007aff",
+    ":root --fui-color": "#374151",
+    ":root --fui-primary-color": "#516fea",
+    ":root --fui-primary-color-hover": "#2349e5",
+    ":root --fui-error": "#f56565",
+    ":root --fui-success": "#00ae2a",
+    ":root --fui-gray-100": "#f3f4f6",
+    ":root --fui-gray-200": "#e5e7eb",
+    ":root --fui-gray-300": "#d1d5db",
+    ":root --fui-gray-400": "#9ca3af",
+    ":root --fui-gray-500": "#6b7280",
+    ":root --fui-gray-600": "#4b5563",
+    ":root --fui-gray-700": "#374151",
+    ":root --fui-gray-800": "#1f2937",
+    ":root --fui-gray-900": "#111827",
+    ":root --fui-border": "0 solid #d1d5db",
+    ":root --fui-border-color": "#d1d5db",
+    ":root --fui-focus-border-color": "#a4cafe",
+    ":root --fui-focus-shadow": "0 0 0 3px rgba(164,202,254,.45)",
+    ":root --fui-alert-error-bg-color": "#fdf2f2",
+    ":root --fui-alert-error-color": "#771d1d",
+    ":root --fui-alert-success-bg-color": "#f3faf7",
+    ":root --fui-alert-success-color": "#03543f",
+    ":root --fui-submit-btn-color": "#fff",
+    ":root --fui-submit-btn-color-hover": "#fff",
+    ":root --fui-submit-btn-spinner-color": "#fff",
+    ":root --fui-tab-active-bg-color": "#fff",
+    ":root --fui-progress-color": "#fff",
+    ":root --fui-label-error-color": "#771d1d",
+    ":root --fui-label-error-border-color": "#f8b4b4",
+    ":root --fui-check-bg-color": "#f0f1f4",
+    ":root --fui-check-label-bg-color": "#fff",
+    ":root --fui-input-background-color": "#fff",
+    ":root --fui-input-error-color": "#771d1d",
+    ":root --fui-input-error-border-color": "#f8b4b4",
+    ":root --fui-input-error-box-shadow-focus": "0 0 0 3px hsla(0,83%,84%,.45)",
+    ":root --fui-signature-bg": "#f9fafb"
+  },
+  "headings": [
+    "H1: A NEW STANDARD ON THE NORTH SHORE",
+    "H2: A UNIQUELY MODERN PLACE IN THE NORTH SHORE",
+    "H2: THE KIND OF PLACE WHERE YOU WANT TO LIVE",
+    "H2: STUDIO",
+    "H2: ONE BEDROOM",
+    "H2: TWO BEDROOM",
+    "H2: THREE BEDROOM",
+    "H2: LOVING WHERE YOU LIVE IS EASY AFTER ALL",
+    "H2: DANVERS IS AT YOUR DOORSTEP",
+    "H2: START YOUR NEW LIFE NOW"
+  ],
+  "navLabels": [
+    "NEIGHBORHOOD",
+    "GALLERY",
+    "APPLY NOW",
+    "FLOOR PLANS",
+    "AVAILABILITY",
+    "AMENITIES"
+  ],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 22,
+    "images": 56
+  },
+  "url": "https://livemaplesquare.com/",
+  "finalUrl": "https://livemaplesquare.com/",
+  "capturedAt": "2026-12-11T09:41:48.486Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 12568,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    778,
+    1556,
+    2334,
+    3111,
+    3889,
+    4667,
+    5445,
+    6223,
+    7001,
+    7779,
+    8557,
+    9334,
+    10112,
+    10890,
+    11668
+  ],
+  "fontFiles": [
+    "https://use.typekit.net/af/a2031c/0000000000000000000118b9/27/l",
+    "https://use.typekit.net/af/9cb78a/0000000000000000000118ad/27/l",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+ "url": "https://www.nfinitenano.com/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "Thinner than a human hair",
+ "note": "left column 517 wide at x167; three stat pairs 33px figure + 15px caption, 126px pitch; legend chips r4.7 with 7px colour dots",
+ "scrollY": 7176,
+ "elements": [
+  {
+   "tag": "div",
+   "x": 0,
+   "y": -828,
+   "w": 1840,
+   "h": 1551,
+   "pad": "500px 15.3333px 0px"
+  },
+  {
+   "tag": "h4",
+   "x": 167,
+   "y": -178,
+   "w": 517,
+   "h": 101,
+   "text": "SALD Barrier Science in Two Gases",
+   "font": "400 42.075px/50.49px mainFont",
+   "ls": "-1.26225px",
+   "color": "rgb(255, 250, 246)"
+  },
+  {
+   "tag": "div",
+   "x": 167,
+   "y": -21,
+   "w": 154,
+   "h": 35,
+   "radius": "4.675px",
+   "flex": "row",
+   "gap": "8.18125px",
+   "pad": "7.0125px 9.35px",
+   "border": "1px 1px 1px oklab(0.987834 0.00364953 0.00664616 / 0.2)"
+  },
+  {
+   "tag": "span",
+   "x": 178,
+   "y": -7,
+   "w": 7,
+   "h": 7,
+   "font": "400 18.7px/28.05px mainFont",
+   "ls": "normal",
+   "color": "rgb(255, 250, 246)",
+   "bg": "rgb(138, 180, 252)",
+   "radius": "3.35544e+07px"
+  },
+  {
+   "tag": "span",
+   "x": 193,
+   "y": -13,
+   "w": 118,
+   "h": 19,
+   "text": "Metal precursor gas",
+   "font": "400 12.8563px/19.2844px mainFont",
+   "ls": "normal",
+   "color": "oklab(0.987834 0.00364953 0.00664616 / 0.8)"
+  },
+  {
+   "tag": "div",
+   "x": 336,
+   "y": -21,
+   "w": 113,
+   "h": 35,
+   "radius": "4.675px",
+   "flex": "row",
+   "gap": "8.18125px",
+   "pad": "7.0125px 9.35px",
+   "border": "1px 1px 1px oklab(0.987834 0.00364953 0.00664616 / 0.2)"
+  },
+  {
+   "tag": "span",
+   "x": 346,
+   "y": -7,
+   "w": 7,
+   "h": 7,
+   "font": "400 18.7px/28.05px mainFont",
+   "ls": "normal",
+   "color": "rgb(255, 250, 246)",
+   "bg": "rgb(205, 250, 172)",
+   "radius": "3.35544e+07px"
+  },
+  {
+   "tag": "span",
+   "x": 361,
+   "y": -13,
+   "w": 78,
+   "h": 19,
+   "text": "Reactant gas",
+   "font": "400 12.8563px/19.2844px mainFont",
+   "ls": "normal",
+   "color": "oklab(0.987834 0.00364953 0.00664616 / 0.8)"
+  },
+  {
+   "tag": "p",
+   "x": 167,
+   "y": 38,
+   "w": 441,
+   "h": 159,
+   "text": "Our ultra-high barrier coating is created through a unique S",
+   "font": "400 15.1938px/22.7906px mainFont",
+   "ls": "normal",
+   "color": "oklab(0.987834 0.00364953 0.00664616 / 0.8)"
+  },
+  {
+   "tag": "h5",
+   "x": 167,
+   "y": 253,
+   "w": 517,
+   "h": 33,
+   "text": ">1000x",
+   "font": "400 32.725px/32.725px mainFont",
+   "ls": "-0.98175px",
+   "color": "rgb(255, 250, 246)"
+  },
+  {
+   "tag": "p",
+   "x": 167,
+   "y": 300,
+   "w": 517,
+   "h": 23,
+   "text": "Thinner than a human hair",
+   "font": "400 15.1938px/22.7906px mainFont",
+   "ls": "normal",
+   "color": "oklab(0.987834 0.00364953 0.00664616 / 0.8)"
+  },
+  {
+   "tag": "h5",
+   "x": 167,
+   "y": 379,
+   "w": 517,
+   "h": 33,
+   "text": "Open Air",
+   "font": "400 32.725px/32.725px mainFont",
+   "ls": "-0.98175px",
+   "color": "rgb(255, 250, 246)"
+  },
+  {
+   "tag": "p",
+   "x": 167,
+   "y": 426,
+   "w": 517,
+   "h": 23,
+   "text": "Works at normal atmospheric pressure, in open air",
+   "font": "400 15.1938px/22.7906px mainFont",
+   "ls": "normal",
+   "color": "oklab(0.987834 0.00364953 0.00664616 / 0.8)"
+  },
+  {
+   "tag": "h5",
+   "x": 167,
+   "y": 504,
+   "w": 517,
+   "h": 33,
+   "text": "High speed roll-to-roll",
+   "font": "400 32.725px/32.725px mainFont",
+   "ls": "-0.98175px",
+   "color": "rgb(255, 250, 246)"
+  },
+  {
+   "tag": "p",
+   "x": 167,
+   "y": 551,
+   "w": 517,
+   "h": 23,
+   "text": "Roll-to-roll coating at 100-300 meters/minute",
+   "font": "400 15.1938px/22.7906px mainFont",
+   "ls": "normal",
+   "color": "oklab(0.987834 0.00364953 0.00664616 / 0.8)"
+  }
+ ]
+}

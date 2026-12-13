@@ -1,0 +1,410 @@
+{
+  "title": "Homepage",
+  "description": null,
+  "generator": null,
+  "themeColor": null,
+  "lang": "en-US",
+  "htmlClass": "memoryLevel-high cpuLevel-high connectionSpeed-fast saveData-false reducedMotion-false doNotTrack-false",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(68, 68, 68)",
+    "family": "body, \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "body",
+      36001
+    ],
+    [
+      "headings",
+      2610
+    ],
+    [
+      "navigation",
+      231
+    ]
+  ],
+  "loadedFontFaces": [
+    "body 400 normal",
+    "body 700 normal",
+    "headings 400 normal",
+    "headings 700 normal",
+    "navigation 400 normal",
+    "Gotham 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "LOCTITE FOR DIYers",
+        "family": "headings",
+        "weight": "700",
+        "size": "72px",
+        "lineHeight": "86.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "CHOOSE YOUR PROJECT AND FIND THE RIGHT PRODUCT",
+        "family": "headings",
+        "weight": "700",
+        "size": "50px",
+        "lineHeight": "60px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      },
+      {
+        "text": "Popular Products",
+        "family": "headings",
+        "weight": "700",
+        "size": "50px",
+        "lineHeight": "60px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      },
+      {
+        "text": "Project Support & Inspiration",
+        "family": "headings",
+        "weight": "700",
+        "size": "50px",
+        "lineHeight": "60px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Choose your profile:",
+        "family": "body",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "CREATE-CRAFT",
+        "family": "body",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      },
+      {
+        "text": "INSTALL",
+        "family": "body",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      },
+      {
+        "text": "RENOVATE",
+        "family": "body",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "PRODUCTS",
+        "family": "headings",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "21.28px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      },
+      {
+        "text": "KNOW HOW",
+        "family": "headings",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "21.28px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      },
+      {
+        "text": "SUSTAINABILITY",
+        "family": "headings",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "21.28px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      },
+      {
+        "text": "OUR ACTIONS",
+        "family": "headings",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "21.28px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(68, 68, 68)"
+      }
+    ],
+    "button": [
+      {
+        "text": "USA / EN",
+        "family": "body",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Cookies Policy",
+        "family": "body",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(68, 68, 68)",
+      21247
+    ],
+    [
+      "rgb(0, 0, 0)",
+      6701
+    ],
+    [
+      "rgb(255, 255, 255)",
+      6180
+    ],
+    [
+      "rgb(105, 105, 105)",
+      2344
+    ],
+    [
+      "rgb(102, 102, 102)",
+      1615
+    ],
+    [
+      "rgb(34, 34, 34)",
+      566
+    ],
+    [
+      "rgb(225, 0, 15)",
+      115
+    ],
+    [
+      "rgb(101, 101, 101)",
+      31
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      4862
+    ],
+    [
+      "rgb(238, 238, 238)",
+      3055
+    ],
+    [
+      "rgb(225, 0, 15)",
+      1250
+    ],
+    [
+      "rgb(0, 0, 0)",
+      291
+    ],
+    [
+      "rgb(218, 41, 28)",
+      20
+    ],
+    [
+      "rgb(132, 1, 10)",
+      13
+    ],
+    [
+      "rgb(224, 0, 15)",
+      6
+    ],
+    [
+      "rgba(0, 0, 0, 0.5)",
+      4
+    ]
+  ],
+  "cssColorVariables": {
+    "body, raqn-theme --global-color-default-main-color": "#444444",
+    "body, raqn-theme --global-color-default-background-4": "#e9e7e7",
+    "body, raqn-theme --global-color-default-background-3": "#004d90",
+    "body, raqn-theme --global-color-default-background-2": "#E1000F",
+    "body, raqn-theme --global-color-default-background-1": "#eeeeee",
+    "body, raqn-theme --global-color-default-accent2": "#000000",
+    "body, raqn-theme --global-color-default-accent1": "#da291c",
+    "body, raqn-theme --global-color-default-accent1-hover": "#ffffff",
+    "body, raqn-theme --global-color-default-accent1-disabled": "#efe1e2",
+    "body, raqn-theme --global-color-default-accent2-text": "#ffffff",
+    "body, raqn-theme --global-color-default-alt-color": "#ffffff",
+    "body, raqn-theme --global-color-default-accent1-hover-text": "#da291c",
+    "body, raqn-theme --global-color-default-success-color": "#00FF00",
+    "body, raqn-theme --global-color-default-accent2-disabled": "#e9e7e7",
+    "body, raqn-theme --global-color-default-accent2-hover": "#505050",
+    "body, raqn-theme --global-color-default-background": "#ffffff",
+    "body, raqn-theme --global-color-default-accent2-disabled-text": "#aaaaaa",
+    "body, raqn-theme --global-color-default-accent1-text": "#ffffff",
+    "body, raqn-theme --global-color-default-error-color": "#ae0000",
+    "body, raqn-theme --global-color-default-accent1-disabled-text": "#aaaaaa",
+    "body, raqn-theme --global-color-default-accent2-hover-text": "#ffffff",
+    "body, raqn-theme --global-color-primary-main-color": "#000000",
+    "body, raqn-theme --global-color-primary-background-3": "#004d90",
+    "body, raqn-theme --global-color-primary-background-2": "#bd0014",
+    "body, raqn-theme --global-color-primary-background-1": "#eff0f1",
+    "body, raqn-theme --global-color-primary-accent2": "#da291c",
+    "body, raqn-theme --global-color-primary-accent1": "#000000",
+    "body, raqn-theme --global-color-primary-accent1-hover": "#505050",
+    "body, raqn-theme --global-color-primary-accent1-disabled": "#e9e7e7",
+    "body, raqn-theme --global-color-primary-accent2-text": "#ffffff",
+    "body, raqn-theme --global-color-primary-alt-color": "#ffffff",
+    "body, raqn-theme --global-color-primary-accent1-hover-text": "#ffffff",
+    "body, raqn-theme --global-color-primary-success-color": "#00FF00",
+    "body, raqn-theme --global-color-primary-accent2-disabled": "#dbe8f5",
+    "body, raqn-theme --global-color-primary-accent2-hover": "#ffffff",
+    "body, raqn-theme --global-color-primary-background": "#ffffff",
+    "body, raqn-theme --global-color-primary-accent2-disabled-text": "#aaaaaa",
+    "body, raqn-theme --global-color-primary-accent1-text": "#ffffff",
+    "body, raqn-theme --global-color-primary-error-color": "#ae0000",
+    "body, raqn-theme --global-color-primary-accent1-disabled-text": "#aaaaaa",
+    "body, raqn-theme --global-color-primary-accent2-hover-text": "#da291c",
+    "body, raqn-theme --global-color-secondary-main-color": "#ffffff",
+    "body, raqn-theme --global-color-secondary-background-3": "#eff0f1",
+    "body, raqn-theme --global-color-secondary-background-2": "#ffffff",
+    "body, raqn-theme --global-color-secondary-background-1": "#004d90",
+    "body, raqn-theme --global-color-secondary-accent2": "#84010a",
+    "body, raqn-theme --global-color-secondary-accent1": "#ffffff",
+    "body, raqn-theme --global-color-secondary-accent1-hover": "#ffffff",
+    "body, raqn-theme --global-color-secondary-accent1-disabled": "#e0dcdc",
+    "body, raqn-theme --global-color-secondary-accent2-text": "#ffffff",
+    "body, raqn-theme --global-color-secondary-alt-color": "#1a1a1a",
+    "body, raqn-theme --global-color-secondary-accent1-hover-text": "#505050",
+    "body, raqn-theme --global-color-secondary-success-color": "#00FF00",
+    "body, raqn-theme --global-color-secondary-accent2-disabled": "#e9e7e7",
+    "body, raqn-theme --global-color-secondary-accent2-hover": "#ffffff",
+    "body, raqn-theme --global-color-secondary-background": "#e1000f",
+    "body, raqn-theme --global-color-secondary-accent2-disabled-text": "#aaaaaa",
+    "body, raqn-theme --global-color-secondary-accent1-text": "#1a1a1a",
+    "body, raqn-theme --global-color-secondary-error-color": "#ae0000",
+    "body, raqn-theme --global-color-secondary-accent1-disabled-text": "#aaaaaa",
+    "body, raqn-theme --global-color-secondary-accent2-hover-text": "#84010a"
+  },
+  "headings": [
+    "H1: LOCTITE FOR DIYers",
+    "H2: CHOOSE YOUR PROJECT AND FIND THE RIGHT PRODUCT",
+    "H2: Popular Products",
+    "H2: Project Support & Inspiration",
+    "H2: 💡",
+    "H2: Ideas and How to",
+    "H2: This website uses cookies.",
+    "H2: Privacy Preference Center"
+  ],
+  "navLabels": [
+    "PRODUCTS",
+    "KNOW HOW",
+    "SUSTAINABILITY",
+    "OUR ACTIONS",
+    "PRO"
+  ],
+  "ctaLabels": [
+    "I'm a DIYer",
+    "I'm a PRO",
+    "EXPLORE MORE",
+    "USA / EN",
+    "WHERE TO BUY",
+    "LOCTITE.AI ASSISTANT",
+    "Cookies Policy"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 98,
+    "images": 26
+  },
+  "url": "https://www.loctiteproducts.com/",
+  "finalUrl": "https://www.loctiteproducts.com/",
+  "capturedAt": "2026-12-11T09:25:19.231Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 4115,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    804,
+    1608,
+    2411,
+    3215
+  ],
+  "fontFiles": [
+    "https://www.loctiteproducts.com/content/dam/heliux/adhesive/loctite/fonts/Gotham-Book.woff2",
+    "https://www.loctiteproducts.com/content/dam/heliux/adhesive/loctite/fonts/Gotham-Black.woff2",
+    "https://www.loctiteproducts.com/content/dam/heliux/adhesive/loctite/fonts/Gotham-Bold.woff2",
+    "https://raqn-web-static.azureedge.net/glooly/Gotham-Book.woff2"
+  ]
+}

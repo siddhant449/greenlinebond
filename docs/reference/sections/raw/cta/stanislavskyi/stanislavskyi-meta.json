@@ -1,0 +1,308 @@
+{
+  "title": "СТАНІСЛАВСЬКИЙ — БУДІВЕЛЬНА КОМПАНІЯ",
+  "description": "Комплексно будуємо промислові  та комерційні обʼєкти",
+  "generator": "Webflow",
+  "themeColor": null,
+  "lang": null,
+  "htmlClass": "w-mod-js w-mod-ix wf-intertight-n1-active wf-intertight-n2-active wf-intertight-n3-active wf-intertight-n4-active wf-intertight-n5-active wf-intertight-n6-active wf-intertight-n7-active wf-intertight-",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "family": "\"Inter Tight\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Inter Tight",
+      24780
+    ]
+  ],
+  "loadedFontFaces": [
+    "Inter Tight 100 normal",
+    "Inter Tight 200 normal",
+    "Inter Tight 300 normal",
+    "Inter Tight 400 normal",
+    "Inter Tight 500 normal",
+    "Inter Tight 600 normal",
+    "Inter Tight 700 normal",
+    "Inter Tight 800 normal",
+    "Inter Tight 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Комплексно будуємо промислові та комерційні обʼєкти",
+        "family": "Inter Tight",
+        "weight": "600",
+        "size": "72px",
+        "lineHeight": "72px",
+        "letterSpacing": "-2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Це сімейний бізнес",
+        "family": "Inter Tight",
+        "weight": "600",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Пропонуємо свою експертизу на всіх етапах реалізації проекту",
+        "family": "Inter Tight",
+        "weight": "600",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Наші ключові компетенції — це ефективне будівництво",
+        "family": "Inter Tight",
+        "weight": "600",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Релізовані проєкти",
+        "family": "Inter Tight",
+        "weight": "600",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Будуємо по всій Україні",
+        "family": "Inter Tight",
+        "weight": "600",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Задоволений клієнт —головна цінність компанії",
+        "family": "Inter Tight",
+        "weight": "600",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "-2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Реалізовуємо проекти для передових компанії України та світу",
+        "family": "Inter Tight",
+        "weight": "600",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [],
+    "nav": [],
+    "button": [
+      {
+        "text": "Отримати консультацію",
+        "family": "Inter Tight",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Переглянути",
+        "family": "Inter Tight",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Переглянути",
+        "family": "Inter Tight",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Переглянути",
+        "family": "Inter Tight",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      20164
+    ],
+    [
+      "rgb(153, 153, 153)",
+      3480
+    ],
+    [
+      "rgb(51, 51, 51)",
+      684
+    ],
+    [
+      "rgb(255, 255, 255)",
+      303
+    ],
+    [
+      "rgba(255, 255, 255, 0.6)",
+      133
+    ],
+    [
+      "rgba(0, 0, 0, 0.4)",
+      16
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 214, 0)",
+      1932
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1818
+    ],
+    [
+      "rgb(221, 221, 221)",
+      801
+    ],
+    [
+      "rgb(255, 255, 255)",
+      139
+    ],
+    [
+      "rgba(255, 255, 255, 0.3)",
+      24
+    ],
+    [
+      "rgb(237, 237, 237)",
+      16
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: Ми вже готуємо для Вас найкращу пропозицію",
+    "H1: Комплексно будуємо промислові та комерційні обʼєкти",
+    "H2: Це сімейний бізнес",
+    "H2: Пропонуємо свою експертизу на всіх етапах реалізації проекту",
+    "H2: Наші ключові компетенції — це ефективне будівництво",
+    "H2: Релізовані проєкти",
+    "H2: Будуємо по всій Україні",
+    "H2: Задоволений клієнт —головна цінність компанії",
+    "H2: Про нас пишуть",
+    "H2: З нами тільки найкращі",
+    "H2: Спостерігайте за нами"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Отримати консультацію",
+    "Переглянути",
+    "Усі роботи"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 0,
+    "images": 110
+  },
+  "url": "https://www.stanislavskyi.com/",
+  "finalUrl": "https://www.stanislavskyi.com/",
+  "capturedAt": "2026-12-11T09:47:13.416Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 14648,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    809,
+    1617,
+    2426,
+    3235,
+    4044,
+    4852,
+    5661,
+    6470,
+    7278,
+    8087,
+    8896,
+    9704,
+    10513,
+    11322,
+    12131,
+    12939,
+    13748
+  ],
+  "fontFiles": [
+    "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsD8ah8QA.woff2",
+    "https://fonts.gstatic.com/s/intertight/v9/NGSwv5HMAFg6IuGlBNMjxLsH8ag.woff2"
+  ]
+}

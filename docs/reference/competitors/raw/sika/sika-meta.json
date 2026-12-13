@@ -1,0 +1,467 @@
+{
+  "title": "Sika Group",
+  "description": null,
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "cmp-font-size--normal",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "family": "\"Klavika Web Basic\", Klavika, -apple-system, blinkmacsystemfont, \"Segoe UI\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Klavika Web Basic",
+      16672
+    ]
+  ],
+  "loadedFontFaces": [
+    "Klavika Web Basic 300 normal",
+    "Klavika Web Basic 300 italic",
+    "Klavika Web Basic 400 normal",
+    "Klavika Web Basic 600 normal",
+    "Klavika 300 normal",
+    "Klavika 400 normal",
+    "Klavika 600 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "BUILDING TRUST",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "120px",
+        "lineHeight": "114px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Latest News",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "50px",
+        "lineHeight": "81.25px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Discover Sika",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "50px",
+        "lineHeight": "55px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Explore Latest Stories",
+        "family": "Klavika Web Basic",
+        "weight": "600",
+        "size": "50px",
+        "lineHeight": "62.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Discover Sika's collection of completed projects from around the world.",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "50px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "How can we help you?",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "50px",
+        "lineHeight": "55px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Sika expands footprint in EMEA with three new plants in attractive growth markets",
+        "family": "Klavika Web Basic",
+        "weight": "300",
+        "size": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Sika drives growth in tunneling and mining through IndustryOS partnership",
+        "family": "Klavika Web Basic",
+        "weight": "300",
+        "size": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Sika further strengthens local presence by acquiring waterproofing company in the UAE",
+        "family": "Klavika Web Basic",
+        "weight": "300",
+        "size": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Media Release / 2026 / November",
+        "family": "Klavika Web Basic",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Media Release / 2026 / November",
+        "family": "Klavika Web Basic",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Media Release / 2026 / October",
+        "family": "Klavika Web Basic",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Sika is a specialty chemicals company with a globally leading position in the development ",
+        "family": "Klavika Web Basic",
+        "weight": "300",
+        "size": "35px",
+        "lineHeight": "50.75px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "EN | Sika Group",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Contact",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Document Basket",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Contact",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Menu",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "21px",
+        "lineHeight": "26.25px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "My Sika",
+        "family": "Klavika Web Basic",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Explore",
+        "family": "Klavika Web Basic",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Learn more",
+        "family": "Klavika Web Basic",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(255, 255, 255)",
+      9845
+    ],
+    [
+      "rgb(0, 0, 0)",
+      6792
+    ],
+    [
+      "rgb(85, 85, 85)",
+      22
+    ],
+    [
+      "rgb(255, 197, 16)",
+      13
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(241, 241, 241)",
+      6802
+    ],
+    [
+      "rgb(0, 0, 0)",
+      3455
+    ],
+    [
+      "rgb(252, 197, 0)",
+      953
+    ],
+    [
+      "rgb(255, 255, 255)",
+      250
+    ],
+    [
+      "rgb(161, 214, 184)",
+      157
+    ],
+    [
+      "rgb(201, 227, 224)",
+      157
+    ],
+    [
+      "rgb(75, 75, 75)",
+      5
+    ],
+    [
+      "rgb(124, 124, 124)",
+      3
+    ],
+    [
+      "rgb(51, 51, 51)",
+      1
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --primary": "#fcc500",
+    ":root --secondary": "#3982b1",
+    ":root --success": "#52a398",
+    ":root --warning": "#ffc510",
+    ":root --alert": "#ff3939",
+    ":root --black": "#000000",
+    ":root --brand-carousel-background": "#616161",
+    ":root --button-primary-background": "#ffc510",
+    ":root --button-primary-color": "#3c3c3c",
+    ":root --button-secondary-background": "#e0e0e0",
+    ":root --button-secondary-color": "#3c3c3c",
+    ":root --definition-border-color": "#ffc510",
+    ":root --filter-selected-background": "#616161",
+    ":root --filter-selected-color": "#ffc510",
+    ":root --footer-background": "#616161",
+    ":root --header-color": "#000000",
+    ":root --helpbox-background": "#ffc510",
+    ":root --helpbox-color": "#000000",
+    ":root --helpbox-icon-background": "#616161",
+    ":root --helpbox-icon-on-hover-background": "#ffc510",
+    ":root --navigation-segment-background": "#fff",
+    ":root --navigation-segment-color-hover": "#616161",
+    ":root --navigation-segment-color-sticky-hover": "#616161",
+    ":root --navigation-segment-color-sticky": "#000",
+    ":root --navigation-segment-color": "#000",
+    ":root --navigation-subsegment-background": "#ffc510",
+    ":root --navigation-subsegment-border-color": "#fff",
+    ":root --navigation-subsegment-border-color-hover": "#ffc510",
+    ":root --navigation-subsegment-color": "#000",
+    ":root --teaser-background-hover": "#ffc510",
+    ":root --teaser-color-hover-dark": "#000",
+    ":root --teaser-color-hover-light": "#fff",
+    ":root --quote-color": "#62abda",
+    ":root --ribbon-background": "#77bcb2",
+    ":root --sika-blue": "#62abda",
+    ":root --sika-dark-blue": "#3982b1",
+    ":root --sika-dark-green": "#52a398",
+    ":root --sika-dark-grey": "#616161",
+    ":root --sika-darker-grey": "#3c3c3c",
+    ":root --sika-grayscale-3": "#9e9e9e",
+    ":root --sika-green": "#77bcb2",
+    ":root --sika-grey": "#e0e0e0",
+    ":root --sika-light-blue": "#90bbd8",
+    ":root --sika-light-green": "#9fcfc9",
+    ":root --sika-light-grey": "#f5f5f5",
+    ":root --sika-lighter-blue": "#c1d8e7",
+    ":root --sika-lighter-green": "#c9e3e0",
+    ":root --sika-logo-red": "#d8282f",
+    ":root --sika-logo-yellow": "#f5b325",
+    ":root --sika-middle-grey": "#dddddd",
+    ":root --sika-red": "#ff3939",
+    ":root --sika-yellow": "#ffc510",
+    ":root --white": "#ffffff",
+    ":root --page-scroll-arrow-background": "#ffc510",
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [
+    "H1: BUILDING TRUST",
+    "H2: Latest News",
+    "H2: Discover Sika",
+    "H2: Explore Latest Stories",
+    "H2: Discover Sika's collection of completed projects from around the world.",
+    "H2: Privacy Preference Center"
+  ],
+  "navLabels": [
+    "EN | Sika Group",
+    "Contact",
+    "Document Basket"
+  ],
+  "ctaLabels": [
+    "Menu",
+    "My Sika",
+    "Explore",
+    "Learn more",
+    "Discover more",
+    "Join us",
+    "Load more",
+    "View all stories",
+    "Reference projects"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 4,
+    "images": 49
+  },
+  "url": "https://www.sika.com/",
+  "finalUrl": "https://www.sika.com/",
+  "capturedAt": "2026-12-11T09:22:42.338Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7661,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    751,
+    1502,
+    2254,
+    3005,
+    3756,
+    4507,
+    5259,
+    6010,
+    6761
+  ],
+  "fontFiles": [
+    "https://www.sika.com/etc.clientlibs/sika/clientlibs/clientlib-sika-ui/resources/fonts/KlavikaWebBasicRegular.woff",
+    "https://www.sika.com/etc.clientlibs/sika/clientlibs/clientlib-sika-ui/resources/fonts/KlavikaWebBasicLight.woff",
+    "https://www.sika.com/etc.clientlibs/sika/clientlibs/clientlib-sika-ui/resources/fonts/KlavikaWebBasicMedium.woff",
+    "https://www.sika.com/etc.clientlibs/sika/clientlibs/clientlib-sika-ui/resources/fonts/KlavikaWebBasicLightItalic.woff",
+    "https://tools.eurolandir.com/tools/ticker/Solutions/ScrollingTicker/ch-sik/Fonts/klavika-light.woff"
+  ]
+}

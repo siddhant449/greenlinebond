@@ -1,0 +1,319 @@
+{
+  "url": "https://www.madeafterwork.com/",
+  "finalUrl": "https://www.madeafterwork.com/",
+  "title": "AFTERWORK INDUSTRIES",
+  "capturedAt": "2026-12-11T10:48:05.251Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "afterwork.mp4",
+    "seconds": 18,
+    "frames": 132
+  },
+  "phases": {
+    "load": [
+      0,
+      8.8
+    ],
+    "scroll": [
+      8.8,
+      14.7
+    ],
+    "hover": [
+      16.3,
+      16.3
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.15,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.15,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 1.5,
+      "event": "window-load"
+    },
+    {
+      "t": 8.3,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.81,
+      "event": "scroll-started",
+      "pageHeight": 2657,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 12.77,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 14.69,
+      "event": "scroll-ended",
+      "y": 1757,
+      "pageHeight": 2657
+    },
+    {
+      "t": 16.28,
+      "event": "back-at-top"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 2,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "400",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div#13kkarr.framer-13kkarr-container",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.framer-q5if9k-container",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 2,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "400",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div#13kkarr.framer-13kkarr-container",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.framer-q5if9k-container",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 2,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "400",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div#13kkarr.framer-13kkarr-container",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.framer-q5if9k-container",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 4,
+    "splitTextHint": 0
+  },
+  "cursor": null,
+  "hovers": [],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [],
+      "namedEasings": [],
+      "transitionDurations": [],
+      "animationDurations": [],
+      "keyframes": [],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "linear",
+          3
+        ],
+        [
+          "ease",
+          1
+        ],
+        [
+          "easeOut",
+          1
+        ],
+        [
+          "easeInOut",
+          1
+        ],
+        [
+          "easeIn",
+          1
+        ]
+      ],
+      "bezierEases": [
+        [
+          "[0.44, 0, 0.56, 1]",
+          8
+        ],
+        [
+          "[0, 0, 1, 1]",
+          4
+        ],
+        [
+          "[0.5, 0, 0.88, 0.77]",
+          1
+        ],
+        [
+          "[0.25, 0.1, 0.35, 1]",
+          1
+        ],
+        [
+          "[0.4, 0, 0.1, 1]",
+          1
+        ],
+        [
+          "[0.27, 0, 0.51, 1]",
+          1
+        ]
+      ],
+      "durationsSeconds": [
+        [
+          ".4",
+          15
+        ],
+        [
+          ".2",
+          6
+        ],
+        [
+          "1",
+          5
+        ],
+        [
+          "2",
+          3
+        ],
+        [
+          ".3",
+          3
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          "1.3",
+          2
+        ],
+        [
+          ".8",
+          1
+        ],
+        [
+          ".45",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          ".12",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 24,
+      "libraries": []
+    }
+  }
+}

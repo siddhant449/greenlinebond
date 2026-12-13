@@ -1,0 +1,296 @@
+{
+ "url": "https://www.icomat.co.uk/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "Tooling production",
+ "note": "sticky top -300px, 1300 tall; track translates X as you scroll; cards 584x390 r10.9, gap 22; index in Doto dotted font 32px at 27% ink; dot + 2px rule above each card; caption Akkurat Mono 13 uppercase",
+ "scrollY": 10741,
+ "elements": [
+  {
+   "tag": "div",
+   "x": 0,
+   "y": -910,
+   "w": 1840,
+   "h": 1300,
+   "flex": "column",
+   "gap": "normal",
+   "pos": "sticky top -300px"
+  },
+  {
+   "tag": "div",
+   "x": 526,
+   "y": -584,
+   "w": 788,
+   "h": 77,
+   "text": "End-to-end production",
+   "font": "400 80.4674px/77.2487px LayGrotesk-Semibold",
+   "ls": "-1.20701px",
+   "color": "rgb(207, 217, 224)"
+  },
+  {
+   "tag": "h3",
+   "x": -2402,
+   "y": -180,
+   "w": 584,
+   "h": 40,
+   "text": "O1",
+   "font": "463 32.6219px/40.125px Doto-VariableFont-opti",
+   "ls": "normal",
+   "color": "rgba(207, 217, 224, 0.27)"
+  },
+  {
+   "tag": "div",
+   "x": -2402,
+   "y": -134,
+   "w": 5,
+   "h": 5,
+   "bg": "rgb(207, 217, 224)",
+   "radius": "50%"
+  },
+  {
+   "tag": "svg",
+   "x": -2389,
+   "y": -133,
+   "w": 571,
+   "h": 2
+  },
+  {
+   "tag": "div",
+   "x": -2402,
+   "y": -105,
+   "w": 584,
+   "h": 390,
+   "radius": "10.874px"
+  },
+  {
+   "tag": "img",
+   "x": -2402,
+   "y": -144,
+   "w": 701,
+   "h": 467,
+   "transform": "matrix(1.2, 0, 0, 1.2, 58.4328, 0)",
+   "media": "r_home-timeline-2.png%3Fauto%3Dformat%2Ccompress&w=1080&q=75",
+   "fit": "cover"
+  },
+  {
+   "tag": "p",
+   "x": -2402,
+   "y": 312,
+   "w": 584,
+   "h": 13,
+   "text": "End-to-End Digital Thread \n(Structural & Production Optimisa",
+   "font": "400 13.0488px/12.7878px AkkuratMono",
+   "ls": "0.260975px",
+   "color": "rgb(207, 217, 224)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "h3",
+   "x": -1796,
+   "y": -180,
+   "w": 584,
+   "h": 40,
+   "text": "O2",
+   "font": "463 32.6219px/40.125px Doto-VariableFont-opti",
+   "ls": "normal",
+   "color": "rgba(207, 217, 224, 0.27)"
+  },
+  {
+   "tag": "div",
+   "x": -1796,
+   "y": -134,
+   "w": 5,
+   "h": 5,
+   "bg": "rgb(207, 217, 224)",
+   "radius": "50%"
+  },
+  {
+   "tag": "svg",
+   "x": -1783,
+   "y": -133,
+   "w": 571,
+   "h": 2
+  },
+  {
+   "tag": "div",
+   "x": -1796,
+   "y": -105,
+   "w": 584,
+   "h": 390,
+   "radius": "10.874px"
+  },
+  {
+   "tag": "img",
+   "x": -1796,
+   "y": -144,
+   "w": 701,
+   "h": 467,
+   "transform": "matrix(1.2, 0, 0, 1.2, 58.4328, 0)",
+   "media": "F_home-timeline-2.png%3Fauto%3Dformat%2Ccompress&w=1080&q=75",
+   "fit": "cover"
+  },
+  {
+   "tag": "p",
+   "x": -1796,
+   "y": 312,
+   "w": 584,
+   "h": 13,
+   "text": "Material Slitting & Storage",
+   "font": "400 13.0488px/12.7878px AkkuratMono",
+   "ls": "0.260975px",
+   "color": "rgb(207, 217, 224)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "h3",
+   "x": -1190,
+   "y": -180,
+   "w": 584,
+   "h": 40,
+   "text": "O3",
+   "font": "463 32.6219px/40.125px Doto-VariableFont-opti",
+   "ls": "normal",
+   "color": "rgba(207, 217, 224, 0.27)"
+  },
+  {
+   "tag": "div",
+   "x": -1190,
+   "y": -134,
+   "w": 5,
+   "h": 5,
+   "bg": "rgb(207, 217, 224)",
+   "radius": "50%"
+  },
+  {
+   "tag": "svg",
+   "x": -1177,
+   "y": -133,
+   "w": 571,
+   "h": 2
+  },
+  {
+   "tag": "div",
+   "x": -1190,
+   "y": -105,
+   "w": 584,
+   "h": 390,
+   "radius": "10.874px"
+  },
+  {
+   "tag": "img",
+   "x": -1190,
+   "y": -144,
+   "w": 701,
+   "h": 467,
+   "transform": "matrix(1.2, 0, 0, 1.2, 58.4328, 0)",
+   "media": "H_home-timeline-3.png%3Fauto%3Dformat%2Ccompress&w=1080&q=75",
+   "fit": "cover"
+  },
+  {
+   "tag": "p",
+   "x": -1190,
+   "y": 312,
+   "w": 584,
+   "h": 13,
+   "text": "Tooling Production (Metallic, Composite)",
+   "font": "400 13.0488px/12.7878px AkkuratMono",
+   "ls": "0.260975px",
+   "color": "rgb(207, 217, 224)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "h3",
+   "x": -584,
+   "y": -180,
+   "w": 584,
+   "h": 40,
+   "text": "O4",
+   "font": "463 32.6219px/40.125px Doto-VariableFont-opti",
+   "ls": "normal",
+   "color": "rgba(207, 217, 224, 0.27)"
+  },
+  {
+   "tag": "div",
+   "x": -584,
+   "y": -134,
+   "w": 5,
+   "h": 5,
+   "bg": "rgb(207, 217, 224)",
+   "radius": "50%"
+  },
+  {
+   "tag": "svg",
+   "x": -571,
+   "y": -133,
+   "w": 571,
+   "h": 2
+  },
+  {
+   "tag": "div",
+   "x": -584,
+   "y": -105,
+   "w": 584,
+   "h": 390,
+   "radius": "10.874px"
+  },
+  {
+   "tag": "img",
+   "x": -584,
+   "y": -144,
+   "w": 701,
+   "h": 467,
+   "transform": "matrix(1.2, 0, 0, 1.2, 58.4311, 0)",
+   "media": "XkEjDp_Untitled-1.jpg%3Fauto%3Dformat%2Ccompress&w=1080&q=75",
+   "fit": "cover"
+  },
+  {
+   "tag": "p",
+   "x": -584,
+   "y": 312,
+   "w": 584,
+   "h": 13,
+   "text": "Most Advanced Tape Laying Capability in the World",
+   "font": "400 13.0488px/12.7878px AkkuratMono",
+   "ls": "0.260975px",
+   "color": "rgb(207, 217, 224)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "h3",
+   "x": 22,
+   "y": -180,
+   "w": 584,
+   "h": 40,
+   "text": "O5",
+   "font": "463 32.6219px/40.125px Doto-VariableFont-opti",
+   "ls": "normal",
+   "color": "rgba(207, 217, 224, 0.27)"
+  },
+  {
+   "tag": "div",
+   "x": 22,
+   "y": -134,
+   "w": 5,
+   "h": 5,
+   "bg": "rgb(207, 217, 224)",
+   "radius": "50%"
+  },
+  {
+   "tag": "svg",
+   "x": 35,
+   "y": -133,
+   "w": 571,
+   "h": 2
+  },
+  {
+   "tag": "div",
+   "x": 22,
+   "y": -105,
+   "w": 584,
+   "h": 390,
+   "radius": "10.874px"
+  }
+ ]
+}

@@ -1,0 +1,429 @@
+{
+  "title": "Polpharma Biologics | Global Biosimilar Developer & Manufacturer",
+  "description": "Polpharma Biologics is a global biosimilar developer and manufacturer, taking biosimilars from cell to sell with an international track record.",
+  "generator": "Webflow",
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "w-mod-js w-mod-touch lenis lenis-smooth",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 84, 83)",
+    "family": "Seasonsans, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Seasonsans",
+      16276
+    ],
+    [
+      "Concrettem",
+      1107
+    ]
+  ],
+  "loadedFontFaces": [
+    "Seasonsans 500 normal",
+    "Concrettem 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Biosimilarity isn’t discovered. It’s engineered.",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "A pure-play biosimilar company with an international track record.",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "32px",
+        "lineHeight": "34.56px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Swiss engineered, supplied globally",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 84, 83)"
+      },
+      {
+        "text": "One point, full orchestration",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "28px",
+        "lineHeight": "31.36px",
+        "letterSpacing": "-1.12px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 84, 83)"
+      },
+      {
+        "text": "From concept to commercial supply",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "We cover the full biosimilar lifecycle",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "28px",
+        "lineHeight": "31.36px",
+        "letterSpacing": "-1.12px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Biosimilars pipeline",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 84, 83)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "We produce impact-driven biosimilars. From concept to commercial supply.",
+        "family": "Concrettem",
+        "weight": "400",
+        "size": "28px",
+        "lineHeight": "31.36px",
+        "letterSpacing": "-1.12px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Development",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "24.8px",
+        "letterSpacing": "-0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Regulatory",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "24.8px",
+        "letterSpacing": "-0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Commercial supply",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "24.8px",
+        "letterSpacing": "-0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Precision in every molecule.",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "23.76px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(230, 239, 239, 0.9)"
+      },
+      {
+        "text": "Built to accelerate biosimilars development – cell to sell.",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "23.76px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.55)"
+      },
+      {
+        "text": "Regulatory standards",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.6)"
+      },
+      {
+        "text": "Global GMP · FDA · EMA · ICH",
+        "family": "Seasonsans",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "24.8px",
+        "letterSpacing": "-0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "Get in touch",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Work with us",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Work with us",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Linkedin",
+        "family": "Seasonsans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 84, 83)",
+      8858
+    ],
+    [
+      "rgb(255, 255, 255)",
+      3338
+    ],
+    [
+      "rgba(22, 21, 23, 0.5)",
+      1763
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1188
+    ],
+    [
+      "rgb(22, 21, 23)",
+      1086
+    ],
+    [
+      "rgb(128, 128, 128)",
+      316
+    ],
+    [
+      "rgb(198, 236, 235)",
+      240
+    ],
+    [
+      "rgba(230, 239, 239, 0.9)",
+      137
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      4784
+    ],
+    [
+      "rgb(0, 84, 83)",
+      4676
+    ],
+    [
+      "rgba(0, 0, 0, 0.5)",
+      1975
+    ],
+    [
+      "rgba(0, 84, 83, 0.05)",
+      1500
+    ],
+    [
+      "rgb(230, 239, 239)",
+      1094
+    ],
+    [
+      "rgb(32, 29, 29)",
+      901
+    ],
+    [
+      "rgb(3, 48, 48)",
+      704
+    ],
+    [
+      "rgb(198, 236, 235)",
+      479
+    ],
+    [
+      "rgb(0, 0, 0)",
+      329
+    ],
+    [
+      "rgba(0, 0, 0, 0.3)",
+      329
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --_🟢-colors---primary--deep-green": "#005453",
+    ":root --_rich---rich-body--body-font-color": "#16151780",
+    ":root --_🟢-colors---primary--pure-black": "#000",
+    ":root --_🟢-colors---primary--light-green": "#c6eceb",
+    ":root --_🟢-colors---primary--mist": "#e6efef",
+    ":root --_🟢-colors---primary--red": "#f55d5d",
+    ":root --_🟢-colors---primary--black": "#161517",
+    ":root --_🟢-colors---primary--vibrant-green": "#16aba9",
+    ":root --_🟢-colors---stroke--stroke": "#0000001f",
+    ":root --_🟢-colors---primary--transparent": "#fff0",
+    ":root --_🟢-colors---stroke--inverse-stroke": "#fff3"
+  },
+  "headings": [
+    "H1: Biosimilarity isn’t discovered. It’s engineered.",
+    "H2: A pure-play biosimilar company with an international track record.",
+    "H2: We know",
+    "H2: Our goal",
+    "H2: Swiss engineered, supplied globally",
+    "H2: One point, full orchestration",
+    "H2: From concept to commercial supply",
+    "H2: We cover the full biosimilar lifecycle",
+    "H2: Biosimilars pipeline",
+    "H2: Meet the team of experts behind every program",
+    "H2: Insights",
+    "H2: Want to move Biosimilars from lab to patient access – from development to in market",
+    "H2: The right partner changes everything"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Get in touch",
+    "Work with us",
+    "More",
+    "Linkedin",
+    "View open positions",
+    "Join us",
+    "Let’s build together"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": true,
+    "canvases": [
+      "390x844",
+      "390x844",
+      "0x0"
+    ],
+    "videos": 5,
+    "svgs": 76,
+    "images": 44
+  },
+  "url": "https://www.polpharmabiologics.com/",
+  "finalUrl": "https://www.polpharmabiologics.com/",
+  "capturedAt": "2026-12-11T10:22:28.563Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 25360,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1422,
+    2847,
+    4271,
+    5696,
+    7120,
+    8544,
+    9969,
+    11393,
+    12755,
+    14243,
+    15667,
+    17323,
+    18515,
+    19940,
+    21364,
+    23071,
+    24516
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a56288e040d41e82f9462ea_ConcretteM-Regular.woff2",
+    "https://cdn.prod.website-files.com/6a55f3bb4b824306906ca274/6a562851e0cba8ff010a77aa_SeasonSans-Medium.woff2"
+  ]
+}

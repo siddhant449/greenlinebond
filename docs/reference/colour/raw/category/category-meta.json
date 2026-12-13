@@ -1,0 +1,363 @@
+{
+  "title": "Category and brand equity palette: Greenline Bond",
+  "description": null,
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "Geist, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Geist",
+      1184
+    ],
+    [
+      "Geist Mono",
+      413
+    ],
+    [
+      "NewsreaderD",
+      188
+    ]
+  ],
+  "loadedFontFaces": [
+    "NewsreaderD 200 800 normal",
+    "NewsreaderD 200 800 italic",
+    "Geist 100 900 normal",
+    "Geist Mono 100 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "First the board. Now the bond.",
+        "family": "NewsreaderD",
+        "weight": "300",
+        "size": "68px",
+        "lineHeight": "66.64px",
+        "letterSpacing": "-2.38px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 42, 41)"
+      },
+      {
+        "text": "First the board. Now the bond.",
+        "family": "NewsreaderD",
+        "weight": "320",
+        "size": "68px",
+        "lineHeight": "66.64px",
+        "letterSpacing": "-2.38px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(238, 234, 223)"
+      }
+    ],
+    "h2": [],
+    "h3": [
+      {
+        "text": "G9",
+        "family": "NewsreaderD",
+        "weight": "300",
+        "size": "64px",
+        "lineHeight": "60.8px",
+        "letterSpacing": "-2.56px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 42, 41)"
+      },
+      {
+        "text": "G9",
+        "family": "NewsreaderD",
+        "weight": "330",
+        "size": "64px",
+        "lineHeight": "60.8px",
+        "letterSpacing": "-2.56px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(238, 234, 223)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "LIGHT THEME · RUHI RESINS, AHMEDABAD",
+        "family": "Geist Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "normal",
+        "letterSpacing": "0.96px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(125, 98, 36)"
+      },
+      {
+        "text": "Waterproof, fast-bonding, anti-termite wood adhesives from a family that has made plywood,",
+        "family": "Geist",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "26.1px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(94, 91, 84)"
+      },
+      {
+        "text": "ADVANCE WATERPROOF · CROSS-LINKING",
+        "family": "Geist Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "normal",
+        "letterSpacing": "0.96px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(125, 98, 36)"
+      },
+      {
+        "text": "For marine ply, veneer and laminate. Korean cross-linking technology; bond forms in two to",
+        "family": "Geist",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(94, 91, 84)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Products",
+        "family": "Geist",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 42, 41)"
+      },
+      {
+        "text": "Factory",
+        "family": "Geist",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 42, 41)"
+      },
+      {
+        "text": "Dealers",
+        "family": "Geist",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 42, 41)"
+      },
+      {
+        "text": "Become a dealer",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.07px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 242, 233)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Become a dealer",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.07px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 242, 233)"
+      },
+      {
+        "text": "Find a dealer",
+        "family": "Geist",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.075px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 242, 233)"
+      },
+      {
+        "text": "See the range",
+        "family": "Geist",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.075px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 42, 41)"
+      },
+      {
+        "text": "Focused",
+        "family": "Geist",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "normal",
+        "letterSpacing": "-0.075px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 242, 233)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(94, 91, 84)",
+      389
+    ],
+    [
+      "rgb(169, 165, 152)",
+      389
+    ],
+    [
+      "rgb(238, 234, 223)",
+      246
+    ],
+    [
+      "rgb(43, 42, 41)",
+      202
+    ],
+    [
+      "rgb(197, 206, 194)",
+      124
+    ],
+    [
+      "rgb(245, 242, 233)",
+      77
+    ],
+    [
+      "rgb(125, 98, 36)",
+      73
+    ],
+    [
+      "rgb(201, 162, 78)",
+      72
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(245, 242, 233)",
+      1191
+    ],
+    [
+      "rgb(20, 22, 19)",
+      1184
+    ],
+    [
+      "rgb(31, 82, 51)",
+      414
+    ],
+    [
+      "rgb(29, 32, 28)",
+      201
+    ],
+    [
+      "rgb(235, 233, 228)",
+      197
+    ],
+    [
+      "rgb(244, 242, 238)",
+      46
+    ],
+    [
+      "rgb(125, 181, 142)",
+      24
+    ],
+    [
+      "rgb(14, 14, 14)",
+      18
+    ],
+    [
+      "rgb(238, 234, 223)",
+      11
+    ],
+    [
+      "rgb(249, 235, 215)",
+      8
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: First the board. Now the bond."
+  ],
+  "navLabels": [
+    "Products",
+    "Factory",
+    "Dealers",
+    "Become a dealer"
+  ],
+  "ctaLabels": [
+    "Become a dealer",
+    "Find a dealer",
+    "See the range",
+    "Focused",
+    "Call the factory"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 2,
+    "images": 0
+  },
+  "url": "file:///home/siddhant/Desktop/greenlinebond/docs/reference/colour/proposals/category.html",
+  "finalUrl": "file:///home/siddhant/Desktop/greenlinebond/docs/reference/colour/proposals/category.html",
+  "capturedAt": "2026-12-11T10:43:31.634Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 1634,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    734
+  ],
+  "fontFiles": [
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/geist-latin-normal-100_900.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/specimens/fonts/geist-mono-latin-normal-100_900.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/build/NewsreaderDisplay-wght.woff2",
+    "file:///home/siddhant/Desktop/greenlinebond/docs/reference/type/build/NewsreaderDisplay-Italic-wght.woff2"
+  ]
+}

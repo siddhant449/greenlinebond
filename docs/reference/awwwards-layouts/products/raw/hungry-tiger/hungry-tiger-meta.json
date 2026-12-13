@@ -1,0 +1,388 @@
+{
+  "title": "Hungry Tiger — Bold Indian Sauces Made for Real Life",
+  "description": "Bold Indian-inspired sauces made for real life. No shortcuts, no fillers — just deep flavor crafted with heart. Discover the taste of Hungry Tiger.",
+  "generator": "Webflow",
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": " w-mod-js w-mod-ix",
+  "body": {
+    "background": "rgb(130, 53, 19)",
+    "color": "rgb(250, 174, 51)",
+    "family": "Salmond, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Salmond",
+      10804
+    ],
+    [
+      "Graphikx",
+      231
+    ]
+  ],
+  "loadedFontFaces": [
+    "Salmond 700 normal",
+    "Salmond 500 normal",
+    "Graphikx 500 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "BOLD FLAVOR",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "272.32px",
+        "lineHeight": "217.856px",
+        "letterSpacing": "-5.4464px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(250, 174, 51)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "A NEW ANGLE OF FLAVOR",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "165.6px",
+        "lineHeight": "149.04px",
+        "letterSpacing": "-2.6496px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(250, 174, 51)"
+      },
+      {
+        "text": "UNWRAP THE ADVENTURE",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "184px",
+        "lineHeight": "165.6px",
+        "letterSpacing": "-3.68px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgba(247, 172, 50, 0.25)"
+      },
+      {
+        "text": "A NEW PERSPECTIVE ON TASTE",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "165.6px",
+        "lineHeight": "149.04px",
+        "letterSpacing": "-2.6496px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(250, 174, 51)"
+      },
+      {
+        "text": "TRADITION & CREATION",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "128.8px",
+        "lineHeight": "113.344px",
+        "letterSpacing": "-2.0608px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "WHY THE JAR MATTERS",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "128.8px",
+        "lineHeight": "113.344px",
+        "letterSpacing": "-2.0608px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "UNLOCK THE MAGIC INSIDE THE JAR",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "165.6px",
+        "lineHeight": "149.04px",
+        "letterSpacing": "-2.6496px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(250, 174, 51)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "WHAT'S INSIDE",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "82.8px",
+        "lineHeight": "74.52px",
+        "letterSpacing": "-0.414px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(250, 174, 51)"
+      },
+      {
+        "text": "EASY CHICKEN TANDOORI",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "36.8px",
+        "lineHeight": "36.8px",
+        "letterSpacing": "-0.368px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "CHICKEN TIKKA MASALA WITH RICE",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "36.8px",
+        "lineHeight": "36.8px",
+        "letterSpacing": "-0.368px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "PANEER TIKKA MASALA WITH RICE",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "36.8px",
+        "lineHeight": "36.8px",
+        "letterSpacing": "-0.368px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      }
+    ],
+    "paragraph": [],
+    "nav": [
+      {
+        "text": "SAUCE",
+        "family": "Graphikx",
+        "weight": "500",
+        "size": "16.56px",
+        "lineHeight": "19.872px",
+        "letterSpacing": "0.1656px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "ABOUT",
+        "family": "Graphikx",
+        "weight": "500",
+        "size": "16.56px",
+        "lineHeight": "19.872px",
+        "letterSpacing": "0.1656px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "RECIPES",
+        "family": "Graphikx",
+        "weight": "500",
+        "size": "16.56px",
+        "lineHeight": "19.872px",
+        "letterSpacing": "0.1656px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "GAME",
+        "family": "Graphikx",
+        "weight": "500",
+        "size": "16.56px",
+        "lineHeight": "19.872px",
+        "letterSpacing": "0.1656px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      }
+    ],
+    "button": [
+      {
+        "text": "BUY NOW",
+        "family": "Graphikx",
+        "weight": "500",
+        "size": "16.56px",
+        "lineHeight": "16.56px",
+        "letterSpacing": "-0.3312px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "BUY NOW",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "14.72px",
+        "lineHeight": "14.72px",
+        "letterSpacing": "-0.2944px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "BUY NOW",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "14.72px",
+        "lineHeight": "17.664px",
+        "letterSpacing": "-0.2944px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      },
+      {
+        "text": "BUY NOW",
+        "family": "Salmond",
+        "weight": "700",
+        "size": "14.72px",
+        "lineHeight": "14.72px",
+        "letterSpacing": "-0.2944px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(64, 32, 17)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(64, 32, 17)",
+      7200
+    ],
+    [
+      "rgb(250, 174, 51)",
+      3818
+    ],
+    [
+      "rgb(255, 255, 255)",
+      17
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(250, 174, 51)",
+      10353
+    ],
+    [
+      "rgb(130, 53, 19)",
+      6696
+    ],
+    [
+      "rgb(40, 16, 6)",
+      4024
+    ],
+    [
+      "rgba(0, 0, 0, 0.14)",
+      2438
+    ],
+    [
+      "rgb(64, 32, 17)",
+      803
+    ],
+    [
+      "rgba(255, 255, 255, 0)",
+      46
+    ],
+    [
+      "rgb(209, 37, 92)",
+      18
+    ],
+    [
+      "rgba(56, 152, 236, 0)",
+      3
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: BOLD FLAVOR",
+    "H2: A NEW ANGLE OF FLAVOR",
+    "H2: UNWRAP THE ADVENTURE",
+    "H2: A NEW PERSPECTIVE ON TASTE",
+    "H2: TRADITION & CREATION",
+    "H2: WHY THE JAR MATTERS",
+    "H2: UNLOCK THE MAGIC INSIDE THE JAR",
+    "H2: LET'S GET COOKING"
+  ],
+  "navLabels": [
+    "SAUCE",
+    "ABOUT",
+    "RECIPES",
+    "GAME",
+    "CONTACT",
+    "BUY NOW"
+  ],
+  "ctaLabels": [
+    "BUY NOW",
+    "ALL RECIPES"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "0x0"
+    ],
+    "videos": 0,
+    "svgs": 2,
+    "images": 49
+  },
+  "url": "https://www.eathungrytiger.com/",
+  "finalUrl": "https://www.eathungrytiger.com/",
+  "capturedAt": "2026-12-11T19:17:19.819Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 19687,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    908,
+    1816,
+    2624,
+    3431,
+    4440,
+    5248,
+    6155,
+    6861,
+    7970,
+    8776,
+    9986,
+    11296,
+    12707,
+    13715,
+    14824,
+    15732,
+    16740,
+    17748,
+    18687
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/683fa5578c4365b4bb69fade/6840edb415094abba2566fee_salmond-medium.woff2",
+    "https://cdn.prod.website-files.com/683fa5578c4365b4bb69fade/6840edb48c7610a94f325349_salmond-bold.woff2",
+    "https://cdn.prod.website-files.com/683fa5578c4365b4bb69fade/68406cc432df2058ec4359d7_GraphikX-Medium.otf"
+  ]
+}

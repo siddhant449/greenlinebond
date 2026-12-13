@@ -1,0 +1,116 @@
+{
+  "title": "Not Supported",
+  "description": null,
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(18, 18, 18)",
+    "color": "rgb(255, 255, 255)",
+    "family": "\"Times New Roman\""
+  },
+  "fontsByCharacters": [
+    [
+      "Charles Rosie Regular",
+      29
+    ]
+  ],
+  "loadedFontFaces": [
+    "Charles Rosie Regular 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "YOUR BROWSER IS NOT SUPPORTED",
+        "family": "Charles Rosie Regular",
+        "weight": "400",
+        "size": "32px",
+        "lineHeight": "32px",
+        "letterSpacing": "0.16px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [],
+    "h3": [],
+    "paragraph": [],
+    "nav": [],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(255, 255, 255)",
+      29
+    ]
+  ],
+  "backgroundsByArea": [],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: YOUR BROWSER IS NOT SUPPORTED"
+  ],
+  "navLabels": [],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 1,
+    "images": 0
+  },
+  "url": "https://santionispirits.com/",
+  "finalUrl": "https://santionispirits.com/unsupported",
+  "capturedAt": "2026-12-11T09:36:38.289Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://santionispirits.com/assets/fonts/CharlesRosie.woff2"
+  ]
+}

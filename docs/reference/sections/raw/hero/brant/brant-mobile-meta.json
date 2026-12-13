@@ -1,0 +1,272 @@
+{
+  "title": "BRANT — Tailored to enhance the beauty and durability of wood in Furniture, and Doors.",
+  "description": "Offering a full range of Polyurethane, Acrylic, Polyester, Water-based coatings, along with Stains, Patinas, and Customizable Tinting systems — all tailored to enhance the beauty and durability of wood in Furniture, and Doors.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en-LT",
+  "htmlClass": "w-mod-js w-mod-touch w-mod-ix lenis",
+  "body": {
+    "background": "rgb(237, 224, 212)",
+    "color": "rgb(46, 29, 22)",
+    "family": "Systemia, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Systemia",
+      8563
+    ]
+  ],
+  "loadedFontFaces": [
+    "Systemia 500 normal",
+    "Systemia 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Industrial coatings for furniture and woodwork professionals",
+        "family": "Systemia",
+        "weight": "500",
+        "size": "31.2px",
+        "lineHeight": "34.32px",
+        "letterSpacing": "-0.78px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(237, 224, 212)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Solutions",
+        "family": "Systemia",
+        "weight": "500",
+        "size": "46.8px",
+        "lineHeight": "42.12px",
+        "letterSpacing": "-1.872px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 29, 22)"
+      },
+      {
+        "text": "Products",
+        "family": "Systemia",
+        "weight": "500",
+        "size": "46.8px",
+        "lineHeight": "42.12px",
+        "letterSpacing": "-1.872px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 29, 22)"
+      },
+      {
+        "text": "Brant media",
+        "family": "Systemia",
+        "weight": "500",
+        "size": "46.8px",
+        "lineHeight": "42.12px",
+        "letterSpacing": "-1.872px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 29, 22)"
+      },
+      {
+        "text": "Let’s begin with a surface worth finishing.",
+        "family": "Systemia",
+        "weight": "500",
+        "size": "33.15px",
+        "lineHeight": "34.8075px",
+        "letterSpacing": "-0.82875px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(237, 224, 212)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [],
+    "nav": [],
+    "button": [
+      {
+        "text": "Language: En",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "15.99px",
+        "lineHeight": "19.188px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(46, 29, 22)"
+      },
+      {
+        "text": "Explore Products",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "15.6px",
+        "lineHeight": "15.6px",
+        "letterSpacing": "0.156px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 241, 228)"
+      },
+      {
+        "text": "Catalog",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "15.6px",
+        "lineHeight": "15.6px",
+        "letterSpacing": "0.156px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 241, 228)"
+      },
+      {
+        "text": "Learn More",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "15.6px",
+        "lineHeight": "17.16px",
+        "letterSpacing": "0.156px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 241, 228)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(46, 29, 22)",
+      6888
+    ],
+    [
+      "rgb(237, 224, 212)",
+      1142
+    ],
+    [
+      "rgb(241, 241, 241)",
+      303
+    ],
+    [
+      "rgb(255, 241, 228)",
+      222
+    ],
+    [
+      "rgb(212, 38, 51)",
+      8
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(46, 29, 22)",
+      1315
+    ],
+    [
+      "rgb(237, 224, 212)",
+      997
+    ],
+    [
+      "rgba(0, 0, 0, 0.25)",
+      329
+    ],
+    [
+      "rgba(0, 0, 0, 0.35)",
+      329
+    ],
+    [
+      "rgba(0, 0, 0, 0.3)",
+      262
+    ],
+    [
+      "rgb(212, 38, 51)",
+      175
+    ],
+    [
+      "rgba(46, 29, 22, 0.15)",
+      68
+    ],
+    [
+      "rgba(0, 0, 0, 0.2)",
+      13
+    ],
+    [
+      "rgba(255, 255, 255, 0)",
+      3
+    ],
+    [
+      "rgba(56, 152, 236, 0)",
+      3
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --biege": "#ede0d4",
+    ":root --dark-brown": "#2e1d16",
+    ":root --red": "#d42633",
+    ":root --white": "#f1f1f1"
+  },
+  "headings": [
+    "H1: Industrial coatings for furniture and woodwork professionals",
+    "H2: Solutions",
+    "H2: Products",
+    "H2: Brant media",
+    "H2: Let’s begin with a surface worth finishing."
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Language: En",
+    "Explore Products",
+    "Catalog",
+    "Learn More",
+    "Watch Now",
+    "See All",
+    "Contact Us"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 16,
+    "svgs": 2,
+    "images": 53
+  },
+  "url": "https://brant-paints.webflow.io/",
+  "finalUrl": "https://brant-paints.webflow.io/",
+  "capturedAt": "2026-12-11T09:54:21.175Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 11129,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1489,
+    2978,
+    4467,
+    5955,
+    7346,
+    8816,
+    10285
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/67fe7d3067c573b3314f5440/6812718a170e2634d106751d_Systemia-Medium.woff2",
+    "https://cdn.prod.website-files.com/67fe7d3067c573b3314f5440/6812718a4031e921a3a1cfd7_Systemia-Regular.woff2"
+  ]
+}

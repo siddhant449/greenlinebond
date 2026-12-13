@@ -1,0 +1,1273 @@
+{
+  "url": "https://aonnoysengupta.com/",
+  "finalUrl": "https://aonnoysengupta.com/",
+  "title": "Aonnoy Sengupta | Webflow developer and design engineer, UK",
+  "capturedAt": "2026-12-11T11:40:37.478Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "video": {
+    "file": "aonnoy-m.mp4",
+    "seconds": 73,
+    "frames": 1579
+  },
+  "phases": {
+    "load": [
+      0,
+      8.7
+    ],
+    "scroll": [
+      8.7,
+      57.7
+    ],
+    "hover": [
+      59.3,
+      66.3
+    ],
+    "menu": [
+      67.6,
+      73
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0.03,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.25,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.28,
+      "event": "window-load"
+    },
+    {
+      "t": 8.16,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.69,
+      "event": "scroll-started",
+      "pageHeight": 16352,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 13.75,
+      "event": "scroll-position",
+      "y": 1303
+    },
+    {
+      "t": 18.25,
+      "event": "scroll-position",
+      "y": 2609
+    },
+    {
+      "t": 23.47,
+      "event": "scroll-position",
+      "y": 3914
+    },
+    {
+      "t": 28.32,
+      "event": "scroll-position",
+      "y": 5219
+    },
+    {
+      "t": 33.06,
+      "event": "scroll-position",
+      "y": 6524
+    },
+    {
+      "t": 36.53,
+      "event": "scroll-position",
+      "y": 7828
+    },
+    {
+      "t": 40.08,
+      "event": "scroll-position",
+      "y": 9133
+    },
+    {
+      "t": 43.66,
+      "event": "scroll-position",
+      "y": 10438
+    },
+    {
+      "t": 47.06,
+      "event": "scroll-position",
+      "y": 11430
+    },
+    {
+      "t": 50.79,
+      "event": "scroll-position",
+      "y": 12733
+    },
+    {
+      "t": 54.03,
+      "event": "scroll-position",
+      "y": 14038
+    },
+    {
+      "t": 57.68,
+      "event": "scroll-ended",
+      "y": 15210,
+      "pageHeight": 16072
+    },
+    {
+      "t": 59.29,
+      "event": "back-at-top"
+    },
+    {
+      "t": 59.75,
+      "event": "hover",
+      "target": "button: "
+    },
+    {
+      "t": 61.11,
+      "event": "hover",
+      "target": "button: Start a project"
+    },
+    {
+      "t": 62.43,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 63.8,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 65.2,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 67.65,
+      "event": "menu-click",
+      "label": "// menu"
+    },
+    {
+      "t": 72.68,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 24,
+      "infinite": 5,
+      "easings": [
+        [
+          "linear",
+          23
+        ],
+        [
+          "cubic-bezier(0.7, 0, 0.84, 0)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1",
+          10
+        ],
+        [
+          "120",
+          2
+        ],
+        [
+          "300",
+          2
+        ],
+        [
+          "520",
+          2
+        ],
+        [
+          "1700",
+          2
+        ],
+        [
+          "220",
+          1
+        ],
+        [
+          "340",
+          1
+        ],
+        [
+          "1581",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "sonard",
+          "duration": 2400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.now",
+          "properties": [
+            "outlineColor",
+            "outlineOffset"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "drift",
+          "duration": 60000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "drift",
+          "duration": 68000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 480,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lda.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 560,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo0.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 630,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo1.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 690,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo2.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 790,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo3.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 860,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo4.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1260,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc0.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1340,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc1.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1500,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc3.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1580,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc4.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1700,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#ldcaret.caret",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 26,
+      "infinite": 5,
+      "easings": [
+        [
+          "linear",
+          24
+        ],
+        [
+          "cubic-bezier(0.7, 0, 0.84, 0)",
+          1
+        ],
+        [
+          "cubic-bezier(0.87, 0, 0.13, 1)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1",
+          10
+        ],
+        [
+          "120",
+          2
+        ],
+        [
+          "300",
+          2
+        ],
+        [
+          "520",
+          2
+        ],
+        [
+          "1700",
+          2
+        ],
+        [
+          "220",
+          1
+        ],
+        [
+          "340",
+          1
+        ],
+        [
+          "900",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "sonard",
+          "duration": 2400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.now",
+          "properties": [
+            "outlineColor",
+            "outlineOffset"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "drift",
+          "duration": 60000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "drift",
+          "duration": 68000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ckping",
+          "duration": 1300,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 3,
+          "target": "span.ckdot",
+          "properties": [
+            "outlineColor",
+            "outlineOffset"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 480,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lda.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 560,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo0.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 630,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo1.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 690,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo2.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 790,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo3.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 860,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo4.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1260,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc0.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1340,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc1.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1500,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc3.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1580,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc4.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 30,
+      "infinite": 5,
+      "easings": [
+        [
+          "linear",
+          23
+        ],
+        [
+          "ease",
+          5
+        ],
+        [
+          "cubic-bezier(0.7, 0, 0.84, 0)",
+          1
+        ],
+        [
+          "cubic-bezier(0.87, 0, 0.13, 1)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1",
+          10
+        ],
+        [
+          "500",
+          5
+        ],
+        [
+          "120",
+          2
+        ],
+        [
+          "300",
+          2
+        ],
+        [
+          "520",
+          2
+        ],
+        [
+          "1700",
+          2
+        ],
+        [
+          "220",
+          1
+        ],
+        [
+          "340",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "background-color",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div#sgrid.sg",
+          "properties": [
+            "backgroundColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-bottom-color",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div#sgrid.sg",
+          "properties": [
+            "borderBottomColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-left-color",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div#sgrid.sg",
+          "properties": [
+            "borderLeftColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-right-color",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div#sgrid.sg",
+          "properties": [
+            "borderRightColor"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "border-top-color",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div#sgrid.sg",
+          "properties": [
+            "borderTopColor"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "sonard",
+          "duration": 2400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.now",
+          "properties": [
+            "outlineColor",
+            "outlineOffset"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "drift",
+          "duration": 60000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "drift",
+          "duration": 68000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 480,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lda.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 560,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo0.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 630,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo1.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 690,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo2.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 790,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo3.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 860,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo4.ch",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [
+      "lighten"
+    ],
+    "viewTransitions": true,
+    "willChangeCount": 64,
+    "splitTextHint": 0
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Start a project",
+      "changed": {
+        "a.transform": "none -> matrix(1, 0, 0, 1, 0, -2)"
+      },
+      "transition": "transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    }
+  ],
+  "menu": {
+    "label": "// menu",
+    "animations": {
+      "count": 25,
+      "infinite": 5,
+      "easings": [
+        [
+          "linear",
+          23
+        ],
+        [
+          "cubic-bezier(0.7, 0, 0.84, 0)",
+          1
+        ],
+        [
+          "cubic-bezier(0.87, 0, 0.13, 1)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1",
+          10
+        ],
+        [
+          "120",
+          2
+        ],
+        [
+          "300",
+          2
+        ],
+        [
+          "520",
+          2
+        ],
+        [
+          "1700",
+          2
+        ],
+        [
+          "220",
+          1
+        ],
+        [
+          "340",
+          1
+        ],
+        [
+          "900",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "sonard",
+          "duration": 2400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.now",
+          "properties": [
+            "outlineColor",
+            "outlineOffset"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "drift",
+          "duration": 60000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "drift",
+          "duration": 68000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.track",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 480,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lda.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 560,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo0.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 630,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo1.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 690,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo2.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 790,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo3.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 860,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lo4.ch",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1260,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc0.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1340,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc1.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1500,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc3.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1,
+          "delay": 1580,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#lc4.ch.c",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "Animation",
+          "name": "",
+          "duration": 1700,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span#ldcaret.caret",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [],
+      "namedEasings": [],
+      "transitionDurations": [],
+      "animationDurations": [],
+      "keyframes": [],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "expo.out",
+          12
+        ],
+        [
+          "power3.out",
+          4
+        ],
+        [
+          "power2.out",
+          3
+        ],
+        [
+          "power2.inOut",
+          3
+        ],
+        [
+          "power1.out",
+          3
+        ],
+        [
+          "power2.in",
+          2
+        ],
+        [
+          "expo.inOut",
+          2
+        ],
+        [
+          "back.out(2)",
+          2
+        ],
+        [
+          "power3.inOut",
+          1
+        ],
+        [
+          "none",
+          1
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          ".5",
+          5
+        ],
+        [
+          ".7",
+          5
+        ],
+        [
+          "1",
+          3
+        ],
+        [
+          ".4",
+          3
+        ],
+        [
+          ".3",
+          3
+        ],
+        [
+          ".55",
+          3
+        ],
+        [
+          "1.1",
+          3
+        ],
+        [
+          ".6",
+          2
+        ],
+        [
+          ".35",
+          2
+        ],
+        [
+          ".95",
+          2
+        ],
+        [
+          "0",
+          1
+        ],
+        [
+          "200",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          ".05",
+          4
+        ],
+        [
+          ".04",
+          3
+        ],
+        [
+          ".08",
+          3
+        ],
+        [
+          ".06",
+          3
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          ".07",
+          1
+        ],
+        [
+          ".006",
+          1
+        ],
+        [
+          ".1",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "gsap",
+        "lenis"
+      ]
+    }
+  }
+}

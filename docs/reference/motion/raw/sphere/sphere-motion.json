@@ -1,0 +1,862 @@
+{
+  "url": "https://www.getsphere.com/",
+  "finalUrl": "https://www.getsphere.com/",
+  "title": "Global Tax Compliance Software for VAT, GST & Sales Tax | Sphere",
+  "capturedAt": "2026-12-11T11:01:31.071Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "sphere.mp4",
+    "seconds": 58.5,
+    "frames": 460
+  },
+  "phases": {
+    "load": [
+      0,
+      8.8
+    ],
+    "scroll": [
+      8.8,
+      42.2
+    ],
+    "hover": [
+      43.9,
+      57.7
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.02,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.03,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 2.92,
+      "event": "window-load"
+    },
+    {
+      "t": 8.07,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.76,
+      "event": "scroll-started",
+      "pageHeight": 12452,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 13.17,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 16.18,
+      "event": "scroll-position",
+      "y": 2700
+    },
+    {
+      "t": 19.12,
+      "event": "scroll-position",
+      "y": 4050
+    },
+    {
+      "t": 22.08,
+      "event": "scroll-position",
+      "y": 5400
+    },
+    {
+      "t": 29.33,
+      "event": "scroll-position",
+      "y": 6750
+    },
+    {
+      "t": 32.46,
+      "event": "scroll-position",
+      "y": 8100
+    },
+    {
+      "t": 36.03,
+      "event": "scroll-position",
+      "y": 9450
+    },
+    {
+      "t": 39.32,
+      "event": "scroll-position",
+      "y": 10800
+    },
+    {
+      "t": 42.24,
+      "event": "scroll-ended",
+      "y": 11552,
+      "pageHeight": 12452
+    },
+    {
+      "t": 43.86,
+      "event": "back-at-top"
+    },
+    {
+      "t": 44.52,
+      "event": "hover",
+      "target": "button: Log in"
+    },
+    {
+      "t": 46.19,
+      "event": "hover",
+      "target": "button: Get a demo"
+    },
+    {
+      "t": 48.08,
+      "event": "hover",
+      "target": "button: Get a demo"
+    },
+    {
+      "t": 50.59,
+      "event": "hover",
+      "target": "nav-link: Sphere"
+    },
+    {
+      "t": 52.81,
+      "event": "hover",
+      "target": "nav-link: Pricing"
+    },
+    {
+      "t": 56.28,
+      "event": "hover",
+      "target": "nav-link: Resources"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "after-load": {
+      "count": 23,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          14
+        ],
+        [
+          "ease-out",
+          9
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1200",
+          14
+        ],
+        [
+          "1000",
+          9
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "filter",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "filter"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "filter",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "filter"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "filter",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "filter"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "filter",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "filter"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "filter",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "filter"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "filter",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "filter"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "filter",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "filter"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "img.block.max-w-none",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 40,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          32
+        ],
+        [
+          "ease-out",
+          5
+        ],
+        [
+          "ease",
+          2
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1200",
+          33
+        ],
+        [
+          "1000",
+          5
+        ],
+        [
+          "450",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "scale",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "scale"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "scale",
+          "duration": 1200,
+          "delay": 300,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "scale"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "translate",
+          "duration": 1200,
+          "delay": 300,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "translate"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1200,
+          "delay": 700,
+          "easing": "linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722",
+          "iterations": 1,
+          "target": "div.absolute.inset-0",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "smooth",
+    "scrollSnap": false,
+    "stickyElements": 2,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 25,
+    "splitTextHint": 0
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Log in",
+      "changed": {},
+      "transition": "color 0.5s linear(0 0%, 0.015 1%, 0.06 2.2%, 0.44 9.1%, 0.64 14%, 0.722 16.8%, 0.792 19.9%, 0.849 23.3%, 0.893 27%, 0.927 31.1%, 0.953 35.7%, 0.984 47.5%, 0.997 64.6%, 1 100%)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Get a demo",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "Get a demo",
+      "changed": {
+        "span.color": "lab(3.87585 -0.446603 0.337234) -> rgb(255, 255, 255)",
+        "a(^1).color": "lab(3.87585 -0.446603 0.337234) -> rgb(255, 255, 255)",
+        "a(^1).background": "rgb(255, 255, 255) -> lab(3.87585 -0.446603 0.337234)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "Sphere",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "Pricing",
+      "changed": {},
+      "transition": "opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "Resources",
+      "changed": {
+        "a.opacity": "0.5 -> 0.54249"
+      },
+      "transition": "opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.5, 0, 0.15, 1)",
+          6
+        ],
+        [
+          "cubic-bezier(0.3, 0.5, 0.25, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0, 0, 0.2, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.6, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          27
+        ],
+        [
+          "linear",
+          8
+        ],
+        [
+          "ease-out",
+          2
+        ],
+        [
+          "ease-in-out",
+          1
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          5
+        ],
+        [
+          ".2s",
+          3
+        ],
+        [
+          "4s",
+          3
+        ],
+        [
+          "5s",
+          3
+        ],
+        [
+          ".9s",
+          2
+        ],
+        [
+          ".15s",
+          2
+        ],
+        [
+          ".7s",
+          2
+        ],
+        [
+          "600000s",
+          2
+        ],
+        [
+          "0s",
+          1
+        ],
+        [
+          ".4s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "11s",
+          2
+        ],
+        [
+          "40s",
+          1
+        ],
+        [
+          "55s",
+          1
+        ],
+        [
+          "1.6s",
+          1
+        ],
+        [
+          "9s",
+          1
+        ],
+        [
+          "2.4s",
+          1
+        ],
+        [
+          "8.5s",
+          1
+        ],
+        [
+          "30s",
+          1
+        ],
+        [
+          ".2s",
+          1
+        ],
+        [
+          ".01ms",
+          1
+        ]
+      ],
+      "keyframes": [
+        "about-circuit-orbit-a",
+        "about-circuit-orbit-b",
+        "about-circuit-rise",
+        "about-circuit-sweep",
+        "cmp-fade-in",
+        "cm-burst-right",
+        "cm-burst-left",
+        "wiggle",
+        "ticker-x",
+        "ticker-y",
+        "spoke-climb",
+        "spoke-grow",
+        "border-travel",
+        "border-dot-pop",
+        "spin",
+        "pulse",
+        "marquee"
+      ],
+      "linearEasingFunctions": 3,
+      "easeVariables": {
+        "--tw-duration": "9s",
+        "--tw-ease": "linear(0, .015 1%, .06 2.2%, .44 9.1%, .64 14%, .722 16.8%, .792 19.9%",
+        "--ease-out": "cubic-bezier(0, 0, .2, 1)",
+        "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+        "--default-transition-duration": ".15s",
+        "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+        "--ease-spring-smooth": "linear(0, .015 1%, .06 2.2%, .44 9.1%, .64 14%, .722 16.8%, .792 19.9%"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "easeInOut",
+          8
+        ],
+        [
+          "linear",
+          5
+        ],
+        [
+          "easeOut",
+          3
+        ],
+        [
+          "ease",
+          1
+        ],
+        [
+          "circInOut",
+          1
+        ]
+      ],
+      "bezierEases": [
+        [
+          "[0.25, 0.1, 0.35, 1]",
+          1
+        ],
+        [
+          "[0.4, 0, 0.1, 1]",
+          1
+        ]
+      ],
+      "durationsSeconds": [
+        [
+          ".4",
+          9
+        ],
+        [
+          "0",
+          6
+        ],
+        [
+          "25",
+          4
+        ],
+        [
+          ".3",
+          4
+        ],
+        [
+          ".28",
+          4
+        ],
+        [
+          "18",
+          2
+        ],
+        [
+          ".2",
+          2
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          "6",
+          1
+        ],
+        [
+          "40",
+          1
+        ],
+        [
+          "200",
+          1
+        ],
+        [
+          "250",
+          1
+        ]
+      ],
+      "staggers": [],
+      "smoothScrollLerp": [],
+      "springHints": 56,
+      "libraries": [
+        "rive"
+      ]
+    }
+  }
+}

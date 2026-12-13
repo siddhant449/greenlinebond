@@ -1,0 +1,418 @@
+{
+  "url": "https://www.q-industrial.com/en-de",
+  "finalUrl": "https://www.q-industrial.com/en-de",
+  "title": "Q-Industrial",
+  "capturedAt": "2026-12-11T10:49:37.203Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "q-industrial.mp4",
+    "seconds": 31.7,
+    "frames": 350
+  },
+  "phases": {
+    "load": [
+      0,
+      8.6
+    ],
+    "scroll": [
+      8.6,
+      26.5
+    ],
+    "hover": [
+      28.1,
+      30.5
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.05,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.33,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 1.68,
+      "event": "window-load"
+    },
+    {
+      "t": 8.1,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.61,
+      "event": "scroll-started",
+      "pageHeight": 7482,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 16.75,
+      "event": "scroll-position",
+      "y": 3022
+    },
+    {
+      "t": 21.69,
+      "event": "scroll-position",
+      "y": 6046
+    },
+    {
+      "t": 26.49,
+      "event": "scroll-ended",
+      "y": 6582,
+      "pageHeight": 7482
+    },
+    {
+      "t": 28.08,
+      "event": "back-at-top"
+    },
+    {
+      "t": 28.92,
+      "event": "hover",
+      "target": "button: Explore Catalog"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "after-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "mid-scroll": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.8.0",
+      "tweens": 1,
+      "eases": [
+        [
+          "custom-function",
+          1
+        ]
+      ],
+      "durations": [
+        [
+          "0",
+          1
+        ]
+      ],
+      "staggered": 0,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 0,
+      "pinned": 0,
+      "scrubbed": 0,
+      "scrubValues": [],
+      "samples": []
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": true,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 17,
+    "splitTextHint": 8
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Explore Catalog",
+      "changed": {
+        "div(^1).background": "rgb(202, 0, 0) -> rgba(202, 0, 0, 0)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0, 0, 0.2, 1)",
+          315
+        ],
+        [
+          "cubic-bezier(0.4, 0, 1, 1)",
+          298
+        ],
+        [
+          "cubic-bezier(0.05, 0, 0, 1)",
+          177
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          82
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0, 1)",
+          34
+        ],
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "linear",
+          16
+        ],
+        [
+          "ease",
+          10
+        ],
+        [
+          "ease-out",
+          5
+        ],
+        [
+          "ease-in",
+          4
+        ],
+        [
+          "ease-in-out",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".1s",
+          235
+        ],
+        [
+          ".25s",
+          146
+        ],
+        [
+          ".2s",
+          124
+        ],
+        [
+          ".3s",
+          37
+        ],
+        [
+          ".5s",
+          33
+        ],
+        [
+          ".4s",
+          24
+        ],
+        [
+          "0s",
+          16
+        ],
+        [
+          ".33s",
+          12
+        ],
+        [
+          "1s",
+          12
+        ],
+        [
+          ".08s",
+          10
+        ]
+      ],
+      "animationDurations": [
+        [
+          ".5s",
+          16
+        ],
+        [
+          ".1s",
+          8
+        ],
+        [
+          ".4s",
+          8
+        ],
+        [
+          "1s",
+          7
+        ],
+        [
+          ".15s",
+          6
+        ],
+        [
+          ".25s",
+          6
+        ],
+        [
+          "1333ms",
+          4
+        ],
+        [
+          "2s",
+          2
+        ],
+        [
+          ".9s",
+          2
+        ],
+        [
+          "1.2s",
+          2
+        ]
+      ],
+      "keyframes": [
+        "splide-loading",
+        "spin",
+        "ytp-party-background-color",
+        "ytp-party-color",
+        "ytp-party-fill",
+        "ytp-bezel-fadeout",
+        "ytp-delhi-modern-bezel-fadeout",
+        "ytp-delhi-modern-bezel-text-fadeout",
+        "ytp-title-channel-fade-in",
+        "ytp-title-channel-fade-out",
+        "ytp-title-channel-fade-in-big-mode",
+        "ytp-title-channel-fade-out-big-mode",
+        "ytp-title-expanded-fade-in",
+        "ytp-title-expanded-fade-out",
+        "ytp-title-beacon-pulse",
+        "arrow-fade-out-1",
+        "arrow-fade-out-2",
+        "arrow-fade-out-3",
+        "grow-circle",
+        "ytp-equalizer-animation",
+        "ytp-fullscreen-button-corner-0-animation",
+        "ytp-fullscreen-button-corner-1-animation",
+        "ytp-fullscreen-button-corner-2-animation",
+        "ytp-fullscreen-button-corner-3-animation",
+        "ytp-jump-spin",
+        "ytp-jump-spin-backwards",
+        "bezel-fade-in",
+        "ytp-spinner-linspin",
+        "ytp-spinner-easespin",
+        "ytp-spinner-left-spin",
+        "ytp-right-spin",
+        "ytp-unmute-width-anim",
+        "ytp-unmute-alpha-anim"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "none",
+          1
+        ],
+        [
+          "power3",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "0",
+          210
+        ],
+        [
+          "500",
+          179
+        ],
+        [
+          "400",
+          71
+        ],
+        [
+          "350",
+          24
+        ],
+        [
+          "420",
+          23
+        ],
+        [
+          "300",
+          18
+        ],
+        [
+          "600",
+          13
+        ],
+        [
+          "800",
+          8
+        ],
+        [
+          "1350",
+          8
+        ],
+        [
+          "700",
+          7
+        ],
+        [
+          "450",
+          4
+        ],
+        [
+          "850",
+          4
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "lottie",
+        "lenis",
+        "gsap"
+      ]
+    }
+  }
+}

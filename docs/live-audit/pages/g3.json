@@ -1,0 +1,294 @@
+{
+  "url": "https://greenlinebond.com/g3/",
+  "title": "G3 – Greenline Bond",
+  "metaDescription": null,
+  "ogImage": null,
+  "sections": [
+    {
+      "id": null,
+      "background": "rgb(232, 141, 40)",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "SYNTHETIC WOOD ADHESIVE"
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "div",
+          "text": "Discover the G3 variant—crafted with the expertise and precision that defines Greenline Bond’s commitment to exceeding industry standards. This adhesive solution is expertly engineered for synthetic applications, fortified with anti-termite properties, and designed to deliver lightning-fast bonding strength to ensure swift and robust adhesion. Perfectly suited for the furniture industry, G3 reliably bonds synthetic materials, ensuring the durability and longevity of furniture constructions with a long, strong life that stands the test of time."
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Synthetic-wood-adhesive-300x100.png",
+          "alt": "Synthetic wood adhesive",
+          "width": 300,
+          "height": 100
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(255, 242, 228)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "features"
+        },
+        {
+          "tag": "h3",
+          "text": "Anti-Termite"
+        },
+        {
+          "tag": "h3",
+          "text": "Long strong life"
+        },
+        {
+          "tag": "h3",
+          "text": "Good for Furniture Industry"
+        },
+        {
+          "tag": "h3",
+          "text": "Fast Bonding Strength"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Greenline-bond-Anti-Termite.png",
+          "alt": "Anti-Termite",
+          "width": 114,
+          "height": 113
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Long-strong-life.png",
+          "alt": "Long strong life",
+          "width": 115,
+          "height": 113
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G3-product.png",
+          "alt": "G3",
+          "width": 421,
+          "height": 423
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Good-for-Furniture-Industry.png",
+          "alt": "Good for Furniture Industry",
+          "width": 114,
+          "height": 113
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Fast-Bonding-Strength.png",
+          "alt": "Fast Bonding Strength",
+          "width": 115,
+          "height": 113
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/10/G3-Available-Sizes.png",
+          "alt": "G3 Available Sizes",
+          "width": 2040,
+          "height": 1011
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(243, 243, 243)",
+      "blocks": [],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G3-how-to-use.png",
+          "alt": "",
+          "width": 4129,
+          "height": 956
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/English.png",
+          "alt": "",
+          "width": 778,
+          "height": 345
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Hindi.png",
+          "alt": "",
+          "width": 586,
+          "height": 217
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    }
+  ],
+  "forms": [],
+  "header": [
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    },
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    }
+  ],
+  "footer": {
+    "id": "footer",
+    "background": "rgba(0, 0, 0, 0)",
+    "blocks": [
+      {
+        "tag": "div",
+        "text": "Unleash the power of enduring strength with Greenline Bond by your side - let's create lasting bonds and strong connections together."
+      },
+      {
+        "tag": "a",
+        "text": "Facebook-square",
+        "href": "https://www.facebook.com/profile.php?id=61559093140269"
+      },
+      {
+        "tag": "a",
+        "text": "Instagram",
+        "href": "https://www.instagram.com/greenlinebond/"
+      },
+      {
+        "tag": "h3",
+        "text": "Quick Links"
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "https://greenlinebond.com/"
+      },
+      {
+        "tag": "a",
+        "text": "About Us",
+        "href": "https://greenlinebond.com/about-us/"
+      },
+      {
+        "tag": "a",
+        "text": "Products",
+        "href": "https://greenlinebond.com/products/"
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "https://greenlinebond.com/contact-us/"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Address"
+      },
+      {
+        "tag": "b",
+        "text": "Ruhi Resins and Adhesives"
+      },
+      {
+        "tag": "span",
+        "text": "18, Subhlaxmi Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "Opposite Gopinath Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "NH. Road 8, Besides Sukhram Estate, Rakhial, Ahmedabad"
+      },
+      {
+        "tag": "a",
+        "text": "+91 95125 33333",
+        "href": "tel:919512533333"
+      },
+      {
+        "tag": "a",
+        "text": "info@greenlinedecor.com",
+        "href": "mailto:info@greenlinedecor.com"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Locations​"
+      },
+      {
+        "tag": "div",
+        "text": "© 2025 Greenline Bond"
+      },
+      {
+        "tag": "div",
+        "text": "Developed & Manage By :"
+      },
+      {
+        "tag": "a",
+        "text": "Astriver",
+        "href": "http://www.astriver.com/"
+      }
+    ],
+    "images": [
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/Greenline-Bond-logo-White.jpg",
+        "alt": "",
+        "width": 225,
+        "height": 110
+      },
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/footer-img.png",
+        "alt": "",
+        "width": 800,
+        "height": 455
+      }
+    ],
+    "backgroundImages": [],
+    "videos": []
+  },
+  "status": 200
+}

@@ -1,0 +1,572 @@
+{
+  "title": "Delta, coffee with heart | Delta Cafés — The coffee of your life",
+  "description": "Discover Delta Cafés: Portuguese coffee heritage, culture, sustainability, and experiences from bean to cup for every coffee lover.",
+  "generator": null,
+  "themeColor": "#ffe000",
+  "lang": "en",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgb(43, 27, 20)",
+    "color": "rgb(0, 0, 0)",
+    "family": "sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "sans-serif",
+      6277
+    ],
+    [
+      "delta-season",
+      3890
+    ],
+    [
+      "trade-gothic",
+      721
+    ]
+  ],
+  "loadedFontFaces": [
+    "trade-gothic 500 normal",
+    "trade-gothic 700 normal",
+    "delta-season normal normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "There is a lot of Portugal in Delta.",
+        "family": "delta-season",
+        "weight": "300",
+        "size": "77.28px",
+        "lineHeight": "77.28px",
+        "letterSpacing": "-1.5456px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(227, 193, 173)"
+      },
+      {
+        "text": "LOTE CHÁVENA",
+        "family": "trade-gothic",
+        "weight": "700",
+        "size": "31.255px",
+        "lineHeight": "31.255px",
+        "letterSpacing": "-0.93765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      },
+      {
+        "text": "ROAST PORTUGAL",
+        "family": "trade-gothic",
+        "weight": "700",
+        "size": "31.255px",
+        "lineHeight": "31.255px",
+        "letterSpacing": "-0.93765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      },
+      {
+        "text": "COLOMBIA",
+        "family": "trade-gothic",
+        "weight": "700",
+        "size": "31.255px",
+        "lineHeight": "31.255px",
+        "letterSpacing": "-0.93765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      },
+      {
+        "text": "TIMOR",
+        "family": "trade-gothic",
+        "weight": "700",
+        "size": "31.255px",
+        "lineHeight": "31.255px",
+        "letterSpacing": "-0.93765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      },
+      {
+        "text": "CUBA",
+        "family": "trade-gothic",
+        "weight": "700",
+        "size": "31.255px",
+        "lineHeight": "31.255px",
+        "letterSpacing": "-0.93765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Coffee Science Centre",
+        "family": "delta-season",
+        "weight": "300",
+        "size": "43.235px",
+        "lineHeight": "43.235px",
+        "letterSpacing": "-1.29705px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 34, 26)"
+      },
+      {
+        "text": "Barista Academy",
+        "family": "delta-season",
+        "weight": "300",
+        "size": "43.235px",
+        "lineHeight": "43.235px",
+        "letterSpacing": "-1.29705px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 34, 26)"
+      },
+      {
+        "text": "What is your coffee profile?",
+        "family": "delta-season",
+        "weight": "300",
+        "size": "59.215px",
+        "lineHeight": "59.215px",
+        "letterSpacing": "-1.77645px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 34, 26)"
+      },
+      {
+        "text": "Delta House on Tour from north to south",
+        "family": "delta-season",
+        "weight": "550",
+        "size": "19.255px",
+        "lineHeight": "24.0687px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 34, 26)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "The house",
+        "family": "delta-season",
+        "weight": "420",
+        "size": "22.83px",
+        "lineHeight": "27.396px",
+        "letterSpacing": "-0.4566px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(227, 193, 173)"
+      },
+      {
+        "text": "of coffee",
+        "family": "delta-season",
+        "weight": "420",
+        "size": "22.83px",
+        "lineHeight": "27.396px",
+        "letterSpacing": "-0.4566px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(227, 193, 173)"
+      },
+      {
+        "text": "Products",
+        "family": "delta-season",
+        "weight": "420",
+        "size": "13.575px",
+        "lineHeight": "16.29px",
+        "letterSpacing": "0.2715px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      },
+      {
+        "text": "The coffee cycle",
+        "family": "delta-season",
+        "weight": "420",
+        "size": "13.575px",
+        "lineHeight": "16.29px",
+        "letterSpacing": "0.2715px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Products",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      },
+      {
+        "text": "The coffee cycle",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      },
+      {
+        "text": "The Azores coffee",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      },
+      {
+        "text": "The History of delta More than 65 years of coffee, people, and moments: explore the histor",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 222, 206)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Permitir todos os cookies",
+        "family": "sans-serif",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Permitir seleção",
+        "family": "sans-serif",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 20)"
+      },
+      {
+        "text": "Rejeitar todos",
+        "family": "sans-serif",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 20)"
+      },
+      {
+        "text": "DELTA CAFÉS",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 243, 237)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(20, 20, 20)",
+      5408
+    ],
+    [
+      "rgb(237, 209, 189)",
+      1239
+    ],
+    [
+      "rgb(248, 234, 224)",
+      827
+    ],
+    [
+      "rgb(53, 34, 26)",
+      739
+    ],
+    [
+      "rgb(0, 0, 0)",
+      720
+    ],
+    [
+      "rgb(116, 105, 94)",
+      551
+    ],
+    [
+      "rgb(242, 222, 206)",
+      307
+    ],
+    [
+      "rgb(252, 243, 237)",
+      220
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(43, 27, 20)",
+      21258
+    ],
+    [
+      "rgb(20, 33, 21)",
+      2071
+    ],
+    [
+      "rgb(53, 34, 26)",
+      1345
+    ],
+    [
+      "color(srgb 0.0784314 0.054902 0.027451 / 0.4)",
+      671
+    ],
+    [
+      "rgb(255, 255, 255)",
+      459
+    ],
+    [
+      "rgb(34, 22, 17)",
+      390
+    ],
+    [
+      "rgba(110, 110, 110, 0.65)",
+      388
+    ],
+    [
+      "rgb(237, 209, 189)",
+      174
+    ],
+    [
+      "rgb(190, 154, 131)",
+      84
+    ],
+    [
+      "rgb(0, 68, 56)",
+      84
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-black": "#000",
+    ":root --color-white": "#fff",
+    ":root --color-geral-black": "#000",
+    ":root --color-geral-white": "#fff",
+    ":root --color-geral-delta-yellow": "#ffd300",
+    ":root --color-geral-delta-darkRed": "#9e0212",
+    ":root --color-geral-delta-brightRed": "#e70025",
+    ":root --color-aged-oak-200": "#aca59e",
+    ":root --color-aged-oak-300": "#90877e",
+    ":root --color-aged-oak-400": "#74695e",
+    ":root --color-aged-oak-500": "#594b3e",
+    ":root --color-aged-oak-600": "#4a3e33",
+    ":root --color-aged-oak-700": "#3b3229",
+    ":root --color-aged-oak-800": "#342923",
+    ":root --color-aged-oak-900": "#2c251f",
+    ":root --color-aged-oak-950": "#231b16",
+    ":root --color-aged-oak-1000": "#181818",
+    ":root --color-creme-50": "#fcf3ed",
+    ":root --color-creme-100": "#f8eae0",
+    ":root --color-creme-200": "#f2dece",
+    ":root --color-creme-300": "#edd1bd",
+    ":root --color-creme-400": "#e3c1ad",
+    ":root --color-creme-500": "#deb89f",
+    ":root --color-creme-600": "#cca68e",
+    ":root --color-creme-700": "#be9a83",
+    ":root --color-creme-800": "#a9836d",
+    ":root --color-creme-900": "#8c6550",
+    ":root --color-brown-50": "#c4aea4",
+    ":root --color-brown-100": "#9c867c",
+    ":root --color-brown-200": "#8e6857",
+    ":root --color-brown-300": "#784d3b",
+    ":root --color-brown-400": "#56372a",
+    ":root --color-brown-500": "#35221a",
+    ":root --color-brown-600": "#2b1b14",
+    ":root --color-brown-700": "#221611",
+    ":root --color-brown-800": "#1a100c",
+    ":root --color-brown-900": "#110b08",
+    ":root --color-leaf-green-25": "#f0ffdf",
+    ":root --color-leaf-green-50": "#d9f6d5",
+    ":root --color-leaf-green-100": "#e3ffc4",
+    ":root --color-leaf-green-200": "#cfebb0",
+    ":root --color-leaf-green-500": "#9db186",
+    ":root --color-leaf-green-700": "#62765f",
+    ":root --color-leaf-green-800": "#3a4e37",
+    ":root --color-moss-green-100": "#d7d9d7",
+    ":root --color-moss-green-200": "#b0b5b1",
+    ":root --color-moss-green-300": "#89908a",
+    ":root --color-moss-green-400": "#657063",
+    ":root --color-moss-green-500": "#3b463c",
+    ":root --color-moss-green-600": "#23301e",
+    ":root --color-moss-green-700": "#142115",
+    ":root --color-moss-green-800": "#0d160e",
+    ":root --color-moss-green-900": "#0a100a",
+    ":root --color-moss-green-1000": "#060b07",
+    ":root --color-orange-500": "#f17900",
+    ":root --color-orange-600": "#e86225",
+    ":root --color-product-brasil-50": "#e3ffdd",
+    ":root --color-product-brasil-100": "#b1dbab",
+    ":root --color-product-brasil-200": "#93cb8c",
+    ":root --color-product-brasil-300": "#68ac5e",
+    ":root --color-product-brasil-400": "#4d9341",
+    ":root --color-product-brasil-500": "#2b7b1e",
+    ":root --color-product-brasil-600": "#226218",
+    ":root --color-product-brasil-700": "#1a4a12",
+    ":root --color-product-brasil-800": "#104008",
+    ":root --color-product-brasil-900": "#022400",
+    ":root --color-product-portugal-50": "#b3d0cb",
+    ":root --color-product-portugal-100": "#81b1a9",
+    ":root --color-product-portugal-400": "#16695b",
+    ":root --color-product-portugal-500": "#004438",
+    ":root --color-product-portugal-600": "#00362d",
+    ":root --color-product-portugal-800": "#10201c",
+    ":root --color-product-portugal-accent-500": "#d18300",
+    ":root --color-product-timor-50": "#e1aff8",
+    ":root --color-product-timor-100": "#b584cd",
+    ":root --color-product-timor-200": "#9665b3",
+    ":root --color-product-timor-400": "#5a2275",
+    ":root --color-product-timor-500": "#3c0755",
+    ":root --color-product-timor-600": "#300644",
+    ":root --color-product-timor-700": "#240433",
+    ":root --color-product-indonesia-500": "#d30058",
+    ":root --color-product-indonesia-800": "#790040",
+    ":root --color-product-bio-500": "#296d10",
+    ":root --color-product-bio-accent-500": "#e0d1b7",
+    ":root --color-product-cuba-500": "#0762a3",
+    ":root --color-product-cuba-900": "#001c3f",
+    ":root --color-product-colombia-200": "#0187db",
+    ":root --color-product-colombia-500": "#002988",
+    ":root --color-product-angola-300": "#ffa464",
+    ":root --color-product-angola-500": "#ce5e16"
+  },
+  "headings": [
+    "H2: Delta Cafés",
+    "H2: Coffee Culture",
+    "H2: There is a lot of Portugal in Delta.",
+    "H2: LOTE CHÁVENA",
+    "H2: ROAST PORTUGAL",
+    "H2: COLOMBIA",
+    "H2: TIMOR",
+    "H2: CUBA",
+    "H2: VIETNAM",
+    "H2: BRAZIL",
+    "H2: ANGOLA",
+    "H2: ETHIOPIA",
+    "H2: BIO",
+    "H2: SINCE 1961, COFFEE THAT AWAKENS STORIES",
+    "H2: THE JOURNEY OF COFFEE",
+    "H2: D DE DELTA",
+    "H2: The Culture of Coffee",
+    "H2: Delta Quiz",
+    "H2: The Coffee Journal",
+    "H2: SUSTAINABILITY",
+    "H2: THE FIRST PORTUGUESE COFFEE",
+    "H2: email",
+    "H2: customer support",
+    "H2: technical support"
+  ],
+  "navLabels": [
+    "Products",
+    "The coffee cycle",
+    "The Azores coffee",
+    "LOTE CHÁVENA",
+    "ROAST PORTUGAL",
+    "COLOMBIA",
+    "TIMOR",
+    "CUBA",
+    "VIETNAM",
+    "BRAZIL",
+    "ANGOLA",
+    "ETHIOPIA",
+    "BIO"
+  ],
+  "ctaLabels": [
+    "Permitir todos os cookies",
+    "Permitir seleção",
+    "Rejeitar todos",
+    "DELTA CAFÉS",
+    "COFFEE CULTURE",
+    "Products",
+    "The coffee cycle",
+    "The Azores coffee",
+    "EN"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "0x0",
+      "1440x542",
+      "1584x1340",
+      "30x30",
+      "30x30"
+    ],
+    "videos": 12,
+    "svgs": 133,
+    "images": 165
+  },
+  "url": "https://deltacafes.com/en",
+  "finalUrl": "https://deltacafes.com/en",
+  "capturedAt": "2026-12-11T09:49:24.732Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 11140,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    788,
+    1575,
+    2363,
+    3151,
+    3938,
+    4726,
+    5514,
+    6301,
+    7089,
+    7877,
+    8665,
+    9452,
+    10240
+  ],
+  "fontFiles": [
+    "https://deltacafes.com/fonts/trade-gothic-condenced.woff2",
+    "https://deltacafes.com/fonts/delta-season-vf.woff2",
+    "https://deltacafes.com/fonts/trade-gothic-bold-condenced.woff2"
+  ]
+}

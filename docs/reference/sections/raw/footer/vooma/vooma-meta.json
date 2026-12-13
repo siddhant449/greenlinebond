@@ -1,0 +1,463 @@
+{
+  "title": "Vooma",
+  "description": "Vooma's AI agents support brokers and carriers Quote-to-Cash: Quoting, Order Entry, Scheduling, Cover, Track, and Collect over voice, email, and text.",
+  "generator": null,
+  "themeColor": "#F8FAF0",
+  "lang": "en",
+  "htmlClass": "w-mod-js w-mod-ix3",
+  "body": {
+    "background": "rgb(248, 250, 240)",
+    "color": "rgb(0, 0, 0)",
+    "family": "Fkgrotesk, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Fkgrotesk",
+      10153
+    ]
+  ],
+  "loadedFontFaces": [
+    "Fkgrotesk 100 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Win and move more freight",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "72px",
+        "lineHeight": "77.76px",
+        "letterSpacing": "-2.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 250, 240)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "TRUSTED BY INDUSTRY LEADERS OF ALL SIZES",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(248, 250, 240)"
+      },
+      {
+        "text": "Your best people are drowning in the least valuable work",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "56px",
+        "lineHeight": "61.6px",
+        "letterSpacing": "-1.68px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "PRODUCT",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "1.6px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(181, 185, 166)"
+      },
+      {
+        "text": "Comprehensive platform",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "17.952px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.53856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 250, 240)"
+      },
+      {
+        "text": "Complete operational visibility",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "17.952px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.53856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 250, 240)"
+      },
+      {
+        "text": "Collective intelligence, not tribal knowledge",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "17.952px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.53856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 250, 240)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Reps burn out trying to stay on top of hundreds of calls, texts and emails",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "17.952px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.53856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Brainpower is wasted copying, pasting, and chasing info between tools that don’t talk",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "17.952px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.53856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Tribal knowledge is stuck in your teams' heads, which makes it hard to scale",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "17.952px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.53856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Your most valuable data is locked up in emails and phone calls you can’t see",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "17.952px",
+        "lineHeight": "21.5424px",
+        "letterSpacing": "-0.53856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "AI agents for brokers and carriers to give teams superpowers",
+        "family": "Fkgrotesk",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(181, 185, 166)"
+      },
+      {
+        "text": "A complete platform to elevate your team from quote to cash",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "56px",
+        "lineHeight": "61.6px",
+        "letterSpacing": "-1.68px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 250, 240)"
+      },
+      {
+        "text": "Build your operations on a complete platform, not point solutions.",
+        "family": "Fkgrotesk",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(181, 185, 166)"
+      },
+      {
+        "text": "Unlock the data in your team’s inbox and calls to drive better margins.",
+        "family": "Fkgrotesk",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(181, 185, 166)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Vooma",
+        "family": "Fkgrotesk",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "CUSTOMERS",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "INTEGRATIONS",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "ABOUT",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "SOLUTIONS",
+        "family": "Fkgrotesk",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "CONTENT",
+        "family": "Fkgrotesk",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "BOOK A DEMO",
+        "family": "Fkgrotesk",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "BOOK A DEMO",
+        "family": "Fkgrotesk",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 250, 240)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      5469
+    ],
+    [
+      "rgb(97, 102, 89)",
+      1863
+    ],
+    [
+      "rgb(248, 250, 240)",
+      1770
+    ],
+    [
+      "rgb(181, 185, 166)",
+      654
+    ],
+    [
+      "rgb(230, 230, 209)",
+      258
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      116
+    ],
+    [
+      "rgb(34, 34, 34)",
+      23
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(0, 0, 0)",
+      6082
+    ],
+    [
+      "rgb(230, 230, 209)",
+      1598
+    ],
+    [
+      "rgb(7, 44, 44)",
+      1133
+    ],
+    [
+      "rgb(248, 250, 240)",
+      1095
+    ],
+    [
+      "rgb(37, 84, 83)",
+      673
+    ],
+    [
+      "rgba(208, 255, 168, 0)",
+      440
+    ],
+    [
+      "rgb(181, 185, 166)",
+      421
+    ],
+    [
+      "rgb(255, 95, 2)",
+      33
+    ],
+    [
+      "color(srgb 0 0 0 / 0)",
+      31
+    ],
+    [
+      "rgb(208, 255, 168)",
+      22
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --_colors---teal--800": "#072c2c",
+    ":root --button-secondary--background": "color-mix(in hsl,var(--_colors---all--neutral--900)0%,Transparent 100%)",
+    ":root --button-primary--border-hover": "color-mix(in hsl,var(--_colors---all--neutral--100)25%,var(--background--brand))",
+    ":root --button-primary--background-hover": "color-mix(in hsl,var(--_colors---all--neutral--100)25%,var(--background--brand))",
+    ":root --_colors---teal--600": "#499593",
+    ":root --colors-all--mid-gray<deleted|variable-65f33ecd>": "#888680",
+    ":root --colors-all--light-gray<deleted|variable-f16457a0>": "#dfddd6",
+    ":root --_colors---teal--700": "#255453",
+    ":root --_colors---all--neutral--300": "#e6e6d1",
+    ":root --_colors---green--200": "#d0ffa8",
+    ":root --_colors---teal--300": "#7de1df",
+    ":root --_colors---all--neutral--700": "#616659",
+    ":root --_colors---all--neutral--500": "#b5b9a6",
+    ":root --_colors---all--neutral--200": "#f8faf0",
+    ":root --_colors---orange--600": "#ff5f02"
+  },
+  "headings": [
+    "H1: Win and move more freight",
+    "H2: TRUSTED BY INDUSTRY LEADERS OF ALL SIZES",
+    "H2: Your best people are drowning in the least valuable work",
+    "H2: PRODUCT",
+    "H2: Comprehensive platform",
+    "H2: Complete operational visibility",
+    "H2: Collective intelligence, not tribal knowledge",
+    "H2: Execute your best operating practices",
+    "H2: VERTICALS",
+    "H2: TESTIMONIALS",
+    "H2: SOLUTIONS",
+    "H2: INTEGRATIONS",
+    "H2: Get started today"
+  ],
+  "navLabels": [
+    "Vooma",
+    "CUSTOMERS",
+    "INTEGRATIONS",
+    "ABOUT",
+    "MEET",
+    "LOGIN",
+    "BOOK A DEMO"
+  ],
+  "ctaLabels": [
+    "SOLUTIONS",
+    "CONTENT",
+    "BOOK A DEMO",
+    "AUTOMATE YOUR QUOTES",
+    "VIEW ALL INTEGRATIONS",
+    "SUBMIT"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": true,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 81,
+    "images": 62
+  },
+  "url": "https://www.vooma.com/",
+  "finalUrl": "https://www.vooma.com/",
+  "capturedAt": "2026-12-11T09:32:06.863Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8161,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    804,
+    1609,
+    2413,
+    3218,
+    4022,
+    4827,
+    5647,
+    6454,
+    7261
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/68ed090d0998c3c224a59e7c/691500412e6f96ee08cbc277_FKGrotesk.woff2"
+  ]
+}

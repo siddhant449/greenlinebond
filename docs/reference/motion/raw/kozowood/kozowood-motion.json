@@ -1,0 +1,483 @@
+{
+  "url": "https://kozowood.com/en",
+  "finalUrl": "https://kozowood.com/en",
+  "title": "Kōzōwood Industries",
+  "capturedAt": "2026-12-11T11:26:09.714Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "kozowood.mp4",
+    "seconds": 39,
+    "frames": 503
+  },
+  "phases": {
+    "load": [
+      0,
+      9.4
+    ],
+    "scroll": [
+      9.4,
+      26.7
+    ],
+    "hover": [
+      28.3,
+      33.2
+    ],
+    "menu": [
+      34.5,
+      39
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0.09,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.69,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 5.06,
+      "event": "window-load"
+    },
+    {
+      "t": 8.94,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 9.41,
+      "event": "scroll-started",
+      "pageHeight": 8677,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 13.61,
+      "event": "scroll-position",
+      "y": 0
+    },
+    {
+      "t": 17.85,
+      "event": "scroll-position",
+      "y": 0
+    },
+    {
+      "t": 21.8,
+      "event": "scroll-position",
+      "y": 0
+    },
+    {
+      "t": 26.68,
+      "event": "scroll-ended",
+      "y": 0,
+      "pageHeight": 8677
+    },
+    {
+      "t": 28.28,
+      "event": "back-at-top"
+    },
+    {
+      "t": 28.79,
+      "event": "hover",
+      "target": "button: Let me in"
+    },
+    {
+      "t": 30.46,
+      "event": "hover",
+      "target": "button: View"
+    },
+    {
+      "t": 32.05,
+      "event": "hover",
+      "target": "button: Audio Button"
+    },
+    {
+      "t": 34.47,
+      "event": "menu-click",
+      "label": "Menu Button"
+    },
+    {
+      "t": 38.76,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 5,
+      "infinite": 1,
+      "easings": [
+        [
+          "cubic-bezier(0.19, 1, 0.22, 1)",
+          4
+        ],
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "500",
+          4
+        ],
+        [
+          "3000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 500,
+          "delay": 0,
+          "easing": "cubic-bezier(0.19, 1, 0.22, 1)",
+          "iterations": 1,
+          "target": "div.image-container",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 500,
+          "delay": 0,
+          "easing": "cubic-bezier(0.19, 1, 0.22, 1)",
+          "iterations": 1,
+          "target": "div.image-container",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 500,
+          "delay": 0,
+          "easing": "cubic-bezier(0.19, 1, 0.22, 1)",
+          "iterations": 1,
+          "target": "div.image-container",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 500,
+          "delay": 0,
+          "easing": "cubic-bezier(0.19, 1, 0.22, 1)",
+          "iterations": 1,
+          "target": "div.image-container",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "scroll-66f1e962",
+          "duration": 3000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.-body_tiny.arrow",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "3000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "scroll-66f1e962",
+          "duration": 3000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.-body_tiny.arrow",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "3000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "scroll-66f1e962",
+          "duration": 3000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.-body_tiny.arrow",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 96,
+    "splitTextHint": 26
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": [
+      {
+        "size": "174x64",
+        "radius": "0px",
+        "background": "rgba(0, 0, 0, 0)",
+        "blend": "normal",
+        "text": "Let me in",
+        "class": "start-btn  serif  "
+      }
+    ]
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Let me in",
+      "changed": {},
+      "transition": "color 0.5s cubic-bezier(0.19, 1, 0.22, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "View",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "Audio Button",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    }
+  ],
+  "menu": {
+    "label": "Menu Button",
+    "animations": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "3000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "scroll-66f1e962",
+          "duration": 3000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.-body_tiny.arrow",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [],
+      "namedEasings": [],
+      "transitionDurations": [],
+      "animationDurations": [],
+      "keyframes": [],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "power4.out",
+          55
+        ],
+        [
+          "expo.out",
+          16
+        ],
+        [
+          "none",
+          14
+        ],
+        [
+          "power4.inOut",
+          11
+        ],
+        [
+          "expo.inOut",
+          8
+        ],
+        [
+          "power2.out",
+          4
+        ],
+        [
+          "power2.inOut",
+          2
+        ],
+        [
+          "linear",
+          1
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ],
+        [
+          "elastic.out(1.2,0.6)",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "2",
+          27
+        ],
+        [
+          "1",
+          18
+        ],
+        [
+          "1.5",
+          17
+        ],
+        [
+          "3",
+          7
+        ],
+        [
+          ".5",
+          5
+        ],
+        [
+          "1.75",
+          4
+        ],
+        [
+          ".6",
+          4
+        ],
+        [
+          ".25",
+          3
+        ],
+        [
+          ".8",
+          3
+        ],
+        [
+          ".2",
+          3
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          "1.4",
+          2
+        ]
+      ],
+      "staggers": [
+        [
+          ".1",
+          6
+        ],
+        [
+          ".5",
+          4
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          ".075",
+          1
+        ],
+        [
+          ".05",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "gsap",
+        "splitText",
+        "lenis",
+        "lottie",
+        "three",
+        "motion (framer-motion)"
+      ]
+    }
+  }
+}

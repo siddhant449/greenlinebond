@@ -1,0 +1,314 @@
+{
+  "title": "Home",
+  "description": "Empowering innovators to build the future of energy",
+  "generator": null,
+  "themeColor": "#FAFBF8",
+  "lang": "en",
+  "htmlClass": "hasDocument hasWindow isClient desktop desktop_chrome breakpoint-desktop landscape lenis",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "Saans, helvetica, arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Saans",
+      19203
+    ],
+    [
+      "ItemsRegular",
+      73
+    ]
+  ],
+  "loadedFontFaces": [
+    "Saans 500 normal",
+    "Saans 400 normal",
+    "ItemsRegular 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "Buildings",
+        "family": "Saans",
+        "weight": "500",
+        "size": "216.936px",
+        "lineHeight": "210.428px",
+        "letterSpacing": "-8.67744px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 251, 248)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "No Noise. Just Breakthroughs.",
+        "family": "Saans",
+        "weight": "500",
+        "size": "60px",
+        "lineHeight": "64.6127px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Breaking Through is your shortcut to clean energy innovation. By clicking to subscribe, yo",
+        "family": "Saans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19.1102px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 17, 14)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Portfolio Portfolio",
+        "family": "Saans",
+        "weight": "500",
+        "size": "48px",
+        "lineHeight": "51.7727px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(128, 128, 128)"
+      },
+      {
+        "text": "People People",
+        "family": "Saans",
+        "weight": "500",
+        "size": "48px",
+        "lineHeight": "51.7727px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(128, 128, 128)"
+      },
+      {
+        "text": "Programs Programs",
+        "family": "Saans",
+        "weight": "500",
+        "size": "48px",
+        "lineHeight": "51.7727px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(128, 128, 128)"
+      },
+      {
+        "text": "Perspectives Perspectives",
+        "family": "Saans",
+        "weight": "500",
+        "size": "48px",
+        "lineHeight": "51.7727px",
+        "letterSpacing": "-1.44px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(128, 128, 128)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Toggle menu",
+        "family": "Saans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19.1102px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Toggle menu",
+        "family": "Saans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19.1102px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Toggle menu",
+        "family": "Saans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "19.1102px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(18, 17, 14)",
+      16504
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1272
+    ],
+    [
+      "rgb(250, 251, 248)",
+      827
+    ],
+    [
+      "rgb(128, 128, 128)",
+      475
+    ],
+    [
+      "rgb(223, 255, 92)",
+      126
+    ],
+    [
+      "rgb(255, 255, 255)",
+      72
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(250, 251, 248)",
+      55473
+    ],
+    [
+      "rgb(223, 255, 92)",
+      28850
+    ],
+    [
+      "rgba(18, 17, 14, 0.15)",
+      11040
+    ],
+    [
+      "rgb(18, 17, 14)",
+      6720
+    ],
+    [
+      "rgba(18, 17, 14, 0.3)",
+      1840
+    ],
+    [
+      "rgb(128, 128, 128)",
+      1037
+    ],
+    [
+      "rgba(255, 255, 255, 0.8)",
+      14
+    ],
+    [
+      "rgba(250, 251, 248, 0.3)",
+      2
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-beige": "#DDD9D4",
+    ":root --color-black": "rgb(18, 17, 14)",
+    ":root --color-black-alt": "rgb(18, 17, 14)",
+    ":root --color-cream": "#FAFBF8",
+    ":root --color-grey": "rgb(128, 128, 128)",
+    ":root --color-warm-grey": "#C3BDB8",
+    ":root --color-yellow": "#DFFF5C",
+    ":root --color-border": "rgba(18, 17, 14, .3019607843)"
+  },
+  "headings": [
+    "H2: Buildings"
+  ],
+  "navLabels": [
+    "Portfolio Portfolio",
+    "People People",
+    "Programs Programs",
+    "Perspectives Perspectives",
+    "Home",
+    "Privacy Policy",
+    "Terms",
+    "Scam Prevention and Awareness"
+  ],
+  "ctaLabels": [
+    "Toggle menu"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1776x1000"
+    ],
+    "videos": 8,
+    "svgs": 189,
+    "images": 134
+  },
+  "url": "https://www.breakthroughenergy.org/",
+  "finalUrl": "https://www.breakthroughenergy.org/",
+  "capturedAt": "2026-12-11T19:20:35.075Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 26884,
+  "nativeScroll": true,
+  "framePositions": [
+    1,
+    893,
+    1785,
+    2678,
+    3570,
+    4463,
+    5355,
+    6248,
+    7140,
+    8033,
+    8926,
+    9818,
+    10711,
+    11603,
+    12496,
+    13388,
+    14281,
+    15173,
+    16066,
+    16958,
+    17851,
+    18744,
+    19636,
+    20529,
+    21421,
+    22314,
+    23206,
+    24099,
+    24991,
+    25884
+  ],
+  "fontFiles": [
+    "https://www.breakthroughenergy.org/assets/SaansMedium-OhhNPY7B.woff2",
+    "https://www.breakthroughenergy.org/assets/SaansRegular-CRIy43oF.woff2",
+    "https://www.breakthroughenergy.org/assets/Items-Regular-R4P_z7s3.woff2"
+  ]
+}

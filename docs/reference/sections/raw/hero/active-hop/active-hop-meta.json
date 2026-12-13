@@ -1,0 +1,309 @@
+{
+  "title": "ActiveHop - Sparkling Hop Water | Outdoor Inside",
+  "description": "Experience ActiveHop premium sparkling hop water. Three unique flavors: Drop, Rad, and Trail. Zero calories, natural ingredients, and functional benefits designed for outdoor enthusiasts and active lifestyles.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "Lekton"
+  },
+  "fontsByCharacters": [
+    [
+      "Lekton",
+      4850
+    ],
+    [
+      "Sora",
+      180
+    ]
+  ],
+  "loadedFontFaces": [
+    "Lekton 700 normal",
+    "Sora 100 800 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Activehop has been crafted with the goal of \"the rest is zero\". 0 sugars, carbohydrates, f",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Hops extract, thanks to flavonoids and alpha and beta acids, is known for its many benefic",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Designed to follow you everywhere, combines practicality, strength and sustainability.",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Made of aluminum to be light to carry but sturdy at the same time; heavy duty, it does not",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "ABOUT US",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "CONTACTS",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "PRIVACY POLICY",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "REFUND POLICY",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "PRODUCTS",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "SUBSCRIBE",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "IT",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "(0)",
+        "family": "Lekton",
+        "weight": "700",
+        "size": "13.6px",
+        "lineHeight": "14.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      4518
+    ],
+    [
+      "oklch(0.707 0.022 261.325)",
+      170
+    ],
+    [
+      "rgb(238, 238, 238)",
+      135
+    ],
+    [
+      "rgb(255, 255, 255)",
+      81
+    ],
+    [
+      "oklch(0.448 0.119 151.328)",
+      47
+    ],
+    [
+      "rgb(188, 204, 50)",
+      45
+    ],
+    [
+      "oklch(0.278 0.033 256.848)",
+      18
+    ],
+    [
+      "oklch(0.446 0.03 256.802)",
+      14
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      6480
+    ],
+    [
+      "oklab(0 0 0 / 0.4)",
+      1296
+    ],
+    [
+      "oklab(0.928 -0.000571842 -0.00597269 / 0.5)",
+      506
+    ],
+    [
+      "rgb(0, 0, 0)",
+      7
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [],
+  "navLabels": [
+    "ABOUT US",
+    "CONTACTS",
+    "PRIVACY POLICY",
+    "REFUND POLICY",
+    "SHIPPING POLICY",
+    "TERMS OF SERVICE",
+    "CREDITS"
+  ],
+  "ctaLabels": [
+    "PRODUCTS",
+    "SUBSCRIBE",
+    "IT",
+    "(0)",
+    "ANTIOXIDANT PROPERTIES >",
+    "ANTI-INFLAMMATORY PROPERTIES >",
+    "DIGESTIVE SYSTEM SUPPORT >",
+    "CALMING AND RELAXING PROPERTIES >",
+    "HEART BENEFITS >",
+    "HORMONAL SUPPORT >"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": true,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900",
+      "1440x900",
+      "1440x900"
+    ],
+    "videos": 0,
+    "svgs": 4,
+    "images": 9
+  },
+  "url": "https://www.active-hop.com/",
+  "finalUrl": "https://www.active-hop.com/",
+  "capturedAt": "2026-12-11T10:09:53.707Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 21679,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1385,
+    2771,
+    4156,
+    5541,
+    6926,
+    8312,
+    9697,
+    11082,
+    12467,
+    13853,
+    15238,
+    16623,
+    18008,
+    19394,
+    20779
+  ],
+  "fontFiles": [
+    "https://fonts.gstatic.com/s/sora/v17/xMQbuFFYT72XzQUpDg.woff2",
+    "https://fonts.gstatic.com/s/lekton/v21/SZc73FDmLaWmWpBm4zj8kmLW.woff2"
+  ]
+}

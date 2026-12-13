@@ -1,0 +1,404 @@
+{
+  "title": "SweetTape — Stick By You | Cloth, Masking & OPP Tapes",
+  "description": "Six tapes made in Malaysia, one for every job — cloth, masking, stationery, double-sided and more. Three generations of tape; meet the one who sticks.",
+  "generator": null,
+  "themeColor": "#034102",
+  "lang": "en",
+  "htmlClass": "nothing_you_could_do_60426c0e-module__2N4bAa__variable has-cursor lenis",
+  "body": {
+    "background": "rgb(3, 65, 2)",
+    "color": "rgb(0, 0, 0)",
+    "family": "\"Inter Tight Variable\", \"Inter Tight\", Inter, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Inter Tight Variable",
+      10370
+    ],
+    [
+      "futura-pt-condensed",
+      479
+    ]
+  ],
+  "loadedFontFaces": [
+    "Nothing You Could Do 400 normal",
+    "Inter Tight Variable 100 900 normal",
+    "futura-pt-condensed 400 normal",
+    "futura-pt-condensed 700 normal",
+    "futura-pt-condensed 800 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "S T I C K B Y Y O U",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "293.198px",
+        "lineHeight": "214.035px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "D I Y F A I L , M O V I N G D A Y C H A O S , S C H O O L P R O J E C T E M E R G E N C Y ",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "87.4224px",
+        "lineHeight": "69.0637px",
+        "letterSpacing": "-2.6208px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(117, 68, 2)"
+      },
+      {
+        "text": "THE CREATIVE",
+        "family": "futura-pt-condensed",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "W E ’ R E H E R E F O R T H E E V E R Y D A Y M O M E N T S .",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "90px",
+        "lineHeight": "69.3px",
+        "letterSpacing": "-2.7072px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "T O C R E A T E",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "549.994px",
+        "lineHeight": "450.995px",
+        "letterSpacing": "-2.74997px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "T O F I X",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "549.994px",
+        "lineHeight": "450.995px",
+        "letterSpacing": "-2.74997px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "T O P R O T E C T",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "549.994px",
+        "lineHeight": "450.995px",
+        "letterSpacing": "-2.74997px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "STICK WITH YOU THROUGH THREE GENERATIONS S T I C K W I T H Y O U T H R O U G H T H R E E G",
+        "family": "futura-pt-condensed",
+        "weight": "700",
+        "size": "20.0016px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.6048px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "WE'RE HERE TO W E ' R E H E R E T O",
+        "family": "futura-pt-condensed",
+        "weight": "800",
+        "size": "33.7968px",
+        "lineHeight": "23.9957px",
+        "letterSpacing": "-1.3536px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "For everything that matters. For everything that matters.",
+        "family": "Inter Tight Variable",
+        "weight": "700",
+        "size": "17.0064px",
+        "lineHeight": "23.809px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(182, 254, 0)"
+      },
+      {
+        "text": "Copyright © 2026. SB Tape Group Sdn Bhd",
+        "family": "Inter Tight Variable",
+        "weight": "500",
+        "size": "12.96px",
+        "lineHeight": "12.96px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(182, 254, 0)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "A B O U T",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "O U R F A M I L Y",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "N E W S",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "C O N T A C T",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "PULL ME",
+        "family": "futura-pt-condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      },
+      {
+        "text": "EXPLORE",
+        "family": "Inter Tight Variable",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 57, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      10440
+    ],
+    [
+      "rgb(182, 254, 0)",
+      172
+    ],
+    [
+      "rgb(255, 220, 19)",
+      98
+    ],
+    [
+      "rgb(1, 57, 0)",
+      67
+    ],
+    [
+      "rgb(215, 121, 26)",
+      49
+    ],
+    [
+      "rgb(22, 17, 10)",
+      23
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(182, 254, 0)",
+      5921
+    ],
+    [
+      "rgb(3, 65, 2)",
+      5035
+    ],
+    [
+      "rgb(250, 128, 5)",
+      3030
+    ],
+    [
+      "rgb(255, 123, 95)",
+      1498
+    ],
+    [
+      "rgb(247, 208, 0)",
+      1498
+    ],
+    [
+      "rgb(80, 203, 255)",
+      1498
+    ],
+    [
+      "rgb(46, 62, 172)",
+      1498
+    ],
+    [
+      "rgb(1, 57, 0)",
+      354
+    ],
+    [
+      "rgb(252, 216, 5)",
+      249
+    ],
+    [
+      "rgb(255, 255, 255)",
+      45
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --stage-bg": "#ff7e00",
+    ":root --sb-track": "#013900",
+    ":root --sb-thumb": "#b6fe00",
+    ":root --drop-ink": "#00000057",
+    ":root --path-line": "#ffffff8c",
+    ":root --tag-bg": "#fcd805",
+    ":root --tag-ink": "#16110a",
+    ":root --ink": "#16110a",
+    ":root --word-colour": "#fcd805",
+    ":root --nav-face": "#fff1a2",
+    ":root --nav-ink": "#fcd805",
+    ":root --about-bg": "#034102",
+    ":root --about-ink": "#b6fe00"
+  },
+  "headings": [
+    "H1: S T I C K B Y Y O U",
+    "H2: D I Y F A I L , M O V I N G D A Y C H A O S , S C H O O L P R O J E C T E M E R G E N C Y , L A S T - M I N U ",
+    "H2: THE CREATIVE",
+    "H2: W E ’ R E H E R E F O R T H E E V E R Y D A Y M O M E N T S .",
+    "H2: T O C R E A T E",
+    "H2: T O F I X",
+    "H2: T O P R O T E C T",
+    "H2: L E T ’ S M A K E I T S T I C K !",
+    "H2: S T I C K B Y Y O U"
+  ],
+  "navLabels": [
+    "A B O U T",
+    "O U R F A M I L Y",
+    "N E W S",
+    "C O N T A C T"
+  ],
+  "ctaLabels": [
+    "PULL ME",
+    "EXPLORE"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "392x2185",
+      "453x428",
+      "1428x750",
+      "464x464"
+    ],
+    "videos": 0,
+    "svgs": 23,
+    "images": 77
+  },
+  "url": "https://sweet-tape.com/",
+  "finalUrl": "https://sweet-tape.com/",
+  "capturedAt": "2026-12-11T09:29:42.778Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 14145,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    779,
+    1557,
+    2336,
+    3114,
+    3893,
+    4671,
+    5450,
+    6228,
+    7007,
+    7785,
+    8564,
+    9342,
+    10121,
+    10899,
+    11678,
+    12456,
+    13235
+  ],
+  "fontFiles": [
+    "https://sweet-tape.com/_next/static/media/4317bd468b03db68-s.p.2iw_c-zuq9o4-.woff2",
+    "https://use.typekit.net/af/e249d7/00000000000000007758da4c/31/l",
+    "https://use.typekit.net/af/ec3396/0000000000000000775e42a2/31/l",
+    "https://use.typekit.net/af/a04fc5/00000000000000007758da46/31/l",
+    "https://sweet-tape.com/_next/static/media/inter-tight-latin-wght-normal.1_fsb17gxmapx.woff2"
+  ]
+}

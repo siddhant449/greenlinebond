@@ -1,0 +1,328 @@
+{
+  "title": "ESR",
+  "description": "Three decades of restoring excellence and reigniting the joy of the drive.",
+  "generator": null,
+  "themeColor": "#000",
+  "lang": "en",
+  "htmlClass": "__variable_0f148b __variable_a39ca7 lenis lenis-smooth",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "family": "__bodyFont_0f148b, __bodyFont_Fallback_0f148b, helvetica, arial, sans-serif, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe"
+  },
+  "fontsByCharacters": [
+    [
+      "__bodyFont_0f148b",
+      1019
+    ],
+    [
+      "__headingFont_a39ca7",
+      255
+    ]
+  ],
+  "loadedFontFaces": [
+    "__bodyFont_0f148b 400 normal",
+    "__bodyFont_0f148b 500 normal",
+    "__headingFont_a39ca7 normal normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Exceptional is our standard",
+        "family": "__bodyFont_0f148b",
+        "weight": "500",
+        "size": "62px",
+        "lineHeight": "58.9px",
+        "letterSpacing": "-0.62px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "ESR is recognised as an official Porsche Certified Collision Centre, one of only a select ",
+        "family": "__bodyFont_0f148b",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "40px",
+        "letterSpacing": "-0.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "At ESR, we offer a complete end-to-end service experience for owners of luxury and high-pe",
+        "family": "__bodyFont_0f148b",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "40px",
+        "letterSpacing": "-0.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "CONTACT",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "1.26px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "(02) 9735 1111 ENQUIRIES@ESRBESPOKE.AU 8AM – 5PM MONDAY TO FRIDAY",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "1.26px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "ESR HQ",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "1.26px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "419-431 CANTERBURY ROAD, CAMPSIE NSW 2194 HQ@ESRBESPOKE.AU",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "1.26px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "ESR BESPOKE",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "1.26px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "SERVICES",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "1.26px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "PARTNERS",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "1.26px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ABOUT",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "1.26px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "UNMUTE",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "1.4px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "SIGN UP",
+        "family": "__headingFont_a39ca7",
+        "weight": "300",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "0.7px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      736
+    ],
+    [
+      "rgb(255, 255, 255)",
+      538
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      16889
+    ],
+    [
+      "rgb(0, 0, 0)",
+      10387
+    ],
+    [
+      "rgb(25, 25, 25)",
+      1840
+    ],
+    [
+      "rgb(124, 124, 124)",
+      95
+    ],
+    [
+      "rgb(180, 180, 180)",
+      95
+    ],
+    [
+      "rgb(68, 68, 68)",
+      95
+    ],
+    [
+      "rgb(188, 188, 188)",
+      95
+    ],
+    [
+      "rgb(62, 62, 62)",
+      95
+    ],
+    [
+      "rgb(153, 188, 214)",
+      80
+    ],
+    [
+      "rgb(7, 11, 20)",
+      80
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: Exceptional is our standard",
+    "H2: ESR is recognised as an official Porsche Certified Collision Centre, one of only a select few in Australia. Th",
+    "H2: At ESR, we offer a complete end-to-end service experience for owners of luxury and high-performance vehicles. "
+  ],
+  "navLabels": [
+    "ESR BESPOKE",
+    "SERVICES",
+    "PARTNERS",
+    "ABOUT",
+    "CONTACT",
+    "CAREERS"
+  ],
+  "ctaLabels": [
+    "UNMUTE",
+    "SIGN UP"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "276x345",
+      "276x345",
+      "276x345",
+      "276x345",
+      "276x345",
+      "1840x1000",
+      "283x283",
+      "283x283",
+      "283x283",
+      "283x283",
+      "283x283",
+      "283x283",
+      "283x283",
+      "283x283",
+      "283x283",
+      "283x283",
+      "283x283",
+      "283x283"
+    ],
+    "videos": 3,
+    "svgs": 5,
+    "images": 17
+  },
+  "url": "https://www.esrbespoke.au/",
+  "finalUrl": "https://www.esrbespoke.au/",
+  "capturedAt": "2026-12-11T19:16:03.648Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 7179,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    883,
+    1765,
+    2648,
+    3531,
+    4414,
+    5296,
+    6179
+  ],
+  "fontFiles": [
+    "https://www.esrbespoke.au/_next/static/media/e18653aa310c4642-s.p.woff2",
+    "https://www.esrbespoke.au/_next/static/media/2e325ac31a69599d-s.p.woff2",
+    "https://www.esrbespoke.au/_next/static/media/8502d5c4d62e96aa-s.p.woff2",
+    "https://www.esrbespoke.au/_next/static/media/e0ac8fe0d2c1027e-s.p.woff2",
+    "https://www.esrbespoke.au/_next/static/media/5ff020520c816464-s.p.woff2"
+  ]
+}

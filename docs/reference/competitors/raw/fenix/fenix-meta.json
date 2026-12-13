@@ -1,0 +1,526 @@
+{
+  "title": "FENIX materials and solutions for interior design",
+  "description": "Award winning material for interiors: FENIX provides matt and soft-touch innovative materials for horizontal and vertical design applications",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(33, 37, 41)",
+    "family": "\"Open Sans\", Arial, Helvetica, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "sans-serif",
+      6746
+    ],
+    [
+      "Open Sans",
+      2789
+    ],
+    [
+      "Avenir Next LT W01 Demi",
+      117
+    ],
+    [
+      "Avenir Next LT W01 Medium",
+      106
+    ],
+    [
+      "Albertina MT W01 Regular",
+      99
+    ],
+    [
+      "Avenir Next LT W01 Bold",
+      78
+    ],
+    [
+      "Avenir Next LT W01 Regular",
+      25
+    ]
+  ],
+  "loadedFontFaces": [
+    "Open Sans 400 normal",
+    "Open Sans 600 normal",
+    "Albertina MT W01 Regular normal normal",
+    "Avenir Next LT W01 Medium normal normal",
+    "Avenir Next LT W01 Demi normal normal",
+    "Avenir Next LT W01 Bold normal normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "FENIX INNOVATIVE MATERIALS FOR Interior Design",
+        "family": "Albertina MT W01 Regular",
+        "weight": "500",
+        "size": "55px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "IN THE SPOTLIGHT, without glare",
+        "family": "Albertina MT W01 Regular",
+        "weight": "500",
+        "size": "45px",
+        "lineHeight": "45px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "FENIX materials",
+        "family": "Albertina MT W01 Regular",
+        "weight": "500",
+        "size": "45px",
+        "lineHeight": "45px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "FENIX INTEGRATED SOLUTIONS FOR interior design",
+        "family": "Albertina MT W01 Regular",
+        "weight": "500",
+        "size": "45px",
+        "lineHeight": "45px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "GIVE FENIX TO YOUR applications",
+        "family": "Albertina MT W01 Regular",
+        "weight": "500",
+        "size": "45px",
+        "lineHeight": "45px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "News",
+        "family": "Albertina MT W01 Regular",
+        "weight": "500",
+        "size": "45px",
+        "lineHeight": "54px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Kitchen sinks",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "20px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "Washbasins",
+        "family": "Open Sans",
+        "weight": "600",
+        "size": "20px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "FENIX® are the innovative materials created for interior design by Arpa Industriale in 201",
+        "family": "Open Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "Introduced in 2013, FENIX® are the innovative materials created for interior design by Arp",
+        "family": "Open Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "X-KIN® is a flexible covering created for walls and conceived to make in-depth, relaxing a",
+        "family": "Open Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "MATERIALISING Sustainability",
+        "family": "Albertina MT W01 Regular",
+        "weight": "400",
+        "size": "34px",
+        "lineHeight": "34px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Products",
+        "family": "Avenir Next LT W01 Medium",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Inspiration",
+        "family": "Avenir Next LT W01 Medium",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "About",
+        "family": "Avenir Next LT W01 Medium",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Sustainability",
+        "family": "Avenir Next LT W01 Medium",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Products",
+        "family": "Avenir Next LT W01 Medium",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Inspiration",
+        "family": "Avenir Next LT W01 Medium",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "About",
+        "family": "Avenir Next LT W01 Medium",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Sustainability",
+        "family": "Avenir Next LT W01 Medium",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(107, 103, 107)",
+      6469
+    ],
+    [
+      "rgb(33, 37, 41)",
+      2110
+    ],
+    [
+      "rgb(255, 255, 255)",
+      860
+    ],
+    [
+      "rgb(0, 0, 0)",
+      280
+    ],
+    [
+      "rgb(29, 59, 72)",
+      210
+    ],
+    [
+      "rgb(51, 51, 51)",
+      18
+    ],
+    [
+      "rgb(13, 110, 253)",
+      13
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(93, 122, 104)",
+      1152
+    ],
+    [
+      "rgb(48, 59, 71)",
+      985
+    ],
+    [
+      "rgb(235, 234, 234)",
+      824
+    ],
+    [
+      "rgb(95, 124, 107)",
+      776
+    ],
+    [
+      "rgb(255, 255, 255)",
+      206
+    ],
+    [
+      "rgb(0, 0, 0)",
+      104
+    ],
+    [
+      "rgb(88, 213, 213)",
+      10
+    ]
+  ],
+  "cssColorVariables": {
+    ":root, [data-bs-theme=\"light\"] --bs-blue": "#0d6efd",
+    ":root, [data-bs-theme=\"light\"] --bs-indigo": "#6610f2",
+    ":root, [data-bs-theme=\"light\"] --bs-purple": "#6f42c1",
+    ":root, [data-bs-theme=\"light\"] --bs-pink": "#d63384",
+    ":root, [data-bs-theme=\"light\"] --bs-red": "#dc3545",
+    ":root, [data-bs-theme=\"light\"] --bs-orange": "#fd7e14",
+    ":root, [data-bs-theme=\"light\"] --bs-yellow": "#ffc107",
+    ":root, [data-bs-theme=\"light\"] --bs-green": "#198754",
+    ":root, [data-bs-theme=\"light\"] --bs-teal": "#20c997",
+    ":root, [data-bs-theme=\"light\"] --bs-cyan": "#0dcaf0",
+    ":root, [data-bs-theme=\"light\"] --bs-black": "#000",
+    ":root, [data-bs-theme=\"light\"] --bs-white": "#fff",
+    ":root, [data-bs-theme=\"light\"] --bs-gray": "#6c757d",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-dark": "#343a40",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-100": "#f8f9fa",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-200": "#e9ecef",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-300": "#dee2e6",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-400": "#ced4da",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-500": "#adb5bd",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-600": "#6c757d",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-700": "#495057",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-800": "#343a40",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-900": "#212529",
+    ":root, [data-bs-theme=\"light\"] --bs-primary": "#0d6efd",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary": "#6c757d",
+    ":root, [data-bs-theme=\"light\"] --bs-success": "#198754",
+    ":root, [data-bs-theme=\"light\"] --bs-info": "#0dcaf0",
+    ":root, [data-bs-theme=\"light\"] --bs-warning": "#ffc107",
+    ":root, [data-bs-theme=\"light\"] --bs-danger": "#dc3545",
+    ":root, [data-bs-theme=\"light\"] --bs-light": "#f8f9fa",
+    ":root, [data-bs-theme=\"light\"] --bs-dark": "#212529",
+    ":root, [data-bs-theme=\"light\"] --bs-primary-text-emphasis": "#052c65",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-text-emphasis": "#2b2f32",
+    ":root, [data-bs-theme=\"light\"] --bs-success-text-emphasis": "#0a3622",
+    ":root, [data-bs-theme=\"light\"] --bs-info-text-emphasis": "#055160",
+    ":root, [data-bs-theme=\"light\"] --bs-warning-text-emphasis": "#664d03",
+    ":root, [data-bs-theme=\"light\"] --bs-danger-text-emphasis": "#58151c",
+    ":root, [data-bs-theme=\"light\"] --bs-light-text-emphasis": "#495057",
+    ":root, [data-bs-theme=\"light\"] --bs-dark-text-emphasis": "#495057",
+    ":root, [data-bs-theme=\"light\"] --bs-primary-bg-subtle": "#cfe2ff",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-bg-subtle": "#e2e3e5",
+    ":root, [data-bs-theme=\"light\"] --bs-success-bg-subtle": "#d1e7dd",
+    ":root, [data-bs-theme=\"light\"] --bs-info-bg-subtle": "#cff4fc",
+    ":root, [data-bs-theme=\"light\"] --bs-warning-bg-subtle": "#fff3cd",
+    ":root, [data-bs-theme=\"light\"] --bs-danger-bg-subtle": "#f8d7da",
+    ":root, [data-bs-theme=\"light\"] --bs-light-bg-subtle": "#fcfcfd",
+    ":root, [data-bs-theme=\"light\"] --bs-dark-bg-subtle": "#ced4da",
+    ":root, [data-bs-theme=\"light\"] --bs-primary-border-subtle": "#9ec5fe",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-border-subtle": "#c4c8cb",
+    ":root, [data-bs-theme=\"light\"] --bs-success-border-subtle": "#a3cfbb",
+    ":root, [data-bs-theme=\"light\"] --bs-info-border-subtle": "#9eeaf9",
+    ":root, [data-bs-theme=\"light\"] --bs-warning-border-subtle": "#ffe69c",
+    ":root, [data-bs-theme=\"light\"] --bs-danger-border-subtle": "#f1aeb5",
+    ":root, [data-bs-theme=\"light\"] --bs-light-border-subtle": "#e9ecef",
+    ":root, [data-bs-theme=\"light\"] --bs-dark-border-subtle": "#adb5bd",
+    ":root, [data-bs-theme=\"light\"] --bs-gradient": "linear-gradient(180deg,hsla(0,0%,100%,.15),hsla(0,0%,100%,0))",
+    ":root, [data-bs-theme=\"light\"] --bs-body-color": "#212529",
+    ":root, [data-bs-theme=\"light\"] --bs-body-bg": "#fff",
+    ":root, [data-bs-theme=\"light\"] --bs-emphasis-color": "#000",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-color": "rgba(33,37,41,.75)",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-bg": "#e9ecef",
+    ":root, [data-bs-theme=\"light\"] --bs-tertiary-color": "rgba(33,37,41,.5)",
+    ":root, [data-bs-theme=\"light\"] --bs-tertiary-bg": "#f8f9fa",
+    ":root, [data-bs-theme=\"light\"] --bs-link-color": "#0d6efd",
+    ":root, [data-bs-theme=\"light\"] --bs-link-hover-color": "#0a58ca",
+    ":root, [data-bs-theme=\"light\"] --bs-code-color": "#d63384",
+    ":root, [data-bs-theme=\"light\"] --bs-highlight-color": "#212529",
+    ":root, [data-bs-theme=\"light\"] --bs-highlight-bg": "#fff3cd",
+    ":root, [data-bs-theme=\"light\"] --bs-border-color": "#dee2e6",
+    ":root, [data-bs-theme=\"light\"] --bs-border-color-translucent": "rgba(0,0,0,.175)",
+    ":root, [data-bs-theme=\"light\"] --bs-box-shadow": "0 0.5rem 1rem rgba(0,0,0,.15)",
+    ":root, [data-bs-theme=\"light\"] --bs-box-shadow-sm": "0 0.125rem 0.25rem rgba(0,0,0,.075)",
+    ":root, [data-bs-theme=\"light\"] --bs-box-shadow-lg": "0 1rem 3rem rgba(0,0,0,.175)",
+    ":root, [data-bs-theme=\"light\"] --bs-box-shadow-inset": "inset 0 1px 2px rgba(0,0,0,.075)",
+    ":root, [data-bs-theme=\"light\"] --bs-focus-ring-color": "rgba(13,110,253,.25)",
+    ":root, [data-bs-theme=\"light\"] --bs-form-valid-color": "#198754",
+    ":root, [data-bs-theme=\"light\"] --bs-form-valid-border-color": "#198754",
+    ":root, [data-bs-theme=\"light\"] --bs-form-invalid-color": "#dc3545",
+    ":root, [data-bs-theme=\"light\"] --bs-form-invalid-border-color": "#dc3545",
+    ":root, [data-bs-theme=\"light\"] --bs-carousel-indicator-active-bg": "#fff",
+    ":root, [data-bs-theme=\"light\"] --bs-carousel-caption-color": "#fff",
+    ":root --main": "#58d5d5",
+    ":root --swiper-pagination-color": "#000",
+    ":root --swiper-theme-color": "#007aff",
+    ":root --rt-color-white": "#fff",
+    ":root --rt-color-dark": "#222",
+    ":root --rt-color-success": "#8dc572",
+    ":root --rt-color-error": "#be6464",
+    ":root --rt-color-warning": "#f0ad4e",
+    ":root --rt-color-info": "#337ab7"
+  },
+  "headings": [
+    "H1: FENIX INNOVATIVE MATERIALS FOR Interior Design",
+    "H2: IN THE SPOTLIGHT, without glare",
+    "H2: FENIX materials",
+    "H2: FENIX INTEGRATED SOLUTIONS FOR interior design",
+    "H2: GIVE FENIX TO YOUR applications",
+    "H2: News"
+  ],
+  "navLabels": [
+    "Products",
+    "Inspiration",
+    "About",
+    "Sustainability",
+    "Newsroom",
+    "Support",
+    "Get in touch",
+    "Global/English"
+  ],
+  "ctaLabels": [
+    "Products",
+    "Inspiration",
+    "About",
+    "Sustainability",
+    "Newsroom",
+    "Support",
+    "Get in touch",
+    "Facebook",
+    "X",
+    "Linkedin",
+    "E-mail",
+    "Pinterest",
+    "ORDER FREE SAMPLES"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 13,
+    "images": 56
+  },
+  "url": "https://www.fenixforinteriors.com/en",
+  "finalUrl": "https://www.fenixforinteriors.com/en",
+  "capturedAt": "2026-12-11T09:50:34.798Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 6272,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    699,
+    1479,
+    2219,
+    2959,
+    3699,
+    4605,
+    5372
+  ],
+  "fontFiles": [
+    "https://www.fenixforinteriors.com/_next/static/media/f5d4f93b-454a-43e0-9ae8-7f1271b5c0fd.a03201f6.woff2",
+    "https://www.fenixforinteriors.com/_next/static/media/open-sans-latin-600-normal.4840173a.woff2",
+    "https://www.fenixforinteriors.com/_next/static/media/open-sans-latin-400-normal.b5db02f0.woff2",
+    "https://www.fenixforinteriors.com/_next/static/media/b56355b0-7729-42a7-9f65-62c7211d078c.b2fd3520.woff2",
+    "https://www.fenixforinteriors.com/_next/static/media/8ee7fef1-fe52-4659-8360-fe621bee223f.26b74c56.woff2",
+    "https://www.fenixforinteriors.com/_next/static/media/6afe4676-059a-4aa8-b891-29856bbcba22.ceb07261.woff2"
+  ]
+}

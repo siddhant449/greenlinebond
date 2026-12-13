@@ -1,0 +1,472 @@
+{
+  "title": "Lantern | Purchasing AI for Distributors",
+  "description": "Lantern uses cutting-edge machine learning to guide what, when, and how distributors buy.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(252, 246, 237)",
+    "color": "rgb(27, 25, 23)",
+    "family": "\"Suisse Intl\", \"Helvetica Neue\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Suisse Intl",
+      9634
+    ],
+    [
+      "Switzer",
+      2389
+    ],
+    [
+      "Roobert Mono",
+      1039
+    ]
+  ],
+  "loadedFontFaces": [
+    "Switzer 500 normal",
+    "Suisse Intl 400 normal",
+    "Suisse Intl 500 normal",
+    "Suisse Intl 700 normal",
+    "Roobert Mono 500 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Purchasing AI for Distributors",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "42px",
+        "lineHeight": "44.1px",
+        "letterSpacing": "-1.68px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Purchasing at a distributor is one of the hardest jobs in the business",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "31px",
+        "lineHeight": "32.55px",
+        "letterSpacing": "-1.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Forecasting, stocking, and purchasing in one workflow.",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "31px",
+        "lineHeight": "32.55px",
+        "letterSpacing": "-1.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "A custom machine learning model for every distributor.",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "30px",
+        "lineHeight": "31.5px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Why distributors choose Lantern",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "31px",
+        "lineHeight": "32.55px",
+        "letterSpacing": "-1.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "See the impact before you commit",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "31px",
+        "lineHeight": "32.55px",
+        "letterSpacing": "-1.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Your ERP. A smarter way to buy.",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "31px",
+        "lineHeight": "32.55px",
+        "letterSpacing": "-1.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "More decisions than hours",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "-0.64px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Supporting HVAC/R, Industrial, Electrical, Plumbing, and more.",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "29px",
+        "lineHeight": "30.45px",
+        "letterSpacing": "-1.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Book a demo →",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "21px",
+        "lineHeight": "22.05px",
+        "letterSpacing": "-0.84px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Free proof of concept →",
+        "family": "Switzer",
+        "weight": "500",
+        "size": "21px",
+        "lineHeight": "22.05px",
+        "letterSpacing": "-0.84px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Lantern guides what, when, and how much you buy so you never stock out and never overbuy.",
+        "family": "Suisse Intl",
+        "weight": "400",
+        "size": "17px",
+        "lineHeight": "22.1px",
+        "letterSpacing": "-0.34px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(111, 106, 101)"
+      },
+      {
+        "text": "THE PROBLEM",
+        "family": "Roobert Mono",
+        "weight": "500",
+        "size": "11px",
+        "lineHeight": "11px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 102, 157)"
+      },
+      {
+        "text": "HOW LANTERN WORKS",
+        "family": "Roobert Mono",
+        "weight": "500",
+        "size": "11px",
+        "lineHeight": "11px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 102, 157)"
+      },
+      {
+        "text": "Lantern turns your data into forecasts, stocking levels, and ready-made orders that your b",
+        "family": "Suisse Intl",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(111, 106, 101)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Team",
+        "family": "Suisse Intl",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16.9px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Blog",
+        "family": "Suisse Intl",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16.9px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Careers",
+        "family": "Suisse Intl",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16.9px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Book a demo",
+        "family": "Suisse Intl",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16.9px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Book a demo",
+        "family": "Suisse Intl",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16.9px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      },
+      {
+        "text": "Book a demo",
+        "family": "Suisse Intl",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Decisions",
+        "family": "Suisse Intl",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Changes",
+        "family": "Suisse Intl",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(27, 25, 23)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(27, 25, 23)",
+      8145
+    ],
+    [
+      "rgb(111, 106, 101)",
+      3559
+    ],
+    [
+      "rgb(0, 102, 157)",
+      887
+    ],
+    [
+      "rgb(255, 255, 255)",
+      294
+    ],
+    [
+      "rgb(252, 246, 237)",
+      177
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(245, 240, 235)",
+      1344
+    ],
+    [
+      "rgb(255, 224, 190)",
+      774
+    ],
+    [
+      "rgb(175, 230, 255)",
+      516
+    ],
+    [
+      "rgb(234, 196, 158)",
+      196
+    ],
+    [
+      "rgb(255, 207, 153)",
+      195
+    ],
+    [
+      "rgb(23, 61, 76)",
+      195
+    ],
+    [
+      "rgb(239, 235, 227)",
+      124
+    ],
+    [
+      "rgb(252, 246, 237)",
+      72
+    ],
+    [
+      "rgb(27, 25, 23)",
+      63
+    ],
+    [
+      "rgb(240, 233, 226)",
+      63
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --home-bg": "#fcf6ed",
+    ":root --home-panel": "#f5f0eb",
+    ":root --home-line": "#e7e0d9",
+    ":root --home-ink": "#1b1917",
+    ":root --home-muted": "#6f6a65",
+    ":root --home-blue": "#00b0ff",
+    ":root --home-blue-text": "#00669d",
+    ":root --home-blue-wash": "#e3f5fd",
+    ":root --home-peach": "#ffe0be"
+  },
+  "headings": [
+    "H1: Purchasing AI for Distributors",
+    "H2: Purchasing at a distributor is one of the hardest jobs in the business",
+    "H2: Forecasting, stocking, and purchasing in one workflow.",
+    "H2: A custom machine learning model for every distributor.",
+    "H2: Different demand. Different forecasts.",
+    "H2: Order before delays become shortages.",
+    "H2: One-click purchase orders. Ready-to-go transfers.",
+    "H2: Built for the way your network operates.",
+    "H2: Why distributors choose Lantern",
+    "H2: See the impact before you commit",
+    "H2: Your ERP. A smarter way to buy.",
+    "H2: The people behind Lantern",
+    "H2: Our advisors",
+    "H2: Lantern is a proud member of",
+    "H2: Be the distributor your customers count on"
+  ],
+  "navLabels": [
+    "Team",
+    "Blog",
+    "Careers",
+    "Book a demo",
+    "Models",
+    "Demand",
+    "Lead time",
+    "Orders",
+    "Network"
+  ],
+  "ctaLabels": [
+    "Book a demo",
+    "Decisions",
+    "Changes",
+    "Tools",
+    "Problem"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 6,
+    "svgs": 40,
+    "images": 128
+  },
+  "url": "https://www.lanternhq.com/",
+  "finalUrl": "https://www.lanternhq.com/",
+  "capturedAt": "2026-12-11T09:41:48.827Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 10238,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    723,
+    1445,
+    2168,
+    2890,
+    3613,
+    4336,
+    5058,
+    5781,
+    6504,
+    7226,
+    7949,
+    8671,
+    9394
+  ],
+  "fontFiles": [
+    "https://gcd5wcd5pjkhdm2f.public.blob.vercel-storage.com/homepage/fonts/switzer-medium.2ea341e35c0d.woff2",
+    "https://gcd5wcd5pjkhdm2f.public.blob.vercel-storage.com/homepage/fonts/a8f9b3cd3068/SuisseIntl-Bold-latin.woff2",
+    "https://gcd5wcd5pjkhdm2f.public.blob.vercel-storage.com/homepage/fonts/65d8a308640b/SuisseIntl-Regular-latin.woff2",
+    "https://gcd5wcd5pjkhdm2f.public.blob.vercel-storage.com/homepage/fonts/e9d9c45e773f/RoobertMono-Medium.woff2",
+    "https://gcd5wcd5pjkhdm2f.public.blob.vercel-storage.com/homepage/fonts/13eb52321058/SuisseIntl-Medium-latin.woff2"
+  ]
+}

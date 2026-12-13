@@ -1,0 +1,569 @@
+{
+  "title": "Turn data into clinical actions with Keikku AI",
+  "description": "Scribe, Reference Plus, Clinical Summaries and Telemedicine on one clinical AI platform. Clinical documentation, medical coding and decision support. Free to start.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(250, 248, 245)",
+    "color": "rgb(10, 17, 23)",
+    "family": "Aeonik, \"Aeonik Fallback\", ui-sans-serif, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Aeonik",
+      7160
+    ]
+  ],
+  "loadedFontFaces": [
+    "Aeonik Fallback 500 900 normal",
+    "Aeonik 400 normal",
+    "Aeonik 500 normal",
+    "Aeonik 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Turn data conversations codes questions records video visits into clinical actions.",
+        "family": "Aeonik",
+        "weight": "500",
+        "size": "72px",
+        "lineHeight": "72px",
+        "letterSpacing": "-3.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 17, 23)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Certified for clinical work. Used by thousands of clinicians",
+        "family": "Aeonik",
+        "weight": "500",
+        "size": "38.64px",
+        "lineHeight": "48.3px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 17, 23)"
+      },
+      {
+        "text": "See how it works.",
+        "family": "Aeonik",
+        "weight": "500",
+        "size": "38.64px",
+        "lineHeight": "48.3px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 241, 236)"
+      },
+      {
+        "text": "Ask your next clinical question.",
+        "family": "Aeonik",
+        "weight": "500",
+        "size": "38.64px",
+        "lineHeight": "39.4128px",
+        "letterSpacing": "-1.1592px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 20)"
+      },
+      {
+        "text": "Knows the patient. Answers the question. Writes the letter",
+        "family": "Aeonik",
+        "weight": "500",
+        "size": "38.64px",
+        "lineHeight": "39.4128px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 17, 23)"
+      },
+      {
+        "text": "Notes and codes, written while you listen.",
+        "family": "Aeonik",
+        "weight": "500",
+        "size": "38.64px",
+        "lineHeight": "39.4128px",
+        "letterSpacing": "-1.1592px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 241, 236)"
+      },
+      {
+        "text": "What doctors are saying",
+        "family": "Aeonik",
+        "weight": "500",
+        "size": "38.64px",
+        "lineHeight": "39.4128px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 17, 23)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Is it really free?",
+        "family": "Aeonik",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 17, 23)"
+      },
+      {
+        "text": "Does Keikku support clinical decisions?",
+        "family": "Aeonik",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 17, 23)"
+      },
+      {
+        "text": "Does it work with my EHR?",
+        "family": "Aeonik",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 17, 23)"
+      },
+      {
+        "text": "Can I cancel anytime?",
+        "family": "Aeonik",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 17, 23)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Keikku launches Reference 2.0 Clinical and Academic to bring higher precision to clinical ",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "HIPAA",
+        "family": "Aeonik",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "-0.15px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(94, 104, 115)"
+      },
+      {
+        "text": "US health data privacy",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(74, 85, 96)"
+      },
+      {
+        "text": "GDPR",
+        "family": "Aeonik",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "-0.15px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(94, 104, 115)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Clinicians",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(10, 17, 23)"
+      },
+      {
+        "text": "Trainees",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 248, 245)"
+      },
+      {
+        "text": "Enterprise",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 248, 245)"
+      },
+      {
+        "text": "Sign in",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.8571px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 248, 245)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Menu",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 248, 245)"
+      },
+      {
+        "text": "Medications",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 20)"
+      },
+      {
+        "text": "Diagnosis",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(107, 102, 96)"
+      },
+      {
+        "text": "Guidelines",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(107, 102, 96)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(74, 85, 96)",
+      2005
+    ],
+    [
+      "rgb(10, 17, 23)",
+      1642
+    ],
+    [
+      "rgb(154, 166, 178)",
+      1391
+    ],
+    [
+      "rgb(250, 248, 245)",
+      427
+    ],
+    [
+      "rgb(231, 235, 239)",
+      341
+    ],
+    [
+      "rgb(42, 51, 60)",
+      314
+    ],
+    [
+      "rgb(243, 241, 236)",
+      294
+    ],
+    [
+      "rgb(20, 20, 20)",
+      230
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(10, 17, 23)",
+      27549
+    ],
+    [
+      "rgb(250, 248, 245)",
+      10593
+    ],
+    [
+      "rgb(17, 27, 36)",
+      1566
+    ],
+    [
+      "oklch(1 0 0)",
+      1110
+    ],
+    [
+      "rgb(255, 255, 255)",
+      920
+    ],
+    [
+      "rgb(17, 19, 22)",
+      555
+    ],
+    [
+      "rgb(20, 24, 29)",
+      443
+    ],
+    [
+      "rgb(127, 182, 255)",
+      194
+    ],
+    [
+      "rgb(127, 227, 255)",
+      179
+    ],
+    [
+      "rgb(169, 156, 255)",
+      170
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --qr-paper": "#fff",
+    ":root --qr-ink": "#000",
+    ":root --menu-background": "#efebe5",
+    ":root --menu-muted": "#6b6660",
+    ":root --menu-number": "#8c857b",
+    ":root --menu-action": "#6098f8",
+    ":root --menu-action-foreground": "#fff",
+    ":root --nav-dark-border": "inset 0 0 0 1px #faf8f52e",
+    ":root --menu-ask-border": "#faf8f540",
+    ":root --menu-peek-shadow": "drop-shadow(0 10px 12px #141e3c2e)",
+    ":root --menu-peek-tap-shadow": "drop-shadow(0 14px 16px #141e3c4d)",
+    ":root --blog-background": "#0a1117",
+    ":root --blog-foreground": "#fff",
+    ":root --blog-supporting": "#ffffffd6",
+    ":root --blog-overlay-desktop": "linear-gradient(90deg,#1b2433 0%,#606771 50%,#9a9ea5 100%)",
+    ":root --blog-overlay-phone": "linear-gradient(180deg,#787e88 0%,#3c4450 55%,#161e2c 100%)",
+    ":root --scribe-fringe": "oklch(82% .1 230)",
+    ":root --scribe-ready-bg": "oklch(96% .025 155)",
+    ":root --scribe-ready-ink": "oklch(49% .09 153)",
+    ":root --announcement-background": "#000",
+    ":root --announcement-foreground": "#fff",
+    ":root --cream": "#faf8f5",
+    ":root --ink": "#0a1117",
+    ":root --ink-card": "#111b24",
+    ":root --frame": "#efebe4",
+    ":root --frame-warm": "#f3efe8",
+    ":root --divider": "#ddd5c9",
+    ":root --ink-muted": "#9aa6b2",
+    ":root --ink-line": "#22303d",
+    ":root --logo-grey": "#5e6873",
+    ":root --accent-dark": "#4d9bff",
+    ":root --background": "#faf8f5",
+    ":root --foreground": "#0a1117",
+    ":root --card": "oklch(100% 0 0)",
+    ":root --card-foreground": "oklch(12.9% .042 264.695)",
+    ":root --popover": "oklch(100% 0 0)",
+    ":root --popover-foreground": "oklch(12.9% .042 264.695)",
+    ":root --primary": "oklch(20.8% .042 265.755)",
+    ":root --primary-foreground": "oklch(98.4% .003 247.858)",
+    ":root --secondary": "oklch(96.8% .007 247.896)",
+    ":root --secondary-foreground": "oklch(20.8% .042 265.755)",
+    ":root --muted": "oklch(96.8% .007 247.896)",
+    ":root --muted-foreground": "#4a5560",
+    ":root --accent": "#1f6fe0",
+    ":root --accent-foreground": "oklch(20.8% .042 265.755)",
+    ":root --destructive": "oklch(57.7% .245 27.325)",
+    ":root --destructive-foreground": "oklch(98.4% .003 247.858)",
+    ":root --border": "oklch(92.9% .013 255.508)",
+    ":root --input": "oklch(92.9% .013 255.508)",
+    ":root --ring": "oklch(70.4% .04 256.788)",
+    ":root --chart-1": "oklch(64.6% .222 41.116)",
+    ":root --chart-2": "oklch(60% .118 184.704)",
+    ":root --chart-3": "oklch(39.8% .07 227.392)",
+    ":root --chart-4": "oklch(82.8% .189 84.429)",
+    ":root --chart-5": "oklch(76.9% .188 70.08)",
+    ":root --sidebar": "oklch(98.4% .003 247.858)",
+    ":root --sidebar-foreground": "oklch(12.9% .042 264.695)",
+    ":root --sidebar-primary": "oklch(20.8% .042 265.755)",
+    ":root --sidebar-primary-foreground": "oklch(98.4% .003 247.858)",
+    ":root --sidebar-accent": "oklch(96.8% .007 247.896)",
+    ":root --sidebar-accent-foreground": "oklch(20.8% .042 265.755)",
+    ":root --sidebar-border": "oklch(92.9% .013 255.508)",
+    ":root --sidebar-ring": "oklch(70.4% .04 256.788)",
+    ".dark --background": "oklch(12.9% .042 264.695)",
+    ".dark --foreground": "oklch(98.4% .003 247.858)",
+    ".dark --card": "oklch(20.8% .042 265.755)",
+    ".dark --card-foreground": "oklch(98.4% .003 247.858)",
+    ".dark --popover": "oklch(20.8% .042 265.755)",
+    ".dark --popover-foreground": "oklch(98.4% .003 247.858)",
+    ".dark --primary": "oklch(92.9% .013 255.508)",
+    ".dark --primary-foreground": "oklch(20.8% .042 265.755)",
+    ".dark --secondary": "oklch(27.9% .041 260.031)",
+    ".dark --secondary-foreground": "oklch(98.4% .003 247.858)",
+    ".dark --muted": "oklch(27.9% .041 260.031)",
+    ".dark --muted-foreground": "oklch(70.4% .04 256.788)",
+    ".dark --accent": "oklch(27.9% .041 260.031)",
+    ".dark --accent-foreground": "oklch(98.4% .003 247.858)",
+    ".dark --destructive": "oklch(70.4% .191 22.216)",
+    ".dark --destructive-foreground": "oklch(98.4% .003 247.858)",
+    ".dark --border": "oklch(100% 0 0/.1)",
+    ".dark --input": "oklch(100% 0 0/.15)",
+    ".dark --ring": "oklch(55.1% .027 264.364)",
+    ".dark --chart-1": "oklch(48.8% .243 264.376)",
+    ".dark --chart-2": "oklch(69.6% .17 162.48)",
+    ".dark --chart-3": "oklch(76.9% .188 70.08)",
+    ".dark --chart-4": "oklch(62.7% .265 303.9)",
+    ".dark --chart-5": "oklch(64.5% .246 16.439)",
+    ".dark --sidebar": "oklch(20.8% .042 265.755)",
+    ".dark --sidebar-foreground": "oklch(98.4% .003 247.858)",
+    ".dark --sidebar-primary": "oklch(48.8% .243 264.376)"
+  },
+  "headings": [
+    "H1: Turn data conversations codes questions records video visits into clinical actions.",
+    "H2: Certified for clinical work. Used by thousands of clinicians",
+    "H2: See how it works.",
+    "H2: Ask your next clinical question.",
+    "H2: Knows the patient. Answers the question. Writes the letter",
+    "H2: Notes and codes, written while you listen.",
+    "H2: What doctors are saying",
+    "H2: Start free. Go further with Pro",
+    "H2: Free",
+    "H2: Clinician Pro",
+    "H2: Enterprise",
+    "H2: The latest in research and product",
+    "H2: Cases, tips and the people behind Keikku",
+    "H2: Frequently Asked Questions"
+  ],
+  "navLabels": [
+    "Clinicians",
+    "Trainees",
+    "Enterprise",
+    "Sign in"
+  ],
+  "ctaLabels": [
+    "Menu",
+    "Start free",
+    "Medications",
+    "Diagnosis",
+    "Guidelines",
+    "Documentation",
+    "The note",
+    "Ask a question",
+    "Referral letter",
+    "Clinical summary",
+    "Telemedicine",
+    "Desktop",
+    "App",
+    "Learn more about Scribe",
+    "Monthly",
+    "Annual"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 11,
+    "svgs": 86,
+    "images": 49
+  },
+  "url": "https://keikku.health/",
+  "finalUrl": "https://keikku.health/",
+  "capturedAt": "2026-12-11T09:54:10.516Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 14485,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    591,
+    1181,
+    1772,
+    2363,
+    2953,
+    3544,
+    4135,
+    4725,
+    5316,
+    5907,
+    6497,
+    7088,
+    7678,
+    8269,
+    8860,
+    9450,
+    10041,
+    10632,
+    11222,
+    11813,
+    12404,
+    12994,
+    13585
+  ],
+  "fontFiles": [
+    "https://keikku.health/__l5e/assets-v1/33321513-8414-4b99-90bf-ac7201303a58/Aeonik-Regular.ttf",
+    "https://keikku.health/__l5e/assets-v1/111d4c75-2817-4e58-8d8c-2c237b9a49cc/Aeonik-Medium.ttf",
+    "https://keikku.health/__l5e/assets-v1/f0c71737-fac1-4b4a-81f4-8735f2b8e5eb/Aeonik-Bold.ttf"
+  ]
+}

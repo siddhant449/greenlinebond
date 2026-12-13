@@ -1,0 +1,540 @@
+{
+  "title": "Lilac | Direct lithium extraction technology for any brine, anywhere.",
+  "description": "Lilac is a direct lithium extraction (DLE) technology provider with comercially-ready ion exchange solutions for faster, cleaner, and cheaper lithium…",
+  "generator": "SEOmatic",
+  "themeColor": null,
+  "lang": "en-US",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(224, 227, 229)",
+    "color": "rgb(38, 38, 46)",
+    "family": "Roobert, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  "fontsByCharacters": [
+    [
+      "Roobert",
+      11804
+    ]
+  ],
+  "loadedFontFaces": [
+    "Roobert 300 normal",
+    "Roobert 400 normal",
+    "Roobert 400 italic",
+    "Roobert 500 normal",
+    "Roobert 600 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Lilac Solutions",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Lithium extraction technology for any brine, anywhere.",
+        "family": "Roobert",
+        "weight": "600",
+        "size": "74.7181px",
+        "lineHeight": "72.4765px",
+        "letterSpacing": "-0.747181px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "● TECHNOLOGY",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "13.9765px",
+        "lineHeight": "18.1694px",
+        "letterSpacing": "0.139765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "● OUR RESULTS",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "13.9765px",
+        "lineHeight": "18.1694px",
+        "letterSpacing": "0.139765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "● FEATURED PROJECT",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "13.9765px",
+        "lineHeight": "18.1694px",
+        "letterSpacing": "0.139765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "● SELECT PROJECTS",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "13.9765px",
+        "lineHeight": "18.1694px",
+        "letterSpacing": "0.139765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "● OUR APPROACH",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "13.9765px",
+        "lineHeight": "18.1694px",
+        "letterSpacing": "0.139765px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Project Elk",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "51.277px",
+        "lineHeight": "56.4047px",
+        "letterSpacing": "-1.02554px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Cornish Lithium Field Pilot",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "29.2702px",
+        "lineHeight": "32.1973px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Geo Dipa Field Pilot",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "29.2702px",
+        "lineHeight": "32.1973px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Field Pilot TBA",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "29.2702px",
+        "lineHeight": "32.1973px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Made for the electric now.",
+        "family": "Roobert",
+        "weight": "600",
+        "size": "35.2642px",
+        "lineHeight": "38.7906px",
+        "letterSpacing": "0.352642px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "Lilac is a leading technology provider of commercially ready ion exchange (IX) solutions t",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "24.308px",
+        "lineHeight": "34.0312px",
+        "letterSpacing": "0.24308px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "Our unique materials, engineering, and partnership approach uniquely position us to design",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "24.308px",
+        "lineHeight": "34.0312px",
+        "letterSpacing": "0.24308px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "IX technology that actually works.",
+        "family": "Roobert",
+        "weight": "600",
+        "size": "35.2642px",
+        "lineHeight": "38.7906px",
+        "letterSpacing": "0.352642px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Skip to content",
+        "family": "Roobert",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "Home",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "16.7976px",
+        "lineHeight": "16.7976px",
+        "letterSpacing": "0.167976px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "Technology",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "16.7976px",
+        "lineHeight": "16.7976px",
+        "letterSpacing": "0.167976px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "Project Elk",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "16.7976px",
+        "lineHeight": "16.7976px",
+        "letterSpacing": "0.167976px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Pause Background Video",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "13.9765px",
+        "lineHeight": "13.9765px",
+        "letterSpacing": "0.139765px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Download now",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "20.2px",
+        "lineHeight": "28.28px",
+        "letterSpacing": "0.202px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "Subscribe",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "13.9765px",
+        "lineHeight": "13.9765px",
+        "letterSpacing": "0.139765px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      },
+      {
+        "text": "Submit",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "13.9765px",
+        "lineHeight": "13.9765px",
+        "letterSpacing": "0.139765px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(38, 38, 46)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(38, 38, 46)",
+      6063
+    ],
+    [
+      "rgb(255, 255, 255)",
+      2420
+    ],
+    [
+      "rgb(33, 33, 33)",
+      2346
+    ],
+    [
+      "rgb(165, 167, 177)",
+      625
+    ],
+    [
+      "rgb(62, 61, 72)",
+      233
+    ],
+    [
+      "rgb(55, 65, 81)",
+      77
+    ],
+    [
+      "rgb(0, 0, 0)",
+      13
+    ],
+    [
+      "rgb(0, 128, 0)",
+      13
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(5, 5, 5)",
+      5835
+    ],
+    [
+      "rgb(194, 197, 203)",
+      5014
+    ],
+    [
+      "rgb(201, 183, 254)",
+      3231
+    ],
+    [
+      "rgba(5, 5, 5, 0.1)",
+      2137
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1841
+    ],
+    [
+      "rgb(165, 167, 177)",
+      1774
+    ],
+    [
+      "rgb(224, 227, 229)",
+      1326
+    ],
+    [
+      "rgb(192, 227, 253)",
+      379
+    ],
+    [
+      "rgba(255, 255, 255, 0.4)",
+      361
+    ],
+    [
+      "rgb(111, 111, 124)",
+      38
+    ]
+  ],
+  "cssColorVariables": {
+    ":root, .theme-light --color-background": "#E0E3E5",
+    ":root, .theme-light --color-text-primary": "#26262E",
+    ":root, .theme-light --color-text-secondary": "#3E3D48",
+    ":root, .theme-light --color-border": "#A5A7B1",
+    ":root, .theme-light --color-tag-background": "#FFFFFF",
+    ":root, .theme-light --color-button-text": "#26262E",
+    ":root, .theme-light --color-button-hover-background": "#26262E",
+    ":root, .theme-light --color-button-hover-text": "#FFFFFF",
+    ":root, .theme-light --color-graphite-0": "#FFFFFF",
+    ":root, .theme-light --color-graphite-10": "#E0E3E5",
+    ":root, .theme-light --color-graphite-20": "#C2C5CB",
+    ":root, .theme-light --color-graphite-30": "#A5A7B1",
+    ":root, .theme-light --color-graphite-40": "#898A97",
+    ":root, .theme-light --color-graphite-50": "#6F6F7C",
+    ":root, .theme-light --color-graphite-60": "#565562",
+    ":root, .theme-light --color-graphite-70": "#3E3D48",
+    ":root, .theme-light --color-graphite-80": "#26262E",
+    ":root, .theme-light --color-graphite-90": "#050505",
+    ":root, .theme-light --color-lilac-0": "#F6F8FF",
+    ":root, .theme-light --color-lilac-10": "#D9D7FF",
+    ":root, .theme-light --color-lilac-20": "#C9B7FE",
+    ":root, .theme-light --color-lilac-30": "#C598FE",
+    ":root, .theme-light --color-lilac-40": "#8B66CB",
+    ":root, .theme-light --color-lilac-50": "#583E98",
+    ":root, .theme-light --color-lilac-60": "#2D2066",
+    ":root, .theme-light --color-lilac-70": "#0E0B33",
+    ":root, .theme-light --color-saline-0": "#F9FFFF",
+    ":root, .theme-light --color-saline-10": "#C0E3FD",
+    ":root, .theme-light --color-saline-20": "#8EB2DB",
+    ":root, .theme-light --color-saline-30": "#6485BA",
+    ":root, .theme-light --color-saline-40": "#416098",
+    ":root, .theme-light --color-saline-50": "#264176",
+    ":root, .theme-light --color-saline-60": "#122955",
+    ":root, .theme-light --color-saline-70": "#051733",
+    ":root, .theme-light --color-thermal-10": "#FECAC4",
+    ":root, .theme-light --color-thermal-20": "#FEA590",
+    ":root, .theme-light --color-thermal-30": "#FD875D",
+    ":root, .theme-light --color-thermal-40": "#FC6C29",
+    ":root, .theme-light --color-thermal-50": "#B9501A",
+    ":root, .theme-light --color-thermal-60": "#76330E",
+    ":root, .theme-light --color-thermal-70": "#331505",
+    ":root --fui-color": "#374151",
+    ":root --fui-primary-color": "#516fea",
+    ":root --fui-primary-color-hover": "#2349e5",
+    ":root --fui-error": "#f56565",
+    ":root --fui-success": "#00ae2a",
+    ":root --fui-gray-100": "#f3f4f6",
+    ":root --fui-gray-200": "#e5e7eb",
+    ":root --fui-gray-300": "#d1d5db",
+    ":root --fui-gray-400": "#9ca3af",
+    ":root --fui-gray-500": "#6b7280",
+    ":root --fui-gray-600": "#4b5563",
+    ":root --fui-gray-700": "#374151",
+    ":root --fui-gray-800": "#1f2937",
+    ":root --fui-gray-900": "#111827",
+    ":root --fui-border": "0 solid #d1d5db",
+    ":root --fui-border-color": "#d1d5db",
+    ":root --fui-focus-border-color": "#a4cafe",
+    ":root --fui-focus-shadow": "0 0 0 3px rgba(164,202,254,.45)",
+    ":root --fui-alert-error-bg-color": "#fdf2f2",
+    ":root --fui-alert-error-color": "#771d1d",
+    ":root --fui-alert-success-bg-color": "#f3faf7",
+    ":root --fui-alert-success-color": "#03543f",
+    ":root --fui-submit-btn-color": "#fff",
+    ":root --fui-submit-btn-color-hover": "#fff",
+    ":root --fui-submit-btn-spinner-color": "#fff",
+    ":root --fui-tab-active-bg-color": "#fff",
+    ":root --fui-progress-color": "#fff",
+    ":root --fui-label-error-color": "#771d1d",
+    ":root --fui-label-error-border-color": "#f8b4b4",
+    ":root --fui-check-bg-color": "#f0f1f4",
+    ":root --fui-check-label-bg-color": "#fff",
+    ":root --fui-input-background-color": "#fff",
+    ":root --fui-input-error-color": "#771d1d",
+    ":root --fui-input-error-border-color": "#f8b4b4",
+    ":root --fui-input-error-box-shadow-focus": "0 0 0 3px hsla(0,83%,84%,.45)",
+    ":root --fui-signature-bg": "#f9fafb"
+  },
+  "headings": [
+    "H1: Lilac Solutions",
+    "H2: Lithium extraction technology for any brine, anywhere.",
+    "H2: ● Technology",
+    "H2: ● TECHNOLOGY",
+    "H2: ● OUR RESULTS",
+    "H2: ● Featured Project",
+    "H2: ● FEATURED PROJECT",
+    "H2: ● SELECT PROJECTS",
+    "H2: ● Our Approach",
+    "H2: ● OUR APPROACH",
+    "H2: ● LATEST NEWS & UPDATES"
+  ],
+  "navLabels": [
+    "Skip to content",
+    "Home",
+    "Technology",
+    "Project Elk",
+    "About",
+    "News",
+    "Careers",
+    "EN VIEW SITE IN ENGLISH.",
+    "ES VER SITIO EN ESPAÑOL.",
+    "LinkedIn",
+    "Press Inquiries",
+    "Supplier Guide",
+    "Privacy Policy",
+    "Cookie Consent"
+  ],
+  "ctaLabels": [
+    "Pause Background Video",
+    "Download now",
+    "Subscribe",
+    "Submit"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 31,
+    "images": 14
+  },
+  "url": "https://lilacsolutions.com/",
+  "finalUrl": "https://lilacsolutions.com/",
+  "capturedAt": "2026-12-11T09:50:58.975Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7830,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    770,
+    1540,
+    2310,
+    3080,
+    3850,
+    4620,
+    5390,
+    6160,
+    6930
+  ],
+  "fontFiles": [
+    "https://lilacsolutions.com/dist/fonts/Roobert-Medium.woff2",
+    "https://lilacsolutions.com/dist/fonts/Roobert-SemiBold.woff2",
+    "https://lilacsolutions.com/dist/fonts/Roobert-Light.woff2",
+    "https://lilacsolutions.com/dist/fonts/Roobert-Regular.woff2",
+    "https://lilacsolutions.com/dist/fonts/Roobert-RegularItalic.woff2"
+  ]
+}

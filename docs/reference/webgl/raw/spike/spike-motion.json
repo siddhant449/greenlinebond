@@ -1,0 +1,377 @@
+{
+  "url": "http://localhost:3417/lab/webgl",
+  "finalUrl": "http://localhost:3417/lab/webgl",
+  "title": "Lab: WebGL bond stage",
+  "capturedAt": "2026-12-11T11:56:07.877Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "spike.mp4",
+    "seconds": 84.3,
+    "frames": 149
+  },
+  "phases": {
+    "load": [
+      0,
+      12.8
+    ],
+    "scroll": [
+      12.8,
+      76.3
+    ],
+    "hover": [
+      80.5,
+      80.8
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.07,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.07,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.07,
+      "event": "window-load"
+    },
+    {
+      "t": 10.9,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 12.81,
+      "event": "scroll-started",
+      "pageHeight": 3780,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 38.25,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 70.9,
+      "event": "scroll-position",
+      "y": 2700
+    },
+    {
+      "t": 76.3,
+      "event": "scroll-ended",
+      "y": 2880,
+      "pageHeight": 3780
+    },
+    {
+      "t": 80.51,
+      "event": "back-at-top"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 4,
+      "infinite": 0,
+      "easings": [
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          2
+        ],
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "700",
+          2
+        ],
+        [
+          "450",
+          1
+        ],
+        [
+          "1200",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 700,
+          "delay": 0,
+          "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          "iterations": 1,
+          "target": "canvas.O9CbNq_canvas.O9CbNq_canvasReady",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 450,
+          "delay": 0,
+          "easing": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          "iterations": 1,
+          "target": "div.O9CbNq_hint",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "O9CbNq_rise",
+          "duration": 1200,
+          "delay": 150,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span.O9CbNq_line1",
+          "properties": [
+            "filter",
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "O9CbNq_rise",
+          "duration": 700,
+          "delay": 450,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "p.O9CbNq_sub",
+          "properties": [
+            "filter",
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 2,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "700",
+          1
+        ],
+        [
+          "1200",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "O9CbNq_rise",
+          "duration": 1200,
+          "delay": 150,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span.O9CbNq_line1",
+          "properties": [
+            "filter",
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "O9CbNq_rise",
+          "duration": 700,
+          "delay": 450,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "p.O9CbNq_sub",
+          "properties": [
+            "filter",
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 2,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "700",
+          1
+        ],
+        [
+          "1200",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "O9CbNq_rise",
+          "duration": 1200,
+          "delay": 150,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span.O9CbNq_line1",
+          "properties": [
+            "filter",
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "O9CbNq_rise",
+          "duration": 700,
+          "delay": 450,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "p.O9CbNq_sub",
+          "properties": [
+            "filter",
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 1,
+    "blendModes": [
+      "overlay"
+    ],
+    "viewTransitions": true,
+    "willChangeCount": 0,
+    "splitTextHint": 0
+  },
+  "cursor": null,
+  "hovers": [],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.4, 0, 1, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0, 0, 0.2, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.76, 0, 0.24, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.16, 1, 0.3, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          8
+        ],
+        [
+          "ease-in-out",
+          1
+        ],
+        [
+          "ease-out",
+          1
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".7s",
+          5
+        ],
+        [
+          ".15s",
+          1
+        ],
+        [
+          ".45s",
+          1
+        ],
+        [
+          ".2s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "1.2s",
+          1
+        ],
+        [
+          ".7s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "O9CbNq_rise"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--tw-ease": "var(--ease-out)",
+        "--ease-in": "cubic-bezier(.4, 0, 1, 1)",
+        "--ease-out": "cubic-bezier(0, 0, .2, 1)",
+        "--ease-in-out": "cubic-bezier(.4, 0, .2, 1)",
+        "--default-transition-duration": ".15s",
+        "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+        "--ease-settle": "cubic-bezier(.165, .84, .44, 1)",
+        "--ease-join": "cubic-bezier(.76, 0, .24, 1)",
+        "--ease-arrive": "cubic-bezier(.16, 1, .3, 1)"
+      }
+    },
+    "js": {
+      "easeNames": [],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "0",
+          3
+        ]
+      ],
+      "staggers": [],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "three"
+      ]
+    }
+  }
+}

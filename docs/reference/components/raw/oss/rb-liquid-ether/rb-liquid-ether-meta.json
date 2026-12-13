@@ -1,0 +1,498 @@
+{
+  "title": "Liquid Ether — React Background | React Bits",
+  "description": "A glowing liquid that swirls under the cursor, colored by how fast it flows. Explore the Liquid Ether React demo and source code.",
+  "generator": null,
+  "themeColor": "#120F17",
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(18, 15, 23)",
+    "color": "rgb(255, 255, 255)",
+    "family": "Geist, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Geist",
+      6707
+    ],
+    [
+      "Geist Mono",
+      831
+    ]
+  ],
+  "loadedFontFaces": [
+    "Geist 100 900 normal",
+    "Geist Mono 100 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Liquid Ether",
+        "family": "Geist",
+        "weight": "600",
+        "size": "48px",
+        "lineHeight": "52.8px",
+        "letterSpacing": "-2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Customize",
+        "family": "Geist",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 244, 245)"
+      },
+      {
+        "text": "More backgrounds in Pro",
+        "family": "Geist",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "-0.15px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Props",
+        "family": "Geist",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 244, 245)"
+      },
+      {
+        "text": "Related components",
+        "family": "Geist",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 244, 245)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Build the whole product with one library.",
+        "family": "Geist",
+        "weight": "600",
+        "size": "17px",
+        "lineHeight": "20.74px",
+        "letterSpacing": "-0.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Get Started",
+        "family": "Geist",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "color(srgb 0.666667 0.666667 0.666667 / 0.64)"
+      },
+      {
+        "text": "Explore Pro",
+        "family": "Geist",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(216, 180, 254)"
+      },
+      {
+        "text": "Text Animations",
+        "family": "Geist",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "color(srgb 0.666667 0.666667 0.666667 / 0.64)"
+      },
+      {
+        "text": "Animations",
+        "family": "Geist",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "color(srgb 0.666667 0.666667 0.666667 / 0.64)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Docs",
+        "family": "Geist",
+        "weight": "500",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "0.52px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ToolsNew",
+        "family": "Geist",
+        "weight": "500",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "0.52px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Pro",
+        "family": "Geist",
+        "weight": "500",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "0.52px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Sponsors",
+        "family": "Geist",
+        "weight": "500",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "0.52px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Search... /",
+        "family": "Geist",
+        "weight": "500",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(170, 170, 170)"
+      },
+      {
+        "text": "Preview",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Code",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(244, 244, 245, 0.58)"
+      },
+      {
+        "text": "Copy for AI",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-0.14px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(244, 244, 245, 0.58)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(255, 255, 255)",
+      3217
+    ],
+    [
+      "rgb(170, 170, 170)",
+      2634
+    ],
+    [
+      "rgba(216, 180, 254, 0.9)",
+      386
+    ],
+    [
+      "rgb(161, 161, 170)",
+      317
+    ],
+    [
+      "rgba(255, 255, 255, 0.72)",
+      279
+    ],
+    [
+      "rgba(215, 205, 226, 0.68)",
+      256
+    ],
+    [
+      "rgba(220, 214, 229, 0.86)",
+      184
+    ],
+    [
+      "color(srgb 0.666667 0.666667 0.666667 / 0.64)",
+      62
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(18, 15, 23)",
+      12187
+    ],
+    [
+      "rgba(255, 255, 255, 0.04)",
+      1769
+    ],
+    [
+      "color(srgb 0.0705882 0.0588235 0.0901961 / 0.78)",
+      469
+    ],
+    [
+      "rgb(21, 18, 27)",
+      454
+    ],
+    [
+      "color(srgb 0.0705882 0.0588235 0.0901961 / 0.85)",
+      86
+    ],
+    [
+      "rgb(17, 17, 17)",
+      76
+    ],
+    [
+      "rgba(255, 255, 255, 0.07)",
+      56
+    ],
+    [
+      "rgb(9, 8, 11)",
+      43
+    ],
+    [
+      "rgba(255, 255, 255, 0.06)",
+      29
+    ],
+    [
+      "rgb(27, 23, 34)",
+      24
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --rb-boot-bg": "#120f17",
+    ":root --rb-boot-ink": "#fff",
+    ":root[data-theme=\"light\"] --rb-boot-bg": "#fff",
+    ":root[data-theme=\"light\"] --rb-boot-ink": "#27272a",
+    ":root[data-theme=\"light\"] .lh --lh-ink": "#17151c",
+    ":root[data-theme=\"light\"] .lh --lh-muted": "#5b5866",
+    ":root[data-theme=\"light\"] .lh --lh-faint": "#9b98a4",
+    ":root[data-theme=\"light\"] .lh --lh-hover": "rgba(24, 24, 27, .045)",
+    ":root[data-theme=\"light\"] .lh --lh-primary": "#18171c",
+    ":root[data-theme=\"light\"] .lh --lh-primary-hover": "#000000",
+    ":root[data-theme=\"light\"] .lh --lh-primary-ink": "#ffffff",
+    ":root[data-theme=\"light\"] .lh --lh-ghost": "#ffffff",
+    ":root[data-theme=\"light\"] .lh --lh-ghost-hover": "#fafafa",
+    ":root[data-theme=\"light\"] .lh --lh-ghost-highlight": "inset 0 0 0 1px rgba(24, 24, 27, .07), 0 1px 2px rgba(24, 24, 27, .04)",
+    ":root[data-theme=\"light\"] .lh --lh-art": "#f5f5f5",
+    ":root[data-theme=\"light\"] .lh --lh-window": "rgba(242, 242, 245, .74)",
+    ":root[data-theme=\"light\"] .lh --lh-window-edge": "rgba(24, 24, 27, .07)",
+    ":root[data-theme=\"light\"] .lh --lh-window-highlight": "rgba(255, 255, 255, .95)",
+    ":root[data-theme=\"light\"] .lh --lh-window-shadow": "0 30px 70px rgba(24, 24, 27, .16), 0 14px 32px rgba(24, 24, 27, .1)",
+    ":root[data-theme=\"light\"] .lh --lh-well": "rgba(255, 255, 255, .62)",
+    ":root[data-theme=\"light\"] .lh --lh-well-edge": "rgba(24, 24, 27, .06)",
+    ":root[data-theme=\"light\"] .lh --lh-code-kw": "rgba(23, 21, 28, .42)",
+    ":root[data-theme=\"light\"] .lh --lh-code-str": "rgba(23, 21, 28, .62)",
+    ":root[data-theme=\"light\"] .lh --lh-row-active": "rgba(24, 24, 27, .055)",
+    ":root[data-theme=\"light\"] .lh --lh-menu": "rgba(248, 248, 250, .94)",
+    ":root[data-theme=\"light\"] .lh --lh-menu-edge": "rgba(24, 24, 27, .1)",
+    ":root[data-theme=\"light\"] .lh --lh-menu-shadow": "0 18px 40px -14px rgba(24, 24, 27, .28), 0 3px 10px rgba(24, 24, 27, .08)",
+    ":root[data-theme=\"light\"] .lh --lh-fade": "linear-gradient( to bottom, #000 0, #000 calc(100% - 360px) , rgb(0 0 0 / .991) ",
+    ":root[data-theme=\"light\"] .ln-how-sectio --how-ink": "#17151c",
+    ":root[data-theme=\"light\"] .ln-how-sectio --how-muted": "#5b5866",
+    ":root[data-theme=\"light\"] .ln-how-sectio --how-faint": "#9b98a4",
+    ":root[data-theme=\"light\"] .ln-how-sectio --how-kw": "rgba(23, 21, 28, .42)",
+    ":root[data-theme=\"light\"] .ln-how-sectio --how-str": "rgba(23, 21, 28, .62)",
+    ":root[data-theme=\"light\"] .ln-how-sectio --how-edit": "rgba(24, 24, 27, .045)",
+    ":root[data-theme=\"light\"] .ln-how-sectio --how-hover": "rgba(24, 24, 27, .045)",
+    ":root[data-theme=\"light\"] .ln-footer --footer-ink": "#221d29",
+    ":root[data-theme=\"light\"] .ln-footer --footer-muted": "#726c7c",
+    ":root[data-theme=\"light\"] .ln-footer --footer-accent": "#8252b5",
+    ":root[data-theme=\"light\"] .ln-footer --footer-card": "#f6f6f7",
+    ":root[data-theme=\"light\"] .ln-footer --footer-card-edge": "inset 0 0 0 1px rgba(24, 24, 27, .05)",
+    ":root --bg-body": "#120f17",
+    ":root --bg-card": "#1b1722",
+    ":root --bg-elevated": "#1b1722",
+    ":root --bg-hover": "#373044",
+    ":root --border-primary": "#2f293a",
+    ":root --border-secondary": "#2f293a",
+    ":root --border-subtle": "#2f293a",
+    ":root --color-primary": "#a855f7",
+    ":root --color-accent": "#b497cf",
+    ":root --color-accent-muted": "#b497cf",
+    ":root --text-primary": "#fff",
+    ":root --text-secondary": "#f5f5f5",
+    ":root --text-muted": "#aaa",
+    ":root --text-dimmed": "#a1a1aa",
+    ":root --text-link": "#fff",
+    ":root --section-heading": "#f4f4f5",
+    ":root --shadow-dropdown": "0 8px 32px #0006",
+    ":root --shadow-primary": "0 2px 8px #5227ff66",
+    ":root --gradient-title": "linear-gradient(135deg,#fff 0%,#8660fa 20%,#a855f7 40%,#8400ff 60%,#a855f7 80%,#",
+    ":root --surface-ghost": "#ffffff12",
+    ":root --surface-ghost-hover": "#ffffff1f",
+    ":root --surface-ghost-highlight": "inset 0 1px 0 #ffffff12",
+    ":root --surface-ghost-track": "#ffffff0a",
+    ":root --shell-panel": "#120f17d1",
+    ":root --shell-panel-solid": "#120f17",
+    ":root --shell-border": "#ffffff12",
+    ":root --shell-border-strong": "#ffffff1a",
+    ":root --field-bg": "#120f17",
+    ":root --text-on-accent": "#fff",
+    ":root --inset-border": "#ffffff0e",
+    ":root --preview-border": "#ffffff0d",
+    ":root --inset-divider": "#ffffff0b",
+    ":root --row-hover": "#ffffff06",
+    ":root --code-name": "#d8b4fee6",
+    ":root --code-type": "#d7cde2ad",
+    ":root --code-value": "#dcd6e5db",
+    ":root --code-chip": "#ffffff0e",
+    ":root --skeleton-base": "#1b1722",
+    ":root --skeleton-shine": "#2a2335",
+    ":root --shadow-elevated": "0 14px 40px #00000024",
+    ":root --shadow-elevated-hover": "0 18px 42px #0000002e",
+    ":root --shadow-menu": "0 10px 30px #00000080",
+    ":root --slider-thumb": "#ffffffe6",
+    ":root --slider-fill": "#ffffff0f",
+    ":root --switch-track": "#37313f",
+    ":root --switch-track-checked": "#d4d4d8",
+    ":root --switch-knob": "#a1a1aa",
+    ":root --switch-knob-checked": "#27222e",
+    ":root --floating-control-bg": "#120f17b8",
+    ":root --floating-control-hover": "#241e2cf0"
+  },
+  "headings": [
+    "H1: Liquid Ether",
+    "H2: Customize",
+    "H2: More backgrounds in Pro",
+    "H2: Props",
+    "H2: Related components"
+  ],
+  "navLabels": [
+    "Docs",
+    "ToolsNew",
+    "Pro",
+    "Sponsors",
+    "54K",
+    "Get React Bits Pro",
+    "Browse all components",
+    "Introduction",
+    "Installation",
+    "MCP",
+    "Changelog",
+    "Favorites",
+    "Components",
+    "Blocks",
+    "App UI",
+    "Templates 1 Free"
+  ],
+  "ctaLabels": [
+    "Search... /",
+    "Preview",
+    "Code",
+    "Copy for AI",
+    "Open in BG Studio",
+    "Preset Ether",
+    "Auto Demo",
+    "Click Burst",
+    "Bounce Edges",
+    "Intro",
+    "Light Mode",
+    "JOY40",
+    "Explore React Bits Pro",
+    "Advent Calendar 2026"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "754x598",
+      "286x150"
+    ],
+    "videos": 1,
+    "svgs": 61,
+    "images": 15
+  },
+  "url": "https://reactbits.dev/backgrounds/liquid-ether",
+  "finalUrl": "https://reactbits.dev/backgrounds/liquid-ether",
+  "capturedAt": "2026-12-11T09:37:22.251Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 3440,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    2540
+  ],
+  "fontFiles": [
+    "https://reactbits.dev/assets/Geist-Variable-CrgPqtmy.woff2",
+    "https://reactbits.dev/assets/GeistMono-Variable-BNLlm6Cd.woff2",
+    "https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9K6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMlGIInE.woff2"
+  ]
+}

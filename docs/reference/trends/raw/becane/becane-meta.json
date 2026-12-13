@@ -1,0 +1,236 @@
+{
+  "title": "Bécane",
+  "description": "Born on the road, made for the city. Technical, protective and unapologetically feminine, our pieces give women the confidence to move freely. A call to carve your own path, with no compromise and no concession.",
+  "generator": null,
+  "themeColor": "#ffffff",
+  "lang": "en",
+  "htmlClass": "no-safari no-firefox no-mobile no-tablet desktop scrolling-element",
+  "body": {
+    "background": "rgb(246, 246, 246)",
+    "color": "rgb(10, 10, 10)",
+    "family": "\"Eurostile Becane\", \"Helvetica Neue\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Eurostile Becane",
+      620
+    ]
+  ],
+  "loadedFontFaces": [
+    "Eurostile Becane 700 normal",
+    "Eurostile Becane 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "COLLECTION",
+        "family": "Eurostile Becane",
+        "weight": "700",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      }
+    ],
+    "h2": [],
+    "h3": [],
+    "paragraph": [],
+    "nav": [
+      {
+        "text": "SHOP 27",
+        "family": "Eurostile Becane",
+        "weight": "400",
+        "size": "8px",
+        "lineHeight": "8.8px",
+        "letterSpacing": "0.32px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "STORIES 04",
+        "family": "Eurostile Becane",
+        "weight": "400",
+        "size": "8px",
+        "lineHeight": "8.8px",
+        "letterSpacing": "0.32px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "TERMS OF SERVICE",
+        "family": "Eurostile Becane",
+        "weight": "400",
+        "size": "8px",
+        "lineHeight": "8.8px",
+        "letterSpacing": "0.32px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "SHIPPING POLICY",
+        "family": "Eurostile Becane",
+        "weight": "400",
+        "size": "8px",
+        "lineHeight": "8.8px",
+        "letterSpacing": "0.32px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      }
+    ],
+    "button": [
+      {
+        "text": "SHOP 27",
+        "family": "Eurostile Becane",
+        "weight": "400",
+        "size": "8px",
+        "lineHeight": "8.8px",
+        "letterSpacing": "0.32px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "STORIES 04",
+        "family": "Eurostile Becane",
+        "weight": "400",
+        "size": "8px",
+        "lineHeight": "8.8px",
+        "letterSpacing": "0.32px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "CART 00",
+        "family": "Eurostile Becane",
+        "weight": "400",
+        "size": "8px",
+        "lineHeight": "8.8px",
+        "letterSpacing": "0.32px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      },
+      {
+        "text": "TERMS OF SERVICE",
+        "family": "Eurostile Becane",
+        "weight": "400",
+        "size": "8px",
+        "lineHeight": "8.8px",
+        "letterSpacing": "0.32px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(10, 10, 10)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(10, 10, 10)",
+      599
+    ],
+    [
+      "rgb(178, 178, 178)",
+      21
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(246, 246, 246)",
+      2387
+    ],
+    [
+      "rgb(255, 0, 0)",
+      1044
+    ],
+    [
+      "rgb(255, 255, 255)",
+      60
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-off-black": "#0a0a0a",
+    ":root --color-medium-grey": "#b2b2b2",
+    ":root --color-divider": "#e6e6e6",
+    ":root --color-off-white": "#f6f6f6",
+    ":root --color-white": "#fff",
+    ":root --color-overlay": "hsla(0,0%,96%,.8)",
+    ":root --color-hover": "#666"
+  },
+  "headings": [
+    "H1: COLLECTION"
+  ],
+  "navLabels": [
+    "SHOP 27",
+    "STORIES 04",
+    "TERMS OF SERVICE",
+    "SHIPPING POLICY",
+    "SIZE GUIDE",
+    "HELLO@BECANEPARIS.COM",
+    "INSTAGRAM"
+  ],
+  "ctaLabels": [
+    "SHOP 27",
+    "STORIES 04",
+    "CART 00",
+    "TERMS OF SERVICE",
+    "SHIPPING POLICY",
+    "SIZE GUIDE",
+    "HELLO@BECANEPARIS.COM",
+    "INSTAGRAM"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": true,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900"
+    ],
+    "videos": 12,
+    "svgs": 2,
+    "images": 0
+  },
+  "url": "https://becaneparis.com/",
+  "finalUrl": "https://www.becaneparis.com/",
+  "capturedAt": "2026-12-11T09:44:00.576Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 1657,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    757
+  ],
+  "fontFiles": [
+    "https://www.becaneparis.com/_next/static/media/EurostileLTStd-BoldEx2.7ea899f8.woff2",
+    "https://www.becaneparis.com/_next/static/media/EurostileLTStd-Demi.49350957.woff2"
+  ]
+}

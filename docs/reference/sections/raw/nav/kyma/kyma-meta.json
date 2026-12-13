@@ -1,0 +1,392 @@
+{
+  "title": "KYMA - AI Automation Agency Template for Framer",
+  "description": "Professional Framer template for AI automation agencies. Includes interactive ROI calculator, case studies, pricing tables, blog system, and advanced animations. Perfect for automation consultants and SaaS companies. Ready to customize and deploy.",
+  "generator": "Framer be2c554",
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "lenis lenis-autoToggle",
+  "body": {
+    "background": "rgb(209, 255, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "TASA Orbiter",
+      6109
+    ],
+    [
+      "Roboto Mono",
+      4289
+    ],
+    [
+      "sans-serif",
+      3325
+    ],
+    [
+      "Manrope",
+      38
+    ],
+    [
+      "Inter",
+      14
+    ]
+  ],
+  "loadedFontFaces": [
+    "TASA Orbiter 600 normal",
+    "TASA Orbiter 700 normal",
+    "TASA Orbiter 800 normal",
+    "Roboto Mono 600 normal",
+    "Roboto Mono 700 normal",
+    "Inter 700 normal",
+    "Manrope 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "SCALE YOUR OPERATIONS [10X] WITHOUT HIRING [100] PEOPLE.",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "70px",
+        "lineHeight": "66.5px",
+        "letterSpacing": "-2.1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(244, 244, 232)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "HUMANS SHOULD DO HUMAN WORK. AI SHOULD DO EVERYTHING ELSE. WE BUILD THE SYSTEMS THAT MAKE ",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "70px",
+        "lineHeight": "70px",
+        "letterSpacing": "-2.1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(5, 5, 5)"
+      },
+      {
+        "text": "50+",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(5, 5, 5)"
+      },
+      {
+        "text": "83%",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(5, 5, 5)"
+      },
+      {
+        "text": "245K",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(5, 5, 5)"
+      },
+      {
+        "text": "$12.4M",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(5, 5, 5)"
+      },
+      {
+        "text": "YOUR TEAM IS DROWNING IN WORK THAT SHOULDN'T EXIST.",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(5, 5, 5)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "WHAT HAPPENS POST-LAUNCH?",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "40px",
+        "lineHeight": "40px",
+        "letterSpacing": "-1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(5, 5, 5)"
+      },
+      {
+        "text": "AUTOMATE THE WORK THAT WASTES HUMAN POTENTIAL.",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "40px",
+        "lineHeight": "40px",
+        "letterSpacing": "-1.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(5, 5, 5)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "AUTOMATION THAT ACTUALLY WORKS.",
+        "family": "Roboto Mono",
+        "weight": "700",
+        "size": "11.3141px",
+        "lineHeight": "14.7083px",
+        "letterSpacing": "-0.339423px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(5, 5, 5)"
+      },
+      {
+        "text": "AI AUTOMATION SPECIALISTS",
+        "family": "Roboto Mono",
+        "weight": "700",
+        "size": "11px",
+        "lineHeight": "13.2px",
+        "letterSpacing": "-0.33px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(244, 244, 232)"
+      },
+      {
+        "text": "KYMA",
+        "family": "TASA Orbiter",
+        "weight": "800",
+        "size": "388.586px",
+        "lineHeight": "264.239px",
+        "letterSpacing": "-19.4293px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(61, 61, 61)"
+      },
+      {
+        "text": "[01]",
+        "family": "Roboto Mono",
+        "weight": "700",
+        "size": "11px",
+        "lineHeight": "13.2px",
+        "letterSpacing": "-0.33px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(244, 244, 232)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "BOOK MY FREE AUDIT LOADING ERROR, TRY AGAIN THANK YOU",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "SUBSCRIBE LOADING ERROR, TRY AGAIN THANK YOU",
+        "family": "sans-serif",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(5, 5, 5)",
+      3554
+    ],
+    [
+      "rgb(244, 244, 232)",
+      3251
+    ],
+    [
+      "rgb(0, 0, 0)",
+      3228
+    ],
+    [
+      "rgb(104, 104, 104)",
+      2583
+    ],
+    [
+      "rgb(188, 188, 188)",
+      589
+    ],
+    [
+      "rgb(255, 255, 237)",
+      319
+    ],
+    [
+      "rgb(0, 0, 238)",
+      97
+    ],
+    [
+      "rgb(28, 30, 25)",
+      64
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(244, 244, 232)",
+      38540
+    ],
+    [
+      "rgb(209, 255, 0)",
+      33772
+    ],
+    [
+      "rgb(5, 5, 5)",
+      11354
+    ],
+    [
+      "rgb(28, 30, 25)",
+      2369
+    ],
+    [
+      "rgb(255, 255, 237)",
+      1532
+    ],
+    [
+      "rgba(245, 245, 233, 0)",
+      1296
+    ],
+    [
+      "rgb(188, 188, 188)",
+      63
+    ],
+    [
+      "rgba(16, 16, 18, 0)",
+      16
+    ],
+    [
+      "rgba(255, 255, 255, 0.75)",
+      16
+    ],
+    [
+      "rgb(13, 13, 13)",
+      5
+    ]
+  ],
+  "cssColorVariables": {
+    "body --token-e5145d68-ee3f-43dc-8638-41389fb43644": "#9c9c9c26",
+    "body --token-f277370d-904c-4e87-88c6-49451f154e33": "#d1ff00",
+    "body --token-d33926f3-e1ef-47a7-a2fc-872ea608e7c8": "#050505",
+    "body --token-33c8dbd0-eb94-4e90-8099-e7a3fee4ad2f": "#f4f4e8",
+    "body --token-82d92470-f077-4c9d-9673-709d01132847": "#686868",
+    "body --token-1486dbb4-cc20-4852-a20d-db81362153cb": "#bcbcbc",
+    "body --token-08d07ee3-fce8-41f2-9d02-9c41009dd49d": "#3d3d3d",
+    "body --token-6e62038c-0066-4a2a-9fbd-3ca05d5d5284": "#1c1e19",
+    "body --token-27d215b1-9859-4ed9-910b-49be7f89fc94": "#fff",
+    "body --token-52433e3c-3bdd-4e8f-b4eb-8bd6681644d3": "#ffffed"
+  },
+  "headings": [
+    "H1: SCALE YOUR OPERATIONS [10X] WITHOUT HIRING [100] PEOPLE.",
+    "H2: HUMANS SHOULD DO HUMAN WORK. AI SHOULD DO EVERYTHING ELSE. WE BUILD THE SYSTEMS THAT MAKE THIS HAPPEN.",
+    "H2: 50+",
+    "H2: 83%",
+    "H2: 245K",
+    "H2: $12.4M",
+    "H2: YOUR TEAM IS DROWNING IN WORK THAT SHOULDN'T EXIST.",
+    "H2: AI AUTOMATION ELIMINATES THEM ALL.",
+    "H2: HOW MUCH IS MANUAL WORK COSTING YOU?",
+    "H2: THE SERVICES THAT ELIMINATE MANUAL WORK.",
+    "H2: LIGHTNING-QUICK DEPLOYMENT.",
+    "H2: 87%",
+    "H2: 3X",
+    "H2: DON'T TAKE OUR WORD FOR IT.",
+    "H2: 99%",
+    "H2: CONNECT YOUR TOOLS.",
+    "H2: MEET THE TEAM BEHIND THE SYSTEMS.",
+    "H2: FLEXIBLE PRICING FOR ANY SCALE.",
+    "H2: FREQUENTLY ASKED QUESTIONS",
+    "H2: ARTICLES & INSIGHTS.",
+    "H2: HOW TO CALCULATE ROI FOR AI AUTOMATION PROJECTS.",
+    "H2: 5 PROCESSES YOU CAN AUTOMATE TODAY WITHOUT CUSTOM DEVELOPMENT.",
+    "H2: WHEN AI AUTOMATION FAILS.",
+    "H2: READY TO AUTOMATE YOUR BIGGEST BOTTLENECK?"
+  ],
+  "navLabels": [],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": true,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": true,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "453x733"
+    ],
+    "videos": 0,
+    "svgs": 138,
+    "images": 39
+  },
+  "url": "https://kyma.framer.ai/",
+  "finalUrl": "https://kyma.framer.ai/",
+  "capturedAt": "2026-12-11T09:33:11.006Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 22863,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    4393,
+    8785,
+    13178,
+    17570,
+    21963
+  ],
+  "fontFiles": [
+    "https://fonts.gstatic.com/s/tasaorbiter/v2/3XFtErw3860rsdSUVZx78hP2QtzZ.woff2",
+    "https://fonts.gstatic.com/s/robotomono/v31/L0x5DF4xlVMF-BfR8bXMIjhLq38.woff2",
+    "https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2",
+    "https://framerusercontent.com/third-party-assets/fontshare/wf/NGBUP45ES3F7RD5XGKPEDJ6QEPO4TMOK/EXDVWJ2EDDVVV65UENMX33EDDYBX6OF7/6P4FPMFQH7CCC7RZ4UU4NKSGJ2RLF7V5.woff2"
+  ]
+}

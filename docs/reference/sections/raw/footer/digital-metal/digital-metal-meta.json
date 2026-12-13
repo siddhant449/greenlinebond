@@ -1,0 +1,343 @@
+{
+  "title": "Digital Metal, Custom Cast Metal Parts Made Fast",
+  "description": "Digital Metal provides high-quality A356 aluminum alloy and 316L stainless steel investment casting services with instant quotes and streamlined production.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "scroll-smooth",
+  "body": {
+    "background": "oklch(1 0 0)",
+    "color": "oklch(0.145 0 0)",
+    "family": "Inter, \"Inter Fallback\""
+  },
+  "fontsByCharacters": [
+    [
+      "Inter",
+      5485
+    ],
+    [
+      "Geist Mono",
+      1285
+    ]
+  ],
+  "loadedFontFaces": [
+    "Inter 100 900 normal",
+    "Geist Mono 100 900 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "CAST A356 ALUMINUM ALLOY PARTS. PRICED IN SECONDS. DELIVERED IN DAYS.",
+        "family": "Inter",
+        "weight": "500",
+        "size": "48px",
+        "lineHeight": "50.4px",
+        "letterSpacing": "-3.36px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "oklab(0 0 0 / 0.64)"
+      }
+    ],
+    "h2": [],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "ALL MODELS UPLOADED TO DIGITAL METAL ARE SECURE AND CONFIDENTIAL. YOU RETAIN ALL RIGHTS TO",
+        "family": "Geist Mono",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "10px",
+        "letterSpacing": "-0.1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.48)"
+      },
+      {
+        "text": "GET YOUR INSTANT QUOTE",
+        "family": "Geist Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-0.14px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "CAD files <25mb",
+        "family": "Inter",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "15.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklab(0 0 0 / 0.64)"
+      },
+      {
+        "text": "TRUSTED BY ENGINEERS AT",
+        "family": "Geist Mono",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "-0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "oklab(0 0 0 / 0.48)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "BLOG",
+        "family": "Geist Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.28px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "RESOURCES",
+        "family": "Geist Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.28px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "MERCH",
+        "family": "Geist Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.28px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "CONTACT",
+        "family": "Geist Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "-0.28px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "button": []
+  },
+  "textColors": [
+    [
+      "oklch(0.145 0 0)",
+      2365
+    ],
+    [
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+      1345
+    ],
+    [
+      "oklab(0 0 0 / 0.64)",
+      1274
+    ],
+    [
+      "rgb(0, 0, 0)",
+      971
+    ],
+    [
+      "rgb(255, 255, 255)",
+      261
+    ],
+    [
+      "oklab(0 0 0 / 0.72)",
+      228
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.48)",
+      103
+    ],
+    [
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+      94
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(0, 0, 0)",
+      9764
+    ],
+    [
+      "rgb(248, 250, 251)",
+      6312
+    ],
+    [
+      "rgb(255, 255, 255)",
+      4734
+    ],
+    [
+      "rgb(111, 208, 255)",
+      1780
+    ],
+    [
+      "rgb(224, 224, 224)",
+      1382
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.48)",
+      27
+    ],
+    [
+      "oklab(0 0 0 / 0.12)",
+      9
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --background": "oklch(1 0 0)",
+    ":root --foreground": "oklch(.145 0 0)",
+    ":root --card": "oklch(1 0 0)",
+    ":root --card-foreground": "oklch(.145 0 0)",
+    ":root --popover": "oklch(1 0 0)",
+    ":root --popover-foreground": "oklch(.145 0 0)",
+    ":root --primary": "oklch(.52 .18 258)",
+    ":root --primary-foreground": "oklch(.985 0 0)",
+    ":root --secondary": "oklch(.97 0 0)",
+    ":root --secondary-foreground": "oklch(.205 0 0)",
+    ":root --muted": "oklch(.97 0 0)",
+    ":root --muted-foreground": "oklch(.556 0 0)",
+    ":root --accent": "oklch(.97 0 0)",
+    ":root --accent-foreground": "oklch(.205 0 0)",
+    ":root --destructive": "oklch(.577 .245 27.325)",
+    ":root --border": "oklch(.922 0 0)",
+    ":root --input": "oklch(.922 0 0)",
+    ":root --ring": "oklch(.708 0 0)",
+    ":root --chart-1": "oklch(.646 .222 41.116)",
+    ":root --chart-2": "oklch(.6 .118 184.704)",
+    ":root --chart-3": "oklch(.398 .07 227.392)",
+    ":root --chart-4": "oklch(.828 .189 84.429)",
+    ":root --chart-5": "oklch(.769 .188 70.08)",
+    ":root --sidebar": "oklch(.985 0 0)",
+    ":root --sidebar-foreground": "oklch(.145 0 0)",
+    ":root --sidebar-primary": "oklch(.205 0 0)",
+    ":root --sidebar-primary-foreground": "oklch(.985 0 0)",
+    ":root --sidebar-accent": "oklch(.97 0 0)",
+    ":root --sidebar-accent-foreground": "oklch(.205 0 0)",
+    ":root --sidebar-border": "oklch(.922 0 0)",
+    ":root --sidebar-ring": "oklch(.708 0 0)",
+    ".dark --background": "oklch(.145 0 0)",
+    ".dark --foreground": "oklch(.985 0 0)",
+    ".dark --card": "oklch(.205 0 0)",
+    ".dark --card-foreground": "oklch(.985 0 0)",
+    ".dark --popover": "oklch(.205 0 0)",
+    ".dark --popover-foreground": "oklch(.985 0 0)",
+    ".dark --primary": "oklch(.922 0 0)",
+    ".dark --primary-foreground": "oklch(.205 0 0)",
+    ".dark --secondary": "oklch(.269 0 0)",
+    ".dark --secondary-foreground": "oklch(.985 0 0)",
+    ".dark --muted": "oklch(.269 0 0)",
+    ".dark --muted-foreground": "oklch(.708 0 0)",
+    ".dark --accent": "oklch(.269 0 0)",
+    ".dark --accent-foreground": "oklch(.985 0 0)",
+    ".dark --destructive": "oklch(.704 .191 22.216)",
+    ".dark --border": "oklch(1 0 0/10%)",
+    ".dark --input": "oklch(1 0 0/15%)",
+    ".dark --ring": "oklch(.556 0 0)",
+    ".dark --chart-1": "oklch(.488 .243 264.376)",
+    ".dark --chart-2": "oklch(.696 .17 162.48)",
+    ".dark --chart-3": "oklch(.769 .188 70.08)",
+    ".dark --chart-4": "oklch(.627 .265 303.9)",
+    ".dark --chart-5": "oklch(.645 .246 16.439)",
+    ".dark --sidebar": "oklch(.205 0 0)",
+    ".dark --sidebar-foreground": "oklch(.985 0 0)",
+    ".dark --sidebar-primary": "oklch(.488 .243 264.376)",
+    ".dark --sidebar-primary-foreground": "oklch(.985 0 0)",
+    ".dark --sidebar-accent": "oklch(.269 0 0)",
+    ".dark --sidebar-accent-foreground": "oklch(.985 0 0)",
+    ".dark --sidebar-border": "oklch(1 0 0/10%)",
+    ".dark --sidebar-ring": "oklch(.556 0 0)",
+    ":root --dm-accent": "#6fd0ff",
+    ":root --dm-light-grey": "#f8fafb"
+  },
+  "headings": [
+    "H1: CAST A356 ALUMINUM ALLOY PARTS. PRICED IN SECONDS. DELIVERED IN DAYS.",
+    "H2: Three steps from file to finished part."
+  ],
+  "navLabels": [
+    "BLOG",
+    "RESOURCES",
+    "MERCH",
+    "CONTACT",
+    "LOGIN",
+    "GET A QUOTE"
+  ],
+  "ctaLabels": [],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "670x831",
+      "840x472",
+      "0x0",
+      "32x32",
+      "32x32",
+      "32x32"
+    ],
+    "videos": 1,
+    "svgs": 0,
+    "images": 47
+  },
+  "url": "https://www.digitalmetal.io/",
+  "finalUrl": "https://www.digitalmetal.io/",
+  "capturedAt": "2026-12-11T09:42:58.436Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8359,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    746,
+    1492,
+    2238,
+    2984,
+    3730,
+    4475,
+    5221,
+    5967,
+    6713,
+    7459
+  ],
+  "fontFiles": [
+    "https://www.digitalmetal.io/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+    "https://www.digitalmetal.io/_next/static/media/22a5144ee8d83bca-s.p.woff2",
+    "https://www.digitalmetal.io/_next/static/media/7d4881bb7e1bf84d-s.p.woff2"
+  ]
+}

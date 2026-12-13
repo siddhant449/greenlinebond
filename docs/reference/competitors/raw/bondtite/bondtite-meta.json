@@ -1,0 +1,433 @@
+{
+  "title": "Bondtite | Wood, Epoxy & Instant Adhesives by Astral",
+  "description": "Explore Bondtite adhesives for woodworking, furniture, fabrication and everyday repairs. Find products, application guidance and technical data sheets.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(248, 247, 243)",
+    "color": "rgb(32, 32, 32)",
+    "family": "Archivo, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Archivo",
+      9011
+    ],
+    [
+      "Barlow Condensed",
+      6
+    ]
+  ],
+  "loadedFontFaces": [
+    "Archivo 400 normal",
+    "Archivo 500 normal",
+    "Archivo 600 normal",
+    "Archivo 700 normal",
+    "Barlow Condensed 700 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "What are you working on?",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "51.84px",
+        "lineHeight": "59.0976px",
+        "letterSpacing": "-1.8144px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(32, 32, 32)"
+      },
+      {
+        "text": "A great finish. Three careful steps.",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "51.84px",
+        "lineHeight": "59.0976px",
+        "letterSpacing": "-1.8144px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(32, 32, 32)"
+      },
+      {
+        "text": "A different bond. For every kind of job.",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "51.84px",
+        "lineHeight": "59.0976px",
+        "letterSpacing": "-1.8144px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(32, 32, 32)"
+      },
+      {
+        "text": "Make your next bond your best one.",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "51.84px",
+        "lineHeight": "59.0976px",
+        "letterSpacing": "-1.8144px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(32, 32, 32)"
+      },
+      {
+        "text": "Your Bondtite questions, answered.",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "51.84px",
+        "lineHeight": "59.0976px",
+        "letterSpacing": "-1.8144px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(32, 32, 32)"
+      },
+      {
+        "text": "Good things start with a strong bond.",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "51.84px",
+        "lineHeight": "59.0976px",
+        "letterSpacing": "-1.8144px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(32, 32, 32)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Furniture & joinery",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.75px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Construction & fixing",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.75px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Home repairs & DIY",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.75px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Auto & upholstery",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "30px",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.75px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Find products and guidance for your type of work.",
+        "family": "Archivo",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(98, 105, 117)"
+      },
+      {
+        "text": "Wood joints, laminates and panels.",
+        "family": "Archivo",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "20.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(231, 236, 240)"
+      },
+      {
+        "text": "Panel fixing, stonework and repairs.",
+        "family": "Archivo",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "20.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(231, 236, 240)"
+      },
+      {
+        "text": "Everyday fixes and creative projects.",
+        "family": "Archivo",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "20.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(231, 236, 240)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Skip to content",
+        "family": "Archivo",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 84, 161)"
+      },
+      {
+        "text": "Explore all applications",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "22.12px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(40, 84, 161)"
+      },
+      {
+        "text": "Products",
+        "family": "Archivo",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(213, 223, 232)"
+      },
+      {
+        "text": "Applications",
+        "family": "Archivo",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "19.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(213, 223, 232)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Prepare",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "25.28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(32, 32, 32)"
+      },
+      {
+        "text": "Apply",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "25.28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(32, 32, 32)"
+      },
+      {
+        "text": "Press",
+        "family": "Archivo",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "25.28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(32, 32, 32)",
+      4402
+    ],
+    [
+      "rgb(98, 105, 117)",
+      2401
+    ],
+    [
+      "rgb(40, 84, 161)",
+      1232
+    ],
+    [
+      "rgb(255, 255, 255)",
+      252
+    ],
+    [
+      "rgb(106, 106, 106)",
+      194
+    ],
+    [
+      "rgb(231, 236, 240)",
+      141
+    ],
+    [
+      "rgb(98, 98, 98)",
+      101
+    ],
+    [
+      "rgb(174, 189, 204)",
+      69
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(248, 247, 243)",
+      9139
+    ],
+    [
+      "rgb(240, 236, 226)",
+      5131
+    ],
+    [
+      "rgb(250, 249, 246)",
+      4247
+    ],
+    [
+      "rgb(40, 84, 161)",
+      3404
+    ],
+    [
+      "rgb(245, 239, 226)",
+      59
+    ],
+    [
+      "rgb(255, 255, 255)",
+      9
+    ],
+    [
+      "rgba(247, 246, 242, 0.93)",
+      5
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --palette-blue": "#2854a1",
+    ":root --palette-gold": "#dfb665",
+    ":root --palette-paper": "#f8f7f3",
+    ":root --palette-ivory": "#efede6",
+    ":root --palette-white": "#fff",
+    ":root --palette-ink": "#202020",
+    ":root --palette-muted": "#626975",
+    ":root --palette-border": "#dedad0",
+    ":root --palette-on-dark": "color-mix(in srgb, var(--palette-white) 76%, var(--palette-blue))"
+  },
+  "headings": [
+    "H2: What are you bonding?",
+    "H2: What are you working on?",
+    "H2: A great finish. Three careful steps.",
+    "H2: A different bond. For every kind of job.",
+    "H2: Make your next bond your best one.",
+    "H2: Your Bondtite questions, answered.",
+    "H2: Good things start with a strong bond."
+  ],
+  "navLabels": [
+    "Skip to content",
+    "Explore all applications",
+    "Products",
+    "Applications",
+    "About Bondtite",
+    "Resources",
+    "Become a dealer",
+    "Contact",
+    "Product advisor",
+    "Privacy Policy",
+    "Cookie Policy",
+    "Terms & Conditions"
+  ],
+  "ctaLabels": [
+    "Prepare",
+    "Apply",
+    "Press"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 3,
+    "images": 17
+  },
+  "url": "https://www.bondtite.in/",
+  "finalUrl": "https://www.bondtite.in/",
+  "capturedAt": "2026-12-11T09:21:45.629Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7211,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    789,
+    1578,
+    2367,
+    3156,
+    3944,
+    4733,
+    5522,
+    6311
+  ],
+  "fontFiles": [
+    "https://www.bondtite.in/_next/static/media/barlow-condensed-latin-700-normal.0nzud-zn~7d3w.woff2",
+    "https://www.bondtite.in/_next/static/media/archivo-latin-400-normal.14hgb4.ku4a3u.woff2",
+    "https://www.bondtite.in/_next/static/media/archivo-latin-500-normal.13wzyekgoakax.woff2",
+    "https://www.bondtite.in/_next/static/media/archivo-latin-600-normal.0xs.v0p_cnt.i.woff2",
+    "https://www.bondtite.in/_next/static/media/archivo-latin-700-normal.0acems5nzneyc.woff2"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "title": "Marvell Tile & Stone | Perth's Tiling and Natural Stone Artisans",
+  "description": null,
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "neueMontreal, \"neueMontreal Fallback\", \"Helvetica Neue\", Helvetica, Arial, \"Lucida Grande\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "neueMontreal",
+      1370
+    ]
+  ],
+  "loadedFontFaces": [
+    "neueMontreal 500 normal",
+    "neueMontreal 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Marvell Tile & Stone",
+        "family": "neueMontreal",
+        "weight": "700",
+        "size": "256px",
+        "lineHeight": "256px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [],
+    "h3": [],
+    "paragraph": [],
+    "nav": [
+      {
+        "text": "Home",
+        "family": "neueMontreal",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(177, 167, 129)"
+      },
+      {
+        "text": "PROFILE",
+        "family": "neueMontreal",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "0.56px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.7)"
+      },
+      {
+        "text": "CONTACT",
+        "family": "neueMontreal",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "0.56px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.7)"
+      }
+    ],
+    "button": [
+      {
+        "text": "PROJECTS",
+        "family": "neueMontreal",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "0.56px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.7)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      1188
+    ],
+    [
+      "rgba(255, 255, 255, 0.7)",
+      158
+    ],
+    [
+      "rgb(255, 255, 255)",
+      20
+    ],
+    [
+      "rgb(177, 167, 129)",
+      4
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(233, 228, 223)",
+      1840
+    ],
+    [
+      "rgba(0, 0, 0, 0.7)",
+      1840
+    ],
+    [
+      "rgba(255, 255, 255, 0.1)",
+      2
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [
+    "H1: Marvell Tile & Stone"
+  ],
+  "navLabels": [
+    "Home",
+    "PROFILE",
+    "CONTACT"
+  ],
+  "ctaLabels": [
+    "PROJECTS"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 1,
+    "images": 115
+  },
+  "url": "https://www.marvellco.com.au/",
+  "finalUrl": "https://www.marvellco.com.au/",
+  "capturedAt": "2026-12-11T16:58:26.124Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 1000,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://www.marvellco.com.au/_next/static/immutable/media/NeueMontreal_Medium-s.p.2pzzhle5ru74a.otf",
+    "https://www.marvellco.com.au/_next/static/immutable/media/caa3a2e1cccd8315-s.p.0zr6hhvz-h9nw.woff2",
+    "https://www.marvellco.com.au/_next/static/immutable/media/NeueMontreal_Italic-s.p.3dgqtb5aic_wf.otf",
+    "https://www.marvellco.com.au/_next/static/immutable/media/NeueMontreal_MediumItalic-s.p.3-4ief9r8nxxd.otf",
+    "https://www.marvellco.com.au/_next/static/immutable/media/NeueMontreal_Regular-s.p.3qaxr7gvc-gfp.otf"
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "title": "Backdrop: The New Way to Paint. | Backdrop",
+  "description": "Curated paint colors. Painless process. High quality supplies. All shipped to your door. Fast shipping, easy returns.",
+  "generator": null,
+  "themeColor": "#000",
+  "lang": "en",
+  "htmlClass": "js",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "\"Times New Roman\""
+  },
+  "fontsByCharacters": [
+    [
+      "Times New Roman",
+      7529
+    ],
+    [
+      "akzidenz-grotesk",
+      5694
+    ],
+    [
+      "Arial",
+      20
+    ]
+  ],
+  "loadedFontFaces": [
+    "akzidenz-grotesk 500 normal",
+    "akzidenz-grotesk 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "PREMIUM PAINT & WALLCOVERINGS",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "DO YOU HAPPEN TO HAVE ANY WALLS?",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "47px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "PORSCHE X BACKDROP",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "47px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "RUGS ARE HERE",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "47px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "DON'T TAKE OUR WORD FOR IT, TAKE THEIRS",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "47px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "SHOP",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "23px",
+        "letterSpacing": "0.85px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "INFORMATION",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "23px",
+        "letterSpacing": "0.85px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "COMPANY",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "23px",
+        "letterSpacing": "0.85px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "TRADE",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "23px",
+        "letterSpacing": "0.85px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "NEW WALLCOVERINGS ARE HERE.",
+        "family": "akzidenz-grotesk",
+        "weight": "100",
+        "size": "15px",
+        "lineHeight": "17px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Premium, Green Wise certified paints and wallcoverings made from handcrafted artwork in ou",
+        "family": "akzidenz-grotesk",
+        "weight": "400",
+        "size": "17px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Good. Then you’re a prime prospect for ARCHIVE, a collection of historic yet delightful F.",
+        "family": "akzidenz-grotesk",
+        "weight": "400",
+        "size": "17px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Porsche’s iconic car colors, now for your home for the first time in limited-edition premi",
+        "family": "akzidenz-grotesk",
+        "weight": "400",
+        "size": "17px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "PAINT",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "16px",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "WALLCOVERINGS",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "16px",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "RUGS",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "16px",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "ZINE",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "16px",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "SHOP PAINT",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "17px",
+        "letterSpacing": "1.5px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "SHOP WALLCOVERINGS",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "17px",
+        "letterSpacing": "1.5px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "SEE IT HERE",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "17px",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "SEE THE COLLECTION",
+        "family": "akzidenz-grotesk",
+        "weight": "500",
+        "size": "15px",
+        "lineHeight": "17px",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      12496
+    ],
+    [
+      "rgb(255, 255, 255)",
+      691
+    ],
+    [
+      "rgb(195, 70, 54)",
+      44
+    ],
+    [
+      "rgb(102, 102, 102)",
+      12
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      1572
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1237
+    ],
+    [
+      "rgb(218, 218, 218)",
+      715
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --swiper-theme-color": "#007aff",
+    ":root --kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "headings": [
+    "H1: PREMIUM PAINT & WALLCOVERINGS",
+    "H2: DO YOU HAPPEN TO HAVE ANY WALLS?",
+    "H2: PORSCHE X BACKDROP",
+    "H2: RUGS ARE HERE",
+    "H2: DON'T TAKE OUR WORD FOR IT, TAKE THEIRS",
+    "H2: Sign In to Industry",
+    "H2: Forgot your Password?"
+  ],
+  "navLabels": [
+    "PAINT",
+    "WALLCOVERINGS",
+    "RUGS",
+    "ZINE",
+    "RESOURCES",
+    "INSPO",
+    "REVIEWS",
+    "Cart 0"
+  ],
+  "ctaLabels": [
+    "SHOP PAINT",
+    "SHOP WALLCOVERINGS",
+    "SEE IT HERE",
+    "SEE THE COLLECTION",
+    "SEE REVIEWS",
+    "EXPLORE THE GALLERY",
+    "Subscribe"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": true,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 36,
+    "images": 58
+  },
+  "url": "https://www.backdrophome.com/",
+  "finalUrl": "https://www.backdrophome.com/",
+  "capturedAt": "2026-12-11T09:31:51.091Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 6644,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    797,
+    1595,
+    2404,
+    3206,
+    4087,
+    4923,
+    5744
+  ],
+  "fontFiles": [
+    "https://use.typekit.net/af/5556ca/000000000000000000013635/27/l",
+    "https://use.typekit.net/af/9d033e/000000000000000000013633/27/l"
+  ]
+}

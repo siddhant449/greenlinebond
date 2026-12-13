@@ -1,0 +1,308 @@
+{
+  "url": "https://greenlinebond.com/products/",
+  "title": "Products – Greenline Bond",
+  "metaDescription": null,
+  "ogImage": null,
+  "sections": [
+    {
+      "id": null,
+      "background": "rgb(31, 82, 51)",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "Products"
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "G3"
+        },
+        {
+          "tag": "div",
+          "text": "Discover the G3 variant—crafted with the expertise and precision that defines Greenline Bond’s commitment to exceeding industry standards. This adhesive solution is expertly engineered for synthetic applications, fortified with anti-termite properties, and designed to deliver lightning-fast bonding strength to ensure swift and robust adhesion. Perfectly suited for the furniture industry, G3 reliably bonds synthetic materials, ensuring the durability and longevity of furniture constructions with a long, strong life that stands the test of time."
+        },
+        {
+          "tag": "a",
+          "text": "Inquiry Now",
+          "href": "https://greenlinebond.com/products/#modal-11039"
+        },
+        {
+          "tag": "a",
+          "text": "Read More",
+          "href": "https://greenlinebond.com/g3/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/08/Geenline-bond-G3-product.jpg",
+          "alt": "Geenline bond G3 Product",
+          "width": 1500,
+          "height": 1000
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(243, 244, 245)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "G6"
+        },
+        {
+          "tag": "div",
+          "text": "Experience the pinnacle of waterproof adhesion with Greenline Bond’s G6 variant. This cutting-edge adhesive, engineered with advanced Korean technology, epitomizes unrivaled reliability and superior quality. Tailored for marine plywood, the G6 formula excels in securing long-lasting bonds in challenging maritime environments. With exceptional coverage capabilities, it not only assures robust adhesion but also maximizes cost-effectiveness. Trust the expertly engineered G6 adhesive for enduring strength and durability that exceeds industry standards."
+        },
+        {
+          "tag": "a",
+          "text": "Inquiry Now",
+          "href": "https://greenlinebond.com/products/#modal-11039"
+        },
+        {
+          "tag": "a",
+          "text": "Read More",
+          "href": "https://greenlinebond.com/g6/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/08/Geenline-bond-G6-Product.jpg",
+          "alt": "",
+          "width": 1500,
+          "height": 1000
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "G9"
+        },
+        {
+          "tag": "div",
+          "text": "Discover the G9 variant from Greenline Bond—an epitome of excellence in adhesive technology. This advanced waterproof adhesive, crafted with cutting-edge Korean innovation, offers unrivaled reliability in bonding marine ply, veneer, and laminate surfaces. With its unique cross-linking properties and high surface area coverage, the G9 surpasses industry standards to deliver a robust and enduring bond that stands strong against the elements."
+        },
+        {
+          "tag": "a",
+          "text": "Inquiry Now",
+          "href": "https://greenlinebond.com/products/#modal-11039"
+        },
+        {
+          "tag": "a",
+          "text": "Read More",
+          "href": "https://greenlinebond.com/g9/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/08/Geenline-bond-G9-Product.jpg",
+          "alt": "",
+          "width": 1500,
+          "height": 1000
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(243, 244, 245)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "G11"
+        },
+        {
+          "tag": "div",
+          "text": "Introducing the G11 variant by Greenline Bond—a veritable powerhouse of adhesive technology formulated to excel in bonding acrylic, charcoal, and PVC materials. Engineered for lightning-fast bonding strength, this adhesive boasts anti-termite properties, making it a formidable protector against degradation. With state-of-the-art waterproof technology, the G11 variant offers a safeguard against moisture, ensuring unmatched durability. Its powerful bond strength not only secures robust adhesion but also elevates performance to a new level of excellence."
+        },
+        {
+          "tag": "a",
+          "text": "Inquiry Now",
+          "href": "https://greenlinebond.com/products/#modal-11039"
+        },
+        {
+          "tag": "a",
+          "text": "Read More",
+          "href": "https://greenlinebond.com/g11/"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/08/Geenline-bond-G11-Product.jpg",
+          "alt": "",
+          "width": 1500,
+          "height": 1000
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    }
+  ],
+  "forms": [],
+  "header": [
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    },
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    }
+  ],
+  "footer": {
+    "id": "footer",
+    "background": "rgba(0, 0, 0, 0)",
+    "blocks": [
+      {
+        "tag": "div",
+        "text": "Unleash the power of enduring strength with Greenline Bond by your side - let's create lasting bonds and strong connections together."
+      },
+      {
+        "tag": "a",
+        "text": "Facebook-square",
+        "href": "https://www.facebook.com/profile.php?id=61559093140269"
+      },
+      {
+        "tag": "a",
+        "text": "Instagram",
+        "href": "https://www.instagram.com/greenlinebond/"
+      },
+      {
+        "tag": "h3",
+        "text": "Quick Links"
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "https://greenlinebond.com/"
+      },
+      {
+        "tag": "a",
+        "text": "About Us",
+        "href": "https://greenlinebond.com/about-us/"
+      },
+      {
+        "tag": "a",
+        "text": "Products",
+        "href": "https://greenlinebond.com/products/"
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "https://greenlinebond.com/contact-us/"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Address"
+      },
+      {
+        "tag": "b",
+        "text": "Ruhi Resins and Adhesives"
+      },
+      {
+        "tag": "span",
+        "text": "18, Subhlaxmi Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "Opposite Gopinath Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "NH. Road 8, Besides Sukhram Estate, Rakhial, Ahmedabad"
+      },
+      {
+        "tag": "a",
+        "text": "+91 95125 33333",
+        "href": "tel:919512533333"
+      },
+      {
+        "tag": "a",
+        "text": "info@greenlinedecor.com",
+        "href": "mailto:info@greenlinedecor.com"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Locations​"
+      },
+      {
+        "tag": "div",
+        "text": "© 2025 Greenline Bond"
+      },
+      {
+        "tag": "div",
+        "text": "Developed & Manage By :"
+      },
+      {
+        "tag": "a",
+        "text": "Astriver",
+        "href": "http://www.astriver.com/"
+      }
+    ],
+    "images": [
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/Greenline-Bond-logo-White.jpg",
+        "alt": "",
+        "width": 225,
+        "height": 110
+      },
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/footer-img.png",
+        "alt": "",
+        "width": 800,
+        "height": 455
+      }
+    ],
+    "backgroundImages": [],
+    "videos": []
+  },
+  "status": 200
+}

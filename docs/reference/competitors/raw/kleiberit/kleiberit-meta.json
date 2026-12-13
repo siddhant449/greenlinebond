@@ -1,0 +1,453 @@
+{
+  "title": "Home - KLEIBERIT SE & CO. KG",
+  "description": "KLEIBERIT – The Specialist in Adhesives Manufacturing. Manufacturer of industrial, construction and textile adhesives.",
+  "generator": "TYPO3 CMS",
+  "themeColor": null,
+  "lang": "en-US",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(33, 37, 41)",
+    "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol"
+  },
+  "fontsByCharacters": [
+    [
+      "sans-serif",
+      5726
+    ],
+    [
+      "Futura Plus W08 Book",
+      4753
+    ],
+    [
+      "Futura Plus W08 Medium",
+      557
+    ]
+  ],
+  "loadedFontFaces": [
+    "Material Design Icons normal normal",
+    "Futura Plus W08 Book normal normal",
+    "Futura Plus W08 Medium normal normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "KLEIBERIT ADHESIVES",
+        "family": "Futura Plus W08 Medium",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "38px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "EXHIBITION AND EVENTS",
+        "family": "Futura Plus W08 Medium",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "38px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "NEWS",
+        "family": "Futura Plus W08 Medium",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "38px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "GOOD TO KNOW",
+        "family": "Futura Plus W08 Medium",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "38px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "GET IN TOUCH",
+        "family": "Futura Plus W08 Medium",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "38px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "ZAK DOORS & WINDOWS EXPO",
+        "family": "Futura Plus W08 Medium",
+        "weight": "500",
+        "size": "22px",
+        "lineHeight": "33px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "AUTOMOTIVE WORLD",
+        "family": "Futura Plus W08 Medium",
+        "weight": "500",
+        "size": "22px",
+        "lineHeight": "33px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "COILTECH DEUTSCHLAND",
+        "family": "Futura Plus W08 Medium",
+        "weight": "500",
+        "size": "22px",
+        "lineHeight": "33px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "CUT WASTE! BOOST EFFICIENCY!",
+        "family": "Futura Plus W08 Medium",
+        "weight": "500",
+        "size": "22px",
+        "lineHeight": "33px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Timing makes the difference! Discover our 1C PUR Adhesives for bonding in D4 quality.",
+        "family": "Futura Plus W08 Book",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "Low-viscosity. Tested in accordance with DIN EN 204, service class D4. Tested in accordanc",
+        "family": "Futura Plus W08 Book",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "for better health and occupational safety",
+        "family": "Futura Plus W08 Book",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "Adhesives with non-petroleum based raw materials",
+        "family": "Futura Plus W08 Book",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "ACCOUNT",
+        "family": "Futura Plus W08 Book",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "INDUSTRIES",
+        "family": "Futura Plus W08 Book",
+        "weight": "400",
+        "size": "22px",
+        "lineHeight": "31px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "PRODUCTS",
+        "family": "Futura Plus W08 Book",
+        "weight": "400",
+        "size": "22px",
+        "lineHeight": "31px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      },
+      {
+        "text": "HOTCOATING",
+        "family": "Futura Plus W08 Book",
+        "weight": "400",
+        "size": "22px",
+        "lineHeight": "31px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Nur notwendige Cookies",
+        "family": "sans-serif",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 20)"
+      },
+      {
+        "text": "Auswahl erlauben",
+        "family": "sans-serif",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 20, 20)"
+      },
+      {
+        "text": "Cookies zulassen",
+        "family": "sans-serif",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ACCOUNT",
+        "family": "Futura Plus W08 Book",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(3, 41, 113)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(20, 20, 20)",
+      5539
+    ],
+    [
+      "rgb(3, 41, 113)",
+      3385
+    ],
+    [
+      "rgb(33, 37, 41)",
+      953
+    ],
+    [
+      "rgb(95, 105, 114)",
+      890
+    ],
+    [
+      "rgba(0, 0, 0, 0.7)",
+      240
+    ],
+    [
+      "rgb(255, 255, 255)",
+      16
+    ],
+    [
+      "rgb(0, 123, 255)",
+      7
+    ],
+    [
+      "rgb(0, 0, 0)",
+      6
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      7214
+    ],
+    [
+      "rgb(246, 246, 246)",
+      6168
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1296
+    ],
+    [
+      "rgb(242, 242, 242)",
+      519
+    ],
+    [
+      "rgb(3, 41, 113)",
+      127
+    ],
+    [
+      "rgba(255, 255, 255, 0.8)",
+      76
+    ],
+    [
+      "rgba(246, 246, 246, 0.9)",
+      18
+    ],
+    [
+      "rgb(20, 20, 20)",
+      6
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --blue": "#007bff",
+    ":root --indigo": "#6610f2",
+    ":root --purple": "#6f42c1",
+    ":root --pink": "#e83e8c",
+    ":root --red": "#dc3545",
+    ":root --orange": "#fd7e14",
+    ":root --yellow": "#ffc107",
+    ":root --green": "#28a745",
+    ":root --teal": "#20c997",
+    ":root --cyan": "#17a2b8",
+    ":root --white": "#fff",
+    ":root --gray": "#6c757d",
+    ":root --gray-dark": "#343a40",
+    ":root --primary": "#007bff",
+    ":root --secondary": "#6c757d",
+    ":root --success": "#28a745",
+    ":root --info": "#17a2b8",
+    ":root --warning": "#ffc107",
+    ":root --danger": "#dc3545",
+    ":root --light": "#f8f9fa",
+    ":root --dark": "#343a40"
+  },
+  "headings": [
+    "H2: KLEIBERIT ADHESIVES",
+    "H2: EXHIBITION AND EVENTS",
+    "H2: NEWS",
+    "H2: GOOD TO KNOW",
+    "H2: GET IN TOUCH"
+  ],
+  "navLabels": [
+    "ACCOUNT",
+    "INDUSTRIES",
+    "PRODUCTS",
+    "HOTCOATING",
+    "COMPANY",
+    "CAREERS",
+    "CONTACT",
+    "Deutsch",
+    "English",
+    "Español",
+    "中文",
+    "Français",
+    "polski",
+    "Ukrainian",
+    "Czech",
+    "türkçe"
+  ],
+  "ctaLabels": [
+    "Nur notwendige Cookies",
+    "Auswahl erlauben",
+    "Cookies zulassen",
+    "ACCOUNT",
+    "SEARCH",
+    "ENGLISH",
+    "MORE EXHIBITIONS",
+    "ALL NEWS"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 13,
+    "images": 54
+  },
+  "url": "https://www.kleiberit.com/en/home",
+  "finalUrl": "https://www.kleiberit.com/en/home",
+  "capturedAt": "2026-12-11T09:37:39.074Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 4527,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    725,
+    1451,
+    2176,
+    2902,
+    3627
+  ],
+  "fontFiles": [
+    "https://www.kleiberit.com/_assets/5cfb596e0ce965e50fabf1f064e73ff8/Fonts/Futura/1280449/5c85607c-3101-4a31-8b43-a64c2922ab13.woff2",
+    "https://www.kleiberit.com/_assets/5cfb596e0ce965e50fabf1f064e73ff8/Fonts/Futura/1280443/a930ef24-9427-4ac9-90c0-99ad8af19c2c.woff2",
+    "https://www.kleiberit.com/_assets/5cfb596e0ce965e50fabf1f064e73ff8/Fonts/materialdesignicons-webfont.woff2"
+  ]
+}

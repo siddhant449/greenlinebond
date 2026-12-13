@@ -1,0 +1,493 @@
+{
+  "title": "Shopify Editions | Winter '26",
+  "description": "The commerce renaissance is here. Explore 150+ product updates across AI, retail, and more.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgb(220, 220, 208)",
+    "color": "rgb(0, 0, 0)",
+    "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  "fontsByCharacters": [
+    [
+      "NeueMontreal",
+      29561
+    ],
+    [
+      "HWCigars",
+      3164
+    ],
+    [
+      "Inter-Variable",
+      968
+    ],
+    [
+      "ui-sans-serif",
+      653
+    ],
+    [
+      "PP Neue Montreal",
+      89
+    ]
+  ],
+  "loadedFontFaces": [
+    "Inter-Variable normal normal",
+    "NeueMontreal 700 normal",
+    "HWCigars 400 normal",
+    "ImperialScript 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Shopify Editions Winter ’26",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "The Renaissance Edition",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "30.4px",
+        "letterSpacing": "-0.96px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Sidekick",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "193.684px",
+        "lineHeight": "174.316px",
+        "letterSpacing": "-5.81052px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 247, 238)"
+      },
+      {
+        "text": "Agentic",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "193.684px",
+        "lineHeight": "174.316px",
+        "letterSpacing": "-5.81052px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 247, 238)"
+      },
+      {
+        "text": "Online",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "193.684px",
+        "lineHeight": "174.316px",
+        "letterSpacing": "-5.81052px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 247, 238)"
+      },
+      {
+        "text": "Retail",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "193.684px",
+        "lineHeight": "174.316px",
+        "letterSpacing": "-5.81052px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 247, 238)"
+      },
+      {
+        "text": "Marketing",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "193.684px",
+        "lineHeight": "174.316px",
+        "letterSpacing": "-5.81052px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 247, 238)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Platform + Tools",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "30.4px",
+        "letterSpacing": "-0.96px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Build with full MCP support",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "30.4px",
+        "letterSpacing": "-0.96px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 247, 238)"
+      },
+      {
+        "text": "Seamless workflows with the Admin Intents API",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "15.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Faster bulk operations",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "15.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "A new world of commerce. 150+ product updates.",
+        "family": "HWCigars",
+        "weight": "400",
+        "size": "17px",
+        "lineHeight": "16.49px",
+        "letterSpacing": "-0.68px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      },
+      {
+        "text": "© Shopify Inc",
+        "family": "NeueMontreal",
+        "weight": "700",
+        "size": "11px",
+        "lineHeight": "12.1px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      },
+      {
+        "text": "Terms of Service",
+        "family": "HWCigars",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      },
+      {
+        "text": "Privacy Policy",
+        "family": "HWCigars",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Skip to main content",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      },
+      {
+        "text": "Shopify Editions Winter ’26",
+        "family": "Inter-Variable",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-1%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      },
+      {
+        "text": "Shopify.com",
+        "family": "Inter-Variable",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-1%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      },
+      {
+        "text": "Start for free",
+        "family": "Inter-Variable",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-1%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 247, 238)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Editions",
+        "family": "Inter-Variable",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-1%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      },
+      {
+        "text": "Search",
+        "family": "Inter-Variable",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-1%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      },
+      {
+        "text": "CLEAR",
+        "family": "Inter-Variable",
+        "weight": "500",
+        "size": "11px",
+        "lineHeight": "11px",
+        "letterSpacing": "0%",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      },
+      {
+        "text": "Search",
+        "family": "ui-sans-serif",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(41, 41, 25)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(144, 144, 131)",
+      14565
+    ],
+    [
+      "rgb(0, 0, 0)",
+      5944
+    ],
+    [
+      "rgb(92, 92, 78)",
+      5724
+    ],
+    [
+      "rgb(247, 247, 238)",
+      3484
+    ],
+    [
+      "rgb(41, 41, 25)",
+      3123
+    ],
+    [
+      "rgb(48, 48, 48)",
+      678
+    ],
+    [
+      "rgb(255, 255, 255)",
+      517
+    ],
+    [
+      "rgb(220, 220, 208)",
+      400
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(247, 247, 238)",
+      22342
+    ],
+    [
+      "rgb(220, 220, 208)",
+      5277
+    ],
+    [
+      "rgb(255, 255, 255)",
+      185
+    ],
+    [
+      "rgb(41, 41, 25)",
+      122
+    ],
+    [
+      "rgb(244, 244, 244)",
+      29
+    ],
+    [
+      "rgba(41, 41, 25, 0.3)",
+      15
+    ],
+    [
+      "rgb(0, 0, 0)",
+      4
+    ],
+    [
+      "rgb(236, 236, 236)",
+      1
+    ],
+    [
+      "oklab(0 0 0 / 0.05)",
+      1
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: Shopify Editions Winter ’26",
+    "H2: The Renaissance Edition",
+    "H2: Sidekick",
+    "H2: Agentic",
+    "H2: Online",
+    "H2: Retail",
+    "H2: Marketing",
+    "H2: Checkout",
+    "H2: Operations",
+    "H2: Shop app",
+    "H2: B2B",
+    "H2: Finance",
+    "H2: Shipping",
+    "H2: Developer",
+    "H2: Get notified"
+  ],
+  "navLabels": [
+    "Skip to main content",
+    "Shopify Editions Winter ’26",
+    "Shopify.com",
+    "Start for free",
+    "The Renaissance Edition",
+    "Sidekick",
+    "Agentic",
+    "Online",
+    "Retail",
+    "Marketing",
+    "Checkout",
+    "Operations",
+    "Shop app",
+    "B2B",
+    "Finance",
+    "Shipping"
+  ],
+  "ctaLabels": [
+    "Editions",
+    "Search",
+    "CLEAR",
+    "Back to navigation",
+    "Play Video"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900",
+      "563x465",
+      "563x432",
+      "563x442",
+      "1140x648"
+    ],
+    "videos": 12,
+    "svgs": 124,
+    "images": 345
+  },
+  "url": "https://www.shopify.com/editions/winter2026",
+  "finalUrl": "https://www.shopify.com/editions/winter2026",
+  "capturedAt": "2026-12-11T10:29:50.464Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 54129,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    3131,
+    6262,
+    9393,
+    12524,
+    15656,
+    18787,
+    21918,
+    25049,
+    28180,
+    31311,
+    34442,
+    37573,
+    40705,
+    43836,
+    46967,
+    50098,
+    53229
+  ],
+  "fontFiles": [
+    "https://cdn.shopify.com/b/shopify-brochure2-assets/389d4f8566b3b9cbe083b682c7fabf06.woff2",
+    "https://cdn.shopify.com/b/shopify-brochure2-assets/49a57a6e59f6a50f0627418abeb58fec.woff2",
+    "https://cdn.shopify.com/b/shopify-brochure2-assets/3ee238256136fcfdfca35decbd44d0d4.woff2",
+    "https://cdn.shopify.com/s/files/1/0711/3431/4719/files/5949cd393a8375a896fd0a9b74307666.woff2"
+  ]
+}

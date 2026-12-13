@@ -1,0 +1,411 @@
+{
+  "title": "CoMinVi | Underground Mining Contractor in Mexico",
+  "description": "Leading underground mining contractor in Mexico with 20+ years experience. Specializing in tunnel development, ground support, and mineral extraction.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": " w-mod-js",
+  "body": {
+    "background": "rgb(21, 21, 21)",
+    "color": "rgb(21, 21, 21)",
+    "family": "\"Helvetica Now Display\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Helvetica Now Display",
+      5430
+    ],
+    [
+      "PP Supply Mono",
+      472
+    ]
+  ],
+  "loadedFontFaces": [
+    "webflow-icons 400 normal",
+    "Helvetica Now Display 700 normal",
+    "PP Supply Mono 300 normal",
+    "Helvetica Now Display 500 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Your trusted partner in underground mining",
+        "family": "Helvetica Now Display",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "ABOUT US",
+        "family": "PP Supply Mono",
+        "weight": "300",
+        "size": "11.2px",
+        "lineHeight": "10.08px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "OUR SERVICES",
+        "family": "PP Supply Mono",
+        "weight": "300",
+        "size": "11.2px",
+        "lineHeight": "10.08px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "MINERALS",
+        "family": "PP Supply Mono",
+        "weight": "300",
+        "size": "11.2px",
+        "lineHeight": "10.08px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "SAFETY POLICY",
+        "family": "PP Supply Mono",
+        "weight": "300",
+        "size": "11.2px",
+        "lineHeight": "10.08px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "TECHNOLOGY",
+        "family": "PP Supply Mono",
+        "weight": "300",
+        "size": "11.2px",
+        "lineHeight": "10.08px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "OUR TEAM",
+        "family": "PP Supply Mono",
+        "weight": "300",
+        "size": "11.2px",
+        "lineHeight": "10.08px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Engineering",
+        "family": "Helvetica Now Display",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "35.2px",
+        "letterSpacing": "-0.8px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      },
+      {
+        "text": "Ground Support & Fortification",
+        "family": "Helvetica Now Display",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "35.2px",
+        "letterSpacing": "-0.8px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      },
+      {
+        "text": "Development",
+        "family": "Helvetica Now Display",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "35.2px",
+        "letterSpacing": "-0.8px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      },
+      {
+        "text": "Production",
+        "family": "Helvetica Now Display",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "35.2px",
+        "letterSpacing": "-0.8px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "CoMinVi is a leading underground mining contractor with our Corporate Office and Central W",
+        "family": "Helvetica Now Display",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-0.4704px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      },
+      {
+        "text": "With over 20 years of experience, we specialize in tunnel development for national and int",
+        "family": "Helvetica Now Display",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      },
+      {
+        "text": "Leveraging our deep geological insight and engineering prowess, we partner with clients to",
+        "family": "Helvetica Now Display",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "-0.4704px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      },
+      {
+        "text": "We design and plan safe, efficient, and sustainable underground mining infrastructure tail",
+        "family": "Helvetica Now Display",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "En",
+        "family": "Helvetica Now Display",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 121, 32)"
+      },
+      {
+        "text": "Es",
+        "family": "Helvetica Now Display",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Menu Menu open menu",
+        "family": "Helvetica Now Display",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ABOUT US SEE MORE ABOUT US",
+        "family": "Helvetica Now Display",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      },
+      {
+        "text": "Engineering We design and plan safe, efficient, and sustainable underground mining infrast",
+        "family": "Helvetica Now Display",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      },
+      {
+        "text": "Ground Support & Fortification We stabilize underground workings using anchors, mesh, shot",
+        "family": "Helvetica Now Display",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(21, 21, 21)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(21, 21, 21)",
+      4551
+    ],
+    [
+      "rgb(235, 240, 237)",
+      972
+    ],
+    [
+      "rgb(255, 255, 255)",
+      377
+    ],
+    [
+      "rgb(244, 121, 32)",
+      2
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      16780
+    ],
+    [
+      "rgb(235, 240, 237)",
+      8254
+    ],
+    [
+      "rgb(21, 21, 21)",
+      5559
+    ],
+    [
+      "rgba(2, 2, 2, 0.2)",
+      1296
+    ],
+    [
+      "rgb(224, 224, 224)",
+      194
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --primary": "#151515",
+    ":root --accent": "#f47920",
+    ":root --light-green": "#ebf0ed",
+    ":root --gray": "#e0e0e0"
+  },
+  "headings": [
+    "H1: Your trusted partner in underground mining",
+    "H2: ABOUT US",
+    "H2: OUR SERVICES",
+    "H2: MINERALS",
+    "H2: SAFETY POLICY",
+    "H2: TECHNOLOGY",
+    "H2: OUR TEAM",
+    "H2: OUR PARTNERS"
+  ],
+  "navLabels": [
+    "En",
+    "Es"
+  ],
+  "ctaLabels": [
+    "Menu Menu open menu",
+    "ABOUT US SEE MORE ABOUT US",
+    "OUR FLEET SEE MORE ABOUT OUR FLEET",
+    "Operation",
+    "Quality Processes",
+    "Security",
+    "Maintenance",
+    "Administration & ressources",
+    "JOB OFFERS SEE OUR JOB OFFERS"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900",
+      "680x502"
+    ],
+    "videos": 2,
+    "svgs": 69,
+    "images": 24
+  },
+  "url": "https://www.cominvi.com.mx/",
+  "finalUrl": "https://www.cominvi.com.mx/",
+  "capturedAt": "2026-12-11T09:56:24.047Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/6899a2f3f7995d5e3e31b7c6/6899baf306f22ae8957e5654_HelveticaNowDisplay-Medium.woff2",
+    "https://cdn.prod.website-files.com/6899a2f3f7995d5e3e31b7c6/6899ad2cbb853e01ecffd64d_PPSupplyMono-Light.woff2",
+    "https://cdn.prod.website-files.com/6899a2f3f7995d5e3e31b7c6/6899ad166b8e51fe05dc4a3d_HelveticaNowDisplay-Bold.woff2"
+  ]
+}

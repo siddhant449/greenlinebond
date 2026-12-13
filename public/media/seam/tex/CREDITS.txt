@@ -1,0 +1,14 @@
+Veneer textures for the hero seam stage (src/components/hero/seam-stage/).
+
+birch-*.webp   from "White Maple Veneer" by Jenelle van Heerden, Poly Haven
+               https://polyhaven.com/a/white_maple_veneer (4K JPG, 1000 mm tile)
+walnut-*.webp  from "Walnut Veneer" by Jenelle van Heerden, Poly Haven
+               https://polyhaven.com/a/walnut_veneer (8K JPG, 1800 mm tile)
+
+Licence: CC0 1.0 Universal (public domain dedication), https://polyhaven.com/license
+No attribution is required; it is given here as a courtesy.
+
+Cropped to one 200 x 260 mm board face, rotated so the grain runs along the
+board (normals rotated with it), roughness remapped to an oiled satin finish,
+1024 x 1344 WebP. Reproduce with: node scripts/seam/bake-textures.mjs <dir>.
+The ply edges are generated in code (bake.ts), not scanned.

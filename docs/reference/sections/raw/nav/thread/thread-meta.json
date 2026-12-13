@@ -1,0 +1,356 @@
+{
+  "title": "Thread | A Strategic Creative Agency",
+  "description": "",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "family": "SuisseIntl, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "SuisseIntl",
+      3536
+    ],
+    [
+      "SuisseIntlMono",
+      487
+    ],
+    [
+      "Ruder Plakat LL VIP",
+      197
+    ]
+  ],
+  "loadedFontFaces": [
+    "Ruder Plakat LL VIP 400 normal",
+    "SuisseIntl 400 normal",
+    "SuisseIntlMono 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "Height Fight now on Kickstarter",
+        "family": "Ruder Plakat LL VIP",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "New Work: Launching a New Location for Cabalar",
+        "family": "Ruder Plakat LL VIP",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "New Work: Bringing Clarity to Passenger",
+        "family": "Ruder Plakat LL VIP",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Thread Store Now Open",
+        "family": "Ruder Plakat LL VIP",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "We're a brand driven creative studio helping companies close the gap between who they are ",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "52px",
+        "lineHeight": "60.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Joy Supply",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "21px",
+        "lineHeight": "29.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Developing A Digital World For Joy Supply",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "21px",
+        "lineHeight": "29.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "A New Chapter for Invisible Creature",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "21px",
+        "lineHeight": "29.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Bringing Color to the Table",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "21px",
+        "lineHeight": "29.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Strategy",
+        "family": "Ruder Plakat LL VIP",
+        "weight": "400",
+        "size": "208px",
+        "lineHeight": "270.4px",
+        "letterSpacing": "1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "MEET THREAD",
+        "family": "SuisseIntlMono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Thread is a full-service creative studio based in Lancaster, Pennsylvania, serving clients",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "OUR CAPABILITIES",
+        "family": "SuisseIntlMono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "oklab(0 0 0 / 0.4)"
+      },
+      {
+        "text": "Even the best brands have to compete for customers. A great first impression goes along wa",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "oklab(0 0 0 / 0.6)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "MENU",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Strategy",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Design",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Digital",
+        "family": "SuisseIntl",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      2185
+    ],
+    [
+      "oklab(0 0 0 / 0.6)",
+      1440
+    ],
+    [
+      "oklab(0 0 0 / 0.4)",
+      338
+    ],
+    [
+      "rgb(255, 255, 255)",
+      257
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(0, 0, 0)",
+      1171
+    ],
+    [
+      "oklab(0 0 0 / 0.1)",
+      61
+    ],
+    [
+      "oklab(0 0 0 / 0.2)",
+      6
+    ],
+    [
+      "oklab(0.972583 -0.000704825 0.00255632 / 0.2)",
+      6
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: Height Fight now on Kickstarter",
+    "H2: New Work: Launching a New Location for Cabalar",
+    "H2: New Work: Bringing Clarity to Passenger",
+    "H2: Thread Store Now Open",
+    "H2: We're a brand driven creative studio helping companies close the gap between who they are and how they show up",
+    "H2: Joy Supply",
+    "H2: Invisible Creature",
+    "H2: Unreasonable Hospitality",
+    "H2: RECENT ARTICLES",
+    "H2: Meet Suzanna Hrishka",
+    "H2: Project Deep Dive with Sanity CMS",
+    "H2: Meet Kaiser Shaffer",
+    "H2: MaxiBestof Featured our new site for Cabalar",
+    "H2: EXPLORE",
+    "H2: SOCIAL"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "MENU",
+    "Strategy",
+    "Design",
+    "Digital",
+    "Production",
+    "Campaigns"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": true,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 2,
+    "svgs": 5,
+    "images": 18
+  },
+  "url": "https://www.madebythread.com/",
+  "finalUrl": "https://madebythread.com/",
+  "capturedAt": "2026-12-11T09:28:46.183Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 5876,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    995,
+    1990,
+    2986,
+    3981,
+    4976
+  ],
+  "fontFiles": [
+    "https://cdn.shopify.com/oxygen-v2/32738/42677/89804/2937711/assets/SuisseIntlMono-Regular-WebS-12hCXZbU.woff2",
+    "https://cdn.shopify.com/oxygen-v2/32738/42677/89804/2937711/assets/SuisseIntl-Regular-WebS-C7VQgQVF.woff2",
+    "https://cdn.shopify.com/oxygen-v2/32738/42677/89804/2937711/assets/RuderPlakatLLVIPWeb-C_8GHdNg.woff2"
+  ]
+}

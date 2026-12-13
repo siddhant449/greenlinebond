@@ -1,0 +1,529 @@
+{
+  "title": "Theme Toggler | React Components & Templates",
+  "description": "Animated theme toggle using the View Transitions API with configurable clip-path shapes and origin.",
+  "generator": null,
+  "themeColor": "#ffffff",
+  "lang": "en",
+  "htmlClass": "layout-fixed light",
+  "body": {
+    "background": "lab(100 0 0)",
+    "color": "lab(2.75381 0 0)",
+    "family": "Geist, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Geist",
+      20076
+    ],
+    [
+      "Geist Mono",
+      2796
+    ]
+  ],
+  "loadedFontFaces": [
+    "Geist 100 900 normal",
+    "Geist Mono 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Theme Toggler",
+        "family": "Geist",
+        "weight": "600",
+        "size": "36px",
+        "lineHeight": "40px",
+        "letterSpacing": "-0.9px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Command Palette",
+        "family": "Geist",
+        "weight": "600",
+        "size": "18px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(2.75381 0 0)"
+      },
+      {
+        "text": "Installation",
+        "family": "Geist",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      },
+      {
+        "text": "Usage",
+        "family": "Geist",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      },
+      {
+        "text": "Examples",
+        "family": "Geist",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      },
+      {
+        "text": "Props",
+        "family": "Geist",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      },
+      {
+        "text": "Credits",
+        "family": "Geist",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Square",
+        "family": "Geist",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.45px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      },
+      {
+        "text": "Diamond",
+        "family": "Geist",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.45px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      },
+      {
+        "text": "Rectangle",
+        "family": "Geist",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.45px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      },
+      {
+        "text": "Hexagon",
+        "family": "Geist",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.45px",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Search for a command to run...",
+        "family": "Geist",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(48.496 0 0)"
+      },
+      {
+        "text": "Animated theme toggle using the View Transitions API with configurable clip-path shapes an",
+        "family": "Geist",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(48.496 0 0)"
+      },
+      {
+        "text": "Use variant to change the clip-path shape of the view transition (circle, square, triangle",
+        "family": "Geist",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "24.375px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      },
+      {
+        "text": "Expand from the viewport center instead of the button with fromCenter:",
+        "family": "Geist",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "24.375px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(15.204 0 -0.00000596046)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Magic UI",
+        "family": "Geist",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(2.75381 0 0)"
+      },
+      {
+        "text": "Components",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(2.75381 0 0)"
+      },
+      {
+        "text": "Templates",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(2.75381 0 0)"
+      },
+      {
+        "text": "Showcase",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(2.75381 0 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Search documentation... ⌘ K",
+        "family": "Geist",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(48.496 0 0)"
+      },
+      {
+        "text": "Toggle theme",
+        "family": "Geist",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(2.75381 0 0)"
+      },
+      {
+        "text": "Introduction",
+        "family": "Geist",
+        "weight": "500",
+        "size": "12.8px",
+        "lineHeight": "18.2857px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(2.75381 0 0)"
+      },
+      {
+        "text": "Installation",
+        "family": "Geist",
+        "weight": "500",
+        "size": "12.8px",
+        "lineHeight": "18.2857px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "lab(2.75381 0 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "lab(2.75381 0 0)",
+      18436
+    ],
+    [
+      "lab(15.204 0 -0.00000596046)",
+      1364
+    ],
+    [
+      "lab(48.496 0 0)",
+      738
+    ],
+    [
+      "rgb(3, 47, 98)",
+      641
+    ],
+    [
+      "rgb(111, 66, 193)",
+      383
+    ],
+    [
+      "rgb(36, 41, 46)",
+      294
+    ],
+    [
+      "rgb(215, 58, 73)",
+      258
+    ],
+    [
+      "rgb(0, 92, 197)",
+      181
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "lab(100 0 0)",
+      252
+    ],
+    [
+      "lab(97.68 -0.0000298023 0.0000119209)",
+      250
+    ],
+    [
+      "lab(96.52 -0.0000298023 0.0000119209)",
+      122
+    ],
+    [
+      "oklab(0.969998 -0.00000959635 0.0000227094 / 0.5)",
+      74
+    ],
+    [
+      "lab(38.4009 52.6132 -92.3857)",
+      69
+    ],
+    [
+      "rgb(0, 0, 0)",
+      24
+    ],
+    [
+      "rgb(173, 250, 29)",
+      20
+    ],
+    [
+      "lab(7.78201 -0.0000149012 0)",
+      8
+    ],
+    [
+      "oklab(0.921998 -0.00000908971 0.0000215769 / 0.3)",
+      1
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --background": "#fff",
+    ":root --foreground": "#0a0a0a",
+    ":root --card": "#fff",
+    ":root --card-foreground": "#0a0a0a",
+    ":root --popover": "#fff",
+    ":root --popover-foreground": "#0a0a0a",
+    ":root --primary": "#171717",
+    ":root --primary-foreground": "#fafafa",
+    ":root --secondary": "#f5f5f5",
+    ":root --secondary-foreground": "#171717",
+    ":root --muted": "#f5f5f5",
+    ":root --muted-foreground": "#737373",
+    ":root --accent": "#f5f5f5",
+    ":root --accent-foreground": "#171717",
+    ":root --destructive": "#e40014",
+    ":root --border": "#e5e5e5",
+    ":root --input": "#e5e5e5",
+    ":root --ring": "#a1a1a1",
+    ":root --chart-1": "#f05100",
+    ":root --chart-2": "#009588",
+    ":root --chart-3": "#104e64",
+    ":root --chart-4": "#fcbb00",
+    ":root --chart-5": "#f99c00",
+    ":root --sidebar": "#fafafa",
+    ":root --sidebar-foreground": "#0a0a0a",
+    ":root --sidebar-primary": "#171717",
+    ":root --sidebar-primary-foreground": "#fafafa",
+    ":root --sidebar-accent": "#f5f5f5",
+    ":root --sidebar-accent-foreground": "#171717",
+    ":root --sidebar-border": "#e5e5e5",
+    ":root --sidebar-ring": "#a1a1a1",
+    ":root --surface": "#f8f8f8",
+    ":root --code-highlight": "#f2f2f2",
+    ":root --code-number": "#747474",
+    ":root --selection": "#0a0a0a",
+    ":root --selection-foreground": "#fff",
+    ":root --color-1": "#ff4242",
+    ":root --color-2": "#a142fe",
+    ":root --color-3": "#40a1ff",
+    ":root --color-4": "#43d0ff",
+    ":root --color-5": "#a0ff42",
+    ".dark --background": "#0a0a0a",
+    ".dark --foreground": "#fafafa",
+    ".dark --card": "#171717",
+    ".dark --card-foreground": "#fafafa",
+    ".dark --popover": "#171717",
+    ".dark --popover-foreground": "#fafafa",
+    ".dark --primary": "#e5e5e5",
+    ".dark --primary-foreground": "#171717",
+    ".dark --secondary": "#262626",
+    ".dark --secondary-foreground": "#fafafa",
+    ".dark --muted": "#262626",
+    ".dark --muted-foreground": "#a1a1a1",
+    ".dark --accent": "#262626",
+    ".dark --accent-foreground": "#fafafa",
+    ".dark --destructive": "#ff6568",
+    ".dark --border": "#ffffff1a",
+    ".dark --input": "#ffffff26",
+    ".dark --ring": "#737373",
+    ".dark --chart-1": "#1447e6",
+    ".dark --chart-2": "#00bb7f",
+    ".dark --chart-3": "#f99c00",
+    ".dark --chart-4": "#ac4bff",
+    ".dark --chart-5": "#ff2357",
+    ".dark --sidebar": "#171717",
+    ".dark --sidebar-foreground": "#fafafa",
+    ".dark --sidebar-primary": "#1447e6",
+    ".dark --sidebar-primary-foreground": "#fafafa",
+    ".dark --sidebar-accent": "#262626",
+    ".dark --sidebar-accent-foreground": "#fafafa",
+    ".dark --sidebar-border": "#ffffff1a",
+    ".dark --sidebar-ring": "#737373",
+    ".dark --surface": "#161616",
+    ".dark --surface-foreground": "#a1a1a1",
+    ".dark --code-highlight": "#262626",
+    ".dark --code-number": "#a4a4a4",
+    ".dark --selection": "#e5e5e5",
+    ".dark --selection-foreground": "#171717"
+  },
+  "headings": [
+    "H2: Command Palette",
+    "H1: Theme Toggler",
+    "H2: Installation",
+    "H2: Usage",
+    "H2: Examples",
+    "H2: Props",
+    "H2: Credits"
+  ],
+  "navLabels": [
+    "Magic UI",
+    "Components",
+    "Templates",
+    "Showcase",
+    "24,158",
+    "140",
+    "Docs"
+  ],
+  "ctaLabels": [
+    "Search documentation... ⌘ K",
+    "Toggle theme",
+    "Introduction",
+    "Installation",
+    "MCP",
+    "Story New",
+    "Legacy",
+    "CodeForge New Pro",
+    "AI Agent Pro",
+    "Dev Tool Pro",
+    "Mobile Pro",
+    "SaaS Pro",
+    "Startup Pro",
+    "Portfolio",
+    "Changelog New",
+    "Blog New"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 65,
+    "images": 0
+  },
+  "url": "https://magicui.design/docs/components/animated-theme-toggler",
+  "finalUrl": "https://magicui.design/docs/components/animated-theme-toggler",
+  "capturedAt": "2026-12-11T09:56:38.640Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7277,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    6377
+  ],
+  "fontFiles": [
+    "https://magicui.design/_next/static/immutable/media/5f7025a340c0f0da-s.p.3w8xekxek_6pc.woff2",
+    "https://magicui.design/_next/static/immutable/media/6f240fb509094cc8-s.p.32f10yu79vtgx.woff2",
+    "https://magicui.design/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2"
+  ]
+}

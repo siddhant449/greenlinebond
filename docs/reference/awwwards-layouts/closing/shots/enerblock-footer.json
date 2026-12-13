@@ -1,0 +1,452 @@
+{
+ "source": "https://enerblock.net/en/",
+ "viewport": {
+  "w": 1840,
+  "h": 1000
+ },
+ "pageHeight": 14405,
+ "note": "Computed styles read with playwright-core at the viewport above; rect = document coordinates in CSS px.",
+ "blocks": [
+  {
+   "tag": "footer",
+   "cls": "page__footer bg--orange",
+   "rect": {
+    "x": 0,
+    "y": 13470,
+    "w": 1840,
+    "h": 935
+   },
+   "bg": "rgb(255, 89, 73)",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px 0px",
+   "text": "BLCK. 01 Approach Company Projects Contact Enerblock Panel Enerblock Robot Enerblock Frame Enerblock System\u00ae BLCK. 02 Digitalization Sustainability Certificatio",
+   "type": [
+    {
+     "tag": "span",
+     "text": "Approach",
+     "font": "Neue Corp",
+     "size": "23px",
+     "weight": "500",
+     "lh": "28.75px",
+     "ls": "-0.306667px",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 26,
+      "y": 13753,
+      "w": 89,
+      "h": 32
+     }
+    },
+    {
+     "tag": "a",
+     "text": "ES",
+     "font": "Neue Corp",
+     "size": "23px",
+     "weight": "500",
+     "lh": "28.75px",
+     "ls": "-0.306667px",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 1262,
+      "y": 13860,
+      "w": 24,
+      "h": 29
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(12, 11, 17) / bottom 0px rgb(12, 11, 17)",
+     "radius": "0px",
+     "pad": "0px",
+     "h": 29
+    },
+    {
+     "tag": "div",
+     "text": "EN",
+     "font": "Neue Corp",
+     "size": "23px",
+     "weight": "700",
+     "lh": "28.75px",
+     "ls": "-0.306667px",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 1305,
+      "y": 13860,
+      "w": 26,
+      "h": 29
+     }
+    },
+    {
+     "tag": "div",
+     "text": "\u00a92026 ENERBLOCK",
+     "font": "Neue Corp",
+     "size": "16px",
+     "weight": "600",
+     "lh": "21.3344px",
+     "ls": "0.16px",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 26,
+      "y": 14358,
+      "w": 579,
+      "h": 21
+     }
+    },
+    {
+     "tag": "span",
+     "text": "TERMS AND CONDITIONS",
+     "font": "Neue Corp",
+     "size": "16px",
+     "weight": "500",
+     "lh": "21.3344px",
+     "ls": "0.16px",
+     "tt": "uppercase",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 656,
+      "y": 14357,
+      "w": 169,
+      "h": 22
+     }
+    },
+    {
+     "tag": "div",
+     "text": "WEBSITE BY BNL/S & WKHS\u00ae",
+     "font": "Neue Corp",
+     "size": "16px",
+     "weight": "500",
+     "lh": "21.3344px",
+     "ls": "0.16px",
+     "tt": "uppercase",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 1616,
+      "y": 14358,
+      "w": 199,
+      "h": 21
+     }
+    },
+    {
+     "tag": "a",
+     "text": "BNL/S",
+     "font": "Neue Corp",
+     "size": "16px",
+     "weight": "500",
+     "lh": "21.3344px",
+     "ls": "0.16px",
+     "tt": "uppercase",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 1703,
+      "y": 14358,
+      "w": 42,
+      "h": 21
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(12, 11, 17) / bottom 0px rgb(12, 11, 17)",
+     "radius": "0px",
+     "pad": "0px",
+     "h": 21
+    }
+   ],
+   "layout": [
+    {
+     "tag": "footer",
+     "cls": "page__footer bg--orange",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 0,
+      "y": 13470,
+      "w": 1840,
+      "h": 935
+     },
+     "bg": "rgb(255, 89, 73)"
+    },
+    {
+     "tag": "div",
+     "cls": "grid__layout",
+     "display": "grid",
+     "cols": "125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px",
+     "gap": "normal / 25.5556px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 26,
+      "y": 13470,
+      "w": 1789,
+      "h": 82
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "grid__layout",
+     "display": "grid",
+     "cols": "125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px",
+     "gap": "normal / 25.5556px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 26,
+      "y": 13553,
+      "w": 1789,
+      "h": 362
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 51,
+      "y": 13977,
+      "w": 1763,
+      "h": 289
+     },
+     "fit": "fill"
+    }
+   ],
+   "radii": {}
+  },
+  {
+   "tag": "nav",
+   "cls": "footer__container",
+   "rect": {
+    "x": 0,
+    "y": 13552,
+    "w": 1840,
+    "h": 363
+   },
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px 0px",
+   "position": "relative",
+   "text": "BLCK. 01 Approach Company Projects Contact Enerblock Panel Enerblock Robot Enerblock Frame Enerblock System\u00ae BLCK. 02 Digitalization Sustainability Certificatio",
+   "type": [
+    {
+     "tag": "span",
+     "text": "Approach",
+     "font": "Neue Corp",
+     "size": "23px",
+     "weight": "500",
+     "lh": "28.75px",
+     "ls": "-0.306667px",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 26,
+      "y": 13753,
+      "w": 89,
+      "h": 32
+     }
+    },
+    {
+     "tag": "a",
+     "text": "ES",
+     "font": "Neue Corp",
+     "size": "23px",
+     "weight": "500",
+     "lh": "28.75px",
+     "ls": "-0.306667px",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 1262,
+      "y": 13860,
+      "w": 24,
+      "h": 29
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(12, 11, 17) / bottom 0px rgb(12, 11, 17)",
+     "radius": "0px",
+     "pad": "0px",
+     "h": 29
+    },
+    {
+     "tag": "div",
+     "text": "EN",
+     "font": "Neue Corp",
+     "size": "23px",
+     "weight": "700",
+     "lh": "28.75px",
+     "ls": "-0.306667px",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 1305,
+      "y": 13860,
+      "w": 26,
+      "h": 29
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "grid__layout",
+     "display": "grid",
+     "cols": "125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px",
+     "gap": "normal / 25.5556px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 26,
+      "y": 13553,
+      "w": 1789,
+      "h": 362
+     }
+    }
+   ],
+   "media": [],
+   "radii": {}
+  },
+  {
+   "tag": "div",
+   "cls": "footer__parallax tt--ab",
+   "rect": {
+    "x": 0,
+    "y": 13916,
+    "w": 1840,
+    "h": 490
+   },
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px 0px",
+   "position": "absolute",
+   "transform": "matrix(1, 0, 0, 1, 0, 0)",
+   "text": "\u00a92026 ENERBLOCK TERMS AND CONDITIONS PRIVACY POLICY COMPLAINT CHANNEL WEBSITE BY BNL/S & WKHS\u00ae",
+   "type": [
+    {
+     "tag": "div",
+     "text": "\u00a92026 ENERBLOCK",
+     "font": "Neue Corp",
+     "size": "16px",
+     "weight": "600",
+     "lh": "21.3344px",
+     "ls": "0.16px",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 26,
+      "y": 14358,
+      "w": 579,
+      "h": 21
+     }
+    },
+    {
+     "tag": "span",
+     "text": "TERMS AND CONDITIONS",
+     "font": "Neue Corp",
+     "size": "16px",
+     "weight": "500",
+     "lh": "21.3344px",
+     "ls": "0.16px",
+     "tt": "uppercase",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 656,
+      "y": 14357,
+      "w": 169,
+      "h": 22
+     }
+    },
+    {
+     "tag": "div",
+     "text": "WEBSITE BY BNL/S & WKHS\u00ae",
+     "font": "Neue Corp",
+     "size": "16px",
+     "weight": "500",
+     "lh": "21.3344px",
+     "ls": "0.16px",
+     "tt": "uppercase",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 1616,
+      "y": 14358,
+      "w": 199,
+      "h": 21
+     }
+    },
+    {
+     "tag": "a",
+     "text": "BNL/S",
+     "font": "Neue Corp",
+     "size": "16px",
+     "weight": "500",
+     "lh": "21.3344px",
+     "ls": "0.16px",
+     "tt": "uppercase",
+     "color": "rgb(12, 11, 17)",
+     "rect": {
+      "x": 1703,
+      "y": 14358,
+      "w": 42,
+      "h": 21
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(12, 11, 17) / bottom 0px rgb(12, 11, 17)",
+     "radius": "0px",
+     "pad": "0px",
+     "h": 21
+    }
+   ],
+   "layout": [],
+   "media": [
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 51,
+      "y": 13977,
+      "w": 1763,
+      "h": 289
+     },
+     "fit": "fill"
+    }
+   ],
+   "radii": {}
+  },
+  {
+   "tag": "div",
+   "cls": "footer__over bg--black",
+   "rect": {
+    "x": 0,
+    "y": 13916,
+    "w": 1840,
+    "h": 490
+   },
+   "bg": "rgb(12, 11, 17)",
+   "color": "rgb(255, 89, 73)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px 0px",
+   "text": "",
+   "type": [],
+   "layout": [],
+   "media": [],
+   "radii": {}
+  }
+ ],
+ "crops": [
+  "enerblock-cta.jpg",
+  "enerblock-footer.jpg"
+ ],
+ "cta_type": {
+  "headline": "Neue Corp 600 102px/92px -0.01em white, x 657 (col 5 of 12) width 1118",
+  "sentence": "Neue Corp 500 30.7px/36.8px white, x 26 width 507",
+  "button": "Contact 19px 600, outlined split box 307x51 with arrow cell"
+ },
+ "colours": {
+  "cta_bg": "#0B0B10",
+  "footer_bg": "#FF5949",
+  "ink": "#0C0B11"
+ }
+}

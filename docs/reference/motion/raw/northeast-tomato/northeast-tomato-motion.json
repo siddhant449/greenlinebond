@@ -1,0 +1,670 @@
+{
+  "url": "https://northeasttomato.com/",
+  "finalUrl": "https://northeasttomato.com/",
+  "title": "Northeast Tomato | California Tomatoes, NJ Canning",
+  "capturedAt": "2026-12-11T11:36:40.361Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "northeast-tomato.mp4",
+    "seconds": 56,
+    "frames": 604
+  },
+  "phases": {
+    "load": [
+      0,
+      8.6
+    ],
+    "scroll": [
+      8.6,
+      41.7
+    ],
+    "hover": [
+      43.4,
+      54.5
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.09,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.09,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.67,
+      "event": "window-load"
+    },
+    {
+      "t": 8.12,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.55,
+      "event": "scroll-started",
+      "pageHeight": 7480,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 14.99,
+      "event": "scroll-position",
+      "y": 959
+    },
+    {
+      "t": 21.75,
+      "event": "scroll-position",
+      "y": 1919
+    },
+    {
+      "t": 29.14,
+      "event": "scroll-position",
+      "y": 2879
+    },
+    {
+      "t": 36.57,
+      "event": "scroll-position",
+      "y": 3838
+    },
+    {
+      "t": 41.69,
+      "event": "scroll-ended",
+      "y": 4703,
+      "pageHeight": 7480
+    },
+    {
+      "t": 43.39,
+      "event": "back-at-top"
+    },
+    {
+      "t": 44.18,
+      "event": "hover",
+      "target": "button: GET IN TOUCH GET IN TOUCH"
+    },
+    {
+      "t": 46.62,
+      "event": "hover",
+      "target": "nav-link: home page link"
+    },
+    {
+      "t": 49.31,
+      "event": "hover",
+      "target": "nav-link: HOME HOME"
+    },
+    {
+      "t": 52.6,
+      "event": "hover",
+      "target": "nav-link: ABOUT ABOUT"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "after-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "mid-scroll": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.15.0",
+      "tweens": 17,
+      "eases": [
+        [
+          "none",
+          12
+        ],
+        [
+          "expo",
+          2
+        ],
+        [
+          "custom-function",
+          1
+        ],
+        [
+          "power2.inOut",
+          1
+        ],
+        [
+          "power2.out",
+          1
+        ]
+      ],
+      "durations": [
+        [
+          "0.5",
+          9
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          "38.23",
+          2
+        ],
+        [
+          "76.45",
+          1
+        ],
+        [
+          "1.5",
+          1
+        ],
+        [
+          "0.8",
+          1
+        ],
+        [
+          "0.65",
+          1
+        ]
+      ],
+      "staggered": 0,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        },
+        {
+          "target": "div.header-marquee_list",
+          "targets": 1,
+          "duration": 38.23,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.header-marquee_list",
+          "targets": 1,
+          "duration": 76.45,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.header-marquee_list",
+          "targets": 1,
+          "duration": 38.23,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "div.header-marquee_list",
+          "targets": 1,
+          "duration": 0,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "img.home-about_img-left",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent"
+          ]
+        },
+        {
+          "target": "div.home-about_sticker.w-embed",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "img.home-about_right-img._01",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent"
+          ]
+        },
+        {
+          "target": "img.home-about_right-img._02",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent"
+          ]
+        },
+        {
+          "target": "img.home-about_right-img._03",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent"
+          ]
+        },
+        {
+          "target": "img.showcase_img",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "img.cta_content-bg-img.large-desktop",
+          "targets": 3,
+          "duration": 1.5,
+          "ease": "power2.inOut",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "scale",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0.8,
+          "ease": "expo",
+          "delay": 0,
+          "props": [
+            "totalProgress",
+            "inherit"
+          ]
+        },
+        {
+          "target": "footer.footer_component",
+          "targets": 1,
+          "duration": 0.65,
+          "ease": "power2.out",
+          "delay": 0,
+          "props": [
+            "force3D",
+            "data",
+            "y",
+            "opacity",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "expo",
+          "delay": 0,
+          "props": [
+            "totalProgress",
+            "inherit"
+          ]
+        },
+        {
+          "target": "img.home-header_img.is-left",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "xPercent"
+          ]
+        },
+        {
+          "target": "img.home-header_img.is-right",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "xPercent"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 15,
+      "pinned": 0,
+      "scrubbed": 10,
+      "scrubValues": [
+        "true",
+        "0.8",
+        "0.5"
+      ],
+      "samples": [
+        {
+          "trigger": "div.header-marquee_wrap",
+          "pin": false,
+          "start": 52,
+          "end": 1087,
+          "length": 1035
+        },
+        {
+          "trigger": "section#about.section_home-about",
+          "pin": false,
+          "scrub": true,
+          "start": 39,
+          "end": 1681,
+          "length": 1642
+        },
+        {
+          "trigger": "section#about.section_home-about",
+          "pin": false,
+          "scrub": true,
+          "start": 39,
+          "end": 1681,
+          "length": 1642
+        },
+        {
+          "trigger": "section#about.section_home-about",
+          "pin": false,
+          "scrub": true,
+          "start": 39,
+          "end": 1681,
+          "length": 1642
+        },
+        {
+          "trigger": "section#about.section_home-about",
+          "pin": false,
+          "scrub": true,
+          "start": 39,
+          "end": 1681,
+          "length": 1642
+        },
+        {
+          "trigger": "section#about.section_home-about",
+          "pin": false,
+          "scrub": true,
+          "start": 39,
+          "end": 1681,
+          "length": 1642
+        },
+        {
+          "trigger": "div.showcase_img-wrap",
+          "pin": false,
+          "scrub": true,
+          "start": 1205,
+          "end": 2452,
+          "length": 1247
+        },
+        {
+          "trigger": "section.section_brands",
+          "pin": false,
+          "scrub": false,
+          "start": 1038,
+          "end": 1969,
+          "length": 931
+        },
+        {
+          "trigger": "section.section_clients",
+          "pin": false,
+          "scrub": false,
+          "start": 2190,
+          "end": 3342,
+          "length": 1152
+        },
+        {
+          "trigger": "div.products_component",
+          "pin": false,
+          "scrub": false,
+          "start": 2712,
+          "end": 4237,
+          "length": 1525
+        },
+        {
+          "trigger": "div.faq_component",
+          "pin": false,
+          "scrub": false,
+          "start": 3687,
+          "end": 6348,
+          "length": 2661
+        },
+        {
+          "trigger": "div.cta_component",
+          "pin": false,
+          "scrub": 0.8,
+          "start": 5716,
+          "end": 6580,
+          "length": 864
+        },
+        {
+          "trigger": "footer.footer_component",
+          "pin": false,
+          "scrub": 0.5,
+          "start": 6509,
+          "end": 6580,
+          "length": 71
+        },
+        {
+          "trigger": "header.section_home-header",
+          "pin": false,
+          "scrub": true,
+          "start": 0,
+          "end": 939,
+          "length": 939
+        },
+        {
+          "trigger": "header.section_home-header",
+          "pin": false,
+          "scrub": true,
+          "start": 0,
+          "end": 939,
+          "length": 939
+        }
+      ]
+    },
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [
+      "multiply"
+    ],
+    "viewTransitions": true,
+    "willChangeCount": 18,
+    "splitTextHint": 4
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "GET IN TOUCH GET IN TOUCH",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "nav-link",
+      "text": "home page link",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "nav-link",
+      "text": "HOME HOME",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "ABOUT ABOUT",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [],
+      "namedEasings": [
+        [
+          "ease",
+          1
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          2
+        ],
+        [
+          ".1s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          ".8s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "spin"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "power2.out",
+          5
+        ],
+        [
+          "none",
+          3
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "0",
+          15
+        ],
+        [
+          "200",
+          3
+        ],
+        [
+          "500",
+          3
+        ],
+        [
+          ".5",
+          1
+        ],
+        [
+          ".001",
+          1
+        ],
+        [
+          ".75",
+          1
+        ],
+        [
+          "1.5",
+          1
+        ],
+        [
+          ".65",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "gsap",
+        "splitText",
+        "lottie",
+        "lenis"
+      ]
+    }
+  }
+}

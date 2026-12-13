@@ -1,0 +1,225 @@
+{
+  "title": "Agrumea Farm | Jams, pestos and flavours of Sicily",
+  "description": "Agrumea Farm transforms Sicilian citrus fruits, other fruits and produce into artisanal jams, pestos and preserves with an authentic flavour",
+  "generator": null,
+  "themeColor": "#fdf3eb",
+  "lang": "en",
+  "htmlClass": "is-text-reveal-enabled lenis",
+  "body": {
+    "background": "rgb(253, 243, 235)",
+    "color": "rgb(118, 37, 48)",
+    "family": "ivystyle-sans, \"Avenir Next\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "ivystyle-sans",
+      684
+    ],
+    [
+      "ivymode",
+      48
+    ]
+  ],
+  "loadedFontFaces": [
+    "ivystyle-sans 600 normal",
+    "ivystyle-sans 400 normal",
+    "ivymode 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Agrumea Farm: Sicilian artisan marmalades, spreads and preserves",
+        "family": "ivystyle-sans",
+        "weight": "400",
+        "size": "32px",
+        "lineHeight": "41.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(118, 37, 48)"
+      }
+    ],
+    "h2": [],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "SCROLL TO DISCOVER",
+        "family": "ivymode",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "16.9px",
+        "letterSpacing": "1.3px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(253, 243, 235)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "IT",
+        "family": "ivystyle-sans",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "18.2px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(118, 37, 48)"
+      },
+      {
+        "text": "EN",
+        "family": "ivystyle-sans",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "18.2px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(253, 243, 235)"
+      }
+    ],
+    "button": [
+      {
+        "text": "M M E E N N U U C C L L O O S S E E",
+        "family": "ivystyle-sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(118, 37, 48)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(118, 37, 48)",
+      673
+    ],
+    [
+      "rgb(253, 243, 235)",
+      39
+    ],
+    [
+      "rgb(233, 78, 27)",
+      20
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(233, 78, 27)",
+      1305
+    ],
+    [
+      "rgb(253, 243, 235)",
+      1300
+    ],
+    [
+      "rgb(118, 37, 48)",
+      1296
+    ],
+    [
+      "rgb(255, 255, 255)",
+      146
+    ],
+    [
+      "color(srgb 0.992157 0.952941 0.921569 / 0.9)",
+      6
+    ],
+    [
+      "color(srgb 0.992157 0.952941 0.921569 / 0.65)",
+      1
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-orange": "#e94e1b",
+    ":root --color-border": "#762530",
+    ":root --color-white": "#fdf3eb",
+    ":root --color-yellow": "#f39200"
+  },
+  "headings": [
+    "H1: Agrumea Farm: Sicilian artisan marmalades, spreads and preserves"
+  ],
+  "navLabels": [
+    "IT",
+    "EN"
+  ],
+  "ctaLabels": [
+    "M M E E N N U U C C L L O O S S E E"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "416x485",
+      "191x274",
+      "118x182",
+      "179x207",
+      "132x190",
+      "118x182",
+      "179x207",
+      "132x189",
+      "222x344",
+      "499x573"
+    ],
+    "videos": 0,
+    "svgs": 3,
+    "images": 12
+  },
+  "url": "https://www.agrumeafarm.it/en",
+  "finalUrl": "https://www.agrumeafarm.it/en",
+  "capturedAt": "2026-12-11T09:38:52.721Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://use.typekit.net/af/c59ffc/00000000000000007735ce7b/31/l",
+    "https://use.typekit.net/af/e1f115/00000000000000007735c082/31/l",
+    "https://use.typekit.net/af/32a3a5/00000000000000007735c074/31/l"
+  ]
+}

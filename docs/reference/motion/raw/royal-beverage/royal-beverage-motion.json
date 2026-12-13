@@ -1,0 +1,453 @@
+{
+  "url": "https://royalbev.com/",
+  "finalUrl": "https://royalbev.com/",
+  "title": "Royal Beverage | Refreshing Drinks – Kosovo Since 1994",
+  "capturedAt": "2026-12-11T10:55:47.336Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "royal-beverage.mp4",
+    "seconds": 59.5,
+    "frames": 508
+  },
+  "phases": {
+    "load": [
+      0,
+      13.8
+    ],
+    "scroll": [
+      13.8,
+      51.1
+    ],
+    "hover": [
+      52.7,
+      58.7
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.06,
+      "event": "recording-started"
+    },
+    {
+      "t": 1.46,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 2.2,
+      "event": "window-load"
+    },
+    {
+      "t": 13.27,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 13.84,
+      "event": "scroll-started",
+      "pageHeight": 7951,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 21.02,
+      "event": "scroll-position",
+      "y": 1340
+    },
+    {
+      "t": 28.55,
+      "event": "scroll-position",
+      "y": 2694
+    },
+    {
+      "t": 34.82,
+      "event": "scroll-position",
+      "y": 4043
+    },
+    {
+      "t": 41.12,
+      "event": "scroll-position",
+      "y": 5394
+    },
+    {
+      "t": 48.64,
+      "event": "scroll-position",
+      "y": 6743
+    },
+    {
+      "t": 51.09,
+      "event": "scroll-ended",
+      "y": 7050,
+      "pageHeight": 7951
+    },
+    {
+      "t": 52.7,
+      "event": "back-at-top"
+    },
+    {
+      "t": 53.82,
+      "event": "hover",
+      "target": "nav-link: The Story"
+    },
+    {
+      "t": 55.43,
+      "event": "hover",
+      "target": "nav-link: Production"
+    },
+    {
+      "t": 57.48,
+      "event": "hover",
+      "target": "nav-link: Explore Products"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "after-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "mid-scroll": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    }
+  },
+  "runtime": {
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "smooth",
+    "scrollSnap": true,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 33,
+    "splitTextHint": 121
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "nav-link",
+      "text": "The Story",
+      "changed": {
+        "a.transform": "matrix(1, 0, 0, 1, 0, 0) -> matrix(1.1125, 0, 0, 1.1125, 0, 0)",
+        "a.filter": "blur(0px) -> none",
+        "li(^1).cursor": "pointer -> auto",
+        "ul(^2).letterSpacing": "-0.8px -> normal"
+      },
+      "transition": "0.3s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "nav-link",
+      "text": "Production",
+      "changed": {
+        "a.transform": "matrix(1, 0, 0, 1, 0, 0) -> matrix(1.1125, 0, 0, 1.1125, 0, 0)",
+        "a.filter": "blur(0px) -> none",
+        "li(^1).cursor": "pointer -> auto",
+        "ul(^2).letterSpacing": "-0.8px -> normal"
+      },
+      "transition": "0.3s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "nav-link",
+      "text": "Explore Products",
+      "changed": {
+        "a.transform": "matrix(1, 0, 0, 1, 0, 0) -> matrix(1.1125, 0, 0, 1.1125, 0, 0)",
+        "a.filter": "blur(0px) -> none",
+        "li(^1).cursor": "pointer -> auto",
+        "ul(^2).letterSpacing": "-0.8px -> normal"
+      },
+      "transition": "0.3s",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.16, 1, 0.3, 1)",
+          10
+        ],
+        [
+          "cubic-bezier(0.23, 1, 0.32, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          24
+        ],
+        [
+          "ease-out",
+          3
+        ],
+        [
+          "ease-in-out",
+          3
+        ],
+        [
+          "linear",
+          1
+        ],
+        [
+          "ease-in",
+          1
+        ]
+      ],
+      "transitionDurations": [
+        [
+          "0.3s",
+          21
+        ],
+        [
+          "0.5s",
+          9
+        ],
+        [
+          "0.4s",
+          8
+        ],
+        [
+          "0.75s",
+          7
+        ],
+        [
+          "0.6s",
+          6
+        ],
+        [
+          "0.95s",
+          4
+        ],
+        [
+          "0.85s",
+          4
+        ],
+        [
+          "0.45s",
+          4
+        ],
+        [
+          "200ms",
+          3
+        ],
+        [
+          "0.15s",
+          3
+        ]
+      ],
+      "animationDurations": [
+        [
+          "0.2s",
+          8
+        ],
+        [
+          "0.85s",
+          8
+        ],
+        [
+          "1s",
+          6
+        ],
+        [
+          "0.5s",
+          6
+        ],
+        [
+          "0.15s",
+          4
+        ],
+        [
+          "2s",
+          2
+        ],
+        [
+          "0.175s",
+          2
+        ],
+        [
+          "0.35s",
+          2
+        ],
+        [
+          "600ms",
+          1
+        ],
+        [
+          "1000ms",
+          1
+        ]
+      ],
+      "keyframes": [
+        "cmplz-fadein",
+        "spin",
+        "blink",
+        "swiper-preloader-spin",
+        "f-spinner-rotate",
+        "f-spinner-dash",
+        "f-throwOutUp",
+        "f-throwOutDown",
+        "f-zoomInUp",
+        "f-zoomOutDown",
+        "f-fadeIn",
+        "f-fadeOut",
+        "f-fadeFastIn",
+        "f-fadeFastOut",
+        "f-fadeSlowIn",
+        "f-fadeSlowOut",
+        "f-crossfadeIn",
+        "f-crossfadeOut",
+        "f-slideInPrev",
+        "f-slideInNext",
+        "f-slideOutNext",
+        "f-slideOutPrev",
+        "f-classicInNext",
+        "f-classicInPrev",
+        "f-classicOutNext",
+        "f-classicOutPrev",
+        "opacity",
+        "draw",
+        "marqueeEffect",
+        "newsThrow",
+        "fadeIn",
+        "neonBlink",
+        "mc_slideIn",
+        "mc_slideOut"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--swiper-wrapper-transition-timing-function": "initial",
+        "--cubic-bezier": "ease",
+        "--cubic-bezier2": "cubic-bezier(.4,0,0,1)",
+        "--transition-timing": ".4s"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "none",
+          3
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "1",
+          7
+        ],
+        [
+          "0.5",
+          5
+        ],
+        [
+          "0",
+          3
+        ],
+        [
+          "2",
+          3
+        ],
+        [
+          ".5",
+          2
+        ],
+        [
+          "0.4",
+          2
+        ],
+        [
+          "100",
+          1
+        ],
+        [
+          "0.3",
+          1
+        ],
+        [
+          "0.8",
+          1
+        ],
+        [
+          "1.2",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          3
+        ],
+        [
+          "0.045",
+          3
+        ],
+        [
+          "0.075",
+          3
+        ],
+        [
+          "0.5",
+          1
+        ],
+        [
+          "0.125",
+          1
+        ],
+        [
+          "0.1",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [
+        [
+          "0.1",
+          1
+        ]
+      ],
+      "springHints": 0,
+      "libraries": [
+        "lenis",
+        "gsap",
+        "splitText",
+        "pixi"
+      ]
+    }
+  }
+}

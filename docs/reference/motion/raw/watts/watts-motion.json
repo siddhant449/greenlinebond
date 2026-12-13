@@ -1,0 +1,1352 @@
+{
+  "url": "https://wattspet.com/",
+  "finalUrl": "https://wattspet.com/",
+  "title": "Watts Pet | Real Meat. Targeted Function. Better Each Day.",
+  "capturedAt": "2026-12-11T11:31:56.431Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "watts.mp4",
+    "seconds": 83.4,
+    "frames": 364
+  },
+  "phases": {
+    "load": [
+      0,
+      9.5
+    ],
+    "scroll": [
+      9.5,
+      56.4
+    ],
+    "hover": [
+      58.6,
+      76.3
+    ],
+    "menu": [
+      78.6,
+      83.4
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0.1,
+      "event": "recording-started"
+    },
+    {
+      "t": 8.97,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 9.53,
+      "event": "scroll-started",
+      "pageHeight": 8544,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 16.86,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 24.43,
+      "event": "scroll-position",
+      "y": 2700
+    },
+    {
+      "t": 29.78,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 30.45,
+      "event": "window-load"
+    },
+    {
+      "t": 32.55,
+      "event": "scroll-position",
+      "y": 4014
+    },
+    {
+      "t": 42.6,
+      "event": "scroll-position",
+      "y": 5364
+    },
+    {
+      "t": 47.95,
+      "event": "scroll-position",
+      "y": 6714
+    },
+    {
+      "t": 56.43,
+      "event": "scroll-ended",
+      "y": 7608,
+      "pageHeight": 8508
+    },
+    {
+      "t": 58.62,
+      "event": "back-at-top"
+    },
+    {
+      "t": 60.14,
+      "event": "hover",
+      "target": "button: MY ACCOUNT"
+    },
+    {
+      "t": 63.52,
+      "event": "hover",
+      "target": "button: Shop Watts"
+    },
+    {
+      "t": 66.56,
+      "event": "hover",
+      "target": "button: Shop Watts"
+    },
+    {
+      "t": 68.51,
+      "event": "hover",
+      "target": "nav-link: SHOP"
+    },
+    {
+      "t": 71.28,
+      "event": "hover",
+      "target": "nav-link: ABOUT"
+    },
+    {
+      "t": 74.02,
+      "event": "hover",
+      "target": "nav-link: LEARN"
+    },
+    {
+      "t": 78.64,
+      "event": "menu-click",
+      "label": "Close overlay"
+    },
+    {
+      "t": 83.26,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 30,
+      "infinite": 2,
+      "easings": [
+        [
+          "linear",
+          29
+        ],
+        [
+          "ease",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          23
+        ],
+        [
+          "1600",
+          4
+        ],
+        [
+          "40200",
+          2
+        ],
+        [
+          "400",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "color",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "button.c-slider__button.c-slider__button--prev",
+          "properties": [
+            "color"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.s-hero__content__cta.btn",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40200,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.c-marquee__content.js-marquee-content",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40200,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.c-marquee__content.js-marquee-content",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "picture.animate",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "picture.animate",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "h2.s-values__title.t-balance",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 400,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 300,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "p.s-values__paragraph.t-b-1",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 400,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.s-values__cta.btn",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "h2.s-ingredient-slider__heading__title.t-h-2",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 29,
+      "infinite": 2,
+      "easings": [
+        [
+          "linear",
+          29
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          23
+        ],
+        [
+          "1600",
+          4
+        ],
+        [
+          "40200",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.s-hero__content__cta.btn",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40200,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.c-marquee__content.js-marquee-content",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40200,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.c-marquee__content.js-marquee-content",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "picture.animate",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "picture.animate",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "h2.s-values__title.t-balance",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 400,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 300,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "p.s-values__paragraph.t-b-1",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 400,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.s-values__cta.btn",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "h2.s-ingredient-slider__heading__title.t-h-2",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "h3.s-ingredient-slider__heading__subtitle.t-l-1",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 49,
+      "infinite": 2,
+      "easings": [
+        [
+          "linear",
+          49
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          33
+        ],
+        [
+          "50",
+          10
+        ],
+        [
+          "1600",
+          4
+        ],
+        [
+          "40200",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 50,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-cutout-showcase__item.js-cursor-parallax-item",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.s-hero__content__cta.btn",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40200,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.c-marquee__content.js-marquee-content",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40200,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.c-marquee__content.js-marquee-content",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "picture.animate",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.14.1",
+      "tweens": 3,
+      "eases": [
+        [
+          "none",
+          2
+        ],
+        [
+          "custom-function",
+          1
+        ]
+      ],
+      "durations": [
+        [
+          "0.5",
+          2
+        ],
+        [
+          "0",
+          1
+        ]
+      ],
+      "staggered": 0,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        },
+        {
+          "target": "span.js-section-featured-product-treat",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "y",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "span.js-section-featured-product-treat",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "y",
+            "parent",
+            "startAt"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 2,
+      "pinned": 0,
+      "scrubbed": 2,
+      "scrubValues": [
+        "1"
+      ],
+      "samples": [
+        {
+          "trigger": "section#shopify-section-template--26761537454445__s_featured_product_y",
+          "pin": false,
+          "scrub": 1,
+          "start": 0,
+          "end": 1808,
+          "length": 1808
+        },
+        {
+          "trigger": "section#shopify-section-template--26761537454445__s_featured_product_b",
+          "pin": false,
+          "scrub": 1,
+          "start": 916,
+          "end": 2724,
+          "length": 1808
+        }
+      ]
+    },
+    "locomotive": false,
+    "scrollBehavior": "smooth",
+    "scrollSnap": true,
+    "stickyElements": 4,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 20,
+    "splitTextHint": 0
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "MY ACCOUNT",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Shop Watts",
+      "changed": {
+        "a.color": "rgb(241, 241, 241) -> rgb(192, 56, 0)"
+      },
+      "transition": "color 0.6s cubic-bezier(0.33, 1, 0.68, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "Shop Watts",
+      "changed": {
+        "a.color": "rgb(241, 241, 241) -> rgb(192, 56, 0)"
+      },
+      "transition": "color 0.6s cubic-bezier(0.33, 1, 0.68, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "SHOP",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "ABOUT",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "LEARN",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": {
+    "label": "Close overlay",
+    "animations": {
+      "count": 41,
+      "infinite": 2,
+      "easings": [
+        [
+          "linear",
+          39
+        ],
+        [
+          "ease",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          33
+        ],
+        [
+          "1600",
+          4
+        ],
+        [
+          "400",
+          2
+        ],
+        [
+          "40200",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.g-announcement__blocks__item.js-announcement-block",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 400,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.g-announcement__blocks__item.js-announcement-block",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.s-hero__content__cta.btn",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40200,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.c-marquee__content.js-marquee-content",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "marquee",
+          "duration": 40200,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.c-marquee__content.js-marquee-content",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "picture.animate",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "picture.animate",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "h2.s-values__title.t-balance",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 400,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 300,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "zoomIn",
+          "duration": 1600,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "div.s-values__item.animate",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "p.s-values__paragraph.t-b-1",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "animateIn",
+          "duration": 1000,
+          "delay": 400,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.s-values__cta.btn",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0, 0.99, 0.6, 0.99)",
+          2
+        ],
+        [
+          "cubic-bezier(0, 1, 0.8, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.4, 0, 1, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.34, 1.56, 0.64, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          9
+        ],
+        [
+          "ease-in-out",
+          5
+        ],
+        [
+          "linear",
+          3
+        ],
+        [
+          "ease-out",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".2s",
+          17
+        ],
+        [
+          ".4s",
+          15
+        ],
+        [
+          "0s",
+          15
+        ],
+        [
+          ".6s",
+          6
+        ],
+        [
+          ".1s",
+          5
+        ],
+        [
+          ".3s",
+          4
+        ],
+        [
+          ".5s",
+          3
+        ],
+        [
+          "1s",
+          3
+        ],
+        [
+          ".05s",
+          2
+        ],
+        [
+          "12s",
+          2
+        ]
+      ],
+      "animationDurations": [
+        [
+          "40s",
+          2
+        ],
+        [
+          "1.4s",
+          2
+        ],
+        [
+          "4s",
+          2
+        ],
+        [
+          "1s",
+          2
+        ],
+        [
+          ".4s",
+          1
+        ],
+        [
+          "15s",
+          1
+        ],
+        [
+          "0.45s",
+          1
+        ],
+        [
+          ".5s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "fade-in",
+        "fade-out",
+        "marquee",
+        "marquee-vertical",
+        "pawWag",
+        "shopify-rotator",
+        "shopify-dash",
+        "acceleratedCheckoutLoadingSkeleton",
+        "oke-spin",
+        "oke-fade-in"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--t-duration": "1s",
+        "--animate-duration": "0.6s",
+        "--animate-timing-function": "var(--e-out-back)"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "none",
+          4
+        ],
+        [
+          "power2.out",
+          2
+        ],
+        [
+          "back.out(1)",
+          2
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ],
+        [
+          "back.out(1.5)",
+          1
+        ],
+        [
+          "back.in(1.5)",
+          1
+        ],
+        [
+          "expo.out",
+          1
+        ],
+        [
+          "power2.inOut",
+          1
+        ],
+        [
+          "power2.in",
+          1
+        ],
+        [
+          "power1.inOut",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "0",
+          4
+        ],
+        [
+          "2",
+          2
+        ],
+        [
+          ".5",
+          2
+        ],
+        [
+          ".2",
+          2
+        ],
+        [
+          "1.5",
+          2
+        ],
+        [
+          "25",
+          1
+        ],
+        [
+          "70",
+          1
+        ],
+        [
+          "80",
+          1
+        ],
+        [
+          ".3",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          ".1",
+          4
+        ],
+        [
+          "0",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "lottie",
+        "gsap",
+        "splitText"
+      ]
+    }
+  }
+}

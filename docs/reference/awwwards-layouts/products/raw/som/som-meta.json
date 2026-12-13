@@ -1,0 +1,437 @@
+{
+  "title": "SŌM | Bio-Active Rituals for the Modern Human",
+  "description": "Functional elixirs for focus, recovery, and vitality. Ancient knowledge optimized for the modern human.",
+  "generator": null,
+  "themeColor": "#FFFFFF",
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(14, 15, 17)",
+    "family": "\"ABC Diatype\", system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "ABC Diatype",
+      9281
+    ],
+    [
+      "ABC Diatype Mono",
+      3898
+    ]
+  ],
+  "loadedFontFaces": [
+    "ABC Diatype 400 normal",
+    "ABC Diatype 500 normal",
+    "ABC Diatype Mono 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "The Most Powerful Gift",
+        "family": "ABC Diatype",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "76.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "SŌM POWER | X-MAS SPECIAL",
+        "family": "ABC Diatype",
+        "weight": "500",
+        "size": "32px",
+        "lineHeight": "32.64px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "Elixirs that gives you clear mind, steady energy, and no crash",
+        "family": "ABC Diatype",
+        "weight": "500",
+        "size": "42.32px",
+        "lineHeight": "42.32px",
+        "letterSpacing": "-1.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Fuel your day with a meaningful ritual that stays.",
+        "family": "ABC Diatype",
+        "weight": "500",
+        "size": "44px",
+        "lineHeight": "40.48px",
+        "letterSpacing": "-1.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "Trusted by those who refuse to settle for the default setting",
+        "family": "ABC Diatype",
+        "weight": "500",
+        "size": "42.32px",
+        "lineHeight": "38.9344px",
+        "letterSpacing": "-1.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "The Science of SŌM Research & Formulation",
+        "family": "ABC Diatype",
+        "weight": "500",
+        "size": "42.32px",
+        "lineHeight": "38.9344px",
+        "letterSpacing": "-1.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "Make room for your daily power.",
+        "family": "ABC Diatype",
+        "weight": "500",
+        "size": "38px",
+        "lineHeight": "45.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "X-MAS SPECIAL",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "15.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ENDS IN",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "YOUR RITUAL. YOUR WAY.",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 59, 38)"
+      },
+      {
+        "text": "Functional elixirs for modern living. Inspired by tradition. Designed for today.",
+        "family": "ABC Diatype",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "RITUALS",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.24px",
+        "letterSpacing": "-0.42px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "THE LAB",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.24px",
+        "letterSpacing": "-0.42px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "ACCOUNT",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.24px",
+        "letterSpacing": "-0.42px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "SHOP X-MAS SPECIAL SHOP X-MAS SPECIAL",
+        "family": "ABC Diatype",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "SHOP",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.24px",
+        "letterSpacing": "-0.42px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "THE STORY",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.24px",
+        "letterSpacing": "-0.42px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "PARTNERS",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.24px",
+        "letterSpacing": "-0.42px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      },
+      {
+        "text": "CART (0)",
+        "family": "ABC Diatype Mono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "16.24px",
+        "letterSpacing": "-0.42px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 15, 17)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(14, 15, 17)",
+      6996
+    ],
+    [
+      "rgb(255, 255, 255)",
+      4270
+    ],
+    [
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.6)",
+      708
+    ],
+    [
+      "rgba(14, 15, 17, 0.6)",
+      612
+    ],
+    [
+      "oklab(0.16817 -0.00042557 -0.0044522 / 0.6)",
+      300
+    ],
+    [
+      "rgb(255, 58, 31)",
+      68
+    ],
+    [
+      "rgb(255, 59, 38)",
+      57
+    ],
+    [
+      "rgb(245, 245, 245)",
+      40
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      12508
+    ],
+    [
+      "rgb(14, 15, 17)",
+      4119
+    ],
+    [
+      "oklab(0.999994 0.0000455677 0.0000200868 / 0.7)",
+      2006
+    ],
+    [
+      "rgb(251, 251, 251)",
+      1839
+    ],
+    [
+      "rgb(245, 245, 245)",
+      775
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+      185
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.16)",
+      179
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.9)",
+      105
+    ],
+    [
+      "rgb(255, 58, 31)",
+      68
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.2)",
+      27
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --som-orange-accent": "#ff3a1f",
+    ":root --som-orange-light": "#ffe6dc",
+    ":root --som-white": "#fff",
+    ":root --som-black": "#0e0f11",
+    ":root --som-white-16": "#ffffff29",
+    ":root --som-white-40": "#fff6",
+    ":root --som-white-60": "#fff9"
+  },
+  "headings": [
+    "H1: The Most Powerful Gift",
+    "H2: SŌM POWER | X-MAS SPECIAL",
+    "H2: One daily elixir.Steady energy.Mental clarity.",
+    "H2: Elixirs that gives you clear mind, steady energy, and no crash",
+    "H2: Fuel your day with a meaningful ritual that stays.",
+    "H2: Trusted by those who refuse to settle for the default setting",
+    "H2: Inside the SŌM Lab: Research & Rituals",
+    "H2: The Science of SŌM Research & Formulation",
+    "H2: Make room for your daily power.",
+    "H2: Sign up to receive updates on new rituals, products, and collaborations."
+  ],
+  "navLabels": [
+    "RITUALS",
+    "THE LAB",
+    "ACCOUNT",
+    "SHOP",
+    "POWER",
+    "STATE OF MIND",
+    "THE ORIGIN",
+    "BECOME A STOCKIST",
+    "BECOME AN AFFILIATE",
+    "FAQ'S",
+    "MANAGE SUBSCRIPTION"
+  ],
+  "ctaLabels": [
+    "SHOP",
+    "THE STORY",
+    "PARTNERS",
+    "CART (0)",
+    "7 VIALS",
+    "28 VIALS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "One-time purchase €98.88",
+    "ADD TO CART ADD TO CART",
+    "MENTAL CLARITY",
+    "FATIGUE CONTROL",
+    "STABLE ENERGY",
+    "STRESS BALANCE"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "0x0",
+      "821x1096",
+      "1840x1000"
+    ],
+    "videos": 0,
+    "svgs": 40,
+    "images": 47
+  },
+  "url": "https://www.drinksom.eu/",
+  "finalUrl": "https://www.drinksom.eu/",
+  "capturedAt": "2026-12-11T17:01:07.240Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 8640,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    851,
+    1698,
+    2547,
+    3396,
+    4244,
+    5093,
+    5942,
+    6791,
+    7640
+  ],
+  "fontFiles": [
+    "https://www.drinksom.eu/fonts/ABCDiatypeMono-Regular.woff2",
+    "https://www.drinksom.eu/fonts/ABCDiatype-Medium.woff2",
+    "https://www.drinksom.eu/fonts/ABCDiatype-Regular.woff2"
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "title": "Bespoke Vehicle Builds & Styling | Forge Automotive",
+  "description": "A luxury automotive atelier for bespoke styling, performance and craftsmanship — one-off Defender, G63, Range Rover, Urus and 911 builds.",
+  "generator": null,
+  "themeColor": "#0c0c0c",
+  "lang": "en-GB",
+  "htmlClass": "geistsans_d5a4f12f-module__Ur3q_a__variable editorial_5b27502a-module__OGcOgW__variable",
+  "body": {
+    "background": "rgb(0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "family": "\"Times New Roman\""
+  },
+  "fontsByCharacters": [
+    [
+      "Times New Roman",
+      7106
+    ],
+    [
+      "GeistSans",
+      2442
+    ],
+    [
+      "editorial",
+      334
+    ]
+  ],
+  "loadedFontFaces": [
+    "GeistSans 100 900 normal",
+    "editorial 300 normal",
+    "editorial 200 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "A vehicle should say something before it moves. Every line, material, and finish is consid",
+        "family": "editorial",
+        "weight": "200",
+        "size": "80px",
+        "lineHeight": "96px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(24, 24, 24)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "BESPOKE VEHICLES BUILT ON DISTINCTION, DESIRE, AND IDENTITY. NOT SIMPLY TO BE MODIFIED.",
+        "family": "GeistSans",
+        "weight": "600",
+        "size": "10px",
+        "lineHeight": "20px",
+        "letterSpacing": "3px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Every decision is intentional, every detail has purpose based on your taste, your lifestyl",
+        "family": "GeistSans",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "25.2px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "color(srgb 1 1 1 / 0.8)"
+      },
+      {
+        "text": "Every build begins with the person behind the wheel, shaped around their individual taste,",
+        "family": "GeistSans",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "25.2px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "color(srgb 0.94902 0.945098 0.929412 / 0.8)"
+      },
+      {
+        "text": "Exterior, interior and performance are brought together through a considered, detail-led a",
+        "family": "GeistSans",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "25.2px",
+        "letterSpacing": "-0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "color(srgb 0.94902 0.945098 0.929412 / 0.8)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Home",
+        "family": "Times New Roman",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "10px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Builds",
+        "family": "Times New Roman",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "10px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Stock",
+        "family": "Times New Roman",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "10px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Contact",
+        "family": "Times New Roman",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "10px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "ACCEPT & ENTER",
+        "family": "editorial",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.5px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "REJECT & ENTER",
+        "family": "editorial",
+        "weight": "300",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.5px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "BACK TO TOP",
+        "family": "GeistSans",
+        "weight": "600",
+        "size": "10px",
+        "lineHeight": "20px",
+        "letterSpacing": "3px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(255, 255, 255)",
+      7434
+    ],
+    [
+      "color(srgb 0.94902 0.945098 0.929412 / 0.8)",
+      1948
+    ],
+    [
+      "color(srgb 1 1 1 / 0.8)",
+      112
+    ],
+    [
+      "color(srgb 1 1 1 / 0.55)",
+      100
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      92
+    ],
+    [
+      "color(srgb 0.94902 0.945098 0.929412 / 0.55)",
+      85
+    ],
+    [
+      "rgb(242, 241, 237)",
+      80
+    ],
+    [
+      "color(srgb 0.94902 0.945098 0.929412 / 0.6)",
+      16
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(12, 12, 12)",
+      17275
+    ],
+    [
+      "rgb(0, 0, 0)",
+      16016
+    ],
+    [
+      "rgb(22, 22, 22)",
+      3888
+    ],
+    [
+      "rgb(65, 3, 6)",
+      1296
+    ],
+    [
+      "color(srgb 0 0 0 / 0.1)",
+      170
+    ],
+    [
+      "rgb(242, 241, 237)",
+      5
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --brand-bc1": "#0C0C0C",
+    ":root --brand-bc2": "#161616",
+    ":root --brand-bc3": "#410306",
+    ":root --brand-bc4": "#C5A064",
+    ":root --brand-bc5": "#F2F1ED",
+    ":root --global-white": "#ffffff",
+    ":root --global-black": "#000000",
+    ":root --feedback-positive": "#3adb76",
+    ":root --feedback-negative": "#cc4b37",
+    ":root --feedback-warning": "#face10"
+  },
+  "headings": [
+    "H2: A vehicle should say something before it moves. Every line, material, and finish is considered."
+  ],
+  "navLabels": [
+    "Home",
+    "Builds",
+    "Stock",
+    "Contact",
+    "Legal",
+    "Sitemap"
+  ],
+  "ctaLabels": [
+    "ACCEPT & ENTER",
+    "REJECT & ENTER",
+    "BACK TO TOP"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 11,
+    "images": 61
+  },
+  "url": "https://forgeautomotive.co.uk/",
+  "finalUrl": "https://forgeautomotive.co.uk/",
+  "capturedAt": "2026-12-11T09:45:32.693Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://forgeautomotive.co.uk/_next/static/media/light-s.p.1q4b3b-dtiu5n.woff2",
+    "https://forgeautomotive.co.uk/_next/static/media/ultralight-s.p.0zgba-tqx_tb1.woff2",
+    "https://forgeautomotive.co.uk/_next/static/media/Geist_Variable-s.p.0mrjj4bg00-he.woff2",
+    "https://forgeautomotive.co.uk/_next/static/media/ultralight_italic-s.p.2aups5f54pqez.woff2"
+  ]
+}

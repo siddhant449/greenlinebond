@@ -1,0 +1,1001 @@
+{
+ "1of4fz4": {
+  "name": "dirt",
+  "desc": "A bold studio site for Dirt that pairs large typography with animated 3D visuals and a curated portfolio of real-world brand work.",
+  "age": "6mo ago",
+  "Impressions": [
+   "301.5K"
+  ],
+  "Outbound": [
+   "2.8K"
+  ],
+  "Source": [
+   "dirtverse.co"
+  ],
+  "Category": [
+   "Agency"
+  ],
+  "Style": [
+   "Minimal",
+   "Clean",
+   "3D",
+   "Animation",
+   "Large Type",
+   "Editorial"
+  ],
+  "Framework": [
+   "React",
+   "Library",
+   "Motion",
+   "Technology",
+   "Framer Sites",
+   "Priority Hints",
+   "Lenis"
+  ],
+  "Analytics": [
+   "Google Tag Manager",
+   "Google Analytics"
+  ],
+  "rec": false
+ },
+ "1s74lok": {
+  "name": "Becane Paris",
+  "desc": "A minimalist fashion shop presenting technical womenswear through clean product browsing and bold editorial lookbook imagery.",
+  "age": "5mo ago",
+  "Impressions": [
+   "385K"
+  ],
+  "Outbound": [
+   "4.1K"
+  ],
+  "Source": [
+   "becaneparis.com"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Typographic",
+   "Minimal",
+   "Clean",
+   "Big Background Image",
+   "Large Type",
+   "Editorial"
+  ],
+  "Interaction": [
+   "Transitions"
+  ],
+  "Framework": [
+   "React",
+   "Next.js"
+  ],
+  "Platform": [
+   "Cart Functionality"
+  ],
+  "Hosting": [
+   "Vercel",
+   "Library",
+   "Motion",
+   "Technology",
+   "Three.js",
+   "PWA"
+  ],
+  "rec": true
+ },
+ "426udpb": {
+  "name": "Vitra: Office Chair Finder",
+  "desc": "Vitra's interactive tool lets users filter their full chair catalog live using sliders for height, sitting time, breathability, and padding preferences.",
+  "age": "4y ago",
+  "Impressions": [
+   "172.9K"
+  ],
+  "Outbound": [
+   "1.6K"
+  ],
+  "Source": [
+   "findmy.vitra.com"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Minimal",
+   "Clean",
+   "Interactive",
+   "Light"
+  ],
+  "Color": [
+   "Muted"
+  ],
+  "Interaction": [
+   "Transitions"
+  ],
+  "Framework": [
+   "React",
+   "Next.js"
+  ],
+  "Hosting": [
+   "Vercel"
+  ],
+  "rec": true
+ },
+ "6wmr7uw": {
+  "name": "Nothing to Watch",
+  "desc": "A movie discovery app that presents a spinning 3D sphere of film posters, surfacing random titles with ratings, genres, and synopses to cure decision paralysis.",
+  "age": "5mo ago",
+  "Impressions": [
+   "410.3K"
+  ],
+  "Outbound": [
+   "11.5K"
+  ],
+  "Source": [
+   "nothing-to-watch.port80.ch"
+  ],
+  "Category": [
+   "Entertainment"
+  ],
+  "Style": [
+   "3D",
+   "Interactive",
+   "Animation"
+  ],
+  "Color": [
+   "Dark"
+  ],
+  "Interaction": [
+   "Transitions"
+  ],
+  "Framework": [
+   "React"
+  ],
+  "Hosting": [
+   "Cloudflare",
+   "Styling",
+   "Tailwind CSS",
+   "Component",
+   "Radix UI"
+  ],
+  "rec": true
+ },
+ "7yio1ee": {
+  "name": "Shopify Design",
+  "desc": "A bold, minimalist showcase of Shopify\u2019s design culture, public conversations, and curated work samples.",
+  "age": "5mo ago",
+  "Impressions": [
+   "405.1K"
+  ],
+  "Outbound": [
+   "7.2K"
+  ],
+  "Source": [
+   "shopify.design"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Typographic",
+   "Minimal",
+   "Clean",
+   "Large Type",
+   "Light",
+   "Type",
+   "Showcase",
+   "Design"
+  ],
+  "Interaction": [
+   "Transitions",
+   "Scrolling Animation"
+  ],
+  "Framework": [
+   "React",
+   "React Router"
+  ],
+  "Hosting": [
+   "Cloudflare",
+   "Styling",
+   "Tailwind CSS",
+   "Library",
+   "GSAP",
+   "Technology",
+   "Priority Hints",
+   "Three.js"
+  ],
+  "Analytics": [
+   "Google Tag Manager",
+   "Google Analytics"
+  ],
+  "rec": true
+ },
+ "9b18jw0": {
+  "name": "Harry Atkins",
+  "desc": "A sparse portfolio showcasing large typography, project indexes, and an understated personal introduction, with a monochrome toggle for project previews.",
+  "age": "5mo ago",
+  "Impressions": [
+   "400.7K"
+  ],
+  "Outbound": [
+   "3K"
+  ],
+  "Source": [
+   "harryjatkins.com"
+  ],
+  "Category": [
+   "Portfolio"
+  ],
+  "Style": [
+   "Typographic",
+   "Minimal",
+   "Clean",
+   "Large Type",
+   "Editorial",
+   "Light"
+  ],
+  "Interaction": [
+   "Transitions"
+  ],
+  "rec": true
+ },
+ "bimlbnk": {
+  "name": "Avara",
+  "desc": "A dark interactive showcase for Avara that turns its ecosystem products into playful character-style illustrations with slick motion.",
+  "age": "6mo ago",
+  "Impressions": [
+   "267.6K"
+  ],
+  "Outbound": [
+   "2.1K"
+  ],
+  "Source": [
+   "avara.xyz"
+  ],
+  "Category": [
+   "Web3"
+  ],
+  "Style": [
+   "Minimal",
+   "Playful",
+   "Illustrative"
+  ],
+  "Color": [
+   "Dark",
+   "Vibrant",
+   "Type",
+   "Showcase"
+  ],
+  "Interaction": [
+   "Transitions"
+  ],
+  "Framework": [
+   "React",
+   "Next.js"
+  ],
+  "Hosting": [
+   "Vercel",
+   "Cloudflare",
+   "Technology",
+   "Howler.js",
+   "LottieFiles"
+  ],
+  "rec": false
+ },
+ "chfdsc3": {
+  "name": "Silo",
+  "desc": "A minimalist storefront for a modular aluminum lid system, using soft product imagery and a restrained monochrome layout to showcase the parts clearly.",
+  "age": "6mo ago",
+  "Impressions": [
+   "245.6K"
+  ],
+  "Outbound": [
+   "1K"
+  ],
+  "Source": [
+   "silosilosilo.com"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Geometric",
+   "Minimal",
+   "Clean",
+   "3D"
+  ],
+  "Color": [
+   "Muted"
+  ],
+  "Platform": [
+   "Cart Functionality",
+   "Webflow"
+  ],
+  "Hosting": [
+   "Vercel",
+   "jsDelivr",
+   "Library",
+   "GSAP",
+   "Technology",
+   "Lenis",
+   "Swiper",
+   "jQuery",
+   "Webpack"
+  ],
+  "rec": false
+ },
+ "erz4438": {
+  "name": "Augen",
+  "desc": "Augen Pro is an Italian AI-driven wearable health tech startup engineering neural and sensory devices designed to enhance everyday human life.",
+  "age": "5mo ago",
+  "Impressions": [
+   "400.7K"
+  ],
+  "Outbound": [
+   "8.2K"
+  ],
+  "Source": [
+   "augen.pro"
+  ],
+  "Category": [
+   "Health"
+  ],
+  "Style": [
+   "Minimal",
+   "Clean",
+   "3D",
+   "Big Background Image",
+   "Large Type",
+   "Long Scrolling",
+   "Type",
+   "Startup",
+   "AI"
+  ],
+  "Framework": [
+   "Vue.js",
+   "Nuxt.js"
+  ],
+  "Hosting": [
+   "Vercel",
+   "Library",
+   "GSAP",
+   "Technology",
+   "Lenis",
+   "PWA",
+   "Pinia"
+  ],
+  "rec": true
+ },
+ "fjoqfqm": {
+  "name": "Gregor Collienne",
+  "desc": "A minimalist photography portfolio that presents editorial portraits, landscapes, and commercial work through a floating image collage and bold typographic navigation.",
+  "age": "5mo ago",
+  "Impressions": [
+   "391.8K"
+  ],
+  "Outbound": [
+   "2.8K"
+  ],
+  "Source": [
+   "gregorcollienne.com"
+  ],
+  "Category": [
+   "Photography"
+  ],
+  "Style": [
+   "Typographic",
+   "Minimal",
+   "Clean",
+   "Large Type",
+   "Editorial",
+   "Type",
+   "Portfolio"
+  ],
+  "Hosting": [
+   "Plesk",
+   "Styling",
+   "Tailwind CSS",
+   "Technology",
+   "Priority Hints",
+   "Nginx"
+  ],
+  "rec": true
+ },
+ "fy46ezj": {
+  "name": "Orior AI",
+  "desc": "A clean AI landing page for creating consistent photorealistic characters across photos and video, with a striking portrait hero.",
+  "age": "5mo ago",
+  "Impressions": [
+   "302.9K"
+  ],
+  "Outbound": [
+   "4.5K"
+  ],
+  "Source": [
+   "oriorai.com"
+  ],
+  "Category": [
+   "AI"
+  ],
+  "Style": [
+   "Minimal",
+   "Clean",
+   "Large Type"
+  ],
+  "Interaction": [
+   "Transitions"
+  ],
+  "Framework": [
+   "React",
+   "Next.js",
+   "Styling",
+   "Tailwind CSS",
+   "Library",
+   "Motion",
+   "Component",
+   "Radix UI",
+   "Technology",
+   "Priority Hints"
+  ],
+  "Analytics": [
+   "PostHog"
+  ],
+  "rec": true
+ },
+ "gxi9ddp": {
+  "name": "Podium",
+  "desc": "A striking sports-focused agency site with kinetic project showcases, bold typography, and a stark black-and-white framework punctuated by colour photography.",
+  "age": "5mo ago",
+  "Impressions": [
+   "363.4K"
+  ],
+  "Outbound": [
+   "3.4K"
+  ],
+  "Source": [
+   "podium.global"
+  ],
+  "Category": [
+   "Agency"
+  ],
+  "Style": [
+   "Typographic",
+   "Minimal",
+   "Large Type",
+   "Long Scrolling"
+  ],
+  "Interaction": [
+   "Transitions",
+   "Scrolling Animation"
+  ],
+  "Framework": [
+   "React",
+   "Next.js"
+  ],
+  "Hosting": [
+   "Vercel",
+   "Styling",
+   "Tailwind CSS",
+   "Library",
+   "GSAP",
+   "Technology",
+   "Priority Hints",
+   "Lenis",
+   "Three.js",
+   "Turbopack"
+  ],
+  "rec": true
+ },
+ "helk5ox": {
+  "name": "Resident",
+  "desc": "A New Zealand furniture brand presents designer seating and sofas from Simon James and Philippe Malouin within clean white grid layouts.",
+  "age": "5y ago",
+  "Impressions": [
+   "162.7K"
+  ],
+  "Outbound": [
+   "1.1K"
+  ],
+  "Source": [
+   "resident.co.nz"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Minimal",
+   "Clean",
+   "Large Type",
+   "Editorial"
+  ],
+  "Color": [
+   "Muted"
+  ],
+  "rec": true
+ },
+ "i1mq7nk": {
+  "name": "Meech213",
+  "desc": "A fashion-forward portfolio site that presents editorial imagery as floating print-style cards across a minimal canvas.",
+  "age": "5mo ago",
+  "Impressions": [
+   "368.4K"
+  ],
+  "Outbound": [
+   "3.1K"
+  ],
+  "Source": [
+   "meech213.com"
+  ],
+  "Category": [
+   "Portfolio"
+  ],
+  "Style": [
+   "Minimal",
+   "Clean",
+   "Editorial",
+   "Light"
+  ],
+  "Interaction": [
+   "Transitions",
+   "Scrolling Animation"
+  ],
+  "Platform": [
+   "Webflow"
+  ],
+  "Hosting": [
+   "Cloudflare",
+   "Styling",
+   "Tailwind CSS",
+   "Library",
+   "GSAP",
+   "Technology",
+   "Lenis",
+   "Three.js",
+   "jQuery",
+   "Webpack"
+  ],
+  "Analytics": [
+   "Google Tag Manager",
+   "Google Analytics"
+  ],
+  "rec": true
+ },
+ "kj4b7fu": {
+  "name": "Shopify Editions",
+  "desc": "An editorial Shopify launch page blending classical artwork with bold product storytelling across commerce, AI, and developer updates.",
+  "age": "5mo ago",
+  "Impressions": [
+   "403.8K"
+  ],
+  "Outbound": [
+   "7.6K"
+  ],
+  "Source": [
+   "shopify.com"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Typographic",
+   "Big Background Image",
+   "Large Type",
+   "Editorial",
+   "Textured",
+   "Long Scrolling"
+  ],
+  "Color": [
+   "Muted",
+   "Earthy"
+  ],
+  "Interaction": [
+   "Scrolling Animation"
+  ],
+  "Framework": [
+   "React",
+   "React Router"
+  ],
+  "Platform": [
+   "Cart Functionality"
+  ],
+  "Hosting": [
+   "Cloudflare",
+   "Styling",
+   "Tailwind CSS",
+   "Technology",
+   "Lenis",
+   "Three.js",
+   "Theatre.js"
+  ],
+  "rec": true
+ },
+ "m3vqhz2": {
+  "name": "X Advertising",
+  "desc": "A stark X Ads landing page mixing minimalist typography, geometric visuals, and light-to-dark sections to promote business advertising tools.",
+  "age": "5mo ago",
+  "Impressions": [
+   "406K"
+  ],
+  "Outbound": [
+   "5.1K"
+  ],
+  "Source": [
+   "business.x.com"
+  ],
+  "Category": [
+   "SaaS"
+  ],
+  "Style": [
+   "Typographic",
+   "Geometric",
+   "Minimal",
+   "Clean",
+   "Large Type"
+  ],
+  "Framework": [
+   "React",
+   "Next.js"
+  ],
+  "Hosting": [
+   "Cloudflare",
+   "Styling",
+   "Tailwind CSS",
+   "Library",
+   "Motion",
+   "Component",
+   "Base UI"
+  ],
+  "rec": true
+ },
+ "mysyrbt": {
+  "name": "Interfere",
+  "desc": "A polished SaaS landing page for app issue detection and triage with crisp typography, soft gradients, and product UI mockups.",
+  "age": "5mo ago",
+  "Impressions": [
+   "397.2K"
+  ],
+  "Outbound": [
+   "5.6K"
+  ],
+  "Source": [
+   "interfere.com"
+  ],
+  "Category": [
+   "SaaS"
+  ],
+  "Style": [
+   "Typographic",
+   "Minimal",
+   "Clean",
+   "Large Type"
+  ],
+  "Color": [
+   "Pastel",
+   "Gradient"
+  ],
+  "Framework": [
+   "React"
+  ],
+  "Hosting": [
+   "Cloudflare",
+   "Styling",
+   "Tailwind CSS",
+   "Library",
+   "Motion",
+   "Component",
+   "Base UI",
+   "Radix UI",
+   "Technology",
+   "PWA",
+   "Recharts"
+  ],
+  "Analytics": [
+   "Google Tag Manager"
+  ],
+  "rec": true
+ },
+ "n490tf7": {
+  "name": "Basic Geometry",
+  "desc": "A shop homepage for ribbed ceramic bowls and cylindrical vessels in muted tones, where 3D product renders scroll through bold oversized typography.",
+  "age": "5y ago",
+  "Impressions": [
+   "151.7K"
+  ],
+  "Outbound": [
+   "877"
+  ],
+  "Source": [
+   "basic.site"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Typographic",
+   "Geometric",
+   "Minimal",
+   "3D",
+   "Large Type"
+  ],
+  "Color": [
+   "Muted",
+   "Earthy"
+  ],
+  "Platform": [
+   "Cart Functionality"
+  ],
+  "rec": true
+ },
+ "r4jmjhc": {
+  "name": "Shopify Editions Spring \u201926",
+  "desc": "An immersive Shopify Editions showcase with cinematic visuals, dark scenes, abstract 3D imagery, and feature-led product storytelling.",
+  "age": "5mo ago",
+  "Impressions": [
+   "350.1K"
+  ],
+  "Outbound": [
+   "3K"
+  ],
+  "Source": [
+   "shopify.com"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Experimental",
+   "3D",
+   "Large Type",
+   "Editorial",
+   "Long Scrolling"
+  ],
+  "Color": [
+   "Dark",
+   "Gradient",
+   "Type",
+   "Showcase"
+  ],
+  "Framework": [
+   "React",
+   "React Router"
+  ],
+  "Hosting": [
+   "Cloudflare",
+   "Styling",
+   "Tailwind CSS",
+   "Technology",
+   "Priority Hints",
+   "Lenis",
+   "Three.js",
+   "Theatre.js"
+  ],
+  "rec": true
+ },
+ "rlgsqpq": {
+  "name": "Astro Dither",
+  "desc": "An experimental audiovisual site built around a pixelated neon hand, glitch effects, and reactive motion on a black background.",
+  "age": "5mo ago",
+  "Impressions": [
+   "359.2K"
+  ],
+  "Outbound": [
+   "3.2K"
+  ],
+  "Source": [
+   "astrodither.robertborghesi.is"
+  ],
+  "Category": [
+   "Art"
+  ],
+  "Style": [
+   "Experimental",
+   "3D",
+   "Interactive",
+   "Animation",
+   "Textured"
+  ],
+  "Color": [
+   "Dark",
+   "Vibrant",
+   "Neon",
+   "Styling",
+   "Tailwind CSS",
+   "Library",
+   "GSAP",
+   "Technology",
+   "Howler.js",
+   "Three.js",
+   "PWA"
+  ],
+  "Analytics": [
+   "Google Tag Manager",
+   "Google Analytics"
+  ],
+  "rec": true
+ },
+ "sayzd67": {
+  "name": "Cathy Dolle",
+  "desc": "A stark, minimalist portfolio gallery that showcases image studies, fashion objects, and experimental visual compositions.",
+  "age": "5mo ago",
+  "Impressions": [
+   "384.8K"
+  ],
+  "Outbound": [
+   "2.1K"
+  ],
+  "Source": [
+   "cathydolle.com"
+  ],
+  "Category": [
+   "Portfolio"
+  ],
+  "Style": [
+   "Experimental",
+   "Minimal",
+   "Clean",
+   "Interactive",
+   "Editorial"
+  ],
+  "Color": [
+   "Muted"
+  ],
+  "Framework": [
+   "React",
+   "Next.js"
+  ],
+  "Hosting": [
+   "Vercel",
+   "Styling",
+   "Tailwind CSS",
+   "Library",
+   "GSAP",
+   "Technology",
+   "Priority Hints",
+   "Lenis",
+   "Three.js"
+  ],
+  "rec": true
+ },
+ "si1eikw": {
+  "name": "Belen Jones",
+  "desc": "A striking portfolio that pairs oversized typography with 3D editorial project showcases and shifting pastel scenes.",
+  "age": "5mo ago",
+  "Impressions": [
+   "352.5K"
+  ],
+  "Outbound": [
+   "1.5K"
+  ],
+  "Source": [
+   "belenjones.com"
+  ],
+  "Category": [
+   "Portfolio"
+  ],
+  "Style": [
+   "Typographic",
+   "3D",
+   "Large Type",
+   "Editorial"
+  ],
+  "Color": [
+   "Pastel"
+  ],
+  "Interaction": [
+   "Transitions"
+  ],
+  "Framework": [
+   "React",
+   "Next.js"
+  ],
+  "Hosting": [
+   "Vercel",
+   "Library",
+   "GSAP",
+   "Technology",
+   "Three.js",
+   "Turbopack"
+  ],
+  "rec": true
+ },
+ "ukagqeu": {
+  "name": "Fid\u00e8le",
+  "desc": "A Paris-based small press and Risograph print studio whose homepage uses oversized golden type and playful floating navigation shapes to set a warm, characterful tone.",
+  "age": "6y ago",
+  "Impressions": [
+   "122.1K"
+  ],
+  "Outbound": [
+   "480"
+  ],
+  "Source": [
+   "fidele-editions.com"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Typographic",
+   "Playful",
+   "Large Type",
+   "Editorial"
+  ],
+  "Color": [
+   "Muted"
+  ],
+  "rec": false
+ },
+ "xa3v96i": {
+  "name": "Icebug",
+  "desc": "Icebug\u2019s homepage pairs outdoor footwear imagery with a bold editorial hero and simple shopping navigation.",
+  "age": "5mo ago",
+  "Impressions": [
+   "300K"
+  ],
+  "Outbound": [
+   "2.8K"
+  ],
+  "Source": [
+   "icebug.com"
+  ],
+  "Category": [
+   "Ecommerce"
+  ],
+  "Style": [
+   "Clean",
+   "Big Background Image",
+   "Large Type",
+   "Editorial"
+  ],
+  "Color": [
+   "Dark",
+   "Earthy"
+  ],
+  "Platform": [
+   "Cart Functionality"
+  ],
+  "Hosting": [
+   "Vercel"
+  ],
+  "rec": true
+ },
+ "yqc9ady": {
+  "name": "Displace",
+  "desc": "A Mac-inspired agency site that turns the homepage into an interactive desktop with apps, notes, and terminal demos.",
+  "age": "5mo ago",
+  "Impressions": [
+   "401.3K"
+  ],
+  "Outbound": [
+   "2.5K"
+  ],
+  "Source": [
+   "displace.agency"
+  ],
+  "Category": [
+   "Agency"
+  ],
+  "Style": [
+   "Minimal",
+   "Retro",
+   "Interactive"
+  ],
+  "Color": [
+   "Dark",
+   "Gradient"
+  ],
+  "Framework": [
+   "React",
+   "Next.js"
+  ],
+  "Hosting": [
+   "Vercel",
+   "Styling",
+   "Tailwind CSS",
+   "Library",
+   "Motion",
+   "Technology",
+   "Priority Hints",
+   "Turbopack"
+  ],
+  "rec": true
+ }
+}

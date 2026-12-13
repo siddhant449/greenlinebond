@@ -1,0 +1,437 @@
+{
+  "title": "B2B Branding, Web Design & CRM Agency | Direct Design",
+  "description": "Direct Design is a B2B branding and web design agency that also builds custom CRMs, client portals and Zoho CRM systems. See our work and start a project.",
+  "generator": "Webflow",
+  "themeColor": "#000000",
+  "lang": "en",
+  "htmlClass": "w-mod-js wf-helveticaneueltpro-n5-active wf-helveticaneueltpro-n4-active wf-active lenis lenis-smooth",
+  "body": {
+    "background": "rgb(0, 0, 0)",
+    "color": "rgb(51, 51, 51)",
+    "family": "helvetica-neue-lt-pro, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "helvetica-neue-lt-pro",
+      6694
+    ],
+    [
+      "Chivo Mono",
+      562
+    ]
+  ],
+  "loadedFontFaces": [
+    "helvetica-neue-lt-pro 500 normal",
+    "helvetica-neue-lt-pro 400 normal",
+    "Chivo Mono 500 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "We build brands that lead",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "90px",
+        "lineHeight": "81px",
+        "letterSpacing": "-2.7px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(0, 0, 0, 0.15)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Strategy",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "51.2px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Design",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "51.2px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Development",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "51.2px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Marketing",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "51.2px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Our principles in the age of AI",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "57.6px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "What our clients say",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "64px",
+        "lineHeight": "57.6px",
+        "letterSpacing": "-1.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "/ BRAND & DESIGN AGENCY",
+        "family": "Chivo Mono",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "0.14px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "WATCH LAUNCH VIDEO",
+        "family": "Chivo Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "03 / SELECTED WORK",
+        "family": "Chivo Mono",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "0.14px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "BRANDING",
+        "family": "Chivo Mono",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "12px",
+        "letterSpacing": "0.12px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Home",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Projects",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Services",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Agency",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Contact Us",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "View More",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "About Us",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "View Services",
+        "family": "helvetica-neue-lt-pro",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(51, 51, 51)",
+      4649
+    ],
+    [
+      "rgb(0, 0, 0)",
+      951
+    ],
+    [
+      "rgba(0, 0, 0, 0.75)",
+      792
+    ],
+    [
+      "rgb(255, 255, 255)",
+      487
+    ],
+    [
+      "rgba(0, 0, 0, 0.25)",
+      163
+    ],
+    [
+      "rgba(255, 255, 255, 0.5)",
+      104
+    ],
+    [
+      "rgba(0, 0, 0, 0.5)",
+      100
+    ],
+    [
+      "rgb(255, 202, 55)",
+      2
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      14870
+    ],
+    [
+      "rgb(0, 0, 0)",
+      14533
+    ],
+    [
+      "rgba(255, 255, 255, 0)",
+      9096
+    ],
+    [
+      "rgb(247, 247, 247)",
+      1288
+    ],
+    [
+      "rgb(76, 136, 255)",
+      165
+    ],
+    [
+      "rgba(0, 0, 0, 0.03)",
+      140
+    ],
+    [
+      "rgba(0, 0, 0, 0.05)",
+      22
+    ],
+    [
+      "rgba(0, 0, 0, 0.07)",
+      10
+    ],
+    [
+      "rgb(254, 223, 106)",
+      3
+    ],
+    [
+      "rgba(255, 255, 255, 0.25)",
+      3
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --colors--yellow": "#fed76a",
+    ":root --colors--black": "#000",
+    ":root --colors--blue": "#4c88ff",
+    ":root --colors--green": "#2ccc5a",
+    ":root --colors--pink": "#ff89f0",
+    ":root --colors--orange": "#ff6200",
+    ":root --colors--red": "#ff4d4d",
+    ":root --colors--trans": "#fff0",
+    ":root --colors--black-75": "#000000bf",
+    ":root --colors--black-25": "#00000040",
+    ":root --colors--white-50": "#ffffff80",
+    ":root --colors--black-0-3": "#00000008",
+    ":root --colors--black-0-7": "#00000012",
+    ":root --colors--black-10": "#0000001a",
+    ":root --colors--black-15": "#00000026",
+    ":root --colors--black-50": "#00000080",
+    ":root --colors--black-05": "#0000000d",
+    ":root --colors--white-15": "#ffffff40",
+    ":root --white-clr": "#ffffff",
+    ":root --black-clr": "#000000",
+    ":root --yellow-clr": "#fedf6a",
+    ":root --blue-clr": "#4c88ff",
+    ":root --green-clr": "#2ccc5a",
+    ":root --pink-clr": "#ff89f0",
+    ":root --orange-clr": "#ff6200",
+    ":root --red-clr": "#ff4d4d",
+    ":root --white-15": "rgba(255, 255, 255, 0.25)",
+    ":root --white-50": "rgba(255, 255, 255, 0.5)"
+  },
+  "headings": [
+    "H1: We build brands that lead",
+    "H2: Strategy",
+    "H2: Design",
+    "H2: Development",
+    "H2: Marketing",
+    "H2: Our principles in the age of AI",
+    "H2: What our clients say"
+  ],
+  "navLabels": [
+    "Home",
+    "Projects",
+    "Services",
+    "Agency",
+    "The Zone",
+    "Contact Us"
+  ],
+  "ctaLabels": [
+    "Contact Us",
+    "View More",
+    "About Us",
+    "View Services"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 11,
+    "svgs": 30,
+    "images": 29
+  },
+  "url": "https://wearedirect.co/",
+  "finalUrl": "https://wearedirect.co/",
+  "capturedAt": "2026-12-11T09:42:11.915Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 10049,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    762,
+    1525,
+    2287,
+    3050,
+    3812,
+    4575,
+    5337,
+    6099,
+    6862,
+    7624,
+    8387,
+    9149
+  ],
+  "fontFiles": [
+    "https://use.typekit.net/af/69bcfb/0000000000000000775ad3aa/31/l",
+    "https://fonts.gstatic.com/s/chivomono/v11/mFT0WbgRxKvF_Z5eQMO9gx8D1Q.woff2",
+    "https://use.typekit.net/af/45d708/0000000000000000775ad3ab/31/l"
+  ]
+}

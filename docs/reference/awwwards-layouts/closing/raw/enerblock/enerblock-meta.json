@@ -1,0 +1,371 @@
+{
+  "title": "Enerblock | Next-Gen Buildings",
+  "description": "We industrialize construction by connecting architecture, engineering and production to eliminate uncertainty and ensure predictable execution.",
+  "generator": null,
+  "themeColor": "#FF5949",
+  "lang": "en",
+  "htmlClass": "lenis lenis-smooth",
+  "body": {
+    "background": "rgb(255, 89, 73)",
+    "color": "rgb(12, 11, 17)",
+    "family": "\"Neue Corp\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Neue Corp",
+      4804
+    ]
+  ],
+  "loadedFontFaces": [
+    "Neue Corp 500 normal",
+    "Neue Corp 600 normal",
+    "Neue Corp 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Next-Gen Buildings",
+        "family": "Neue Corp",
+        "weight": "600",
+        "size": "102.222px",
+        "lineHeight": "92px",
+        "letterSpacing": "-1.02222px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Industrialized vision and digital control to execute with certainty",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "66.4444px",
+        "lineHeight": "61.4611px",
+        "letterSpacing": "-0.664444px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      },
+      {
+        "text": "The industrialized component system that reduces risk and provides certainty",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "66.4444px",
+        "lineHeight": "61.4611px",
+        "letterSpacing": "-0.664444px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 89, 73)"
+      },
+      {
+        "text": "Industrialized technology for an evolving environment",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "66.4444px",
+        "lineHeight": "61.4611px",
+        "letterSpacing": "-0.664444px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      },
+      {
+        "text": "Case studies",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "102.222px",
+        "lineHeight": "92px",
+        "letterSpacing": "-1.02222px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      },
+      {
+        "text": "Replicating the model while maintaining control",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "66.4444px",
+        "lineHeight": "61.4611px",
+        "letterSpacing": "-0.664444px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      },
+      {
+        "text": "Industrial Backing",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "66.4444px",
+        "lineHeight": "61.4611px",
+        "letterSpacing": "-0.664444px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "36 social housing units in Eibar",
+        "family": "Neue Corp",
+        "weight": "600",
+        "size": "40.8889px",
+        "lineHeight": "44.9778px",
+        "letterSpacing": "-0.306667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "2 residential blocks in Sondika",
+        "family": "Neue Corp",
+        "weight": "600",
+        "size": "40.8889px",
+        "lineHeight": "44.9778px",
+        "letterSpacing": "-0.306667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Galdakao care home",
+        "family": "Neue Corp",
+        "weight": "600",
+        "size": "40.8889px",
+        "lineHeight": "44.9778px",
+        "letterSpacing": "-0.306667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "54 residential units in Galdakao",
+        "family": "Neue Corp",
+        "weight": "600",
+        "size": "40.8889px",
+        "lineHeight": "44.9778px",
+        "letterSpacing": "-0.306667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "The future of construction is industrialized and digital.",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "40.8889px",
+        "lineHeight": "44.9778px",
+        "letterSpacing": "-0.408889px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      },
+      {
+        "text": "Integrates enclosures, structure, and processes within an industrialized and digital frame",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "23px",
+        "lineHeight": "28.75px",
+        "letterSpacing": "-0.306667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(159, 157, 160)"
+      },
+      {
+        "text": "Lightweight multilayer sandwich panels designed to integrate precisely with the industrial",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "23px",
+        "lineHeight": "28.75px",
+        "letterSpacing": "-0.306667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      },
+      {
+        "text": "Precision cutting and machining that translate design into exact components ready for asse",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "23px",
+        "lineHeight": "28.75px",
+        "letterSpacing": "-0.306667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "LinkedIn",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "23px",
+        "lineHeight": "28.75px",
+        "letterSpacing": "-0.306667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      },
+      {
+        "text": "ES",
+        "family": "Neue Corp",
+        "weight": "500",
+        "size": "23px",
+        "lineHeight": "28.75px",
+        "letterSpacing": "-0.306667px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(12, 11, 17)"
+      }
+    ],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(12, 11, 17)",
+      3719
+    ],
+    [
+      "rgb(255, 255, 255)",
+      662
+    ],
+    [
+      "rgb(159, 157, 160)",
+      240
+    ],
+    [
+      "rgb(255, 89, 73)",
+      144
+    ],
+    [
+      "rgb(115, 112, 116)",
+      39
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(240, 239, 235)",
+      19023
+    ],
+    [
+      "rgb(255, 89, 73)",
+      8235
+    ],
+    [
+      "rgb(11, 11, 16)",
+      6866
+    ],
+    [
+      "rgb(12, 11, 17)",
+      4281
+    ],
+    [
+      "rgba(12, 11, 17, 0.5)",
+      1840
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1840
+    ],
+    [
+      "rgb(46, 41, 48)",
+      1444
+    ],
+    [
+      "rgb(255, 255, 255)",
+      759
+    ],
+    [
+      "rgba(240, 239, 235, 0.8)",
+      14
+    ],
+    [
+      "rgba(12, 11, 17, 0.1)",
+      12
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [
+    "H1: Next-Gen Buildings",
+    "H2: Industrialized vision and digital control to execute with certainty",
+    "H2: The industrialized component system that reduces risk and provides certainty",
+    "H2: Industrialized technology for an evolving environment",
+    "H2: Case studies",
+    "H2: Replicating the model while maintaining control",
+    "H2: Industrial Backing"
+  ],
+  "navLabels": [
+    "LinkedIn",
+    "ES"
+  ],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "906x906",
+      "2133x1200"
+    ],
+    "videos": 1,
+    "svgs": 44,
+    "images": 15
+  },
+  "url": "https://enerblock.net/en/",
+  "finalUrl": "https://enerblock.net/en/",
+  "capturedAt": "2026-12-11T16:49:08.913Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 14405,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    894,
+    1787,
+    2681,
+    3575,
+    4468,
+    5362,
+    6256,
+    7149,
+    8043,
+    8937,
+    9830,
+    10724,
+    11618,
+    12511,
+    13405
+  ],
+  "fontFiles": [
+    "https://enerblock.net/fonts/PPNeueCorp-CompactSemibold.woff2",
+    "https://enerblock.net/fonts/PPNeueCorp-CompactRegular.woff2",
+    "https://enerblock.net/fonts/PPNeueCorp-CompactMedium.woff",
+    "https://enerblock.net/fonts/PPNeueCorp-CompactBold.woff",
+    "https://enerblock.net/fonts/PPNeueCorp-CompactSemibold.woff"
+  ]
+}

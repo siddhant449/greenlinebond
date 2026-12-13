@@ -1,0 +1,395 @@
+{
+  "title": "More Nutrition - Matcha meets Protein",
+  "description": "Discover the More Nutrition Iced Matcha Latte in a whole new way: 20 g protein, 85 mg caffeine, 95% less sugar, refreshing, light and full of flavor.",
+  "generator": null,
+  "themeColor": null,
+  "lang": null,
+  "htmlClass": "w-mod-js fonts-loaded   has-seq-ready is-ready lenis",
+  "body": {
+    "background": "rgb(232, 239, 228)",
+    "color": "rgb(51, 51, 51)",
+    "family": "\"Founders Grotesk Condensed\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Founders Grotesk Condensed",
+      3436
+    ]
+  ],
+  "loadedFontFaces": [
+    "Founders Grotesk Condensed 500 normal",
+    "Founders Grotesk Condensed 400 normal",
+    "Founders Grotesk Condensed 600 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "MATCHA MEETS PROTEIN",
+        "family": "Founders Grotesk Condensed",
+        "weight": "600",
+        "size": "112px",
+        "lineHeight": "78.4px",
+        "letterSpacing": "-3.36px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "You deserve the best. You deserve More: Iced Matcha Latte.",
+        "family": "Founders Grotesk Condensed",
+        "weight": "500",
+        "size": "100px",
+        "lineHeight": "80px",
+        "letterSpacing": "-3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      },
+      {
+        "text": "MORE TASTE",
+        "family": "Founders Grotesk Condensed",
+        "weight": "600",
+        "size": "86px",
+        "lineHeight": "64.5px",
+        "letterSpacing": "-2.58px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "MORE CAFFEINE",
+        "family": "Founders Grotesk Condensed",
+        "weight": "600",
+        "size": "86px",
+        "lineHeight": "64.5px",
+        "letterSpacing": "-2.58px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "MORE WEIGHT LOSS",
+        "family": "Founders Grotesk Condensed",
+        "weight": "600",
+        "size": "86px",
+        "lineHeight": "64.5px",
+        "letterSpacing": "-2.58px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "NO ADDED SUGAR",
+        "family": "Founders Grotesk Condensed",
+        "weight": "600",
+        "size": "86px",
+        "lineHeight": "64.5px",
+        "letterSpacing": "-2.58px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Matcha, just the way you like it. What’s your flavour?",
+        "family": "Founders Grotesk Condensed",
+        "weight": "500",
+        "size": "140px",
+        "lineHeight": "106.4px",
+        "letterSpacing": "-4.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "We want to make healthy, science-backed nutrition simple and accessible - so you can feel ",
+        "family": "Founders Grotesk Condensed",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "32px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      },
+      {
+        "text": "DON’T TAKE OUR WORD FOR IT",
+        "family": "Founders Grotesk Condensed",
+        "weight": "600",
+        "size": "48px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "-1.44px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Best matcha ever!",
+        "family": "Founders Grotesk Condensed",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "36.8px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Super delicious!",
+        "family": "Founders Grotesk Condensed",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "36.8px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Our More Protein Iced Matcha Latte blends matcha with protein and glucomannan, a natural f",
+        "family": "Founders Grotesk Condensed",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "-0.9px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      },
+      {
+        "text": "Loved by thousands of community members, this creation contains real green tea powder, pre",
+        "family": "Founders Grotesk Condensed",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "-0.9px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      },
+      {
+        "text": "Finest matcha. Smooth & creamy. 20g of pure protein per serving, for your ultimate green p",
+        "family": "Founders Grotesk Condensed",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "-0.9px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      },
+      {
+        "text": "85mg of caffeine per serving, equal to a cappuccino. Your daily energy boost.",
+        "family": "Founders Grotesk Condensed",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "27.6px",
+        "letterSpacing": "-0.9px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "Shop all",
+        "family": "Founders Grotesk Condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 92, 48)"
+      },
+      {
+        "text": "Buy now",
+        "family": "Founders Grotesk Condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Buy now",
+        "family": "Founders Grotesk Condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Buy now",
+        "family": "Founders Grotesk Condensed",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(51, 92, 48)",
+      2072
+    ],
+    [
+      "rgb(255, 255, 255)",
+      788
+    ],
+    [
+      "rgb(51, 51, 51)",
+      375
+    ],
+    [
+      "rgb(144, 185, 109)",
+      201
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(182, 203, 165)",
+      3772
+    ],
+    [
+      "rgb(255, 255, 255)",
+      2792
+    ],
+    [
+      "rgb(232, 239, 228)",
+      2389
+    ],
+    [
+      "rgba(182, 203, 165, 0.99)",
+      1296
+    ],
+    [
+      "rgba(221, 221, 221, 0)",
+      115
+    ],
+    [
+      "rgb(51, 92, 48)",
+      32
+    ],
+    [
+      "rgba(51, 92, 48, 0.2)",
+      9
+    ],
+    [
+      "color(srgb 0.2 0.360784 0.188235 / 0.35)",
+      6
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: MATCHA MEETS PROTEIN",
+    "H2: You deserve the best. You deserve More: Iced Matcha Latte.",
+    "H2: MORE TASTE",
+    "H2: MORE CAFFEINE",
+    "H2: MORE WEIGHT LOSS",
+    "H2: NO ADDED SUGAR",
+    "H2: Matcha, just the way you like it. What’s your flavour?",
+    "H2: More Taste",
+    "H2: More Caffeine",
+    "H2: More weight loss",
+    "H2: No added sugar",
+    "H2: Matcha, just theway you like it.What’s your flavour?",
+    "H2: More for you. See the difference.",
+    "H2: Clean. Green. Goodness.",
+    "H2: Chunky Flavour",
+    "H2: Don’t just crave It. Get It."
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Shop all",
+    "Buy now",
+    "Site Credits"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": true,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "598x661",
+      "1224x765"
+    ],
+    "videos": 3,
+    "svgs": 33,
+    "images": 175
+  },
+  "url": "https://more-nutrition.webflow.io/",
+  "finalUrl": "https://more-nutrition.webflow.io/",
+  "capturedAt": "2026-12-11T09:27:03.816Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 14291,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    582,
+    1164,
+    1747,
+    2329,
+    2911,
+    3493,
+    4076,
+    4658,
+    5240,
+    5822,
+    6404,
+    6987,
+    7569,
+    8151,
+    8733,
+    9315,
+    9898,
+    10480,
+    11062,
+    11644,
+    12227,
+    12809,
+    13391
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68d3d0db2c756c9c896e272d_founders-grotesk-condensed-medium.woff2",
+    "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68d3d0e39bb63e57bbfe4ab1_founders-grotesk-condensed-regular.woff2",
+    "https://cdn.prod.website-files.com/686c09a33211842a0ac0183d/68d3d0e9b73b1390605d01fb_founders-grotesk-condensed-semibold.woff2"
+  ]
+}

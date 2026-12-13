@@ -1,0 +1,73 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# research tooling
+/.cache/
+.playwright-mcp/
+/docs/reference/**/raw/
+/docs/live-audit/raw/
+
+# research scratch
+/.cache/
+/docs/reference/**/raw/
+/docs/live-audit/raw/
+.playwright-mcp/
+/public/research/
+
+# Local scratch and QA captures
+/.cache/
+/.playwright-mcp/
+
+# Research captures stay on disk only: screenshots, saved pages, fonts, bundles and shaders taken
+# from other sites, and vendored upstream source. The written notes (md, json) and our tools are kept.
+/public/research/
+/docs/reference/**
+!/docs/reference/**/
+!/docs/reference/**/*.md
+!/docs/reference/**/*.json
+!/docs/reference/**/*.mjs
+!/docs/reference/**/*.py
+!/docs/reference/**/*.sh
+/docs/reference/components-v2/threeui/src/
+/docs/design/board/img/
+/docs/live-audit/**/*.jpg
+/docs/live-audit/**/*.png

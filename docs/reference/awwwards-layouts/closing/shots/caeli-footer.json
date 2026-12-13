@@ -1,0 +1,352 @@
+{
+ "source": "https://www.caeli-energie.com/",
+ "viewport": {
+  "w": 1840,
+  "h": 1000
+ },
+ "pageHeight": 1000,
+ "note": "Computed styles read with playwright-core at the viewport above; rect = document coordinates in CSS px.",
+ "blocks": [
+  {
+   "tag": "section",
+   "cls": "pre-footer relative w-full md:min-h-[700px] hd:min-h-[1080px] -mb-150 mt-50 lg:mt-250 overflow-hidden z-2",
+   "rect": {
+    "x": 0,
+    "y": 8129,
+    "w": 1840,
+    "h": 1142
+   },
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(0, 0, 0)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "319.444px -191.667px",
+   "position": "relative",
+   "z": "2",
+   "clip": "inset(0%)",
+   "text": "ENTREZ DANS LA NOUVELLE \u00c8RE Contactez-nous",
+   "type": [
+    {
+     "tag": "div",
+     "text": "ENTREZ DANS LA NOUVELLE \u00c8RE",
+     "font": "Altform",
+     "size": "153.333px",
+     "weight": "700",
+     "lh": "127.267px",
+     "ls": "-2px",
+     "tt": "uppercase",
+     "color": "rgb(249, 247, 231)",
+     "rect": {
+      "x": 186,
+      "y": 8232,
+      "w": 1467,
+      "h": 382
+     }
+    },
+    {
+     "tag": "a",
+     "text": "Contactez-nous",
+     "font": "Altform",
+     "size": "20.4444px",
+     "weight": "700",
+     "lh": "25.5556px",
+     "ls": "normal",
+     "color": "rgb(5, 55, 37)",
+     "rect": {
+      "x": 789,
+      "y": 9093,
+      "w": 262,
+      "h": 77
+     },
+     "bg": "rgb(250, 247, 240)",
+     "border": "1px solid rgb(250, 247, 240) / bottom 1px rgb(250, 247, 240)",
+     "radius": "6.38889px",
+     "pad": "0px 35.7778px",
+     "h": 77
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "relative flex flex-col items-center gap-y-[37.5rem] pt-[calc",
+     "display": "flex",
+     "cols": "column",
+     "gap": "479.167px / normal",
+     "justify": "normal",
+     "align": "center",
+     "pad": "102.222px 0px",
+     "children": 3,
+     "rect": {
+      "x": 0,
+      "y": 8129,
+      "w": 1840,
+      "h": 1142
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "img",
+     "src": "aeli-energie.com/wp-content/uploads/2024/09/pre-footer-background-1920x1200.jpeg",
+     "rect": {
+      "x": 0,
+      "y": 8129,
+      "w": 1840,
+      "h": 1142
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "eli-energie.com/wp-content/uploads/2024/07/pre-footer-middleground-1920x1200.png",
+     "rect": {
+      "x": 0,
+      "y": 8129,
+      "w": 1840,
+      "h": 1142
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "aeli-energie.com/wp-content/uploads/2024/07/pre-footer-caeli-one-1-1920x1169.png",
+     "rect": {
+      "x": 92,
+      "y": 8186,
+      "w": 1656,
+      "h": 1028
+     },
+     "fit": "cover"
+    },
+    {
+     "tag": "img",
+     "src": "caeli-energie.com/wp-content/uploads/2024/07/pre-footer-foreground-1920x1200.png",
+     "rect": {
+      "x": 0,
+      "y": 8129,
+      "w": 1840,
+      "h": 1142
+     },
+     "fit": "cover"
+    }
+   ],
+   "radii": {
+    "6.38889px": 1
+   }
+  },
+  {
+   "tag": "footer",
+   "cls": "relative grid grid-cols-8 gap-grid max-lg:px-container lg:grid-w  pt-200 lg:pt-250  bg-green overflow-hidden footer",
+   "rect": {
+    "x": 0,
+    "y": 9080,
+    "w": 1840,
+    "h": 1123
+   },
+   "bg": "rgb(5, 55, 37)",
+   "color": "rgb(0, 0, 0)",
+   "pad": "319.444px 38.3333px 0px 38.3333px",
+   "margin": "0px 0px",
+   "position": "relative",
+   "text": "LA R\u00c9VOLUTION FRA\u00ceCHE Caeli One R\u00e9volution Caeli Simuler mon projet Contact Blog Recrutement FAQ Espace pro Twitter Youtube LinkedIn Beaucoup Cr\u00e9dits Mentions l",
+   "type": [
+    {
+     "tag": "div",
+     "text": "LA R\u00c9VOLUTION FRA\u00ceCHE",
+     "font": "Altform",
+     "size": "51.1111px",
+     "weight": "900",
+     "lh": "51.1111px",
+     "ls": "normal",
+     "tt": "uppercase",
+     "color": "rgb(249, 247, 231)",
+     "rect": {
+      "x": 38,
+      "y": 9399,
+      "w": 357,
+      "h": 224
+     }
+    },
+    {
+     "tag": "a",
+     "text": "Caeli One",
+     "font": "Altform",
+     "size": "25.5556px",
+     "weight": "700",
+     "lh": "25.5556px",
+     "ls": "normal",
+     "color": "rgb(249, 247, 231)",
+     "rect": {
+      "x": 1074,
+      "y": 9399,
+      "w": 116,
+      "h": 45
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px solid rgb(249, 247, 231) / bottom 0px rgb(249, 247, 231)",
+     "radius": "0px",
+     "pad": "9.58333px 0px",
+     "h": 45
+    },
+    {
+     "tag": "a",
+     "text": "Recrutement",
+     "font": "Altform",
+     "size": "23px",
+     "weight": "400",
+     "lh": "35.65px",
+     "ls": "normal",
+     "color": "rgb(249, 247, 231)",
+     "rect": {
+      "x": 1518,
+      "y": 9399,
+      "w": 136,
+      "h": 45
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px solid rgb(249, 247, 231) / bottom 0px rgb(249, 247, 231)",
+     "radius": "0px",
+     "pad": "4.47222px 0px",
+     "h": 45
+    },
+    {
+     "tag": "a",
+     "text": "Twitter",
+     "font": "Altform",
+     "size": "19.1667px",
+     "weight": "400",
+     "lh": "25.4917px",
+     "ls": "normal",
+     "color": "rgb(249, 247, 231)",
+     "rect": {
+      "x": 38,
+      "y": 10152,
+      "w": 74,
+      "h": 25
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px solid rgb(249, 247, 231) / bottom 0px rgb(249, 247, 231)",
+     "radius": "0px",
+     "pad": "0px 12.7778px 0px 0px",
+     "h": 25
+    },
+    {
+     "tag": "div",
+     "text": "Cr\u00e9dits",
+     "font": "Altform",
+     "size": "19.1667px",
+     "weight": "400",
+     "lh": "25.4917px",
+     "ls": "normal",
+     "color": "rgb(249, 247, 231)",
+     "rect": {
+      "x": 1448,
+      "y": 10152,
+      "w": 87,
+      "h": 25
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "footer",
+     "cls": "relative grid grid-cols-8 gap-grid max-lg:px-container lg:gr",
+     "display": "grid",
+     "cols": "61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px",
+     "gap": "12.7778px / 12.7778px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "319.444px 38.3333px 0px",
+     "children": 7,
+     "rect": {
+      "x": 0,
+      "y": 9080,
+      "w": 1840,
+      "h": 1123
+     },
+     "bg": "rgb(5, 55, 37)"
+    },
+    {
+     "tag": "div",
+     "cls": "col-span-4 lg:col-start-15 lg:col-end-20 flex flex-col items",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 5,
+     "rect": {
+      "x": 1074,
+      "y": 9399,
+      "w": 357,
+      "h": 224
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "col-span-4 lg:col-start-21 lg:col-end-25 flex flex-col items",
+     "display": "flex",
+     "cols": "column",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "flex-start",
+     "pad": "0px",
+     "children": 3,
+     "rect": {
+      "x": 1518,
+      "y": 9399,
+      "w": 283,
+      "h": 224
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": -575,
+      "y": 9054,
+      "w": 1533,
+      "h": 818
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1009,
+      "y": 9539,
+      "w": 1367,
+      "h": 753
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 38,
+      "y": 9859,
+      "w": 1763,
+      "h": 254
+     },
+     "fit": "fill"
+    }
+   ],
+   "radii": {}
+  }
+ ],
+ "crops": [
+  "caeli-prefooter-cta.jpg",
+  "caeli-cta-into-footer.jpg",
+  "caeli-footer.jpg"
+ ],
+ "colours": {
+  "footer_bg": "#053725",
+  "ink": "#F9F7E7 (rgb 249,247,231)",
+  "pill_bg": "#FAF7F0",
+  "pill_ink": "#053725"
+ }
+}

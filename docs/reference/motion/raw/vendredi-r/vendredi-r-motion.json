@@ -1,0 +1,871 @@
+{
+  "url": "https://vendredi-society.com/",
+  "finalUrl": "https://vendredi-society.com/",
+  "title": "Home | Vendredi Society",
+  "capturedAt": "2026-12-11T11:47:32.672Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "vendredi-r.mp4",
+    "seconds": 187.1,
+    "frames": 868
+  },
+  "phases": {
+    "load": [
+      0,
+      13.4
+    ],
+    "scroll": [
+      13.4,
+      143.8
+    ],
+    "hover": [
+      145.8,
+      178.8
+    ],
+    "menu": [
+      182.1,
+      187.1
+    ]
+  },
+  "timeline": [
+    {
+      "t": 2.2,
+      "event": "recording-started"
+    },
+    {
+      "t": 2.21,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 3.66,
+      "event": "window-load"
+    },
+    {
+      "t": 12.76,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 13.39,
+      "event": "scroll-started",
+      "pageHeight": 900,
+      "nativeScroll": false,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 143.82,
+      "event": "scroll-ended",
+      "y": 0,
+      "pageHeight": 900
+    },
+    {
+      "t": 145.81,
+      "event": "back-at-top"
+    },
+    {
+      "t": 147.4,
+      "event": "hover",
+      "target": "button: Menu Close Close Home Work Services Abou"
+    },
+    {
+      "t": 151.47,
+      "event": "hover",
+      "target": "button: Book a call"
+    },
+    {
+      "t": 155.87,
+      "event": "hover",
+      "target": "button: Home"
+    },
+    {
+      "t": 160.25,
+      "event": "hover",
+      "target": "nav-link: Vendredi Society"
+    },
+    {
+      "t": 163.82,
+      "event": "hover",
+      "target": "nav-link: Home"
+    },
+    {
+      "t": 167.88,
+      "event": "hover",
+      "target": "nav-link: Work"
+    },
+    {
+      "t": 172.28,
+      "event": "hover",
+      "target": "link: Our Shop"
+    },
+    {
+      "t": 176.42,
+      "event": "hover",
+      "target": "link: Instagram"
+    },
+    {
+      "t": 182.13,
+      "event": "menu-click",
+      "label": "Menu\nClose\nClose\nHome \nWork \nS"
+    },
+    {
+      "t": 187.06,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 17,
+      "infinite": 3,
+      "easings": [
+        [
+          "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          14
+        ],
+        [
+          "linear",
+          3
+        ]
+      ],
+      "durationsMs": [
+        [
+          "600",
+          10
+        ],
+        [
+          "300",
+          4
+        ],
+        [
+          "1000",
+          3
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 800,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "a.c-header_logo",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 700,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "button.c-header_menu_button.c-button",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 800,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "li.c-header_menu_button",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 700,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "button.c-header_menu_button.c-button",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 300,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 300,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-active",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-active",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 300,
+          "delay": 400,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 300,
+          "delay": 400,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-next",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-next",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-nextnext",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-nextnext",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 3,
+      "infinite": 3,
+      "easings": [
+        [
+          "linear",
+          3
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          3
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "loadingContactForm",
+          "duration": 1000,
+          "delay": 100,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "loadingContactForm",
+          "duration": 1000,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "loadingContactForm",
+          "duration": 1000,
+          "delay": 300,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 3,
+      "infinite": 3,
+      "easings": [
+        [
+          "linear",
+          3
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          3
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "loadingContactForm",
+          "duration": 1000,
+          "delay": 100,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "loadingContactForm",
+          "duration": 1000,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "loadingContactForm",
+          "duration": 1000,
+          "delay": 300,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 2,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 1258,
+    "splitTextHint": 0
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Menu Close Close Home Work Services Abou",
+      "changed": {
+        "div(^2).background": "rgba(25, 25, 25, 0.4) -> rgb(0, 41, 33)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Book a call",
+      "changed": {
+        "div(^1).background": "rgba(25, 25, 25, 0.4) -> rgb(0, 41, 33)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "Home",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "Vendredi Society",
+      "changed": {},
+      "transition": "fill 0.6s cubic-bezier(0.215, 0.61, 0.355, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "Home",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "Work",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 7,
+      "kind": "link",
+      "text": "Our Shop",
+      "changed": {
+        "span.color": "rgb(0, 61, 49) -> rgb(255, 255, 255)",
+        "div(^1).color": "rgb(0, 61, 49) -> rgb(255, 255, 255)",
+        "a(^2).color": "rgb(0, 61, 49) -> rgb(255, 255, 255)",
+        "a(^2).background": "rgb(240, 255, 61) -> rgb(34, 36, 35)"
+      },
+      "transition": "opacity 0.3s cubic-bezier(0.215, 0.61, 0.355, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 8,
+      "kind": "link",
+      "text": "Instagram",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": {
+    "label": "Menu\nClose\nClose\nHome \nWork \nS",
+    "animations": {
+      "count": 13,
+      "infinite": 3,
+      "easings": [
+        [
+          "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          10
+        ],
+        [
+          "linear",
+          3
+        ]
+      ],
+      "durationsMs": [
+        [
+          "600",
+          6
+        ],
+        [
+          "300",
+          4
+        ],
+        [
+          "1000",
+          3
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-next",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-nextnext",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-nextnext",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-leaving",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-leaving",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 300,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 300,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "article.c-z-slider_item.is-active",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 300,
+          "delay": 400,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 300,
+          "delay": 400,
+          "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "loadingContactForm",
+          "duration": 1000,
+          "delay": 100,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "loadingContactForm",
+          "duration": 1000,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "loadingContactForm",
+          "duration": 1000,
+          "delay": 300,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          345
+        ],
+        [
+          "cubic-bezier(0.645, 0.045, 0.355, 1)",
+          47
+        ],
+        [
+          "cubic-bezier(0.17, 0.67, 0.3, 1.33)",
+          4
+        ]
+      ],
+      "namedEasings": [
+        [
+          "linear",
+          6
+        ],
+        [
+          "ease-out",
+          4
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          152
+        ],
+        [
+          ".6s",
+          104
+        ],
+        [
+          "0s",
+          34
+        ],
+        [
+          "1s",
+          10
+        ],
+        [
+          ".2s",
+          6
+        ],
+        [
+          "1.2s",
+          6
+        ],
+        [
+          ".8s",
+          4
+        ],
+        [
+          ".5s",
+          4
+        ],
+        [
+          "2s",
+          4
+        ],
+        [
+          "300ms",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "1s",
+          10
+        ]
+      ],
+      "keyframes": [
+        "swiper-preloader-spin",
+        "loadingContactForm",
+        "spinnerVideo",
+        "loadVisual",
+        "playerCircleFlash",
+        "flashTag"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "power3.inOut",
+          3
+        ],
+        [
+          "power2.inOut",
+          3
+        ],
+        [
+          "none",
+          2
+        ],
+        [
+          "power2.out",
+          2
+        ],
+        [
+          "power2.in",
+          2
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          ".1",
+          6
+        ],
+        [
+          ".3",
+          4
+        ],
+        [
+          "2",
+          2
+        ],
+        [
+          ".5",
+          2
+        ],
+        [
+          ".4",
+          2
+        ],
+        [
+          "0",
+          1
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          ".05",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          2
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 2,
+      "libraries": [
+        "gsap",
+        "lenis",
+        "swup",
+        "splitText",
+        "lottie"
+      ]
+    }
+  }
+}

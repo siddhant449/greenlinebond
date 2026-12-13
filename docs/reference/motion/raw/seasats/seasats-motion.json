@@ -1,0 +1,1274 @@
+{
+  "url": "https://www.seasats.com/",
+  "finalUrl": "https://www.seasats.com/",
+  "title": "Seasats | Ocean Autonomy That Works",
+  "capturedAt": "2026-12-11T10:59:10.651Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "seasats.mp4",
+    "seconds": 400,
+    "frames": 1901
+  },
+  "phases": {
+    "load": [
+      0,
+      11.1
+    ],
+    "scroll": [
+      11.1,
+      380.9
+    ],
+    "hover": [
+      382.8,
+      394.2
+    ],
+    "menu": [
+      395.4,
+      400
+    ]
+  },
+  "timeline": [
+    {
+      "t": 2.06,
+      "event": "recording-started"
+    },
+    {
+      "t": 2.07,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 10.69,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 11.15,
+      "event": "scroll-started",
+      "pageHeight": 34347,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 23.4,
+      "event": "scroll-position",
+      "y": 1349
+    },
+    {
+      "t": 24.31,
+      "event": "window-load"
+    },
+    {
+      "t": 36.01,
+      "event": "scroll-position",
+      "y": 2699
+    },
+    {
+      "t": 47.18,
+      "event": "scroll-position",
+      "y": 4050
+    },
+    {
+      "t": 56.41,
+      "event": "scroll-position",
+      "y": 5400
+    },
+    {
+      "t": 62.44,
+      "event": "scroll-position",
+      "y": 6750
+    },
+    {
+      "t": 68.76,
+      "event": "scroll-position",
+      "y": 8100
+    },
+    {
+      "t": 216.29,
+      "event": "scroll-position",
+      "y": 9450
+    },
+    {
+      "t": 279.61,
+      "event": "scroll-position",
+      "y": 10800
+    },
+    {
+      "t": 284.15,
+      "event": "scroll-position",
+      "y": 12150
+    },
+    {
+      "t": 289.91,
+      "event": "scroll-position",
+      "y": 13500
+    },
+    {
+      "t": 296.61,
+      "event": "scroll-position",
+      "y": 14850
+    },
+    {
+      "t": 304.41,
+      "event": "scroll-position",
+      "y": 16200
+    },
+    {
+      "t": 311.37,
+      "event": "scroll-position",
+      "y": 17550
+    },
+    {
+      "t": 316.68,
+      "event": "scroll-position",
+      "y": 18900
+    },
+    {
+      "t": 322.27,
+      "event": "scroll-position",
+      "y": 20250
+    },
+    {
+      "t": 328.62,
+      "event": "scroll-position",
+      "y": 21600
+    },
+    {
+      "t": 335.45,
+      "event": "scroll-position",
+      "y": 22950
+    },
+    {
+      "t": 342.68,
+      "event": "scroll-position",
+      "y": 24300
+    },
+    {
+      "t": 349.35,
+      "event": "scroll-position",
+      "y": 25650
+    },
+    {
+      "t": 354.64,
+      "event": "scroll-position",
+      "y": 27000
+    },
+    {
+      "t": 360.46,
+      "event": "scroll-position",
+      "y": 28350
+    },
+    {
+      "t": 366.13,
+      "event": "scroll-position",
+      "y": 29700
+    },
+    {
+      "t": 371.12,
+      "event": "scroll-position",
+      "y": 31050
+    },
+    {
+      "t": 375.98,
+      "event": "scroll-position",
+      "y": 32400
+    },
+    {
+      "t": 380.88,
+      "event": "scroll-ended",
+      "y": 33247,
+      "pageHeight": 34347
+    },
+    {
+      "t": 382.79,
+      "event": "back-at-top"
+    },
+    {
+      "t": 383.43,
+      "event": "hover",
+      "target": "button: MENU MENU"
+    },
+    {
+      "t": 385.56,
+      "event": "hover",
+      "target": "button: EXPLORE PRODUCTS EXPLORE PRODUCTS"
+    },
+    {
+      "t": 387.56,
+      "event": "hover",
+      "target": "button: EXPLORE PRODUCTS EXPLORE PRODUCTS"
+    },
+    {
+      "t": 389.55,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 391.39,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 393.06,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 395.42,
+      "event": "menu-click",
+      "label": "MENU\nMENU"
+    },
+    {
+      "t": 399.81,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 55,
+      "infinite": 0,
+      "easings": [
+        [
+          "ease",
+          20
+        ],
+        [
+          "linear",
+          19
+        ],
+        [
+          "ease-out",
+          16
+        ]
+      ],
+      "durationsMs": [
+        [
+          "400",
+          23
+        ],
+        [
+          "800",
+          20
+        ],
+        [
+          "600",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 800,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "svg",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 800,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "main",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img.poster",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 400,
+          "delay": 0,
+          "easing": "ease-out",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 11,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          11
+        ]
+      ],
+      "durationsMs": [],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "Footer_parallax__XK28M",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "img.Footer_imageBottom___vgnC",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 13,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          11
+        ],
+        [
+          "ease",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1600",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 1600,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "li.ProductStory_item__ezyQH",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 1600,
+          "delay": 0,
+          "easing": "ease",
+          "iterations": 1,
+          "target": "div.Media_media__LG2WM.ProductStory_icon__p32Bi",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "Footer_parallax__XK28M",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "img.Footer_imageBottom___vgnC",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": true,
+    "stickyElements": 34,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 434,
+    "splitTextHint": 101
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "MENU MENU",
+      "changed": {
+        "a.background": "rgba(0, 0, 0, 0) -> rgb(215, 197, 186)",
+        "nav(^1).borderRadius": "6px -> 0px",
+        "nav(^1).clipPath": "inset(15.7204% 0px 15.7204% 31.4408% round 4.74237px) -> none",
+        "nav(^1).cursor": "pointer -> auto",
+        "div(^2).background": "rgba(0, 0, 0, 0) -> rgb(207, 207, 207)",
+        "div(^2).transform": "matrix(1, 0, 0, 1, 0, 32) -> none"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "EXPLORE PRODUCTS EXPLORE PRODUCTS",
+      "changed": {
+        "span.cursor": "auto -> pointer",
+        "span(^1).cursor": "auto -> pointer",
+        "span(^2).background": "rgb(255, 253, 253) -> rgba(0, 0, 0, 0)",
+        "span(^2).cursor": "auto -> pointer"
+      },
+      "transition": "transform 0.408s cubic-bezier(0.215, 0.61, 0.355, 1) 0.12s, opacity 0.408s cubic-bezier(0.215, 0.61, 0.355, 1) 0.12s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "EXPLORE PRODUCTS EXPLORE PRODUCTS",
+      "changed": {
+        "span.transform": "none -> matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "transition": "transform 0.408s cubic-bezier(0.215, 0.61, 0.355, 1) 0.096s, opacity 0.408s cubic-bezier(0.215, 0.61, 0.355, 1) 0.096s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {
+        "div.color": "rgb(255, 255, 255) -> rgb(35, 35, 35)",
+        "div.transform": "matrix(1, 0, 0, 1, 0, 0) -> none",
+        "div.cursor": "auto -> pointer",
+        "div(^1).color": "rgb(255, 255, 255) -> rgb(35, 35, 35)",
+        "div(^1).borderRadius": "0px -> 6px",
+        "div(^1).clipPath": "none -> inset(0px round 6px)",
+        "div(^1).cursor": "auto -> pointer",
+        "div(^2).color": "rgb(255, 255, 255) -> rgb(35, 35, 35)",
+        "div(^2).transform": "none -> matrix(1, 0, 0, 1, 0, 32)"
+      },
+      "transition": "opacity 0.5s ease-out",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    }
+  ],
+  "menu": {
+    "label": "MENU\nMENU",
+    "animations": {
+      "count": 11,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          11
+        ]
+      ],
+      "durationsMs": [],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "ProductStory_parallax__hriNH",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "video",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "Footer_parallax__XK28M",
+          "duration": {},
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "img.Footer_imageBottom___vgnC",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          17
+        ],
+        [
+          "cubic-bezier(0.55, 0.055, 0.675, 0.19)",
+          7
+        ],
+        [
+          "cubic-bezier(0.23, 1, 0.32, 1)",
+          3
+        ],
+        [
+          "cubic-bezier(0.19, 1, 0.22, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.23, 0.88, 0.26, 0.92)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          68
+        ],
+        [
+          "ease-out",
+          8
+        ],
+        [
+          "linear",
+          5
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          27
+        ],
+        [
+          ".8s",
+          20
+        ],
+        [
+          ".4s",
+          16
+        ],
+        [
+          ".5s",
+          13
+        ],
+        [
+          ".6s",
+          12
+        ],
+        [
+          "0s",
+          5
+        ],
+        [
+          "1.2s",
+          3
+        ],
+        [
+          "1.6s",
+          3
+        ],
+        [
+          "2s",
+          2
+        ],
+        [
+          "1s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          ".3s",
+          9
+        ],
+        [
+          ".4s",
+          8
+        ],
+        [
+          "1s",
+          3
+        ],
+        [
+          ".2s",
+          2
+        ],
+        [
+          "1.6s",
+          1
+        ],
+        [
+          ".6s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "LivestreamWidget_livestreamDot__an5Zk",
+        "Footer_parallax__XK28M",
+        "BoatPhoto_photoFadeIn__3SD7f",
+        "BoatPhoto_wrapperScale__zl0ku",
+        "BoatPhoto_innerClipPath__BVFuS",
+        "BoatPhoto_mediaScale__LEeXS",
+        "Checkbox_toggleIn__XwrQz",
+        "Select_select-enter__WLPf_",
+        "Select_select-exit__nd9rO",
+        "CareersDropdown_select-enter__qI_D4",
+        "CareersDropdown_select-exit__06OXs",
+        "swiper-preloader-spin",
+        "Preloader_preloaderOut__7TtFA",
+        "Preloader_letterHide__YIkgB",
+        "Toast_toast-hide__lE1eT",
+        "Toast_toast-slideIn__BxcBZ",
+        "Toast_toast-swipeOut__gPuFR",
+        "ProductStory_parallax__hriNH"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "none",
+          10
+        ],
+        [
+          "power2.inOut",
+          7
+        ],
+        [
+          "power4.out",
+          6
+        ],
+        [
+          "power2.in",
+          5
+        ],
+        [
+          "sine.inOut",
+          4
+        ],
+        [
+          "power1.inOut",
+          3
+        ],
+        [
+          "easeOut",
+          2
+        ],
+        [
+          "power1.in",
+          2
+        ],
+        [
+          "power1.out",
+          2
+        ],
+        [
+          "power2.out",
+          2
+        ],
+        [
+          "sine.in",
+          2
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ],
+        [
+          "ease",
+          1
+        ]
+      ],
+      "bezierEases": [
+        [
+          "[0.25, 0.1, 0.35, 1]",
+          1
+        ],
+        [
+          "[0.4, 0, 0.1, 1]",
+          1
+        ]
+      ],
+      "durationsSeconds": [
+        [
+          "1",
+          9
+        ],
+        [
+          ".8",
+          6
+        ],
+        [
+          "1.6",
+          6
+        ],
+        [
+          ".4",
+          3
+        ],
+        [
+          ".3",
+          3
+        ],
+        [
+          ".75",
+          3
+        ],
+        [
+          ".9",
+          3
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          "2",
+          2
+        ],
+        [
+          "800",
+          1
+        ],
+        [
+          ".5",
+          1
+        ],
+        [
+          ".45",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          ".12",
+          6
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          ".06",
+          1
+        ],
+        [
+          ".1",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [
+        [
+          ".12",
+          1
+        ]
+      ],
+      "springHints": 5,
+      "libraries": [
+        "gsap",
+        "lenis",
+        "three"
+      ]
+    }
+  }
+}

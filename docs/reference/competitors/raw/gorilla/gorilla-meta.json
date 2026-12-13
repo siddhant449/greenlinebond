@@ -1,0 +1,454 @@
+{
+  "title": "Gorilla Glue | For the Toughest Jobs on Planet Earth | Gorilla Tough",
+  "description": "Gorilla Glue products are trusted for lasting strength, unmatched versatility, and bonds that never back down. From home fixes to hardcore builds, choose Gorilla Tough.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "w-mod-js w-mod-ix w-mod-ix3",
+  "body": {
+    "background": "rgb(241, 236, 227)",
+    "color": "rgb(18, 12, 4)",
+    "family": "\"Albert Sans (Variable)\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Albert Sans (Variable)",
+      15237
+    ],
+    [
+      "Barlowcondensed",
+      3781
+    ],
+    [
+      "Metropolis",
+      82
+    ],
+    [
+      "AntarcticanHeadline",
+      10
+    ]
+  ],
+  "loadedFontFaces": [
+    "Barlowcondensed 700 normal",
+    "Barlowcondensed 700 italic",
+    "Albert Sans (Variable) 100 900 normal",
+    "AntarcticanHeadline 600 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "MEET OUR NEW CHIEF TOUGH OFFICER",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "86.4px",
+        "lineHeight": "64.8px",
+        "letterSpacing": "-0.864px",
+        "transform": "uppercase",
+        "style": "italic",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "GARAGE FLOOR COATING KIT",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "43.2px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-0.432px",
+        "transform": "uppercase",
+        "style": "italic",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ULTIMATE PROTECTION IN ONE COAT",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "172.8px",
+        "lineHeight": "129.6px",
+        "letterSpacing": "-1.728px",
+        "transform": "uppercase",
+        "style": "italic",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "WATERPROOFING WITH GORILLA",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "144px",
+        "lineHeight": "86.4px",
+        "letterSpacing": "-1.44px",
+        "transform": "uppercase",
+        "style": "italic",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "HEADING",
+        "family": "Barlowcondensed",
+        "weight": "600",
+        "size": "96px",
+        "lineHeight": "76.8px",
+        "letterSpacing": "-0.96px",
+        "transform": "uppercase",
+        "style": "italic",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "GET PROJECT IDEAS, PRO TIPS & MORE STRAIGHT TO YOUR INBOX",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "96px",
+        "lineHeight": "76.8px",
+        "letterSpacing": "-0.96px",
+        "transform": "uppercase",
+        "style": "italic",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "PROJECT IDEAS & PRO TIPS",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "96px",
+        "lineHeight": "76.8px",
+        "letterSpacing": "-0.96px",
+        "transform": "uppercase",
+        "style": "italic",
+        "color": "rgb(18, 12, 4)"
+      },
+      {
+        "text": "FOR THE TOUGHEST JOBS ON PLANET EARTH®",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "96px",
+        "lineHeight": "76.8px",
+        "letterSpacing": "-0.96px",
+        "transform": "uppercase",
+        "style": "italic",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "GORILLA SUPER GLUE",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "33.6px",
+        "lineHeight": "30.24px",
+        "letterSpacing": "-0.336px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(18, 12, 4)"
+      },
+      {
+        "text": "ORIGINAL GORILLA GLUE",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "33.6px",
+        "lineHeight": "30.24px",
+        "letterSpacing": "-0.336px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(18, 12, 4)"
+      },
+      {
+        "text": "BLACK GORILLA TAPE",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "33.6px",
+        "lineHeight": "30.24px",
+        "letterSpacing": "-0.336px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(18, 12, 4)"
+      },
+      {
+        "text": "GORILLA MAX STRENGTH MOUNTING TAPE",
+        "family": "Barlowcondensed",
+        "weight": "700",
+        "size": "33.6px",
+        "lineHeight": "30.24px",
+        "letterSpacing": "-0.336px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(18, 12, 4)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Get inspired with step-by-step guides and videos to make the most of our products.",
+        "family": "Albert Sans (Variable)",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 12, 4)"
+      },
+      {
+        "text": "Learn quick, practical tips to make every repair easier and stronger.",
+        "family": "Albert Sans (Variable)",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 12, 4)"
+      },
+      {
+        "text": "Do it right, every time.",
+        "family": "Albert Sans (Variable)",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 12, 4)"
+      },
+      {
+        "text": "Get inspired with simple ideas and creative ways to use our products. Build, fix, or craft",
+        "family": "Albert Sans (Variable)",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(18, 12, 4)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "Skip to main content",
+        "family": "Arial",
+        "weight": "400",
+        "size": "13.3333px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Enable accessibility for low vision",
+        "family": "Arial",
+        "weight": "400",
+        "size": "13.3333px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Open the accessibility menu",
+        "family": "Arial",
+        "weight": "400",
+        "size": "13.3333px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "GLUES & ADHESIVES",
+        "family": "Barlowcondensed",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(18, 12, 4)",
+      14826
+    ],
+    [
+      "rgb(255, 255, 255)",
+      2195
+    ],
+    [
+      "rgb(105, 105, 105)",
+      1479
+    ],
+    [
+      "rgba(255, 255, 255, 0.6)",
+      273
+    ],
+    [
+      "rgb(34, 34, 34)",
+      146
+    ],
+    [
+      "rgb(0, 0, 0)",
+      140
+    ],
+    [
+      "rgb(56, 96, 190)",
+      29
+    ],
+    [
+      "rgb(85, 85, 85)",
+      22
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(241, 236, 227)",
+      4529
+    ],
+    [
+      "rgb(255, 255, 255)",
+      3662
+    ],
+    [
+      "rgb(0, 0, 0)",
+      2747
+    ],
+    [
+      "rgb(236, 112, 24)",
+      1104
+    ],
+    [
+      "rgb(18, 12, 4)",
+      1087
+    ],
+    [
+      "rgba(255, 255, 255, 0)",
+      54
+    ],
+    [
+      "rgb(0, 72, 255)",
+      2
+    ],
+    [
+      "rgb(205, 97, 0)",
+      1
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --_primitives---opacity--neutral-darkest-10": "#0000001a",
+    ":root --_primitives---brand--dark-brown": "#120c04",
+    ":root --_primitives---colors--white": "#fff",
+    ":root --_primitives---brand--orange": "#ec7018",
+    ":root --_primitives---opacity--neutral-darkest-60": "#0009",
+    ":root --_primitives---opacity--white-60": "#fff9",
+    ":root --border": "#dbd8ce",
+    ":root --_primitives---brand--sand": "#f1ece3",
+    ":root --brown<deleted|variable-5bacbd4a-b211-97ea-f58b-88f08350dc40>": "#1f1b16",
+    ":root --sand<deleted|variable-8d7184b7-b1c7-9b43-349c-382b827821b5>": "#f1ece3",
+    ":root --orange<deleted|variable-df1e1794-48f3-2cd5-3585-3acfa5e40da8>": "#ee7203",
+    ":root --dark-brown<deleted|variable-a1870d52-4c22-2035-4861-e89047cc8cdd>": "#120c04",
+    ":root --sand-dark<deleted|variable-90ad0179-4ed3-a466-d707-dfac0cd83de8>": "#a19b91",
+    ":root --dark-orange<deleted|variable-8622ea38-952a-24d8-655f-f3dedc4b30ce>": "#cd6100",
+    ":root --_primitives---brand--orange-shadow": "#cd6100",
+    ":root --_primitives---brand--brown": "#1f1b16",
+    ":root --_primitives---brand--sand-darker": "#595751",
+    ":root --_primitives---brand--sand-dark": "#a19b91",
+    ":root --_primitives---brand--bright-orange": "#f48d0c",
+    ":root --focus": "#005fcc",
+    ":root --_primitives---brand--dark-orange": "#cd6101",
+    ":root --_primitives---opacity--neutral-darkest-30": "#0000004d",
+    ":root --_primitives---opacity--neutral-darkest-15": "#00000026",
+    ":root --_primitives---opacity--neutral-darkest-5": "#0000000d",
+    ":root --_primitives---brand--orange-alt": "#ee7203",
+    ":root --_primitives---brand--light-brown": "#36322c",
+    ":root --_primitives---opacity--white-5": "#ffffff0d",
+    ":root --_primitives---opacity--white-10": "#ffffff1a",
+    ":root --_primitives---opacity--white-15": "#ffffff26",
+    ":root --_primitives---opacity--white-20": "#fff3",
+    ":root --_primitives---opacity--white-30": "#ffffff4d",
+    ":root --_primitives---opacity--white-40": "#fff6",
+    ":root --_primitives---opacity--white-50": "#ffffff80",
+    ":root --_primitives---opacity--neutral-darkest-20": "#0003",
+    ":root --_primitives---opacity--neutral-darkest-40": "#0006",
+    ":root --_primitives---opacity--neutral-darkest-50": "#00000080",
+    ":root --base-color-neutral--neutral-lightest<deleted|relume-variable-color-neutral-3>": "#eee",
+    ":root --kl-reviews-color-light-gray": "#e9e9eb"
+  },
+  "headings": [
+    "H1: MEET OUR NEW CHIEF TOUGH OFFICER",
+    "H1: GARAGE FLOOR COATING KIT",
+    "H1: ULTIMATE PROTECTION IN ONE COAT",
+    "H1: WATERPROOFING WITH GORILLA",
+    "H2: HEADING",
+    "H2: GET PROJECT IDEAS, PRO TIPS & MORE STRAIGHT TO YOUR INBOX",
+    "H2: PROJECT IDEAS & PRO TIPS",
+    "H2: FOR THE TOUGHEST JOBS ON PLANET EARTH®",
+    "H2: Empty heading"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Skip to main content",
+    "Enable accessibility for low vision",
+    "Open the accessibility menu",
+    "GLUES & ADHESIVES",
+    "TAPES",
+    "SEALANTS",
+    "CONCRETE",
+    "FILLERS",
+    "MORE",
+    "SUBSCRIBE"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 35,
+    "images": 119
+  },
+  "url": "https://gorillatough.com/",
+  "finalUrl": "https://gorillatough.com/",
+  "capturedAt": "2026-12-11T09:22:05.641Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 4928,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    794,
+    1611,
+    2417,
+    3222,
+    4028
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/68d31c8eca8b8919d2d12047/6aece12995d0077af04132a8_BarlowCondensed-BoldItalic.woff2",
+    "https://cdn.prod.website-files.com/68d31c8eca8b8919d2d12047/6912cc254d0a309e951a83a8_AlbertSans-VariableFont_wght.ttf",
+    "https://cdn.prod.website-files.com/68d31c8eca8b8919d2d12047/6aece0f4469060c90359439e_BarlowCondensed-Bold.woff2",
+    "https://cdn.magnet.co/sites/gg/AntarcticanHeadline-Semibold.woff"
+  ]
+}

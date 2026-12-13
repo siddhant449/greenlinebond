@@ -1,0 +1,457 @@
+{
+  "title": "Northeast Tomato | California Tomatoes, NJ Canning",
+  "description": "Canned tomato manufacturer since 2015. California-grown tomatoes processed in Paterson, NJ. Private label & institutional orders available.",
+  "generator": "Webflow",
+  "themeColor": "#4C5520",
+  "lang": "en",
+  "htmlClass": "w-mod-js w-mod-ix  w-mod-ix3 lenis",
+  "body": {
+    "background": "rgb(250, 246, 241)",
+    "color": "rgb(76, 85, 32)",
+    "family": "\"Yrt school no 9\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Yrt school no 9",
+      5504
+    ],
+    [
+      "Abc ginto plus variable Trial",
+      718
+    ]
+  ],
+  "loadedFontFaces": [
+    "Abc ginto plus variable Trial 100 1000 normal",
+    "Yrt school no 9 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Your Tomato Manufacturing Partner",
+        "family": "Abc ginto plus variable Trial",
+        "weight": "800",
+        "size": "104px",
+        "lineHeight": "86.32px",
+        "letterSpacing": "-4.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 85, 32)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Tomato Sauce",
+        "family": "Abc ginto plus variable Trial",
+        "weight": "700",
+        "size": "110px",
+        "lineHeight": "94.6px",
+        "letterSpacing": "-4.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 246, 241)"
+      },
+      {
+        "text": "Spaghetti Sauce",
+        "family": "Abc ginto plus variable Trial",
+        "weight": "700",
+        "size": "110px",
+        "lineHeight": "94.6px",
+        "letterSpacing": "-4.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 246, 241)"
+      },
+      {
+        "text": "Marinara Sauce",
+        "family": "Abc ginto plus variable Trial",
+        "weight": "700",
+        "size": "110px",
+        "lineHeight": "94.6px",
+        "letterSpacing": "-4.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 246, 241)"
+      },
+      {
+        "text": "Tomato Paste",
+        "family": "Abc ginto plus variable Trial",
+        "weight": "700",
+        "size": "110px",
+        "lineHeight": "94.6px",
+        "letterSpacing": "-4.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 246, 241)"
+      },
+      {
+        "text": "Tomato Puree",
+        "family": "Abc ginto plus variable Trial",
+        "weight": "700",
+        "size": "110px",
+        "lineHeight": "94.6px",
+        "letterSpacing": "-4.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 246, 241)"
+      },
+      {
+        "text": "Pizza Sauce",
+        "family": "Abc ginto plus variable Trial",
+        "weight": "700",
+        "size": "110px",
+        "lineHeight": "94.6px",
+        "letterSpacing": "-4.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 246, 241)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Tomato Sauce",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(58, 60, 49)"
+      },
+      {
+        "text": "Tomato Sauce",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(58, 60, 49)"
+      },
+      {
+        "text": "Spaghetti Sauce",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(58, 60, 49)"
+      },
+      {
+        "text": "Spaghetti Sauce",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(58, 60, 49)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "HOME",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(76, 85, 32)"
+      },
+      {
+        "text": "HOME",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(76, 85, 32)"
+      },
+      {
+        "text": "ABOUT",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(76, 85, 32)"
+      },
+      {
+        "text": "ABOUT",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(76, 85, 32)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "HOME HOME",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 85, 32)"
+      },
+      {
+        "text": "ABOUT ABOUT",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 85, 32)"
+      },
+      {
+        "text": "PRODUCTS PRODUCTS",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 85, 32)"
+      },
+      {
+        "text": "CONTACT CONTACT",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 85, 32)"
+      }
+    ],
+    "button": [
+      {
+        "text": "GET IN TOUCH GET IN TOUCH",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 246, 241)"
+      },
+      {
+        "text": "TALK TO SALES TALK TO SALES",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 88, 58)"
+      },
+      {
+        "text": "EMAIL US EMAIL US",
+        "family": "Yrt school no 9",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "2.24px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 246, 241)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(76, 85, 32)",
+      4991
+    ],
+    [
+      "rgb(250, 246, 241)",
+      628
+    ],
+    [
+      "rgb(58, 60, 49)",
+      204
+    ],
+    [
+      "rgb(248, 88, 58)",
+      192
+    ],
+    [
+      "rgba(250, 246, 241, 0.72)",
+      82
+    ],
+    [
+      "rgb(140, 140, 140)",
+      45
+    ],
+    [
+      "rgb(17, 78, 11)",
+      45
+    ],
+    [
+      "rgb(92, 92, 92)",
+      35
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(240, 229, 215)",
+      6215
+    ],
+    [
+      "rgb(248, 88, 58)",
+      2468
+    ],
+    [
+      "rgb(234, 221, 204)",
+      1129
+    ],
+    [
+      "rgb(250, 246, 241)",
+      223
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --base-color-brand--light-gray": "#ebebeb",
+    ":root --base-color-brand--medium-gray": "#a3a3a3",
+    ":root --base-color-brand--dark-olive": "#3a3c31",
+    ":root --base-color-brand--warm-beige": "#eaddcc",
+    ":root --base-color-brand--linen": "#faf6f1",
+    ":root --base-color-neutral--white": "#fff",
+    ":root --base-color-brand--charcoal-gray": "#5c5c5c",
+    ":root --base-color-brand--stone-gray": "#8c8c8c",
+    ":root --base-color-brand--tomato-red": "#f8583a",
+    ":root --base-color-brand--leaf-green": "#4c5520",
+    ":root --base-color-brand--beige": "#f0e5d7",
+    ":root --base-color-brand--sand": "#e5d5c0",
+    ":root --base-color-brand--blue-light": "#d9e5ff",
+    ":root --base-color-brand--blue": "#2d62ff",
+    ":root --base-color-brand--blue-dark": "#080331",
+    ":root --base-color-brand--pink-light": "#ffaefe",
+    ":root --base-color-brand--pink": "#dd23bb",
+    ":root --base-color-brand--pink-dark": "#3c043b",
+    ":root --base-color-neutral--black": "#000",
+    ":root --base-color-neutral--neutral-lightest": "#eee",
+    ":root --base-color-neutral--neutral-lighter": "#ccc",
+    ":root --base-color-neutral--neutral-light": "#aaa",
+    ":root --base-color-neutral--neutral": "#666",
+    ":root --base-color-neutral--neutral-dark": "#444",
+    ":root --base-color-neutral--neutral-darker": "#222",
+    ":root --base-color-neutral--neutral-darkest": "#111",
+    ":root --base-color-system--success-green": "#cef5ca",
+    ":root --base-color-system--success-green-dark": "#114e0b",
+    ":root --base-color-system--warning-yellow": "#fcf8d8",
+    ":root --base-color-system--warning-yellow-dark": "#5e5515",
+    ":root --base-color-system--error-red": "#f8e4e4",
+    ":root --base-color-system--error-red-dark": "#3b0b0b",
+    ":root --base-color-system--focus-state": "#2d62ff"
+  },
+  "headings": [
+    "H2: Let's talk tomato.",
+    "H1: Your Tomato Manufacturing Partner",
+    "H2: Tomato Sauce",
+    "H2: Spaghetti Sauce",
+    "H2: Marinara Sauce",
+    "H2: Tomato Paste",
+    "H2: Tomato Puree",
+    "H2: Pizza Sauce",
+    "H2: Crushed Tomato",
+    "H2: Ketchup",
+    "H2: Salsa",
+    "H2: California tomatoes. New Jersey canning.",
+    "H2: Our brands",
+    "H2: Our facility.",
+    "H2: Your brand.",
+    "H2: The Producer Behind the Label",
+    "H2: Our full line",
+    "H2: Questions, answered",
+    "H2: Let's talk production"
+  ],
+  "navLabels": [
+    "HOME HOME",
+    "ABOUT ABOUT",
+    "PRODUCTS PRODUCTS",
+    "CONTACT CONTACT",
+    "GET IN TOUCH GET IN TOUCH"
+  ],
+  "ctaLabels": [
+    "GET IN TOUCH GET IN TOUCH",
+    "TALK TO SALES TALK TO SALES",
+    "EMAIL US EMAIL US"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 9,
+    "images": 28
+  },
+  "url": "https://northeasttomato.com/",
+  "finalUrl": "https://northeasttomato.com/",
+  "capturedAt": "2026-12-11T09:30:35.419Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7450,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    725,
+    1456,
+    2187,
+    2918,
+    3650,
+    4381,
+    5112,
+    5843,
+    6550
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/69e63e5237b365d9ccb9184f/69e65122aaa1067350216786_YRTSchoolNo9.otf",
+    "https://cdn.prod.website-files.com/69e63e5237b365d9ccb9184f/69e6514b650c7f34a7458b9a_ABCGintoPlusVariable-Trial.ttf"
+  ]
+}

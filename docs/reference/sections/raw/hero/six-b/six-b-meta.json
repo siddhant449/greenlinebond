@@ -1,0 +1,330 @@
+{
+  "title": "Six B — Votre cabinet dentaire à Morlaàs",
+  "description": "À Morlaàs, le cabinet SixB allie bienveillance et expertise pour un sourire éclatant de santé et de beauté. Votre bien-être, notre priorité !",
+  "generator": null,
+  "themeColor": null,
+  "lang": "fr",
+  "htmlClass": "__variable_f367f3 __variable_2ca027 lenis",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(96, 105, 121)",
+    "family": "__Inter_f367f3, __Inter_Fallback_f367f3, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  "fontsByCharacters": [
+    [
+      "__Inter_f367f3",
+      5212
+    ],
+    [
+      "__Figtree_2ca027",
+      63
+    ]
+  ],
+  "loadedFontFaces": [
+    "__Inter_f367f3 100 900 normal",
+    "__Figtree_2ca027 300 900 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "Des professionnels à votre écoute",
+        "family": "__Figtree_2ca027",
+        "weight": "300",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      },
+      {
+        "text": "Pourquoi le 6B ?",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      },
+      {
+        "text": "Retrouvez nous",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "54px",
+        "lineHeight": "81px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Omnipratique",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      },
+      {
+        "text": "Implantologie",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      },
+      {
+        "text": "Parodontologie",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      },
+      {
+        "text": "Esthétique du sourire",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "40px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Toute l'équipe du cabinet mettra en oeuvre sa Bienveillance et sa compétence pour que votr",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(133, 148, 174)"
+      },
+      {
+        "text": "Docteur Aurélie TISNE-DABAN",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 60, 76)"
+      },
+      {
+        "text": "Docteur Jean-Marc FOURCADE",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 60, 76)"
+      },
+      {
+        "text": "Docteur Sacha DALENSON",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(51, 60, 76)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Notre cabinet",
+        "family": "__Figtree_2ca027",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      },
+      {
+        "text": "Engagement",
+        "family": "__Figtree_2ca027",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      },
+      {
+        "text": "Contact",
+        "family": "__Figtree_2ca027",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      },
+      {
+        "text": "Notre cabinet",
+        "family": "__Inter_f367f3",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(96, 105, 121)"
+      }
+    ],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(96, 105, 121)",
+      3157
+    ],
+    [
+      "rgb(133, 148, 174)",
+      1962
+    ],
+    [
+      "rgb(51, 60, 76)",
+      126
+    ],
+    [
+      "rgb(255, 255, 255)",
+      30
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(201, 206, 214)",
+      4539
+    ],
+    [
+      "rgba(255, 255, 255, 0.4)",
+      1662
+    ],
+    [
+      "rgb(51, 60, 76)",
+      1585
+    ],
+    [
+      "rgb(133, 148, 174)",
+      619
+    ],
+    [
+      "rgb(255, 255, 255)",
+      29
+    ],
+    [
+      "rgb(242, 244, 248)",
+      24
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: Des professionnels à votre écoute",
+    "H2: Pourquoi le 6B ?",
+    "H2: Retrouvez nous"
+  ],
+  "navLabels": [
+    "Notre cabinet",
+    "Engagement",
+    "Contact"
+  ],
+  "ctaLabels": [],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900"
+    ],
+    "videos": 0,
+    "svgs": 8,
+    "images": 29
+  },
+  "url": "https://sixb-dentaire.fr/",
+  "finalUrl": "https://sixb-dentaire.fr/",
+  "capturedAt": "2026-12-11T09:35:53.600Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 16201,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    665,
+    1331,
+    1996,
+    2661,
+    3326,
+    3992,
+    4657,
+    5322,
+    5987,
+    6653,
+    7318,
+    7983,
+    8648,
+    9314,
+    9979,
+    10644,
+    11309,
+    11975,
+    12640,
+    13305,
+    13970,
+    14636,
+    15301
+  ],
+  "fontFiles": [
+    "https://sixb-dentaire.fr/_next/static/media/e4af272ccee01ff0-s.p.woff2",
+    "https://sixb-dentaire.fr/_next/static/media/de42cfb9a3b980ae-s.p.woff2"
+  ]
+}

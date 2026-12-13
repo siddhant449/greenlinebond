@@ -1,0 +1,304 @@
+{
+  "title": "KODE Immersive – Tech-Enabled Creativity, Unforgettable Experiences.",
+  "description": "Step into the future of brand storytelling. KODE Immersive fuses cutting-edge AR, VR, real-time 3D, and spatial computing to craft high-impact, interactive experiences. Break boundaries, ignite emotions, and redefine engagement.",
+  "generator": null,
+  "themeColor": "#FF4C00",
+  "lang": "en-US",
+  "htmlClass": "lenis lenis-stopped",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "family": "\"Aeonik Pro\", \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Aeonik Pro",
+      1931
+    ],
+    [
+      "OT Brut",
+      358
+    ]
+  ],
+  "loadedFontFaces": [
+    "Aeonik Pro 400 normal",
+    "OT Brut 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "OUR SERVICES",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "WE SEE NO LIMIT TO THE POTENTIAL OF EMERGING TECHNOLOGY. WE BLEND ARTISTRY WITH INNOVATION",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "34px",
+        "lineHeight": "30.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "COME WITH US INTO THE EMERGING WORLD OF IMMERSIVE STORYTELLING.",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "34px",
+        "lineHeight": "30.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "WITH THE HELP OF TECHNOLOGY, YOU CAN NOW STEP RIGHT INTO THE STORIES. THE EMOTIONAL IMPACT",
+        "family": "OT Brut",
+        "weight": "400",
+        "size": "120px",
+        "lineHeight": "108px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "SCRATCH AROUND",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "KODE",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "VISIT KODE",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "CONTACT",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "KODE",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "[ ENTER ]",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "[ SOUND OFF ]",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "[ SOUND OFF ]",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "CONTACT",
+        "family": "Aeonik Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "12px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(255, 255, 255)",
+      1304
+    ],
+    [
+      "rgb(0, 0, 0)",
+      968
+    ],
+    [
+      "rgb(255, 76, 0)",
+      17
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      19500
+    ],
+    [
+      "rgb(0, 0, 0)",
+      3888
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: OUR SERVICES"
+  ],
+  "navLabels": [
+    "KODE",
+    "VISIT KODE",
+    "CONTACT"
+  ],
+  "ctaLabels": [
+    "[ ENTER ]",
+    "[ SOUND OFF ]",
+    "CONTACT",
+    "[ AR ]",
+    "PREV",
+    "NEXT",
+    "CLOSE"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "850x150",
+      "1440x900",
+      "1440x900",
+      "1440x902",
+      "1396x448",
+      "0x0",
+      "0x0",
+      "0x0",
+      "1440x900",
+      "1440x900",
+      "1440x900"
+    ],
+    "videos": 0,
+    "svgs": 8,
+    "images": 1
+  },
+  "url": "https://kodeimmersive.com/",
+  "finalUrl": "https://kodeimmersive.com/",
+  "capturedAt": "2026-12-11T09:36:31.127Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 14443,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    589,
+    1178,
+    1766,
+    2355,
+    2944,
+    3533,
+    4122,
+    4711,
+    5299,
+    5888,
+    6477,
+    7066,
+    7655,
+    8244,
+    8832,
+    9421,
+    10010,
+    10599,
+    11188,
+    11777,
+    12365,
+    12954,
+    13543
+  ],
+  "fontFiles": [
+    "https://kodeimmersive.com/fonts/OTBrut-Regular.woff2",
+    "https://kodeimmersive.com/fonts/AeonikPro-Regular.woff2"
+  ]
+}

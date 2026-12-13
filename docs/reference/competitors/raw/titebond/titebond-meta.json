@@ -1,0 +1,401 @@
+{
+  "title": "",
+  "description": "",
+  "generator": null,
+  "themeColor": null,
+  "lang": null,
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(36, 36, 36)",
+    "color": "rgb(33, 37, 41)",
+    "family": "Oswald, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Roboto",
+      2628
+    ],
+    [
+      "Oswald",
+      1681
+    ],
+    [
+      "Material Icons",
+      16
+    ]
+  ],
+  "loadedFontFaces": [
+    "FontAwesome normal normal",
+    "Material Icons 400 normal",
+    "Oswald 400 normal",
+    "Oswald 500 normal",
+    "Roboto 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "TRUSTED ADVICE",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "92px",
+        "lineHeight": "110.4px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [],
+    "h3": [
+      {
+        "text": "THE TRUSTED CHOICE FOR PROFESSIONALS",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "28px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "THE ESSENTIAL TOOL FOR HOBBYISTS",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "28px",
+        "lineHeight": "33.6px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Let us help you ensure a successful project.",
+        "family": "Roboto",
+        "weight": "400",
+        "size": "26px",
+        "lineHeight": "39px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Woodworkers, builders and contractors depend on Titebond to deliver the most consistent, h",
+        "family": "Roboto",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "Titebond offers the right mix of products and technical advice to help homeowners, hobbyis",
+        "family": "Roboto",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "WOODWORKING GLUES",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "CONSTRUCTION ADHESIVES",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "CAULKS & SEALANTS",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      },
+      {
+        "text": "FLOORING PRODUCTS",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(33, 37, 41)"
+      }
+    ],
+    "button": [
+      {
+        "text": "LEARN MORE",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "LEARN MORE",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "LEARN MORE",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "TRUSTED TO FORM LIFELONG BONDS",
+        "family": "Oswald",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(84, 84, 84)",
+      2078
+    ],
+    [
+      "rgb(33, 37, 41)",
+      1402
+    ],
+    [
+      "rgb(255, 255, 255)",
+      565
+    ],
+    [
+      "rgb(0, 0, 0)",
+      154
+    ],
+    [
+      "rgb(255, 213, 30)",
+      94
+    ],
+    [
+      "rgb(36, 36, 36)",
+      32
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(228, 228, 228)",
+      2949
+    ],
+    [
+      "rgb(255, 255, 255)",
+      2005
+    ],
+    [
+      "rgb(84, 84, 84)",
+      829
+    ],
+    [
+      "rgb(20, 20, 20)",
+      484
+    ],
+    [
+      "rgb(36, 36, 36)",
+      252
+    ],
+    [
+      "rgb(255, 213, 30)",
+      99
+    ]
+  ],
+  "cssColorVariables": {
+    ":root, [data-bs-theme=\"light\"] --bs-blue": "#0d6efd",
+    ":root, [data-bs-theme=\"light\"] --bs-indigo": "#6610f2",
+    ":root, [data-bs-theme=\"light\"] --bs-purple": "#6f42c1",
+    ":root, [data-bs-theme=\"light\"] --bs-pink": "#d63384",
+    ":root, [data-bs-theme=\"light\"] --bs-red": "#dc3545",
+    ":root, [data-bs-theme=\"light\"] --bs-orange": "#fd7e14",
+    ":root, [data-bs-theme=\"light\"] --bs-yellow": "#ffc107",
+    ":root, [data-bs-theme=\"light\"] --bs-green": "#198754",
+    ":root, [data-bs-theme=\"light\"] --bs-teal": "#20c997",
+    ":root, [data-bs-theme=\"light\"] --bs-cyan": "#0dcaf0",
+    ":root, [data-bs-theme=\"light\"] --bs-black": "#000",
+    ":root, [data-bs-theme=\"light\"] --bs-white": "#fff",
+    ":root, [data-bs-theme=\"light\"] --bs-gray": "#6c757d",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-dark": "#343a40",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-100": "#f8f9fa",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-200": "#e9ecef",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-300": "#dee2e6",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-400": "#ced4da",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-500": "#adb5bd",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-600": "#6c757d",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-700": "#495057",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-800": "#343a40",
+    ":root, [data-bs-theme=\"light\"] --bs-gray-900": "#212529",
+    ":root, [data-bs-theme=\"light\"] --bs-primary": "#0d6efd",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary": "#6c757d",
+    ":root, [data-bs-theme=\"light\"] --bs-success": "#198754",
+    ":root, [data-bs-theme=\"light\"] --bs-info": "#0dcaf0",
+    ":root, [data-bs-theme=\"light\"] --bs-warning": "#ffc107",
+    ":root, [data-bs-theme=\"light\"] --bs-danger": "#dc3545",
+    ":root, [data-bs-theme=\"light\"] --bs-light": "#f8f9fa",
+    ":root, [data-bs-theme=\"light\"] --bs-dark": "#212529",
+    ":root, [data-bs-theme=\"light\"] --bs-primary-text-emphasis": "#052c65",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-text-emphasis": "#2b2f32",
+    ":root, [data-bs-theme=\"light\"] --bs-success-text-emphasis": "#0a3622",
+    ":root, [data-bs-theme=\"light\"] --bs-info-text-emphasis": "#055160",
+    ":root, [data-bs-theme=\"light\"] --bs-warning-text-emphasis": "#664d03",
+    ":root, [data-bs-theme=\"light\"] --bs-danger-text-emphasis": "#58151c",
+    ":root, [data-bs-theme=\"light\"] --bs-light-text-emphasis": "#495057",
+    ":root, [data-bs-theme=\"light\"] --bs-dark-text-emphasis": "#495057",
+    ":root, [data-bs-theme=\"light\"] --bs-primary-bg-subtle": "#cfe2ff",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-bg-subtle": "#e2e3e5",
+    ":root, [data-bs-theme=\"light\"] --bs-success-bg-subtle": "#d1e7dd",
+    ":root, [data-bs-theme=\"light\"] --bs-info-bg-subtle": "#cff4fc",
+    ":root, [data-bs-theme=\"light\"] --bs-warning-bg-subtle": "#fff3cd",
+    ":root, [data-bs-theme=\"light\"] --bs-danger-bg-subtle": "#f8d7da",
+    ":root, [data-bs-theme=\"light\"] --bs-light-bg-subtle": "#fcfcfd",
+    ":root, [data-bs-theme=\"light\"] --bs-dark-bg-subtle": "#ced4da",
+    ":root, [data-bs-theme=\"light\"] --bs-primary-border-subtle": "#9ec5fe",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-border-subtle": "#c4c8cb",
+    ":root, [data-bs-theme=\"light\"] --bs-success-border-subtle": "#a3cfbb",
+    ":root, [data-bs-theme=\"light\"] --bs-info-border-subtle": "#9eeaf9",
+    ":root, [data-bs-theme=\"light\"] --bs-warning-border-subtle": "#ffe69c",
+    ":root, [data-bs-theme=\"light\"] --bs-danger-border-subtle": "#f1aeb5",
+    ":root, [data-bs-theme=\"light\"] --bs-light-border-subtle": "#e9ecef",
+    ":root, [data-bs-theme=\"light\"] --bs-dark-border-subtle": "#adb5bd",
+    ":root, [data-bs-theme=\"light\"] --bs-gradient": "linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0))",
+    ":root, [data-bs-theme=\"light\"] --bs-body-color": "#212529",
+    ":root, [data-bs-theme=\"light\"] --bs-body-bg": "#fff",
+    ":root, [data-bs-theme=\"light\"] --bs-emphasis-color": "#000",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-color": "rgba(33, 37, 41, 0.75)",
+    ":root, [data-bs-theme=\"light\"] --bs-secondary-bg": "#e9ecef",
+    ":root, [data-bs-theme=\"light\"] --bs-tertiary-color": "rgba(33, 37, 41, 0.5)",
+    ":root, [data-bs-theme=\"light\"] --bs-tertiary-bg": "#f8f9fa",
+    ":root, [data-bs-theme=\"light\"] --bs-link-color": "#0d6efd",
+    ":root, [data-bs-theme=\"light\"] --bs-link-hover-color": "#0a58ca",
+    ":root, [data-bs-theme=\"light\"] --bs-code-color": "#d63384",
+    ":root, [data-bs-theme=\"light\"] --bs-highlight-color": "#212529",
+    ":root, [data-bs-theme=\"light\"] --bs-highlight-bg": "#fff3cd",
+    ":root, [data-bs-theme=\"light\"] --bs-border-color": "#dee2e6",
+    ":root, [data-bs-theme=\"light\"] --bs-border-color-translucent": "rgba(0, 0, 0, 0.175)",
+    ":root, [data-bs-theme=\"light\"] --bs-box-shadow": "0 0.5rem 1rem rgba(0, 0, 0, 0.15)",
+    ":root, [data-bs-theme=\"light\"] --bs-box-shadow-sm": "0 0.125rem 0.25rem rgba(0, 0, 0, 0.075)",
+    ":root, [data-bs-theme=\"light\"] --bs-box-shadow-lg": "0 1rem 3rem rgba(0, 0, 0, 0.175)",
+    ":root, [data-bs-theme=\"light\"] --bs-box-shadow-inset": "inset 0 1px 2px rgba(0, 0, 0, 0.075)",
+    ":root, [data-bs-theme=\"light\"] --bs-focus-ring-color": "rgba(13, 110, 253, 0.25)",
+    ":root, [data-bs-theme=\"light\"] --bs-form-valid-color": "#198754",
+    ":root, [data-bs-theme=\"light\"] --bs-form-valid-border-color": "#198754",
+    ":root, [data-bs-theme=\"light\"] --bs-form-invalid-color": "#dc3545",
+    ":root, [data-bs-theme=\"light\"] --bs-form-invalid-border-color": "#dc3545",
+    ":root, [data-bs-theme=\"light\"] --bs-carousel-indicator-active-bg": "#fff",
+    ":root, [data-bs-theme=\"light\"] --bs-carousel-caption-color": "#fff"
+  },
+  "headings": [
+    "H1: Trusted Partner",
+    "H1: TRUSTED ADVICE",
+    "H1: Trusted Solutions"
+  ],
+  "navLabels": [
+    "WOODWORKING GLUES",
+    "CONSTRUCTION ADHESIVES",
+    "CAULKS & SEALANTS",
+    "FLOORING PRODUCTS"
+  ],
+  "ctaLabels": [
+    "LEARN MORE",
+    "TRUSTED TO FORM LIFELONG BONDS",
+    "DETAILS HERE!",
+    "FIND THE RIGHT PRODUCT"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 0,
+    "images": 13
+  },
+  "url": "https://www.titebond.com/",
+  "finalUrl": "https://www.titebond.com/",
+  "capturedAt": "2026-12-11T09:21:57.533Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 1678,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    778
+  ],
+  "fontFiles": [
+    "https://fonts.gstatic.com/s/materialicons/v145/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2",
+    "https://fonts.gstatic.com/s/oswald/v57/TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYg.woff2",
+    "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "https://www.titebond.com/fonts/font-awesome/fonts/fontawesome-webfont.woff2"
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "title": "Podium | Creative Studio & Video Production for Sports",
+  "description": "Creative direction, film production and photography for sports brands worldwide.",
+  "generator": null,
+  "themeColor": "#ffffff",
+  "lang": "en",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgb(0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "family": "Futura, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Futura",
+      5852
+    ],
+    [
+      "Univers Condensed",
+      254
+    ]
+  ],
+  "loadedFontFaces": [
+    "Futura 400 normal",
+    "Futura 500 normal",
+    "Futura 700 normal",
+    "Univers Condensed 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "WE'VE WORKED WITH SPORTS BRANDS AND ATHLETES WORLDWIDE.",
+        "family": "Futura",
+        "weight": "700",
+        "size": "61.984px",
+        "lineHeight": "55.7856px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "PATHSOUNDS",
+        "family": "Futura",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "DEVIATE",
+        "family": "Futura",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "RITUALS",
+        "family": "Futura",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "80 WINTERS",
+        "family": "Futura",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "WE OFFER CREATIVE DIRECTION & PRODUCTION FOR ATHLETICISM.",
+        "family": "Futura",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.24px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "SCROLL DOWN",
+        "family": "Univers Condensed",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "13.2px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "2026",
+        "family": "Univers Condensed",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "13.2px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(196, 196, 196)"
+      },
+      {
+        "text": "SHOKZ",
+        "family": "Futura",
+        "weight": "500",
+        "size": "12px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Podium — Home",
+        "family": "Futura",
+        "weight": "400",
+        "size": "10px",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "WORK",
+        "family": "Futura",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-0.42px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ABOUT",
+        "family": "Futura",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-0.42px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "CONTACT",
+        "family": "Futura",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "-0.42px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(255, 255, 255)",
+      5121
+    ],
+    [
+      "rgb(0, 0, 0)",
+      941
+    ],
+    [
+      "rgb(196, 196, 196)",
+      44
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(0, 0, 0)",
+      2594
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1296
+    ],
+    [
+      "rgb(202, 202, 202)",
+      203
+    ],
+    [
+      "rgb(221, 221, 221)",
+      181
+    ],
+    [
+      "rgb(253, 247, 247)",
+      101
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: WE'VE WORKED WITH SPORTS BRANDS AND ATHLETES WORLDWIDE.",
+    "H2: Available worldwide"
+  ],
+  "navLabels": [
+    "Podium — Home"
+  ],
+  "ctaLabels": [
+    "WORK",
+    "ABOUT",
+    "CONTACT"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x900"
+    ],
+    "videos": 28,
+    "svgs": 5,
+    "images": 19
+  },
+  "url": "https://podium.global/",
+  "finalUrl": "https://podium.global/",
+  "capturedAt": "2026-12-11T09:40:32.121Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7159,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    782,
+    1565,
+    2347,
+    3130,
+    3912,
+    4694,
+    5477,
+    6259
+  ],
+  "fontFiles": [
+    "https://podium.global/fonts/futura-bold.woff2",
+    "https://podium.global/fonts/futura-medium.woff2",
+    "https://podium.global/fonts/futura-book.woff2",
+    "https://podium.global/fonts/univers-condensed.woff2"
+  ]
+}

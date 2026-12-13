@@ -1,0 +1,298 @@
+{
+  "url": "https://greenlinebond.com/g9/",
+  "title": "G9 – Greenline Bond",
+  "metaDescription": null,
+  "ogImage": null,
+  "sections": [
+    {
+      "id": null,
+      "background": "rgb(14, 14, 14)",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "ADVANCE WATERPROOF ADHESIVE"
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "div",
+          "text": "Discover the G9 variant from Greenline Bond—an epitome of excellence in adhesive technology. This advanced waterproof adhesive, crafted with cutting-edge Korean innovation, offers unrivaled reliability in bonding marine ply, veneer, and laminate surfaces. With its unique cross-linking properties and high surface area coverage, the G9 surpasses industry standards to deliver a robust and enduring bond that stands strong against the elements."
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/ADVANCE-WATERPROOF-ADHESIVE-300x78.png",
+          "alt": "ADVANCE WATERPROOF ADHESIVE",
+          "width": 300,
+          "height": 78
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(235, 235, 235)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "features"
+        },
+        {
+          "tag": "h3",
+          "text": "Cross Linking Properties"
+        },
+        {
+          "tag": "h3",
+          "text": "High surface"
+        },
+        {
+          "tag": "h3",
+          "text": "Area Cover"
+        },
+        {
+          "tag": "h3",
+          "text": "Advance korean Technology"
+        },
+        {
+          "tag": "h3",
+          "text": "Superior Bonding of Marine Play, Veneer & Kaminates"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Cross-Linking-Properties.png",
+          "alt": "Cross Linking Properties",
+          "width": 113,
+          "height": 112
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/High-surface-Area-Cover.png",
+          "alt": "High surface Area Cover",
+          "width": 113,
+          "height": 112
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G9-Product.png",
+          "alt": "",
+          "width": 422,
+          "height": 431
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G9-Advance-korean-Technology.png",
+          "alt": "Advance korean Technology",
+          "width": 113,
+          "height": 113
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/Superior-Bonding-of-Marine-Play-Veneer-and-Kaminates.png",
+          "alt": "Superior Bonding of Marine Play, Veneer & Kaminates",
+          "width": 113,
+          "height": 112
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/10/G9-Available-Size.png",
+          "alt": "G9 Available Sizes",
+          "width": 2059,
+          "height": 949
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(243, 243, 243)",
+      "blocks": [],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G9-How-to-use.png",
+          "alt": "How to use",
+          "width": 1840,
+          "height": 426
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G9-How-to-use-English.png",
+          "alt": "How to use",
+          "width": 867,
+          "height": 385
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G9-How-to-use-Hindi.png",
+          "alt": "How to use",
+          "width": 871,
+          "height": 320
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    }
+  ],
+  "forms": [],
+  "header": [
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    },
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    }
+  ],
+  "footer": {
+    "id": "footer",
+    "background": "rgba(0, 0, 0, 0)",
+    "blocks": [
+      {
+        "tag": "div",
+        "text": "Unleash the power of enduring strength with Greenline Bond by your side - let's create lasting bonds and strong connections together."
+      },
+      {
+        "tag": "a",
+        "text": "Facebook-square",
+        "href": "https://www.facebook.com/profile.php?id=61559093140269"
+      },
+      {
+        "tag": "a",
+        "text": "Instagram",
+        "href": "https://www.instagram.com/greenlinebond/"
+      },
+      {
+        "tag": "h3",
+        "text": "Quick Links"
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "https://greenlinebond.com/"
+      },
+      {
+        "tag": "a",
+        "text": "About Us",
+        "href": "https://greenlinebond.com/about-us/"
+      },
+      {
+        "tag": "a",
+        "text": "Products",
+        "href": "https://greenlinebond.com/products/"
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "https://greenlinebond.com/contact-us/"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Address"
+      },
+      {
+        "tag": "b",
+        "text": "Ruhi Resins and Adhesives"
+      },
+      {
+        "tag": "span",
+        "text": "18, Subhlaxmi Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "Opposite Gopinath Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "NH. Road 8, Besides Sukhram Estate, Rakhial, Ahmedabad"
+      },
+      {
+        "tag": "a",
+        "text": "+91 95125 33333",
+        "href": "tel:919512533333"
+      },
+      {
+        "tag": "a",
+        "text": "info@greenlinedecor.com",
+        "href": "mailto:info@greenlinedecor.com"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Locations​"
+      },
+      {
+        "tag": "div",
+        "text": "© 2025 Greenline Bond"
+      },
+      {
+        "tag": "div",
+        "text": "Developed & Manage By :"
+      },
+      {
+        "tag": "a",
+        "text": "Astriver",
+        "href": "http://www.astriver.com/"
+      }
+    ],
+    "images": [
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/Greenline-Bond-logo-White.jpg",
+        "alt": "",
+        "width": 225,
+        "height": 110
+      },
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/footer-img.png",
+        "alt": "",
+        "width": 800,
+        "height": 455
+      }
+    ],
+    "backgroundImages": [],
+    "videos": []
+  },
+  "status": 200
+}

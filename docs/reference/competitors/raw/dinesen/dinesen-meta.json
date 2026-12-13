@@ -1,0 +1,393 @@
+{
+  "title": "Dinesen - Unique wooden flooring",
+  "description": "Dinesen designs bespoke solid and engineered wooden flooring of extraordinary dimensions. We respect nature and have provided wooden flooring since 1898.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(250, 245, 225)",
+    "color": "rgb(47, 39, 42)",
+    "family": "AtlasGrotesk, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "AtlasGrotesk",
+      6528
+    ],
+    [
+      "Magister",
+      477
+    ]
+  ],
+  "loadedFontFaces": [
+    "AtlasGrotesk 400 normal",
+    "AtlasGrotesk 500 normal",
+    "Magister 500 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Wooden floors and interior solutions since 1898",
+        "family": "Magister",
+        "weight": "500",
+        "size": "45px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Hedeskov",
+        "family": "Magister",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 242, 224)"
+      },
+      {
+        "text": "Dinesen Country Home",
+        "family": "Magister",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 242, 224)"
+      },
+      {
+        "text": "Noma 2.0",
+        "family": "Magister",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 242, 224)"
+      },
+      {
+        "text": "Dinesen Gallery by Office Kim Lenschow",
+        "family": "Magister",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 242, 224)"
+      },
+      {
+        "text": "Dinesen Apartment by John Pawson",
+        "family": "Magister",
+        "weight": "500",
+        "size": "40px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(247, 242, 224)"
+      },
+      {
+        "text": "Reimagining Tradition with Mentze Ottenstein",
+        "family": "Magister",
+        "weight": "500",
+        "size": "45px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(249, 166, 74)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Hedeskov Center for Regenerative Practice is a former rural school in Djursland, Denmark, ",
+        "family": "AtlasGrotesk",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "20px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      },
+      {
+        "text": "Nestled amid forestry, open meadows and rivers lies the Dinesen Country Home — a tradition",
+        "family": "AtlasGrotesk",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "20px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      },
+      {
+        "text": "Over the past six years, the solid Dinesen HeartOak floors inside Noma, Copenhagen, have g",
+        "family": "AtlasGrotesk",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "20px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      },
+      {
+        "text": "The transformation of Dinesen Gallery within the Dinesen Showroom Copenhagen appears effor",
+        "family": "AtlasGrotesk",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "20px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "About",
+        "family": "AtlasGrotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "18px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      },
+      {
+        "text": "Shop",
+        "family": "AtlasGrotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "18px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      },
+      {
+        "text": "Professionel",
+        "family": "AtlasGrotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "18px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      },
+      {
+        "text": "Contact us",
+        "family": "AtlasGrotesk",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "32px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Products",
+        "family": "AtlasGrotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "18px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      },
+      {
+        "text": "Inspiration",
+        "family": "AtlasGrotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "18px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      },
+      {
+        "text": "Contact",
+        "family": "AtlasGrotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "18px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      },
+      {
+        "text": "GB / EN",
+        "family": "AtlasGrotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "18px",
+        "letterSpacing": "2%",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 245, 225)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(47, 39, 42)",
+      4276
+    ],
+    [
+      "rgb(250, 245, 225)",
+      2368
+    ],
+    [
+      "rgb(249, 166, 74)",
+      198
+    ],
+    [
+      "rgb(247, 242, 224)",
+      110
+    ],
+    [
+      "oklab(0.282822 0.0129021 -0.00149572 / 0.3)",
+      31
+    ],
+    [
+      "oklab(0.282822 0.0129021 -0.00149572 / 0.6)",
+      22
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(47, 39, 42)",
+      6607
+    ],
+    [
+      "rgb(119, 52, 26)",
+      6480
+    ],
+    [
+      "rgb(230, 215, 190)",
+      2058
+    ],
+    [
+      "rgb(250, 245, 225)",
+      1665
+    ],
+    [
+      "rgb(160, 125, 65)",
+      667
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: Country and language",
+    "H1: Wooden floors and interior solutions since 1898",
+    "H2: Hedeskov",
+    "H2: Dinesen Country Home",
+    "H2: Noma 2.0",
+    "H2: Dinesen Gallery by Office Kim Lenschow",
+    "H2: Dinesen Apartment by John Pawson",
+    "H2: Reimagining Tradition with Mentze Ottenstein",
+    "H2: Hans Peter Dinesen, Fifth Generation and Brand Director at Dinesen",
+    "H2: White. Light. Wood",
+    "H2: Dinesen Showroom Copenhagen",
+    "H2: Working with what the tree gives us",
+    "H2: Cart",
+    "H2: Price list"
+  ],
+  "navLabels": [
+    "About",
+    "Shop",
+    "Professionel",
+    "Contact us",
+    "Get a quote",
+    "Find showroom",
+    "Technical guidance and claims",
+    "BIM Objects",
+    "3D Textures",
+    "Price list",
+    "Media Bank",
+    "Press",
+    "Legacy",
+    "Become part of Dinesen",
+    "Collaborations and Sponsorships",
+    "Privacy policy"
+  ],
+  "ctaLabels": [
+    "Products",
+    "Inspiration",
+    "Contact",
+    "GB / EN",
+    "✕"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": true,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 12,
+    "images": 34
+  },
+  "url": "https://dinesen.com/en",
+  "finalUrl": "https://dinesen.com/en-gb",
+  "capturedAt": "2026-12-11T09:29:15.641Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 5863,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    900,
+    1800,
+    1800,
+    2700,
+    3600,
+    4500,
+    4963
+  ],
+  "fontFiles": [
+    "https://dinesen.com/cdn/shop/t/2/assets/AtlasGrotesk-Regular.otf",
+    "https://dinesen.com/cdn/shop/t/2/assets/MagisterST-Medium.otf",
+    "https://dinesen.com/cdn/shop/t/2/assets/AtlasGrotesk-Medium.otf"
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "title": "Bucks Sauce - Small-Batch BBQ Sauce | No Corn Syrup or Seed Oils | Bucks Sauce",
+  "description": "Shop small-batch BBQ sauce made with real ingredients. Gluten-free, with no high fructose corn syrup or seed oils. Four bold flavors. End boring BBQ.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "inter_tight_1f550e88-module__8l2g-W__variable peperoncinosanscustom_9a6eeacd-module__106iUW__variable lenis",
+  "body": {
+    "background": "rgb(16, 11, 6)",
+    "color": "rgb(245, 228, 199)",
+    "family": "\"Inter Tight\", \"Inter Tight Fallback\""
+  },
+  "fontsByCharacters": [
+    [
+      "Inter Tight",
+      7049
+    ],
+    [
+      "PeperoncinoSansCustom",
+      1908
+    ]
+  ],
+  "loadedFontFaces": [
+    "Inter Tight 100 900 normal",
+    "PeperoncinoSansCustom 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "THE BBQ SAUCE THAT MAKES OTHER SAUCES INSECURE",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "52px",
+        "lineHeight": "45.76px",
+        "letterSpacing": "-1.04px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "CHOOSE YOUR WEAPON",
+        "family": "Inter Tight",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "BUILD YOUR 3 PACK & SAVE $4",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "52px",
+        "lineHeight": "45.76px",
+        "letterSpacing": "-1.04px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "Why Bucks Sauce W H Y B U C K S S A U C E",
+        "family": "Inter Tight",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "REVIEWS",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "JOIN THE BUCKS CLUB",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "30px",
+        "lineHeight": "30px",
+        "letterSpacing": "-0.6px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "CRUSHED PINEAPPLE SRIRACHA",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "28px",
+        "lineHeight": "25.2px",
+        "letterSpacing": "-0.56px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "CRUSHED HABANERO GARLIC",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "28px",
+        "lineHeight": "25.2px",
+        "letterSpacing": "-0.56px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "CRUSHED CHERRY GARLIC",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "28px",
+        "lineHeight": "25.2px",
+        "letterSpacing": "-0.56px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "SMOKED PEACH CHIPOTLE",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "28px",
+        "lineHeight": "25.2px",
+        "letterSpacing": "-0.56px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "YOUR BOTTLE IS... EMPTY",
+        "family": "Inter Tight",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(16, 11, 6)"
+      },
+      {
+        "text": "BUILD YOUR OWN 3-PACK & SAVE $4",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "20px",
+        "letterSpacing": "-0.4px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "oklab(0.925038 0.00660366 0.0420153 / 0.5)"
+      },
+      {
+        "text": "BUILD YOUR OWN 3-PACK & SAVE $4",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "20px",
+        "letterSpacing": "-0.4px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "oklab(0.925038 0.00660366 0.0420153 / 0.5)"
+      },
+      {
+        "text": "BUILD YOUR OWN 3-PACK & SAVE $4",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "20px",
+        "letterSpacing": "-0.4px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "oklab(0.925038 0.00660366 0.0420153 / 0.5)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "GET SAUCE GET SAUCE",
+        "family": "Inter Tight",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "SHOP SHOP",
+        "family": "Inter Tight",
+        "weight": "400",
+        "size": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "WHOLESALE WHOLESALE",
+        "family": "Inter Tight",
+        "weight": "400",
+        "size": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      },
+      {
+        "text": "ABOUT ABOUT",
+        "family": "Inter Tight",
+        "weight": "400",
+        "size": "60px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(245, 228, 199)"
+      }
+    ],
+    "button": [
+      {
+        "text": "ADD TO CART ADD TO CART ADDING ADDED $12.00 $12.00",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "-0.36px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(16, 11, 6)"
+      },
+      {
+        "text": "ADD TO CART ADD TO CART ADDING ADDED $12.00 $12.00",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "-0.36px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(16, 11, 6)"
+      },
+      {
+        "text": "ADD TO CART ADD TO CART ADDING ADDED $12.00 $12.00",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "-0.36px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(16, 11, 6)"
+      },
+      {
+        "text": "ADD TO CART ADD TO CART ADDING ADDED $12.00 $12.00",
+        "family": "PeperoncinoSansCustom",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "-0.36px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(16, 11, 6)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(245, 228, 199)",
+      7488
+    ],
+    [
+      "rgb(16, 11, 6)",
+      1029
+    ],
+    [
+      "oklab(0.925038 0.00660366 0.0420153 / 0.5)",
+      368
+    ],
+    [
+      "rgb(190, 141, 63)",
+      72
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(16, 11, 6)",
+      2042
+    ],
+    [
+      "rgb(245, 228, 199)",
+      961
+    ],
+    [
+      "oklab(0.154229 0.00494705 0.0133287 / 0.65)",
+      329
+    ],
+    [
+      "oklab(0.925038 0.00660366 0.0420153 / 0.1)",
+      305
+    ],
+    [
+      "rgb(239, 143, 74)",
+      250
+    ],
+    [
+      "rgb(190, 141, 63)",
+      221
+    ],
+    [
+      "rgb(241, 87, 38)",
+      221
+    ],
+    [
+      "rgb(218, 31, 39)",
+      221
+    ],
+    [
+      "rgb(50, 44, 35)",
+      208
+    ],
+    [
+      "oklab(0.154229 0.00494705 0.0133287 / 0.5)",
+      76
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: THE BBQ SAUCE THAT MAKES OTHER SAUCES INSECURE",
+    "H2: CHOOSE YOUR WEAPON",
+    "H2: BUILD YOUR 3 PACK & SAVE $4",
+    "H2: Why Bucks Sauce W H Y B U C K S S A U C E",
+    "H2: REVIEWS",
+    "H2: JOIN THE BUCKS CLUB"
+  ],
+  "navLabels": [
+    "GET SAUCE GET SAUCE",
+    "SHOP SHOP",
+    "WHOLESALE WHOLESALE",
+    "ABOUT ABOUT",
+    "STORES STORES",
+    "CONTACT CONTACT",
+    "INSTAGRAM INSTAGRAM",
+    "FACEBOOK FACEBOOK",
+    "ADD SOME SAUCE ADD SOME SAUCE"
+  ],
+  "ctaLabels": [
+    "+",
+    "ADD 3 MORE ADD 3 MORE ADDING ADDED"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "101x101",
+      "117x117",
+      "95x95",
+      "112x112",
+      "84x84",
+      "0x0"
+    ],
+    "videos": 26,
+    "svgs": 67,
+    "images": 72
+  },
+  "url": "https://buckssauce.com/",
+  "finalUrl": "https://buckssauce.com/",
+  "capturedAt": "2026-12-11T10:14:46.780Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 9575,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    728,
+    1455,
+    2183,
+    2910,
+    3638,
+    4366,
+    5093,
+    5821,
+    6548,
+    7276,
+    8003,
+    8731
+  ],
+  "fontFiles": [
+    "https://buckssauce.com/_next/static/media/PeperoncinoSans_Regular_fixed-s.p.982fe238.woff",
+    "https://buckssauce.com/_next/static/media/ab57efd000576a30-s.p.37015d44.woff2"
+  ]
+}

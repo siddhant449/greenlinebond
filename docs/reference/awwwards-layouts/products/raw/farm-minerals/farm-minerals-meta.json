@@ -1,0 +1,378 @@
+{
+  "title": "CropTab™ – High-Efficiency NPK Fertilizer | Farm Minerals",
+  "description": "Explore the science behind CropTab™: carbon-encapsulated NPK for direct nutrient uptake, improved soil reserves, and measurable yield gains backed by real data.",
+  "generator": null,
+  "themeColor": "#f4ede6",
+  "lang": "en",
+  "htmlClass": "w-mod-js w-mod-ix  w-mod-ix3 lenis",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(51, 51, 51)",
+    "family": "Arial, \"Helvetica Neue\", Helvetica, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Aeonik",
+      8985
+    ],
+    [
+      "Arial",
+      4703
+    ]
+  ],
+  "loadedFontFaces": [
+    "Aeonik 400 normal",
+    "Aeonik 500 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "CropTab™",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "176.64px",
+        "lineHeight": "194.304px",
+        "letterSpacing": "-3.5328px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 237, 230)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "How much could you grow — if nothing was wasted?",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "63.5904px",
+        "lineHeight": "59.1391px",
+        "letterSpacing": "-0.953856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 237, 230)"
+      },
+      {
+        "text": "We found a better way",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "63.5904px",
+        "lineHeight": "59.1391px",
+        "letterSpacing": "-0.953856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 237, 230)"
+      },
+      {
+        "text": "Meet CropTab™",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "63.5904px",
+        "lineHeight": "59.1391px",
+        "letterSpacing": "-0.953856px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 237, 230)"
+      },
+      {
+        "text": "Field-Tested & Farmer-Approved",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "60.0576px",
+        "lineHeight": "55.8536px",
+        "letterSpacing": "-1.20115px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(99, 111, 61)"
+      },
+      {
+        "text": "Cleaner for the Planet — Without the Carbon Cost",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "60.0576px",
+        "lineHeight": "55.8536px",
+        "letterSpacing": "-1.20115px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(99, 111, 61)"
+      },
+      {
+        "text": "Less in, same out — precision uptake and mobilized soil-air reserves cut the nutrient dema",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "60.0576px",
+        "lineHeight": "55.8536px",
+        "letterSpacing": "-0.600576px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 237, 230)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Smaller than a plant cell",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "29.8522px",
+        "lineHeight": "32.8374px",
+        "letterSpacing": "-0.298522px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 91, 32)"
+      },
+      {
+        "text": "Effortlessly integrative",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "29.8522px",
+        "lineHeight": "32.8374px",
+        "letterSpacing": "-0.298522px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 91, 32)"
+      },
+      {
+        "text": "Low-emission manufacturing",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "29.8522px",
+        "lineHeight": "32.8374px",
+        "letterSpacing": "-0.298522px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 91, 32)"
+      },
+      {
+        "text": "Reinventing delivery",
+        "family": "Aeonik",
+        "weight": "400",
+        "size": "42.3936px",
+        "lineHeight": "42.3936px",
+        "letterSpacing": "-0.847872px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(244, 237, 230)"
+      }
+    ],
+    "paragraph": [],
+    "nav": [],
+    "button": [
+      {
+        "text": "REQUEST PRODUCT",
+        "family": "Arial",
+        "weight": "400",
+        "size": "17.664px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(64, 79, 29)"
+      },
+      {
+        "text": "LEARN MORE",
+        "family": "Arial",
+        "weight": "400",
+        "size": "17.664px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(64, 79, 29)"
+      },
+      {
+        "text": "LEARN MORE",
+        "family": "Arial",
+        "weight": "400",
+        "size": "17.664px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(64, 79, 29)"
+      },
+      {
+        "text": "CHECK ELIGIBILITY",
+        "family": "Arial",
+        "weight": "400",
+        "size": "17.664px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(64, 79, 29)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(244, 237, 230)",
+      5494
+    ],
+    [
+      "rgb(51, 51, 51)",
+      4756
+    ],
+    [
+      "rgb(64, 79, 29)",
+      2242
+    ],
+    [
+      "rgb(255, 255, 255)",
+      599
+    ],
+    [
+      "rgb(99, 111, 61)",
+      419
+    ],
+    [
+      "rgb(76, 91, 32)",
+      118
+    ],
+    [
+      "rgba(244, 237, 230, 0.7)",
+      60
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(64, 79, 29)",
+      12725
+    ],
+    [
+      "rgb(244, 237, 230)",
+      11519
+    ],
+    [
+      "rgb(89, 106, 51)",
+      8125
+    ],
+    [
+      "rgba(122, 131, 95, 0.1)",
+      2730
+    ],
+    [
+      "rgb(212, 222, 114)",
+      88
+    ],
+    [
+      "rgb(203, 215, 107)",
+      88
+    ],
+    [
+      "rgb(194, 207, 101)",
+      88
+    ],
+    [
+      "rgb(185, 200, 94)",
+      88
+    ],
+    [
+      "rgb(177, 192, 87)",
+      88
+    ],
+    [
+      "rgb(168, 185, 81)",
+      88
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --heading-color": "#636f3d",
+    ":root --main-green": "#404f1d",
+    ":root --green-light": "#7c914c",
+    ":root --beige": "#f4ede6",
+    ":root --white": "#fff"
+  },
+  "headings": [
+    "H1: CropTab™",
+    "H2: How much could you grow — if nothing was wasted?",
+    "H2: We found a better way",
+    "H2: Meet CropTab™",
+    "H2: Field-Tested & Farmer-Approved",
+    "H2: Cleaner for the Planet — Without the Carbon Cost",
+    "H2: Less in, same out — precision uptake and mobilized soil-air reserves cut the nutrient demand per acre without ",
+    "H2: Currently testing",
+    "H2: Field Trials in Progress",
+    "H2: Be first to try CropTab™. Available upon request.",
+    "H2: See the Difference for Yourself",
+    "H2: Formats & Availability",
+    "H2: You don’t get many chances to be early",
+    "H2: To lead, not follow"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "REQUEST PRODUCT",
+    "LEARN MORE",
+    "CHECK ELIGIBILITY",
+    "REQUEST A SAMPLE",
+    "TALK TO OUR TEAM"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1840x1000",
+      "1840x1000"
+    ],
+    "videos": 3,
+    "svgs": 10,
+    "images": 71
+  },
+  "url": "https://www.farmminerals.com/promo",
+  "finalUrl": "https://www.farmminerals.com/promo",
+  "capturedAt": "2026-12-11T19:20:27.136Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 21159,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    876,
+    1753,
+    2629,
+    3506,
+    4382,
+    5259,
+    6135,
+    7012,
+    7888,
+    8765,
+    9641,
+    10518,
+    11394,
+    12271,
+    13147,
+    14024,
+    14900,
+    15777,
+    16653,
+    17530,
+    18406,
+    19283,
+    20159
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/68b5b8542c5c0a63b1d91b3b/6b0aba6316fa1a25bfbe5420_aeonik-regular.woff2",
+    "https://cdn.prod.website-files.com/68b5b8542c5c0a63b1d91b3b/6b0aba63df40d5b0bf01f0f0_aeonik-medium.woff2"
+  ]
+}

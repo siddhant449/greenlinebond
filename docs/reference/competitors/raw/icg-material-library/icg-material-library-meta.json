@@ -1,0 +1,228 @@
+{
+  "title": "ICG Material Library",
+  "description": "A digital tool for architects, interior designers and enthusiasts to explore Iris Ceramica Group’s surfaces and create tailored moodboards with ease and precision.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(246, 241, 236)",
+    "color": "rgb(45, 45, 45)",
+    "family": "futura-100, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\""
+  },
+  "fontsByCharacters": [
+    [
+      "futura-100",
+      672
+    ],
+    [
+      "-apple-system",
+      50
+    ]
+  ],
+  "loadedFontFaces": [
+    "futura-100 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Material Library",
+        "family": "futura-100",
+        "weight": "400",
+        "size": "18.75px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h2": [],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Discover your style Discover your style",
+        "family": "futura-100",
+        "weight": "400",
+        "size": "13.5px",
+        "lineHeight": "16.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(45, 45, 45)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Material Library",
+        "family": "futura-100",
+        "weight": "400",
+        "size": "13.5px",
+        "lineHeight": "13.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Catalogue",
+        "family": "futura-100",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Moodboard",
+        "family": "futura-100",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Contact",
+        "family": "futura-100",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(45, 45, 45)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Discover your style Discover your style",
+        "family": "futura-100",
+        "weight": "400",
+        "size": "13.5px",
+        "lineHeight": "16.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(45, 45, 45)"
+      },
+      {
+        "text": "Your consent preferences for tracking technologies",
+        "family": "-apple-system",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "38px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(0, 0, 0, 0.65)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(45, 45, 45)",
+      561
+    ],
+    [
+      "rgb(0, 0, 0)",
+      111
+    ],
+    [
+      "rgba(0, 0, 0, 0.65)",
+      50
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(246, 241, 236)",
+      97
+    ],
+    [
+      "rgb(195, 195, 195)",
+      9
+    ],
+    [
+      "rgb(0, 0, 0)",
+      2
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: Material Library"
+  ],
+  "navLabels": [
+    "Material Library",
+    "Catalogue",
+    "Moodboard",
+    "Contact"
+  ],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": true,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "2677x1673"
+    ],
+    "videos": 0,
+    "svgs": 16,
+    "images": 7
+  },
+  "url": "https://materiallibrary.irisceramicagroup.com/en",
+  "finalUrl": "https://materiallibrary.irisceramicagroup.com/en",
+  "capturedAt": "2026-12-11T09:50:31.563Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://use.typekit.net/af/460a5a/00000000000000007762a3e1/31/l"
+  ]
+}

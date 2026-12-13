@@ -1,0 +1,133 @@
+{
+ "url": "https://www.caeli-energie.com/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "Professionnels",
+ "note": "24-col grid (61.2 col / 12.8 gutter); tab labels Altform 900 51.1 #005D3B active, inactive opacity .2; hairline above each tab with a progress line under the active one (timer); image card r~16 with cream caption card r~12 overlapping",
+ "scrollY": 0,
+ "elements": [
+  {
+   "tag": "section",
+   "x": 0,
+   "y": -354,
+   "w": 1840,
+   "h": 1000,
+   "grid": "61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px",
+   "gap": "normal 12.7778px",
+   "pad": "38.3333px"
+  },
+  {
+   "tag": "span",
+   "x": 112,
+   "y": 320,
+   "w": 308,
+   "h": 62,
+   "text": "P r o f e s s i o n n e l s P a r t i c u l i e r s C o l l e c t i v i t \u00e9 s",
+   "font": "900 51.1111px/51.1111px Altform",
+   "ls": "normal",
+   "color": "rgb(0, 93, 59)"
+  },
+  {
+   "tag": "div",
+   "x": 778,
+   "y": -316,
+   "w": 1023,
+   "h": 923,
+   "radius": "12.7778px"
+  },
+  {
+   "tag": "img",
+   "x": 727,
+   "y": -313,
+   "w": 1126,
+   "h": 1016,
+   "media": "wp-content/uploads/2024/06/CAELI-living-06-5-1-1200x1348.jpg",
+   "fit": "cover"
+  },
+  {
+   "tag": "img",
+   "x": 778,
+   "y": -267,
+   "w": 1023,
+   "h": 923,
+   "media": "/wp-content/uploads/2024/06/caeli-residentiel-6-1200x675.jpg",
+   "fit": "cover"
+  },
+  {
+   "tag": "img",
+   "x": 778,
+   "y": -267,
+   "w": 1023,
+   "h": 923,
+   "media": "rgie.com/wp-content/uploads/2024/06/caeli-pro-3-1200x675.jpg",
+   "fit": "cover"
+  },
+  {
+   "tag": "div",
+   "x": 778,
+   "y": 289,
+   "w": 1023,
+   "h": 306,
+   "grid": "61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px",
+   "gap": "normal 12.7778px"
+  },
+  {
+   "tag": "div",
+   "x": 1148,
+   "y": 289,
+   "w": 653,
+   "h": 306,
+   "grid": "61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px 61.2344px",
+   "gap": "normal 12.7778px"
+  },
+  {
+   "tag": "div",
+   "x": 1148,
+   "y": 289,
+   "w": 641,
+   "h": 306,
+   "bg": "rgb(250, 247, 240)",
+   "radius": "10.2222px"
+  },
+  {
+   "tag": "div",
+   "x": 1222,
+   "y": 289,
+   "w": 505,
+   "h": 306,
+   "text": "Que vous soyez installateur \u00e0 la recherche d\u2019une solution fa",
+   "font": "400 23px/35.65px Altform",
+   "ls": "normal",
+   "color": "rgb(108, 140, 129)",
+   "pad": "63.8889px 0px"
+  },
+  {
+   "tag": "div",
+   "x": 1222,
+   "y": 324,
+   "w": 505,
+   "h": 270,
+   "text": "Si comme un Fran\u00e7ais sur deux vous avez honte d\u2019utiliser la ",
+   "font": "400 23px/35.65px Altform",
+   "ls": "normal",
+   "color": "rgb(108, 140, 129)",
+   "pad": "63.8889px 0px",
+   "opacity": "0"
+  },
+  {
+   "tag": "div",
+   "x": 1222,
+   "y": 360,
+   "w": 505,
+   "h": 235,
+   "text": "Vous souhaitez garantir le confort thermique m\u00eame en pleine ",
+   "font": "400 23px/35.65px Altform",
+   "ls": "normal",
+   "color": "rgb(108, 140, 129)",
+   "pad": "63.8889px 0px",
+   "opacity": "0"
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+  "url": "https://sweet-tape.com/",
+  "finalUrl": "https://sweet-tape.com/",
+  "title": "SweetTape — Stick By You | Cloth, Masking & OPP Tapes",
+  "capturedAt": "2026-12-11T13:44:18.131Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "video": {
+    "file": "sweet-tape-m.mp4",
+    "seconds": 67.1,
+    "frames": 1006
+  },
+  "phases": {
+    "load": [
+      0,
+      19.3
+    ],
+    "scroll": [
+      19.3,
+      52.5
+    ],
+    "hover": [
+      54,
+      63.1
+    ],
+    "menu": [
+      64.1,
+      67.1
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0.01,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.01,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 4.56,
+      "event": "window-load"
+    },
+    {
+      "t": 18.59,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 19.32,
+      "event": "scroll-started",
+      "pageHeight": 9623,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 30.14,
+      "event": "scroll-position",
+      "y": 1304
+    },
+    {
+      "t": 34.96,
+      "event": "scroll-position",
+      "y": 2601
+    },
+    {
+      "t": 38.52,
+      "event": "scroll-position",
+      "y": 3906
+    },
+    {
+      "t": 42.06,
+      "event": "scroll-position",
+      "y": 5211
+    },
+    {
+      "t": 45.61,
+      "event": "scroll-position",
+      "y": 6516
+    },
+    {
+      "t": 49.4,
+      "event": "scroll-position",
+      "y": 7823
+    },
+    {
+      "t": 52.48,
+      "event": "scroll-ended",
+      "y": 8778,
+      "pageHeight": 9625
+    },
+    {
+      "t": 54.04,
+      "event": "back-at-top"
+    },
+    {
+      "t": 54.45,
+      "event": "hover",
+      "target": "button: O U R F A M I L Y"
+    },
+    {
+      "t": 55.73,
+      "event": "hover",
+      "target": "button: A B O U T"
+    },
+    {
+      "t": 57.01,
+      "event": "hover",
+      "target": "button: N E W S"
+    },
+    {
+      "t": 58.3,
+      "event": "hover",
+      "target": "nav-link: O U R F A M I L Y"
+    },
+    {
+      "t": 59.62,
+      "event": "hover",
+      "target": "nav-link: A B O U T"
+    },
+    {
+      "t": 60.9,
+      "event": "hover",
+      "target": "nav-link: C O N T A C T"
+    },
+    {
+      "t": 62.2,
+      "event": "hover",
+      "target": "card: L E T ’ S M A K E I T S T I C K ! For ev"
+    },
+    {
+      "t": 64.07,
+      "event": "menu-click",
+      "label": "PULL ME"
+    },
+    {
+      "t": 68.26,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "after-load": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    },
+    "mid-scroll": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    }
+  },
+  "runtime": {
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 36,
+    "splitTextHint": 314
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "O U R F A M I L Y",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "A B O U T",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "N E W S",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "O U R F A M I L Y",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "A B O U T",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "C O N T A C T",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 7,
+      "kind": "card",
+      "text": "L E T ’ S M A K E I T S T I C K ! For ev",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    }
+  ],
+  "menu": {
+    "label": "PULL ME",
+    "animations": {
+      "count": 0,
+      "infinite": 0,
+      "easings": [],
+      "durationsMs": [],
+      "samples": []
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.34, 1.56, 0.64, 1)",
+          7
+        ],
+        [
+          "cubic-bezier(0.3, 0.45, 0.3, 1)",
+          3
+        ],
+        [
+          "cubic-bezier(0.16, 0.84, 0.3, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.22, 1, 0.36, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.34, 1.25, 0.64, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.65, 0, 0.35, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.55, 0, 0.85, 0.4)",
+          1
+        ],
+        [
+          "cubic-bezier(0.15, 0.6, 0.45, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "linear",
+          4
+        ],
+        [
+          "ease-out",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".4s",
+          7
+        ],
+        [
+          ".3s",
+          4
+        ],
+        [
+          ".8s",
+          3
+        ],
+        [
+          "1.3s",
+          3
+        ],
+        [
+          ".5s",
+          2
+        ],
+        [
+          ".45s",
+          2
+        ],
+        [
+          "1ms",
+          1
+        ],
+        [
+          ".12s",
+          1
+        ],
+        [
+          ".28s",
+          1
+        ],
+        [
+          ".55s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          ".45s",
+          2
+        ],
+        [
+          "2s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "powers-mark-fade",
+        "powers-mark-drop",
+        "footer-link-roll"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "none",
+          11
+        ],
+        [
+          "power3.out",
+          7
+        ],
+        [
+          "power2.out",
+          6
+        ],
+        [
+          "power2.in",
+          6
+        ],
+        [
+          "sine.inOut",
+          4
+        ],
+        [
+          "back.out(2.2)",
+          2
+        ],
+        [
+          "power3.inOut",
+          2
+        ],
+        [
+          "back.out(1.9)",
+          2
+        ],
+        [
+          "elastic.out(1, 0.45)",
+          1
+        ],
+        [
+          "back.out(1.6)",
+          1
+        ],
+        [
+          "back.out(1.5)",
+          1
+        ],
+        [
+          "power3.in",
+          1
+        ],
+        [
+          "power1.out",
+          1
+        ],
+        [
+          "back.in(0.9)",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          ".5",
+          7
+        ],
+        [
+          ".85",
+          5
+        ],
+        [
+          "0",
+          4
+        ],
+        [
+          ".45",
+          4
+        ],
+        [
+          ".7",
+          4
+        ],
+        [
+          ".8",
+          3
+        ],
+        [
+          ".39",
+          3
+        ],
+        [
+          ".55",
+          2
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          ".9",
+          1
+        ],
+        [
+          "1.3",
+          1
+        ],
+        [
+          "1.1",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          "0",
+          2
+        ],
+        [
+          ".04",
+          2
+        ],
+        [
+          ".014",
+          1
+        ],
+        [
+          ".05",
+          1
+        ],
+        [
+          ".02",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 2,
+      "libraries": [
+        "gsap",
+        "three",
+        "lenis"
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "n": 1,
+    "label": "intro-1 (0.4s)",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-intro-1.jpg"
+  },
+  {
+    "n": 2,
+    "label": "intro-2 (1.2s)",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-intro-2.jpg"
+  },
+  {
+    "n": 3,
+    "label": "intro-3 (2.2s)",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-intro-3.jpg"
+  },
+  {
+    "n": 4,
+    "label": "intro-4 (3.6s)",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-intro-4.jpg"
+  },
+  {
+    "n": 5,
+    "label": "intro-5 (5.5s)",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-intro-5.jpg"
+  },
+  {
+    "n": 6,
+    "label": "f01",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-f01.jpg"
+  },
+  {
+    "n": 7,
+    "label": "f02",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-f02.jpg"
+  },
+  {
+    "n": 8,
+    "label": "f03",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-f03.jpg"
+  },
+  {
+    "n": 9,
+    "label": "f04",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-f04.jpg"
+  },
+  {
+    "n": 10,
+    "label": "f05",
+    "src": "/home/siddhant/Desktop/greenlinebond/docs/reference/sections/raw/hero/onetech/onetech-f05.jpg"
+  }
+]

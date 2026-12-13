@@ -1,0 +1,380 @@
+{
+ "url": "https://enerblock.net/en/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "Digital precision applied",
+ "note": "each row is position:sticky; row n sticks at top 80 + (n-1)*74 px so the index rows stack like file tabs; 12-col grid 125.66 col / 25.56 gutter / 26 margin at 1840",
+ "scrollY": 5977,
+ "elements": [
+  {
+   "tag": "div",
+   "x": 0,
+   "y": -315,
+   "w": 1840,
+   "h": 2217,
+   "border": "0px 1px 0px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 0,
+   "y": 80,
+   "w": 1840,
+   "h": 554,
+   "bg": "rgb(240, 239, 235)",
+   "border": "1px 0px 0px rgb(159, 157, 160)",
+   "pos": "sticky top 80px"
+  },
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 81,
+   "w": 1789,
+   "h": 553,
+   "grid": "125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px",
+   "gap": "normal 25.5556px"
+  },
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 107,
+   "w": 28,
+   "h": 23,
+   "text": "01",
+   "font": "600 23px/23px \"Neue Corp\"",
+   "ls": "0.23px",
+   "color": "rgb(12, 11, 17)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "svg",
+   "x": 64,
+   "y": 105,
+   "w": 10,
+   "h": 24
+  },
+  {
+   "tag": "div",
+   "x": 933,
+   "y": 81,
+   "w": 882,
+   "h": 553,
+   "border": "0px 0px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 107,
+   "w": 662,
+   "h": 23,
+   "text": "Enerblock Panel",
+   "font": "600 23px/23px \"Neue Corp\"",
+   "ls": "0.23px",
+   "color": "rgb(12, 11, 17)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 155,
+   "w": 662,
+   "h": 102,
+   "text": "Industrial innovation for building envelope systems",
+   "font": "500 51.1111px/51.1111px \"Neue Corp\"",
+   "ls": "-0.511111px",
+   "color": "rgb(12, 11, 17)"
+  },
+  {
+   "tag": "p",
+   "x": 959,
+   "y": 402,
+   "w": 662,
+   "h": 115,
+   "text": "Lightweight multilayer sandwich panels designed to integrate",
+   "font": "500 23px/28.75px \"Neue Corp\"",
+   "ls": "-0.306667px",
+   "color": "rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 558,
+   "w": 307,
+   "h": 51,
+   "border": "1px 1px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "span",
+   "x": 976,
+   "y": 574,
+   "w": 224,
+   "h": 22,
+   "text": "Learn more",
+   "font": "600 19.1667px/19.1667px \"Neue Corp\"",
+   "ls": "0.191667px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 2.55556px"
+  },
+  {
+   "tag": "span",
+   "x": 976,
+   "y": 552,
+   "w": 93,
+   "h": 22,
+   "text": "Learn more",
+   "font": "600 19.1667px/19.1667px \"Neue Corp\"",
+   "ls": "0.191667px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 2.55556px"
+  },
+  {
+   "tag": "div",
+   "x": 1215,
+   "y": 559,
+   "w": 50,
+   "h": 49,
+   "border": "0px 0px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "svg",
+   "x": 1233,
+   "y": 576,
+   "w": 15,
+   "h": 15
+  },
+  {
+   "tag": "div",
+   "x": 1167,
+   "y": 559,
+   "w": 50,
+   "h": 49,
+   "bg": "rgb(255, 89, 73)",
+   "pad": "16.6111px"
+  },
+  {
+   "tag": "svg",
+   "x": 1183,
+   "y": 576,
+   "w": 16,
+   "h": 15
+  },
+  {
+   "tag": "div",
+   "x": 479,
+   "y": 81,
+   "w": 428,
+   "h": 553,
+   "border": "0px 0px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 506,
+   "y": 107,
+   "w": 402,
+   "h": 502,
+   "bg": "rgb(240, 239, 235)"
+  },
+  {
+   "tag": "picture",
+   "x": 506,
+   "y": 587,
+   "w": 402,
+   "h": 28
+  },
+  {
+   "tag": "img",
+   "x": 506,
+   "y": 107,
+   "w": 402,
+   "h": 502,
+   "media": "8f200e8eb60981de0699d3-1280x1919.jpg?w=1024&q=80&auto=format",
+   "fit": "cover"
+  },
+  {
+   "tag": "div",
+   "x": 0,
+   "y": 239,
+   "w": 1840,
+   "h": 554,
+   "bg": "rgb(240, 239, 235)",
+   "border": "1px 0px 0px rgb(159, 157, 160)",
+   "pos": "sticky top 154.111px"
+  },
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 240,
+   "w": 1789,
+   "h": 553,
+   "grid": "125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px",
+   "gap": "normal 25.5556px"
+  },
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 266,
+   "w": 28,
+   "h": 23,
+   "text": "02",
+   "font": "600 23px/23px \"Neue Corp\"",
+   "ls": "0.23px",
+   "color": "rgb(12, 11, 17)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "svg",
+   "x": 64,
+   "y": 264,
+   "w": 10,
+   "h": 24
+  },
+  {
+   "tag": "div",
+   "x": 933,
+   "y": 240,
+   "w": 882,
+   "h": 553,
+   "border": "0px 0px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 266,
+   "w": 662,
+   "h": 23,
+   "text": "Enerblock Robot",
+   "font": "600 23px/23px \"Neue Corp\"",
+   "ls": "0.23px",
+   "color": "rgb(12, 11, 17)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 314,
+   "w": 662,
+   "h": 102,
+   "text": "Digital precision applied to industrial execution",
+   "font": "500 51.1111px/51.1111px \"Neue Corp\"",
+   "ls": "-0.511111px",
+   "color": "rgb(12, 11, 17)"
+  },
+  {
+   "tag": "p",
+   "x": 959,
+   "y": 561,
+   "w": 662,
+   "h": 115,
+   "text": "Precision cutting and machining that translate design into e",
+   "font": "500 23px/28.75px \"Neue Corp\"",
+   "ls": "-0.306667px",
+   "color": "rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 717,
+   "w": 307,
+   "h": 51,
+   "border": "1px 1px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "span",
+   "x": 976,
+   "y": 733,
+   "w": 224,
+   "h": 22,
+   "text": "Learn more",
+   "font": "600 19.1667px/19.1667px \"Neue Corp\"",
+   "ls": "0.191667px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 2.55556px"
+  },
+  {
+   "tag": "span",
+   "x": 976,
+   "y": 711,
+   "w": 93,
+   "h": 22,
+   "text": "Learn more",
+   "font": "600 19.1667px/19.1667px \"Neue Corp\"",
+   "ls": "0.191667px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 2.55556px"
+  },
+  {
+   "tag": "div",
+   "x": 1215,
+   "y": 718,
+   "w": 50,
+   "h": 49,
+   "border": "0px 0px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "svg",
+   "x": 1233,
+   "y": 735,
+   "w": 15,
+   "h": 15
+  },
+  {
+   "tag": "div",
+   "x": 1167,
+   "y": 718,
+   "w": 50,
+   "h": 49,
+   "bg": "rgb(255, 89, 73)",
+   "pad": "16.6111px"
+  },
+  {
+   "tag": "svg",
+   "x": 1183,
+   "y": 735,
+   "w": 16,
+   "h": 15
+  },
+  {
+   "tag": "div",
+   "x": 479,
+   "y": 240,
+   "w": 428,
+   "h": 553,
+   "border": "0px 0px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 506,
+   "y": 266,
+   "w": 402,
+   "h": 502,
+   "bg": "rgb(240, 239, 235)"
+  },
+  {
+   "tag": "picture",
+   "x": 506,
+   "y": 747,
+   "w": 402,
+   "h": 28
+  },
+  {
+   "tag": "img",
+   "x": 506,
+   "y": 266,
+   "w": 402,
+   "h": 502,
+   "media": "45a01694f8c0e4524c7e5f-1280x1920.jpg?w=1024&q=80&auto=format",
+   "fit": "cover"
+  },
+  {
+   "tag": "div",
+   "x": 0,
+   "y": 793,
+   "w": 1840,
+   "h": 554,
+   "bg": "rgb(240, 239, 235)",
+   "border": "1px 0px 0px rgb(159, 157, 160)",
+   "pos": "sticky top 228.222px"
+  }
+ ]
+}

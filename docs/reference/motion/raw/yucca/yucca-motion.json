@@ -1,0 +1,781 @@
+{
+  "url": "https://yucca.co.za/",
+  "finalUrl": "https://yucca.co.za/",
+  "title": "Innovative Packaging Solutions for Food & Produce | Yucca Packaging",
+  "capturedAt": "2026-12-11T10:30:29.021Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "yucca.mp4",
+    "seconds": 52.5,
+    "frames": 558
+  },
+  "phases": {
+    "load": [
+      0,
+      9.2
+    ],
+    "scroll": [
+      9.2,
+      33.7
+    ],
+    "hover": [
+      35.3,
+      48.9
+    ],
+    "menu": [
+      50.1,
+      52.5
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0.06,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.43,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 3.21,
+      "event": "window-load"
+    },
+    {
+      "t": 8.8,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 9.24,
+      "event": "scroll-started",
+      "pageHeight": 6745,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 15.32,
+      "event": "scroll-position",
+      "y": 1349
+    },
+    {
+      "t": 20.97,
+      "event": "scroll-position",
+      "y": 2699
+    },
+    {
+      "t": 26.28,
+      "event": "scroll-position",
+      "y": 4049
+    },
+    {
+      "t": 31.17,
+      "event": "scroll-position",
+      "y": 5399
+    },
+    {
+      "t": 33.65,
+      "event": "scroll-ended",
+      "y": 5845,
+      "pageHeight": 6745
+    },
+    {
+      "t": 35.29,
+      "event": "back-at-top"
+    },
+    {
+      "t": 35.76,
+      "event": "hover",
+      "target": "button: Shop all products"
+    },
+    {
+      "t": 37.19,
+      "event": "hover",
+      "target": "button: Card"
+    },
+    {
+      "t": 38.75,
+      "event": "hover",
+      "target": "button: Login Login"
+    },
+    {
+      "t": 40.63,
+      "event": "hover",
+      "target": "nav-link: Home"
+    },
+    {
+      "t": 42.13,
+      "event": "hover",
+      "target": "nav-link: Shop Shop"
+    },
+    {
+      "t": 44.1,
+      "event": "hover",
+      "target": "nav-link: Company Company"
+    },
+    {
+      "t": 46.04,
+      "event": "hover",
+      "target": "link: Tell me more"
+    },
+    {
+      "t": 47.68,
+      "event": "hover",
+      "target": "link: Tell me more"
+    },
+    {
+      "t": 50.13,
+      "event": "menu-click",
+      "label": ""
+    },
+    {
+      "t": 54.38,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 14,
+      "infinite": 1,
+      "easings": [
+        [
+          "cubic-bezier(0.22, 1, 0.36, 1)",
+          13
+        ],
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "800",
+          8
+        ],
+        [
+          "1000",
+          4
+        ],
+        [
+          "1200",
+          1
+        ],
+        [
+          "1600",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 800,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.media.image",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 800,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.media.image",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 800,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.media.image",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 800,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.media.image",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 800,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.media.image",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 800,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.media.image",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 800,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.media.image",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "opacity",
+          "duration": 800,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.media.image",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 1600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "img.media.image",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 1000,
+          "delay": 80,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "div.line-inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 1000,
+          "delay": 120,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "div.line-inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 1000,
+          "delay": 160,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "div.line-inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 1000,
+          "delay": 200,
+          "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "iterations": 1,
+          "target": "div.line-inner",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "pulse",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1200",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "pulse",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1200",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "pulse",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 78,
+    "splitTextHint": 255
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Shop all products",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Card",
+      "changed": {
+        "span(^1).transform": "none -> matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "Login Login",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "Home",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "Shop Shop",
+      "changed": {},
+      "transition": "transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "Company Company",
+      "changed": {},
+      "transition": "transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "cursor": "pointer"
+    },
+    {
+      "n": 7,
+      "kind": "link",
+      "text": "Tell me more",
+      "changed": {
+        "div(^1).background": "rgba(255, 255, 255, 0.25) -> rgb(255, 253, 245)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 8,
+      "kind": "link",
+      "text": "Tell me more",
+      "changed": {
+        "div(^1).background": "rgba(255, 255, 255, 0.25) -> rgb(255, 253, 245)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": {
+    "label": "",
+    "animations": {
+      "count": 1,
+      "infinite": 1,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1200",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "pulse",
+          "duration": 1200,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img",
+          "properties": [
+            "transform",
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.5, 1, 0.89, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.49, 0.78, 0.46, 1.34)",
+          2
+        ],
+        [
+          "cubic-bezier(0.795, -0.035, 0, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.22, 1, 0.36, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.3, 0, 0.3, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.25, 1, 0.5, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.16, 1, 0.3, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          184
+        ],
+        [
+          "linear",
+          1
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".4s",
+          50
+        ],
+        [
+          ".6s",
+          47
+        ],
+        [
+          "1s",
+          28
+        ],
+        [
+          ".8s",
+          27
+        ],
+        [
+          ".5s",
+          26
+        ],
+        [
+          ".7s",
+          8
+        ],
+        [
+          ".3s",
+          7
+        ],
+        [
+          ".2s",
+          6
+        ],
+        [
+          ".1s",
+          6
+        ],
+        [
+          "1.2s",
+          4
+        ]
+      ],
+      "animationDurations": [
+        [
+          "1s",
+          5
+        ],
+        [
+          "1.2s",
+          2
+        ],
+        [
+          "2.5s",
+          2
+        ],
+        [
+          "1000ms",
+          1
+        ],
+        [
+          "2000ms",
+          1
+        ],
+        [
+          "2s",
+          1
+        ],
+        [
+          ".01ms",
+          1
+        ]
+      ],
+      "keyframes": [
+        "spin",
+        "blink",
+        "swiper-preloader-spin",
+        "pulse",
+        "spinner-spin",
+        "overlay-spin"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--ease": "cubic-bezier(0.22, 1, 0.36, 1)"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "power3.out",
+          28
+        ],
+        [
+          "power3.inOut",
+          12
+        ],
+        [
+          "power2.inOut",
+          9
+        ],
+        [
+          "none",
+          4
+        ],
+        [
+          "Power3.easeOut",
+          2
+        ],
+        [
+          "power1.inOut",
+          1
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "1.2",
+          13
+        ],
+        [
+          ".8",
+          10
+        ],
+        [
+          "1.6",
+          10
+        ],
+        [
+          ".4",
+          6
+        ],
+        [
+          "1.1",
+          4
+        ],
+        [
+          "1",
+          3
+        ],
+        [
+          ".6",
+          3
+        ],
+        [
+          "1.4",
+          3
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          ".1",
+          2
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          "3",
+          1
+        ]
+      ],
+      "staggers": [
+        [
+          ".08",
+          4
+        ],
+        [
+          ".05",
+          4
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          ".04",
+          2
+        ],
+        [
+          ".06",
+          1
+        ],
+        [
+          ".1",
+          1
+        ],
+        [
+          ".2",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "gsap",
+        "lenis",
+        "barba",
+        "splitText"
+      ]
+    }
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "title": "WOOD FIX – Joint-Hold Wood Adhesive | Carpenter’s Strong Adhesive",
+  "description": "WOOD FIX is a joint-hold wood adhesive specially developed for carpenters, interior professionals, furniture manufacturers, and plywood fabricators. Made for Kerala workshops and trusted for strong bonding.",
+  "generator": null,
+  "themeColor": "#9E2B1E",
+  "lang": "en",
+  "htmlClass": "scroll-smooth",
+  "body": {
+    "background": "rgb(250, 247, 244)",
+    "color": "rgb(30, 12, 8)",
+    "family": "Barlow, ui-sans-serif, system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Barlow",
+      5275
+    ],
+    [
+      "Barlow Condensed",
+      663
+    ]
+  ],
+  "loadedFontFaces": [
+    "Barlow 400 normal",
+    "Barlow 500 normal",
+    "Barlow 600 normal",
+    "Barlow 700 normal",
+    "Barlow 800 normal",
+    "Barlow Condensed 600 normal",
+    "Barlow Condensed 700 normal",
+    "Barlow Condensed 800 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "CARPENTER’S STRONG ADHESIVE. STICK STRONG LAST LONG",
+        "family": "Barlow Condensed",
+        "weight": "800",
+        "size": "72px",
+        "lineHeight": "72px",
+        "letterSpacing": "-1.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "JOINT-HOLD WOOD ADHESIVE.",
+        "family": "Barlow Condensed",
+        "weight": "800",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      },
+      {
+        "text": "MADE FOR PROFESSIONAL FURNITURE AND INTERIOR APPLICATIONS.",
+        "family": "Barlow Condensed",
+        "weight": "800",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      },
+      {
+        "text": "PERFORMANCE TRUSTED IN WORKSHOP WORK.",
+        "family": "Barlow Condensed",
+        "weight": "800",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      },
+      {
+        "text": "FIVE STEPS TO A JOINT THAT HOLDS.",
+        "family": "Barlow Condensed",
+        "weight": "800",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(250, 247, 244)"
+      },
+      {
+        "text": "PERFORMANCE THAT HOLDS THROUGH DAILY WORKSHOP WORK.",
+        "family": "Barlow Condensed",
+        "weight": "800",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      },
+      {
+        "text": "SEND YOUR ORDER. WE CALL YOU BACK.",
+        "family": "Barlow Condensed",
+        "weight": "800",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "FAST SETTING",
+        "family": "Barlow Condensed",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      },
+      {
+        "text": "EXTRA STRONG BOND",
+        "family": "Barlow Condensed",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      },
+      {
+        "text": "SMOOTH APPLICATION",
+        "family": "Barlow Condensed",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      },
+      {
+        "text": "LONG LASTING HOLD",
+        "family": "Barlow Condensed",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(30, 12, 8)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "WOOD FIX is a joint-hold wood adhesive specially developed for carpenters, interior profes",
+        "family": "Barlow",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(30, 12, 8, 0.7)"
+      },
+      {
+        "text": "Joint-hold wood adhesive · Made in Kerala · Available in 25g & 50g",
+        "family": "Barlow",
+        "weight": "500",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(107, 107, 107)"
+      },
+      {
+        "text": "WOOD FIX is specially developed for carpenters, interior professionals, furniture manufact",
+        "family": "Barlow",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "29.25px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(30, 12, 8, 0.7)"
+      },
+      {
+        "text": "Quick pick-up for small jobs and touch-ups.",
+        "family": "Barlow",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(30, 12, 8, 0.6)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Product",
+        "family": "Barlow",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(30, 12, 8, 0.8)"
+      },
+      {
+        "text": "Works On",
+        "family": "Barlow",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(30, 12, 8, 0.8)"
+      },
+      {
+        "text": "How to Use",
+        "family": "Barlow",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(30, 12, 8, 0.8)"
+      },
+      {
+        "text": "Why Stock It",
+        "family": "Barlow",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "22.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(30, 12, 8, 0.8)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Place stock order",
+        "family": "Barlow",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 247, 244)"
+      },
+      {
+        "text": "Place a stock order",
+        "family": "Barlow",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 247, 244)"
+      },
+      {
+        "text": "Add to your order",
+        "family": "Barlow",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(250, 247, 244)"
+      },
+      {
+        "text": "Send order on WhatsApp",
+        "family": "Barlow",
+        "weight": "800",
+        "size": "18px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgba(30, 12, 8, 0.7)",
+      1495
+    ],
+    [
+      "rgb(30, 12, 8)",
+      1373
+    ],
+    [
+      "rgba(30, 12, 8, 0.65)",
+      769
+    ],
+    [
+      "rgb(250, 247, 244)",
+      408
+    ],
+    [
+      "rgb(158, 43, 30)",
+      344
+    ],
+    [
+      "rgba(250, 247, 244, 0.6)",
+      286
+    ],
+    [
+      "rgba(30, 12, 8, 0.6)",
+      257
+    ],
+    [
+      "rgba(250, 247, 244, 0.5)",
+      248
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(30, 12, 8)",
+      1867
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1366
+    ],
+    [
+      "rgb(241, 233, 224)",
+      789
+    ],
+    [
+      "rgba(250, 247, 244, 0.9)",
+      117
+    ],
+    [
+      "rgb(37, 211, 102)",
+      35
+    ],
+    [
+      "rgb(158, 43, 30)",
+      30
+    ],
+    [
+      "rgb(250, 247, 244)",
+      18
+    ],
+    [
+      "rgb(238, 138, 68)",
+      11
+    ],
+    [
+      "rgba(158, 43, 30, 0.1)",
+      10
+    ],
+    [
+      "rgba(250, 247, 244, 0.95)",
+      5
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H1: CARPENTER’S STRONG ADHESIVE. STICK STRONG LAST LONG",
+    "H2: JOINT-HOLD WOOD ADHESIVE.",
+    "H2: MADE FOR PROFESSIONAL FURNITURE AND INTERIOR APPLICATIONS.",
+    "H2: PERFORMANCE TRUSTED IN WORKSHOP WORK.",
+    "H2: FIVE STEPS TO A JOINT THAT HOLDS.",
+    "H2: PERFORMANCE THAT HOLDS THROUGH DAILY WORKSHOP WORK.",
+    "H2: SEND YOUR ORDER. WE CALL YOU BACK.",
+    "H2: GOOD TO KNOW"
+  ],
+  "navLabels": [
+    "Product",
+    "Works On",
+    "How to Use",
+    "Why Stock It",
+    "FAQ",
+    "Call",
+    "WhatsApp",
+    "Place stock order"
+  ],
+  "ctaLabels": [
+    "Place stock order",
+    "Place a stock order",
+    "Add to your order",
+    "−",
+    "+",
+    "Send order on WhatsApp"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 23,
+    "images": 6
+  },
+  "url": "https://www.woodfix.in/",
+  "finalUrl": "https://www.woodfix.in/",
+  "capturedAt": "2026-12-11T09:20:13.437Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 6957,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    757,
+    1514,
+    2271,
+    3029,
+    3786,
+    4543,
+    5300,
+    6057
+  ],
+  "fontFiles": [
+    "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s51os.woff2",
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B46r2z3bWuQ.woff2",
+    "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3_-gs51os.woff2",
+    "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3q-0s51os.woff2",
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B4873z3bWuQ.woff2",
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ.woff2",
+    "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_DMs5.woff2",
+    "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E30-8s51os.woff2"
+  ]
+}

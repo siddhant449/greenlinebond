@@ -1,0 +1,487 @@
+{
+  "title": "Burner | Simple, Secure Crypto Hardware Wallet",
+  "description": "Burner is an affordable, credit card-sized NFC hardware wallet for storing, spending, and gifting crypto without the complexity. Just tap and use.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "vfRNea_variable NPjxna_variable CCc-Za_variable",
+  "body": {
+    "background": "rgb(252, 252, 252)",
+    "color": "rgb(20, 18, 19)",
+    "family": "fraktionSans, \"fraktionSans Fallback\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "fraktionSans",
+      6066
+    ],
+    [
+      "editorialNew",
+      1371
+    ],
+    [
+      "fraktionMono",
+      35
+    ]
+  ],
+  "loadedFontFaces": [
+    "fraktionSans 400 normal",
+    "fraktionSans 700 normal",
+    "fraktionMono 400 normal",
+    "editorialNew 200 normal",
+    "editorialNew 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Solana’s Simplest Hardware Wallet.",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "Burner Bitcoin: Tap in. Stack up.",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "Ethereum Everywhere",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 18, 19)"
+      },
+      {
+        "text": "Burner Terminal",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 18, 19)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Your bag is empty",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "24px",
+        "lineHeight": "28.8px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "The easiest way to gift crypto. Tap it, load it, gift it.",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 18, 19)"
+      },
+      {
+        "text": "Burner Bitcoin",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "Burner Ethereum",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "Burner Solana",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "Hardly a hardware wallet.",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "90px",
+        "lineHeight": "108px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 18, 19)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Before Burner",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "After Burner",
+        "family": "editorialNew",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "43.2px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Burner, the simplest way to secure and gift crypto, now available for Solana.",
+        "family": "fraktionSans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "Burner, the simplest way to secure and gift crypto, now available for Bitcoin.",
+        "family": "fraktionSans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "Burner, the simplest way to secure and gift crypto, now available for Ethereum.",
+        "family": "fraktionSans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 18, 19)"
+      },
+      {
+        "text": "Accept stablecoins with just a tap using Terminal.",
+        "family": "fraktionSans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "26.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 18, 19)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "BITCOIN",
+        "family": "fraktionMono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "23.1px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "ETHEREUM",
+        "family": "fraktionMono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "23.1px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "SOLANA",
+        "family": "fraktionMono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "23.1px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "TERMINAL",
+        "family": "fraktionMono",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "23.1px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      }
+    ],
+    "button": [
+      {
+        "text": "BAG 0",
+        "family": "fraktionSans",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      },
+      {
+        "text": "Start Shopping",
+        "family": "editorialNew",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "60px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 18, 19)"
+      },
+      {
+        "text": "Buy Burner Solana",
+        "family": "fraktionSans",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "52px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 18, 19)"
+      },
+      {
+        "text": "Buy on Prime",
+        "family": "fraktionSans",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "52px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 252)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(20, 18, 19)",
+      5894
+    ],
+    [
+      "rgb(252, 252, 252)",
+      1554
+    ],
+    [
+      "rgb(92, 88, 89)",
+      24
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(20, 18, 19)",
+      3719
+    ],
+    [
+      "rgb(0, 0, 0)",
+      3202
+    ],
+    [
+      "rgb(236, 231, 225)",
+      1296
+    ],
+    [
+      "rgb(220, 224, 190)",
+      1296
+    ],
+    [
+      "rgb(53, 53, 66)",
+      979
+    ],
+    [
+      "rgb(105, 154, 198)",
+      305
+    ],
+    [
+      "rgb(252, 252, 252)",
+      124
+    ],
+    [
+      "rgb(6, 120, 255)",
+      33
+    ],
+    [
+      "rgb(232, 232, 232)",
+      9
+    ],
+    [
+      "rgb(193, 224, 3)",
+      4
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --trueBlack": "#000",
+    ":root --black": "#141213",
+    ":root --black10": "#e5e5e5",
+    ":root --black5": "#f0f0f0",
+    ":root --grey": "#626262",
+    ":root --white": "#fcfcfc",
+    ":root --white20": "#fcfcfc33",
+    ":root --border": "#e0e0e0",
+    ":root --orange": "#ff9436",
+    ":root --orange20": "#ff943633",
+    ":root --green": "#75ab00",
+    ":root --movementUp": "#30b102",
+    ":root --green20": "#75ab0033",
+    ":root --blackGrey": "#5c5859",
+    ":root --whiteBorder": "#e0e0e0",
+    ":root --blackBorder": "#312c2e"
+  },
+  "headings": [
+    "H2: Your bag is empty",
+    "H1: Solana’s Simplest Hardware Wallet.",
+    "H1: Burner Bitcoin: Tap in. Stack up.",
+    "H1: Ethereum Everywhere",
+    "H1: Burner Terminal",
+    "H2: The easiest way to gift crypto. Tap it, load it, gift it.",
+    "H2: Burner Bitcoin",
+    "H2: Burner Ethereum",
+    "H2: Burner Solana",
+    "H2: Hardly a hardware wallet.",
+    "H2: Load. Gift. That's it.",
+    "H2: Ok, it's not a fair comparison.",
+    "H2: Start Gifting Like A Pro"
+  ],
+  "navLabels": [
+    "BITCOIN",
+    "ETHEREUM",
+    "SOLANA",
+    "TERMINAL",
+    "CUSTOM",
+    "Start Shopping",
+    "HOME",
+    "BURNER ETHEREUM",
+    "BURNER BITCOIN",
+    "BURNER SOLANA",
+    "USD II",
+    "MEDIA KIT",
+    "TOS",
+    "PRIVACY POLICY",
+    "CONTACT",
+    "BLOG"
+  ],
+  "ctaLabels": [
+    "BAG 0",
+    "Start Shopping",
+    "Buy Burner Solana",
+    "Buy on Prime",
+    "Buy Burner Bitcoin",
+    "Buy Burner Ethereum",
+    "Meet Terminal",
+    "Explore USD II",
+    "Shop Burner",
+    "Shop Burner Bitcoin",
+    "Shop Burner Solana",
+    "Shop Burner Ethereum"
+  ],
+  "tech": {
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 3,
+    "svgs": 12,
+    "images": 11
+  },
+  "url": "https://burner.pro/",
+  "finalUrl": "https://www.burner.pro/",
+  "capturedAt": "2026-12-11T09:48:09.531Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 6857,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1191,
+    2383,
+    3574,
+    4766,
+    5957
+  ],
+  "fontFiles": [
+    "https://www.burner.pro/_next/static/immutable/media/subset_PPEditorialNew_Regular-s.p.0wewy_pm2j1kc.woff2",
+    "https://www.burner.pro/_next/static/immutable/media/subset_PPFraktionSans_Bold-s.p.1fdojpu91x0ab.woff2",
+    "https://www.burner.pro/_next/static/immutable/media/subset_PPFraktionMono_Bold-s.p.2ii1h9bco8mnv.woff2",
+    "https://www.burner.pro/_next/static/immutable/media/subset_PPFraktionSans_Regular-s.p.3r0uc_6eyypr2.woff2",
+    "https://www.burner.pro/_next/static/immutable/media/subset_PPEditorialNew_Ultralight-s.p.04dpks6w4sit-.woff2",
+    "https://www.burner.pro/_next/static/immutable/media/subset_PPFraktionMono_Regular-s.p.2-lt5jb3h7tf-.woff2"
+  ]
+}

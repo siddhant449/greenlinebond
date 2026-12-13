@@ -1,0 +1,394 @@
+{
+  "title": "YOIN — Afterglow",
+  "description": null,
+  "generator": null,
+  "themeColor": null,
+  "lang": "ja",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(18, 18, 18)",
+    "color": "rgb(234, 232, 230)",
+    "family": "Outfit, \"Avenir Next\", \"Hiragino Sans\", \"Noto Sans JP\", system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Outfit",
+      2623
+    ],
+    [
+      "Cormorant Garamond",
+      239
+    ]
+  ],
+  "loadedFontFaces": [
+    "Cormorant Garamond 300 italic",
+    "Cormorant Garamond 300 normal",
+    "Cormorant Garamond 400 normal",
+    "Noto Serif JP 300 normal",
+    "Noto Serif JP 400 normal",
+    "Outfit 200 normal",
+    "Outfit 300 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "YOIN",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "115.2px",
+        "lineHeight": "109.44px",
+        "letterSpacing": "5.76px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "香りは、消えゆく直前の記憶の輪郭である。",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "35.2px",
+        "lineHeight": "56.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "italic",
+        "color": "rgb(234, 232, 230)"
+      },
+      {
+        "text": "Collection",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "72px",
+        "lineHeight": "133.2px",
+        "letterSpacing": "3.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      },
+      {
+        "text": "静かにのせ、溶けていく余韻を待つ。",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "35.2px",
+        "lineHeight": "56.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "italic",
+        "color": "rgb(234, 232, 230)"
+      },
+      {
+        "text": "THE ART OF SLOW CRAFTING",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "72px",
+        "lineHeight": "133.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      },
+      {
+        "text": "Journal",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "72px",
+        "lineHeight": "133.2px",
+        "letterSpacing": "3.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      },
+      {
+        "text": "Notes — Olfactory Architecture",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "72px",
+        "lineHeight": "133.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "白檀と霧 Sandalwood & Fog",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "21.6px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      },
+      {
+        "text": "雨上がりの庭 After the Rain",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "21.6px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      },
+      {
+        "text": "燃え尽きた紙 Burnt Paper",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "21.6px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      },
+      {
+        "text": "夜の砂 Midnight Sand",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "21.6px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Fragrance is the outline of a memory, one instant before it fades.",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "28.8px",
+        "lineHeight": "40.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "italic",
+        "color": "rgb(197, 195, 192)"
+      },
+      {
+        "text": "私たちが目指すのは、言葉にならない余韻の表現。香りは、空間や時間を超えて、心の中に残る記憶の輪郭をそっとなぞる。それは、消え去る一瞬前にだけ放たれる、静かな光のような存在です。",
+        "family": "Outfit",
+        "weight": "300",
+        "size": "15px",
+        "lineHeight": "28.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(197, 195, 192)"
+      },
+      {
+        "text": "We seek to capture the wordless afterglow of moments. Fragrance traces the outline of memo",
+        "family": "Outfit",
+        "weight": "200",
+        "size": "14px",
+        "lineHeight": "26.6px",
+        "letterSpacing": "0.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(142, 140, 137)"
+      },
+      {
+        "text": "白檀の温かみと朝露の静けさ。霧が立ち込める森の中で,静かに香り立つ神秘的な気配。",
+        "family": "Outfit",
+        "weight": "300",
+        "size": "13.5px",
+        "lineHeight": "22.95px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(197, 195, 192)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "YOIN 余 韻",
+        "family": "Cormorant Garamond",
+        "weight": "300",
+        "size": "24px",
+        "lineHeight": "24px",
+        "letterSpacing": "3.6px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(234, 232, 230)"
+      },
+      {
+        "text": "PHILOSOPHY",
+        "family": "Outfit",
+        "weight": "200",
+        "size": "11px",
+        "lineHeight": "20.35px",
+        "letterSpacing": "2.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(197, 195, 192)"
+      },
+      {
+        "text": "COLLECTION",
+        "family": "Outfit",
+        "weight": "200",
+        "size": "11px",
+        "lineHeight": "20.35px",
+        "letterSpacing": "2.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(197, 195, 192)"
+      },
+      {
+        "text": "RITUALS",
+        "family": "Outfit",
+        "weight": "200",
+        "size": "11px",
+        "lineHeight": "20.35px",
+        "letterSpacing": "2.2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(197, 195, 192)"
+      }
+    ],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(142, 140, 137)",
+      1662
+    ],
+    [
+      "rgb(197, 195, 192)",
+      754
+    ],
+    [
+      "rgb(234, 232, 230)",
+      382
+    ],
+    [
+      "rgb(184, 141, 92)",
+      64
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(26, 26, 26)",
+      2544
+    ],
+    [
+      "rgb(12, 12, 12)",
+      192
+    ],
+    [
+      "color(srgb 0.0705882 0.0705882 0.0705882 / 0.92)",
+      115
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --bg": "#121212",
+    ":root --bg-2": "#1a1a1a",
+    ":root --bg-3": "#242424",
+    ":root --fg": "#eae8e6",
+    ":root --fg-2": "#c5c3c0",
+    ":root --fg-3": "#8e8c89",
+    ":root --border": "rgba(234, 232, 230, 0.1)",
+    ":root --accent": "#b88d5c"
+  },
+  "headings": [
+    "H1: YOIN",
+    "H2: 香りは、消えゆく直前の記憶の輪郭である。",
+    "H2: Collection",
+    "H2: 静かにのせ、溶けていく余韻を待つ。",
+    "H2: THE ART OF SLOW CRAFTING",
+    "H2: Journal",
+    "H2: Notes — Olfactory Architecture",
+    "H2: Contact"
+  ],
+  "navLabels": [
+    "YOIN 余 韻",
+    "PHILOSOPHY",
+    "COLLECTION",
+    "RITUALS",
+    "CRAFT",
+    "JOURNAL",
+    "CONTACT"
+  ],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 0,
+    "images": 10
+  },
+  "url": "https://yoin-fragrance.netlify.app/",
+  "finalUrl": "https://yoin-fragrance.netlify.app/",
+  "capturedAt": "2026-12-11T09:32:25.352Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8825,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    793,
+    1585,
+    2378,
+    3170,
+    3963,
+    4755,
+    5548,
+    6340,
+    7133,
+    7925
+  ],
+  "fontFiles": [
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.98.woff2",
+    "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.108.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.109.woff2",
+    "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5rDD-iNM8.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.119.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.102.woff2",
+    "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.112.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.69.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.110.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.62.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.91.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.95.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.86.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.101.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.92.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.88.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.111.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.117.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.104.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.81.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.116.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.106.woff2",
+    "https://fonts.gstatic.com/s/notoserifjp/v34/xn7mYHs72GKoTvER4Gn3b5eMXNvMckQlPa61uNKcCqOfbtLXoH3502Rk.65.woff2"
+  ]
+}

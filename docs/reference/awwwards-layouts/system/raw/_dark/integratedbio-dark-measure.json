@@ -1,0 +1,10 @@
+{
+ "url": "https://integratedbiosciences.com/",
+ "name": "integratedbio",
+ "viewport": {
+  "W": 1840,
+  "H": 1000
+ },
+ "dark": true,
+ "error": "Error: page.screenshot: Target page, context or browser has been closed"
+}

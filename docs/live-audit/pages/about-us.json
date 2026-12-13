@@ -1,0 +1,326 @@
+{
+  "url": "https://greenlinebond.com/about-us/",
+  "title": "About Us – Greenline Bond",
+  "metaDescription": null,
+  "ogImage": null,
+  "sections": [
+    {
+      "id": null,
+      "background": "rgb(31, 82, 51)",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "About Us"
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(201, 178, 125)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Our Story"
+        },
+        {
+          "tag": "h2",
+          "text": "Banaye Har Jod Majboot"
+        },
+        {
+          "tag": "div",
+          "text": "In the beginning, we embarked on a humble journey in handcrafting, evolving into diverse ventures encompassing plywood, veneer, laminate, and decorative solutions. Today, our unwavering commitment to industry stakeholders has led us to introduce Greenline Bond—an innovative addition to our legacy, ensuring unparalleled strength and endurance for generations to come."
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/08/Our-Story-bg.jpg",
+          "alt": "",
+          "width": 750,
+          "height": 906
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(204, 182, 132)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Our Story"
+        },
+        {
+          "tag": "h2",
+          "text": "Banaye Har Jod Majboot"
+        },
+        {
+          "tag": "div",
+          "text": "In the beginning, we embarked on a humble journey in handcrafting, evolving into diverse ventures encompassing plywood, veneer, laminate, and decorative solutions. Today, our unwavering commitment to industry stakeholders has led us to introduce Greenline Bond—an innovative addition to our legacy, ensuring unparalleled strength and endurance for generations to come."
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(242, 243, 245)",
+      "blocks": [
+        {
+          "tag": "div",
+          "text": "EXPLORE THE FEATURES"
+        },
+        {
+          "tag": "h2",
+          "text": "ABOUT US"
+        },
+        {
+          "tag": "div",
+          "text": "Renowned as the esteemed manufacturer of Greenline Bond, we stand at the forefront of adhesive innovation, dedicated to transforming furniture bonding and crafting. Our unyielding commitment to unmatched reliability and superior quality fuels our relentless pursuit of engineering products that redefine industry benchmarks. This dedication ensures that every product from Greenline Bond is expertly engineered to exceed all expectations, delivering unparalleled performance and enduring strength to stand the test of time."
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/08/Geenline-bond-about-us.jpg",
+          "alt": "",
+          "width": 628,
+          "height": 421
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(255, 248, 235)",
+      "blocks": [
+        {
+          "tag": "h3",
+          "text": "Vision"
+        },
+        {
+          "tag": "div",
+          "text": "At Greenline Bond, our vision is to be the forefront leader in adhesive technology, empowering industries with superior bond solutions. We strive to exceed customer expectations, empowering our partners with unrivalled reliability, and providing them with the tools they need to succeed."
+        },
+        {
+          "tag": "h3",
+          "text": "Mission"
+        },
+        {
+          "tag": "div",
+          "text": "Our unwavering mission is to craft and supply meticulously engineered adhesives that consistently surpass industry benchmarks, setting a new gold standard for reliability and performance. With resolute determination, we are poised to expand our presence across Gujarat, Rajasthan, Maharashtra, and Madhya Pradesh by 2025-26, ensuring our cutting-edge adhesive solutions reach and benefit a wider audience, solidifying our legacy as the pinnacle of strength and durability in the industry."
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/08/Vision.png",
+          "alt": "",
+          "width": 99,
+          "height": 99
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/08/Mission.png",
+          "alt": "",
+          "width": 99,
+          "height": 99
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "With industry-leading"
+        },
+        {
+          "tag": "div",
+          "text": "production capacity of 51 tons per day in our 7000 sqft plant, Greenline Bond stands ready to meet the demands of our valued stakeholders. As we anticipate your positive response, we’re keen to expand our presence to serve you in various cities, ensuring superior access to our renowned adhesive solutions."
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": [
+        "https://youtu.be/xnmbUKcU4qk"
+      ]
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Market presence"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2021/08/footer-img.png",
+          "alt": "",
+          "width": 780,
+          "height": 444
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    }
+  ],
+  "forms": [],
+  "header": [
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    },
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    }
+  ],
+  "footer": {
+    "id": "footer",
+    "background": "rgba(0, 0, 0, 0)",
+    "blocks": [
+      {
+        "tag": "div",
+        "text": "Unleash the power of enduring strength with Greenline Bond by your side - let's create lasting bonds and strong connections together."
+      },
+      {
+        "tag": "a",
+        "text": "Facebook-square",
+        "href": "https://www.facebook.com/profile.php?id=61559093140269"
+      },
+      {
+        "tag": "a",
+        "text": "Instagram",
+        "href": "https://www.instagram.com/greenlinebond/"
+      },
+      {
+        "tag": "h3",
+        "text": "Quick Links"
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "https://greenlinebond.com/"
+      },
+      {
+        "tag": "a",
+        "text": "About Us",
+        "href": "https://greenlinebond.com/about-us/"
+      },
+      {
+        "tag": "a",
+        "text": "Products",
+        "href": "https://greenlinebond.com/products/"
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "https://greenlinebond.com/contact-us/"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Address"
+      },
+      {
+        "tag": "b",
+        "text": "Ruhi Resins and Adhesives"
+      },
+      {
+        "tag": "span",
+        "text": "18, Subhlaxmi Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "Opposite Gopinath Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "NH. Road 8, Besides Sukhram Estate, Rakhial, Ahmedabad"
+      },
+      {
+        "tag": "a",
+        "text": "+91 95125 33333",
+        "href": "tel:919512533333"
+      },
+      {
+        "tag": "a",
+        "text": "info@greenlinedecor.com",
+        "href": "mailto:info@greenlinedecor.com"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Locations​"
+      },
+      {
+        "tag": "div",
+        "text": "© 2025 Greenline Bond"
+      },
+      {
+        "tag": "div",
+        "text": "Developed & Manage By :"
+      },
+      {
+        "tag": "a",
+        "text": "Astriver",
+        "href": "http://www.astriver.com/"
+      }
+    ],
+    "images": [
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/Greenline-Bond-logo-White.jpg",
+        "alt": "",
+        "width": 225,
+        "height": 110
+      },
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/footer-img.png",
+        "alt": "",
+        "width": 800,
+        "height": 455
+      }
+    ],
+    "backgroundImages": [],
+    "videos": []
+  },
+  "status": 200
+}

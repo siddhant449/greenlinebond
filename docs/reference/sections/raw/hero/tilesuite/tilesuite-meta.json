@@ -1,0 +1,419 @@
+{
+  "title": "Tilesuite - Tiles that bring your home to life | Tilesuite by PCF",
+  "description": "All-round carefree package for the completion of your building project.  In addition to sales, we also offer tiling, screed work, interior plastering and façade construction.",
+  "generator": "WordPress 7.2",
+  "themeColor": null,
+  "lang": "en-US",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(255, 254, 252)",
+    "color": "rgba(13, 12, 9, 0.6)",
+    "family": "Hendriz, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Hendriz",
+      4427
+    ],
+    [
+      "Arial",
+      45
+    ]
+  ],
+  "loadedFontFaces": [
+    "Hendriz 400 normal",
+    "Hendriz 500 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Tiles that elevate your living space",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "43.2px",
+        "lineHeight": "51.84px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 254, 252)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Products",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "43.2px",
+        "lineHeight": "51.84px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Projects",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "43.2px",
+        "lineHeight": "51.84px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Floor tiles",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "20.16px",
+        "lineHeight": "26.208px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "XXL tiles",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "20.16px",
+        "lineHeight": "26.208px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Bathroom tiles",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "20.16px",
+        "lineHeight": "26.208px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Outdoor",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "20.16px",
+        "lineHeight": "26.208px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "In our showroom, we show a wide selection of tiles and a variety of inspiring designs and ",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "43.2px",
+        "lineHeight": "56.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Our goal is to offer a comprehensive service for every budget that completely fulfills you",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "43.2px",
+        "lineHeight": "56.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Thanks to our 3D visualizations for bathroom design, individual concepts are created that ",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "43.2px",
+        "lineHeight": "56.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Tilesuite by PCF offers an all-in-one service for the completion of your construction proj",
+        "family": "Hendriz",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "29px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(13, 12, 9, 0.6)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "About us",
+        "family": "Hendriz",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Products",
+        "family": "Hendriz",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Service",
+        "family": "Hendriz",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Projects",
+        "family": "Hendriz",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Contact Contact",
+        "family": "Hendriz",
+        "weight": "500",
+        "size": "17.28px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 254, 252)"
+      },
+      {
+        "text": "Learn more Learn more",
+        "family": "Hendriz",
+        "weight": "500",
+        "size": "17.28px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "All projects All projects",
+        "family": "Hendriz",
+        "weight": "500",
+        "size": "17.28px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 12, 9)"
+      },
+      {
+        "text": "Contact us Contact us",
+        "family": "Hendriz",
+        "weight": "500",
+        "size": "17.28px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 254, 252)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(13, 12, 9)",
+      1829
+    ],
+    [
+      "rgba(13, 12, 9, 0.6)",
+      1552
+    ],
+    [
+      "rgb(34, 34, 34)",
+      924
+    ],
+    [
+      "rgb(255, 254, 252)",
+      154
+    ],
+    [
+      "rgb(0, 128, 0)",
+      13
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 254, 252)",
+      10354
+    ],
+    [
+      "rgb(247, 241, 232)",
+      2278
+    ],
+    [
+      "rgb(199, 105, 176)",
+      2
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --cmplz_banner_background_color": "#ffffff",
+    ":root --cmplz_banner_border_color": "#f2f2f2",
+    ":root --cmplz_text_color": "#222222",
+    ":root --cmplz_hyperlink_color": "#1E73BE",
+    ":root --cmplz_button_accept_background_color": "#1E73BE",
+    ":root --cmplz_button_accept_border_color": "#1E73BE",
+    ":root --cmplz_button_accept_text_color": "#ffffff",
+    ":root --cmplz_button_deny_background_color": "#f9f9f9",
+    ":root --cmplz_button_deny_border_color": "#f2f2f2",
+    ":root --cmplz_button_deny_text_color": "#222222",
+    ":root --cmplz_button_settings_background_color": "#f9f9f9",
+    ":root --cmplz_button_settings_border_color": "#f2f2f2",
+    ":root --cmplz_button_settings_text_color": "#333333",
+    ":root --cmplz_slider_active_color": "#1e73be",
+    ":root --cmplz_slider_inactive_color": "#F56E28",
+    ":root --cmplz_slider_bullet_color": "#ffffff",
+    ":root --wp--preset--color--black": "#000000",
+    ":root --wp--preset--color--cyan-bluish-gray": "#abb8c3",
+    ":root --wp--preset--color--white": "#ffffff",
+    ":root --wp--preset--color--pale-pink": "#f78da7",
+    ":root --wp--preset--color--vivid-red": "#cf2e2e",
+    ":root --wp--preset--color--luminous-vivid-orange": "#ff6900",
+    ":root --wp--preset--color--luminous-vivid-amber": "#fcb900",
+    ":root --wp--preset--color--light-green-cyan": "#7bdcb5",
+    ":root --wp--preset--color--vivid-green-cyan": "#00d084",
+    ":root --wp--preset--color--pale-cyan-blue": "#8ed1fc",
+    ":root --wp--preset--color--vivid-cyan-blue": "#0693e3",
+    ":root --wp--preset--color--vivid-purple": "#9b51e0",
+    ":root --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+    ":root --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+    ":root --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+    ":root --wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+    ":root --wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+    ":root --wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%",
+    ":root --wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 10",
+    ":root --wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) ",
+    ":root --wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+    ":root --wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+    ":root --wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+    ":root --wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+    ":root --wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+    ":root --wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+    ":root --wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)"
+  },
+  "headings": [
+    "H1: Tiles that elevate your living space",
+    "H2: Products",
+    "H2: Projects"
+  ],
+  "navLabels": [
+    "About us",
+    "Products",
+    "Service",
+    "Projects",
+    "DE",
+    "FR",
+    "EN",
+    "Contact Contact",
+    "Home",
+    "Contact us"
+  ],
+  "ctaLabels": [
+    "Contact Contact",
+    "Learn more Learn more",
+    "All projects All projects",
+    "Contact us Contact us",
+    "Facebook Facebook",
+    "Instagram Instagram"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": true,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 27,
+    "images": 19
+  },
+  "url": "https://www.tilesuite.lu/en/",
+  "finalUrl": "https://www.tilesuite.lu/en/",
+  "capturedAt": "2026-12-11T09:51:58.620Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7042,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    439,
+    877,
+    1316,
+    1755,
+    2194,
+    2632,
+    3071,
+    3510,
+    3948,
+    4387,
+    4826,
+    5265,
+    5703,
+    6142
+  ],
+  "fontFiles": [
+    "https://www.tilesuite.lu/wp-content/themes/fstheme/assets/fonts/Hendriz-Medium.woff",
+    "https://www.tilesuite.lu/wp-content/themes/fstheme/assets/fonts/Hendriz-Regular.woff2"
+  ]
+}

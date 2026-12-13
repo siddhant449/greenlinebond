@@ -1,0 +1,229 @@
+{
+  "title": "Soudal | Building The Future",
+  "description": null,
+  "generator": null,
+  "themeColor": "#FFFFFF",
+  "lang": "en",
+  "htmlClass": " js",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(40, 40, 38)",
+    "family": "Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Arial",
+      1613
+    ]
+  ],
+  "loadedFontFaces": [],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "Please make a selection:",
+        "family": "Arial",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "23px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(29, 29, 27)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Professional",
+        "family": "Arial",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "23px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(29, 29, 27)"
+      },
+      {
+        "text": "Consumer",
+        "family": "Arial",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "23px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(29, 29, 27)"
+      },
+      {
+        "text": "Corporate",
+        "family": "Arial",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "23px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(29, 29, 27)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Copyright 2026 Soudal",
+        "family": "Arial",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "17px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "Professional",
+        "family": "Arial",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Consumer",
+        "family": "Arial",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Corporate",
+        "family": "Arial",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(115, 115, 115)",
+      846
+    ],
+    [
+      "rgb(40, 40, 38)",
+      655
+    ],
+    [
+      "rgb(0, 0, 0)",
+      37
+    ],
+    [
+      "rgb(29, 29, 27)",
+      29
+    ],
+    [
+      "rgb(255, 255, 255)",
+      26
+    ],
+    [
+      "rgb(42, 115, 152)",
+      20
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(42, 115, 152)",
+      57
+    ],
+    [
+      "rgb(255, 213, 0)",
+      57
+    ],
+    [
+      "rgb(222, 8, 19)",
+      57
+    ],
+    [
+      "rgb(255, 255, 255)",
+      32
+    ]
+  ],
+  "cssColorVariables": {},
+  "headings": [
+    "H2: Please make a selection:"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Professional",
+    "Consumer",
+    "Corporate"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 0,
+    "images": 1
+  },
+  "url": "https://www.soudal.com/",
+  "finalUrl": "https://www.soudal.com/",
+  "capturedAt": "2026-12-11T09:28:55.526Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": []
+}

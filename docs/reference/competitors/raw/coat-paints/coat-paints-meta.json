@@ -1,0 +1,559 @@
+{
+  "title": "Climate Positive Paint | High-Grade Interior & Exterior Paint | COAT – COAT Paints",
+  "description": "COAT has changed the paint game. With high-grade climate positive paints in a range of tasteful shades, we’re all about style and substance. With clever Peel & Stick swatches and next-day delivery, a fresh COAT of paint has never been easier.",
+  "generator": null,
+  "themeColor": "#000000",
+  "lang": "en",
+  "htmlClass": "no-js csm-cookie-embed",
+  "body": {
+    "background": "rgb(248, 247, 242)",
+    "color": "rgb(0, 0, 0)",
+    "family": "\"Times New Roman\""
+  },
+  "fontsByCharacters": [
+    [
+      "Times New Roman",
+      15496
+    ],
+    [
+      "Roobert",
+      8075
+    ],
+    [
+      "Roobert-Medium",
+      3460
+    ],
+    [
+      "Editorial-New",
+      198
+    ],
+    [
+      "EditorialNew-Italics",
+      144
+    ]
+  ],
+  "loadedFontFaces": [
+    "Editorial-New normal normal",
+    "EditorialNew-Italics normal normal",
+    "Roobert-Medium normal normal",
+    "Roobert normal normal",
+    "Roobert 300 normal",
+    "Roobert 500 normal",
+    "Roobert 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "This is",
+        "family": "Editorial-New",
+        "weight": "200",
+        "size": "66px",
+        "lineHeight": "72.5998px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 247, 242)"
+      },
+      {
+        "text": "THE PAIINT.",
+        "family": "Editorial-New",
+        "weight": "200",
+        "size": "66px",
+        "lineHeight": "72.5998px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 247, 242)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Peel & Stick Samples",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "Made For UK Lighting",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "Climate Positive",
+        "family": "Roobert",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "26px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "Discover Tasteful Colours",
+        "family": "Editorial-New",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "44px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "Handy Collections",
+        "family": "Editorial-New",
+        "weight": "200",
+        "size": "40px",
+        "lineHeight": "44px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "Designer Sample Packs",
+        "family": "Editorial-New",
+        "weight": "200",
+        "size": "55px",
+        "lineHeight": "60.4998px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "THE COLOURS",
+        "family": "Editorial-New",
+        "weight": "200",
+        "size": "40px",
+        "lineHeight": "44px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(248, 247, 242)"
+      },
+      {
+        "text": "We Keep.",
+        "family": "EditorialNew-Italics",
+        "weight": "200",
+        "size": "40px",
+        "lineHeight": "44px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 247, 242)"
+      },
+      {
+        "text": "Cosy Colours",
+        "family": "Editorial-New",
+        "weight": "200",
+        "size": "32px",
+        "lineHeight": "35.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 247, 242)"
+      },
+      {
+        "text": "Bestsellers",
+        "family": "Editorial-New",
+        "weight": "200",
+        "size": "32px",
+        "lineHeight": "35.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(248, 247, 242)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Paint",
+        "family": "Roobert-Medium",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "-0.16px",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "All Colours",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "-0.16px",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(102, 102, 102)"
+      },
+      {
+        "text": "Bestsellers",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "-0.16px",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "New For 2027",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "-0.16px",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "All Colours",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "19.6px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(102, 102, 102)"
+      },
+      {
+        "text": "Bestsellers",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "New For 2027 NEW",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "Neutrals",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "22.4px",
+        "letterSpacing": "normal",
+        "transform": "capitalize",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Basket",
+        "family": "Roobert-Medium",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "-0.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "Back",
+        "family": "Roobert-Medium",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "Back",
+        "family": "Roobert-Medium",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      },
+      {
+        "text": "Back",
+        "family": "Roobert-Medium",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(37, 37, 37)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      14097
+    ],
+    [
+      "rgb(37, 37, 37)",
+      7506
+    ],
+    [
+      "rgb(102, 102, 102)",
+      2756
+    ],
+    [
+      "rgb(248, 247, 242)",
+      2703
+    ],
+    [
+      "rgb(255, 255, 255)",
+      180
+    ],
+    [
+      "rgb(113, 113, 113)",
+      131
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      8408
+    ],
+    [
+      "rgb(248, 247, 242)",
+      5413
+    ],
+    [
+      "rgb(37, 37, 37)",
+      1722
+    ],
+    [
+      "rgba(37, 37, 37, 0.6)",
+      1296
+    ],
+    [
+      "rgba(37, 37, 37, 0.5)",
+      235
+    ],
+    [
+      "rgb(107, 93, 78)",
+      38
+    ],
+    [
+      "rgb(216, 197, 167)",
+      38
+    ],
+    [
+      "rgb(189, 145, 140)",
+      38
+    ],
+    [
+      "rgb(136, 81, 65)",
+      38
+    ],
+    [
+      "rgb(104, 67, 54)",
+      38
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --border-light": "#2525251A",
+    ":root --white": "#fff",
+    ":root --night": "#252525",
+    ":root --dusk": "#666666",
+    ":root --cloud": "#DCDCDA",
+    ":root --alabaster": "#F8F7F2",
+    ":root --tortilla": "#E0DCD5",
+    ":root --burnt-tortilla": "#D4D0C8",
+    ":root --mindful": "#EEE8E0",
+    ":root --harbour-grey": "#717171",
+    ":root --eco-green": "#84A065",
+    ":root --opaque-night-20": "#25252533",
+    ":root --opaque-night-30": "#2525254D",
+    ":root --opaque-night-50": "#25252580",
+    ":root --opaque-night-60": "#25252599",
+    ":root --opaque-night-70": "#252525B3",
+    ":root --opaque-night-80": "#252525CC",
+    ":root --opaque-white-50": "#FFFFFF80",
+    ":root --bondi-blue": "#159098",
+    ":root --atlas-background-main": "#FFFFFF",
+    ":root --atlas-background-content": "#FFFFFF",
+    ":root --atlas-background-success": "#518b22",
+    ":root --atlas-background-error": "#be2119",
+    ":root --atlas-text-primary": "#000000",
+    ":root --atlas-text-secondary": "#00000080",
+    ":root --atlas-text-negative": "#be2119",
+    ":root --atlas-text-positive": "#366d12",
+    ":root --atlas-text-placeholder": "#747576",
+    ":root --atlas-text-primary-inverse": "#FFFFFF",
+    ":root --atlas-primary-color": "#000000",
+    ":root --atlas-button-primary": "#000000",
+    ":root --atlas-border-light": "rgba(0, 0, 0, 0.05)",
+    ":root --atlas-border-focus": "#41a1e6",
+    ":root --atlas-border-dark": "rgba(0, 0, 0, 0.5)",
+    ":root --atlas-input-error": "#cc3c28",
+    ":root --atlas-overlay-light": "rgba(0, 0, 0, 0.05)",
+    ":root --atlas-overlay-medium": "rgba(0, 0, 0, 0.15)",
+    ":root --atlas-overlay-heavy": "rgba(0, 0, 0, 0.5)",
+    ":root --atlas-focus-outline-color": "rgba(65, 161, 230, 0.2)",
+    ":root --atlas-text-selection": "rgba(150, 180, 255, 0.5)",
+    ":root --atlas-caution-base": "#fdd926",
+    ":root --atlas-heading-text-primary": "#000000",
+    ":root --atlas-heading-text-secondary": "#00000080",
+    ":root --atlas-heading-text-negative": "#be2119",
+    ":root --atlas-shadow-medium": "0px 8px 16px 0px rgba(55, 63, 71, 0.2)",
+    ":root --atlas-window-shadow": "2px 4px 5px 0 rgba(0, 0, 0, 0.03), 8px 16px 9px 0 rgba(0, 0, 0, 0.03), 18px 36px",
+    ":root --atlas-popover-shadow": "0 20px 48px 0 rgba(55, 63, 71, 0.16), 0 12px 24px 0 rgba(55, 63, 71, 0.2), 0 0 1",
+    ":root --atlas-composer-shadow": "0 4px 4.5px 0 rgba(0, 0, 0, 0.02), 0 16px 8px 0 rgba(0, 0, 0, 0.02), 0 36px 10.5",
+    ":root --atlas-chat-bubble-text-primary": "#322e2f",
+    ":root --atlas-chat-bubble-background": "#f2f2f2",
+    ":root --atlas-chat-bubble-display-name": "#797979",
+    ":root --atlas-select-panel-shadow": "0px 8px 16px 0px rgba(55, 63, 71, 0.2)",
+    ":root --atlas-card-shadow": "0px 2px 8px 0px rgba(55, 63, 71, 0.08), 0px 1px 2px 0px rgba(55, 63, 71, 0.12)",
+    ":root --atlas-loading-skeleton-color": "rgba(0, 0, 0, 0.05)",
+    ":root --atlas-loading-skeleton-highlight-color": "rgba(0, 0, 0, 0.02)",
+    ":root --kl-reviews-color-light-gray": "#e9e9eb",
+    ":root --atlas-favorites-fill-color": "rgba(255,255,255,0)",
+    ":root --atlas-favorites-hub-icon-color": "#000000",
+    ":root --atlas-faq-font-color": "#FFFFFF",
+    ":root --atlas-faq-fill-color": "#000000",
+    ":root --atlas-widget-background-color": "#FFFFFF"
+  },
+  "headings": [
+    "H1: This is",
+    "H1: THE PAIINT.",
+    "H2: Peel & Stick Samples",
+    "H2: Made For UK Lighting",
+    "H2: Climate Positive",
+    "H2: Discover Tasteful Colours",
+    "H2: Handy Collections",
+    "H2: Designer Sample Packs",
+    "H2: Explore The Colour Chart",
+    "H2: From the BLOG"
+  ],
+  "navLabels": [
+    "All Colours",
+    "Bestsellers",
+    "New For 2027 NEW",
+    "Neutrals",
+    "Plaster",
+    "Green",
+    "White",
+    "Blue",
+    "Pink",
+    "Yellow",
+    "Red",
+    "Grey",
+    "Brown",
+    "Sample Packs",
+    "Colour Match",
+    "Colour Chart"
+  ],
+  "ctaLabels": [
+    "Basket",
+    "Back",
+    "Neutral",
+    "Cosy",
+    "Green",
+    "Plaster",
+    "North Facing",
+    "Explore all colours",
+    "Explore 2027 colours",
+    "Add These Samples £16.00",
+    "Explore Sample Packs",
+    "Digital Colour Chart",
+    "Add a sample",
+    "Sign up"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": true,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 207,
+    "images": 71
+  },
+  "url": "https://coatpaints.com/",
+  "finalUrl": "https://coatpaints.com/",
+  "capturedAt": "2026-12-11T09:41:07.616Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 8184,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    809,
+    1619,
+    2428,
+    3237,
+    4047,
+    4856,
+    5665,
+    6475,
+    7284
+  ],
+  "fontFiles": [
+    "https://coatpaints.com/cdn/shop/t/328/assets/EditorialNew-Ultralight.woff2",
+    "https://coatpaints.com/cdn/shop/t/328/assets/Roobert-Medium.woff2",
+    "https://coatpaints.com/cdn/shop/t/328/assets/EditorialNewItalics.woff2",
+    "https://coatpaints.com/cdn/shop/t/328/assets/Roobert-Regular.woff2",
+    "https://cdn.shopify.com/s/files/1/0305/9521/9595/files/Roobert-Medium_e45c952c-a036-4122-9bee-1f79c66a16c7.woff",
+    "https://cdn.shopify.com/s/files/1/0305/9521/9595/files/Roobert-Regular_d313ff0f-8483-4cb1-9ffa-f98b9b28e22f.woff",
+    "https://cdn.shopify.com/s/files/1/0305/9521/9595/files/Roobert-Light.woff",
+    "https://fonts.bunny.net/inter/files/inter-latin-400-normal.woff2"
+  ]
+}

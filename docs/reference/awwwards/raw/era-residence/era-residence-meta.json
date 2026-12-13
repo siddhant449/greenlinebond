@@ -1,0 +1,355 @@
+{
+  "title": "ERA Residence — Contemporary Mediterranean Residences in Estepona",
+  "description": "Boutique residences on the New Golden Mile combining contemporary architecture, natural materials and resort-style living near Marbella and Estepona.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "w-mod-js wf-ambroisefrancoisstd-n4-active wf-sloopscriptthree-n4-active wf-active lenis",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 35, 59)",
+    "family": "\"Maison Neue Extended\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Maison Neue Extended",
+      5464
+    ],
+    [
+      "ambroise-francois-std",
+      1310
+    ],
+    [
+      "sloop-script-three",
+      41
+    ]
+  ],
+  "loadedFontFaces": [
+    "Maison Neue Extended 400 normal",
+    "Maison Neue Extended 700 normal",
+    "ambroise-francois-std 400 normal",
+    "sloop-script-three 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "ERA RESIDENCE",
+        "family": "ambroise-francois-std",
+        "weight": "400",
+        "size": "172.8px",
+        "lineHeight": "150.336px",
+        "letterSpacing": "-4.1472px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Estepona",
+        "family": "sloop-script-three",
+        "weight": "400",
+        "size": "108px",
+        "lineHeight": "108px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "THE CONCEPT",
+        "family": "Maison Neue Extended",
+        "weight": "700",
+        "size": "9.9px",
+        "lineHeight": "14.355px",
+        "letterSpacing": "0.4752px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      },
+      {
+        "text": "THE COAST YOU WANTED yours THIS YEAR",
+        "family": "ambroise-francois-std",
+        "weight": "400",
+        "size": "86.4px",
+        "lineHeight": "78.624px",
+        "letterSpacing": "-2.0736px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      },
+      {
+        "text": "THE SPACE TO",
+        "family": "ambroise-francois-std",
+        "weight": "400",
+        "size": "172.8px",
+        "lineHeight": "150.336px",
+        "letterSpacing": "-4.1472px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      },
+      {
+        "text": "ARCHITECTURE",
+        "family": "ambroise-francois-std",
+        "weight": "400",
+        "size": "349.211px",
+        "lineHeight": "303.813px",
+        "letterSpacing": "-8.38106px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "PERFECT SEA VIEWS",
+        "family": "ambroise-francois-std",
+        "weight": "400",
+        "size": "172.8px",
+        "lineHeight": "150.336px",
+        "letterSpacing": "-4.1472px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "A PLACE BY DAY BY DAY BY NIGHT BY NIGHT TO RETURN TO",
+        "family": "ambroise-francois-std",
+        "weight": "400",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.288px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "BOUTIQUE CONCEPT",
+        "family": "ambroise-francois-std",
+        "weight": "400",
+        "size": "172.8px",
+        "lineHeight": "150.336px",
+        "letterSpacing": "-4.1472px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      },
+      {
+        "text": "ERA RESIDENCES IS A BOUTIQUE GATED COMMUNITY OFONLY 25 RESIDENCES, DESIGNED AROUND PRIVACY",
+        "family": "ambroise-francois-std",
+        "weight": "400",
+        "size": "56.7px",
+        "lineHeight": "49.896px",
+        "letterSpacing": "-0.9072px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      },
+      {
+        "text": "NEW GOLDEN MILE",
+        "family": "ambroise-francois-std",
+        "weight": "400",
+        "size": "172.8px",
+        "lineHeight": "150.336px",
+        "letterSpacing": "-4.1472px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "A PLACE TO LIVE — TO RETURNYEAR AFTER YEAR",
+        "family": "Maison Neue Extended",
+        "weight": "700",
+        "size": "9.9px",
+        "lineHeight": "14.355px",
+        "letterSpacing": "0.4752px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      },
+      {
+        "text": "A boutique gated community of 25 residences on Costa del Sol, designed around privacy,well",
+        "family": "Maison Neue Extended",
+        "weight": "400",
+        "size": "11.7px",
+        "lineHeight": "16.146px",
+        "letterSpacing": "-0.2808px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      },
+      {
+        "text": "DESIGNED AS A COMMUNITY,NOT A COMPLEX",
+        "family": "Maison Neue Extended",
+        "weight": "700",
+        "size": "9.9px",
+        "lineHeight": "14.355px",
+        "letterSpacing": "0.4752px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      },
+      {
+        "text": "Inspired by the atmosphere of Marbella’sgolden era, the project combinescontemporary archi",
+        "family": "Maison Neue Extended",
+        "weight": "400",
+        "size": "11.7px",
+        "lineHeight": "16.146px",
+        "letterSpacing": "-0.2808px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      }
+    ],
+    "nav": [],
+    "button": [
+      {
+        "text": "EXPLORE GROUND FLOOR EXPLORE GROUND FLOOR",
+        "family": "Maison Neue Extended",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(23, 35, 59)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(23, 35, 59)",
+      5441
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1165
+    ],
+    [
+      "rgb(243, 243, 236)",
+      209
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(243, 243, 236)",
+      21517
+    ],
+    [
+      "rgb(52, 12, 36)",
+      17231
+    ],
+    [
+      "rgb(181, 206, 219)",
+      6477
+    ],
+    [
+      "rgb(23, 35, 59)",
+      6
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --_colors---additional--success": "#1ba64b",
+    ":root --_colors---additional--alert": "#ffa800",
+    ":root --_colors---additional--error": "#e23d3d",
+    ":root --_global-colors---brand-500--velvet-plum": "#340c24",
+    ":root --_global-colors---base-0--100": "#f3f3ec",
+    ":root --_global-colors---base-0--0": "#f3f3ec00",
+    ":root --_global-colors---brand-500--powder-sky": "#b5cedb",
+    ":root --_global-colors---brand-500--blush-bloom": "#f8bbcb",
+    ":root --_global-colors---base-1000--100": "#17233b",
+    ":root --_global-colors---base-1000--60": "#17233b99",
+    ":root --_global-colors---base-1000--30": "#17233b4d",
+    ":root --_global-colors---base-1000--10": "#17233b1a",
+    ":root --_global-colors---base-1000--5": "#17233b0d",
+    ":root --_global-colors---base-1000--0": "#17233b00",
+    ":root --_global-colors---base-0--60": "#f3f3ec99",
+    ":root --_global-colors---base-0--30": "#f3f3ec4d",
+    ":root --_global-colors---base-0--10": "#f3f3ec1a",
+    ":root --_global-colors---base-0--5": "#f3f3ec0d",
+    ":root --_global-colors---white--80": "#fffc",
+    ":root --_global-colors---white--40": "#fff6",
+    ":root --_global-colors---white--20": "#fff3",
+    ":root --_global-colors---white--10": "#ffffff1a",
+    ":root --_global-colors---white--0": "#fff0"
+  },
+  "headings": [
+    "H1: ERA RESIDENCE",
+    "H2: Estepona",
+    "H2: THE CONCEPT",
+    "H2: THE COAST YOU WANTED yours THIS YEAR",
+    "H2: THE SPACE TO",
+    "H2: ARCHITECTURE",
+    "H2: PERFECT SEA VIEWS",
+    "H1: Book a call"
+  ],
+  "navLabels": [],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": false,
+    "lottie": true,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 8,
+    "svgs": 86,
+    "images": 41
+  },
+  "url": "https://www.era-residence.com/",
+  "finalUrl": "https://www.era-residence.com/",
+  "capturedAt": "2026-12-11T10:20:28.554Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 24605,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1222,
+    2444,
+    4320,
+    5578,
+    6972,
+    8366,
+    9761,
+    11155,
+    12550,
+    13944,
+    15339,
+    16733,
+    18127,
+    19522,
+    20916,
+    22311,
+    23705
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/6a068da7ad91b057365bf967/6a06a699270853940fed199c_MaisonNeueExt-Book.woff2",
+    "https://cdn.prod.website-files.com/6a068da7ad91b057365bf967/6a06a6b22391d5d6ce159452_MaisonNeueExt-Bold.woff2",
+    "https://use.typekit.net/af/ceca40/00000000000000007758dac7/31/l",
+    "https://use.typekit.net/af/02a0c4/0000000000000000773598f9/31/l"
+  ]
+}

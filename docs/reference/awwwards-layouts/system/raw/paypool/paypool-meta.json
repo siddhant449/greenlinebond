@@ -1,0 +1,412 @@
+{
+  "title": "Paypool | AP Automation Modernizes Your Payment Process",
+  "description": "Paypool AP Automation - formerly known as Anybill - streamlines your entire AP process, from invoice to approval to payment. We also provide a variety of custom payment services to meet your payment needs.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": " w-mod-js w-mod-ix",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(26, 26, 26)",
+    "family": "\"TT Norms Pro\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "TT Norms Pro",
+      3108
+    ],
+    [
+      "IBM Plex Mono",
+      132
+    ]
+  ],
+  "loadedFontFaces": [
+    "TT Norms Pro 700 normal",
+    "TT Norms Pro 500 normal",
+    "TT Norms Pro 400 normal",
+    "IBM Plex Mono 600 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "AP Automation Modernizes Your Payment Process",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "76.8px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Reduce payment headaches with AP automation",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "55px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 26, 26)"
+      },
+      {
+        "text": "Accessible Anywhere",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "55px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 26, 26)"
+      },
+      {
+        "text": "Time-saving Process",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "55px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 26, 26)"
+      },
+      {
+        "text": "Robust Reporting",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "55px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 26, 26)"
+      },
+      {
+        "text": "Seamless Integration",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "55px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 26, 26)"
+      },
+      {
+        "text": "Our clients",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "55px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 26, 26)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "End-to-end accounts payable automation streamlines AP, from invoices to approvals to payme",
+        "family": "TT Norms Pro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "From invoice processing to approval to payment, AP is managed in one system accessible by ",
+        "family": "TT Norms Pro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 26, 26)"
+      },
+      {
+        "text": "Manual, time-consuming processes are streamlined or eliminated for greater efficiency.",
+        "family": "TT Norms Pro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 26, 26)"
+      },
+      {
+        "text": "Robust reporting and transaction-level data provide full visibility on-demand.",
+        "family": "TT Norms Pro",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(26, 26, 26)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "AP Automation",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Payment Services",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Our Clients",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Request a demo",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Request a demo",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Request a demo",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Request A Demo",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Anybill Tax Payment Platform",
+        "family": "TT Norms Pro",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(146, 238, 237)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(26, 26, 26)",
+      1636
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1210
+    ],
+    [
+      "rgb(16, 126, 151)",
+      111
+    ],
+    [
+      "rgb(146, 238, 237)",
+      97
+    ],
+    [
+      "rgb(224, 244, 245)",
+      63
+    ],
+    [
+      "rgb(59, 222, 221)",
+      58
+    ],
+    [
+      "rgb(149, 228, 119)",
+      51
+    ],
+    [
+      "rgb(0, 0, 0)",
+      14
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      5652
+    ],
+    [
+      "rgb(3, 35, 44)",
+      4539
+    ],
+    [
+      "rgb(237, 248, 248)",
+      3680
+    ],
+    [
+      "rgb(26, 26, 26)",
+      172
+    ],
+    [
+      "rgba(3, 35, 44, 0.7)",
+      75
+    ],
+    [
+      "rgba(200, 200, 200, 0)",
+      32
+    ],
+    [
+      "rgb(0, 85, 93)",
+      20
+    ],
+    [
+      "rgb(59, 222, 221)",
+      7
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --black": "#1a1a1a",
+    ":root --blue": "#107e97",
+    ":root --light-sky": "#edf8f8",
+    ":root --dark-teal": "#00555d",
+    ":root --midnight-blue": "#03232c",
+    ":root --sky": "#e0f4f5",
+    ":root --teal": "#3bdedd",
+    ":root --aqua": "#92eeed",
+    ":root --muted-teal": "#33c0be",
+    ":root --light-gray": "#eaeaea",
+    ":root --lime": "#95e477",
+    ":root --subteal": "#f2f8f7",
+    ":root --dark-blue": "#043340"
+  },
+  "headings": [
+    "H1: AP Automation Modernizes Your Payment Process",
+    "H2: Reduce payment headaches with AP automation",
+    "H2: Accessible Anywhere",
+    "H2: Time-saving Process",
+    "H2: Robust Reporting",
+    "H2: Seamless Integration",
+    "H2: Our clients",
+    "H2: Seamlessly integrate with leading accounting software solutions",
+    "H2: Manage AP from anywhere on your mobile device",
+    "H1: Heading 1"
+  ],
+  "navLabels": [
+    "AP Automation",
+    "Payment Services",
+    "Our Clients",
+    "Request a demo"
+  ],
+  "ctaLabels": [
+    "Request a demo",
+    "Request A Demo",
+    "Anybill Tax Payment Platform"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 8,
+    "images": 43
+  },
+  "url": "https://www.pay-pool.com/",
+  "finalUrl": "https://www.pay-pool.com/",
+  "capturedAt": "2026-12-11T19:12:00.205Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 7323,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    803,
+    1607,
+    2410,
+    3214,
+    4341,
+    5406,
+    6323
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/67102887bfd7c7819d1c8b1e/67102b6c18270ba5ef5aa5c7_IBMPlexMono-SemiBold.ttf",
+    "https://cdn.prod.website-files.com/67102887bfd7c7819d1c8b1e/67102a6fab09d07ea43454a9_font.woff",
+    "https://cdn.prod.website-files.com/67102887bfd7c7819d1c8b1e/67102ab72468245f39b0757b_font.woff",
+    "https://cdn.prod.website-files.com/67102887bfd7c7819d1c8b1e/67102ad7c4dd72e625e3f8ca_font.woff",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  ]
+}

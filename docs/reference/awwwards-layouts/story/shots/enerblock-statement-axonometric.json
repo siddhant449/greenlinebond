@@ -1,0 +1,208 @@
+{
+ "url": "https://enerblock.net/en/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "reduces risk and",
+ "note": "",
+ "scrollY": 2537,
+ "elements": [
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 216,
+   "w": 1789,
+   "h": 2500,
+   "grid": "125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px",
+   "gap": "normal 25.5556px"
+  },
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 241,
+   "w": 786,
+   "h": 69,
+   "text": "The industrialized component",
+   "font": "500 66.4444px/61.4611px \"Neue Corp\"",
+   "ls": "-0.664444px",
+   "color": "rgb(255, 89, 73)",
+   "pad": "0px 0px 7.66667px"
+  },
+  {
+   "tag": "div",
+   "x": 819,
+   "y": 241,
+   "w": 786,
+   "h": 69,
+   "bg": "rgb(255, 89, 73)",
+   "transform": "matrix(1, 0, 0, 1, 793.718, 0)"
+  },
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 303,
+   "w": 779,
+   "h": 69,
+   "text": "system that reduces risk and",
+   "font": "500 66.4444px/61.4611px \"Neue Corp\"",
+   "ls": "-0.664444px",
+   "color": "rgb(255, 89, 73)",
+   "pad": "0px 0px 7.66667px"
+  },
+  {
+   "tag": "div",
+   "x": 813,
+   "y": 303,
+   "w": 779,
+   "h": 69,
+   "bg": "rgb(255, 89, 73)",
+   "transform": "matrix(1, 0, 0, 1, 787.121, 0)"
+  },
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 364,
+   "w": 487,
+   "h": 69,
+   "text": "provides certainty",
+   "font": "500 66.4444px/61.4611px \"Neue Corp\"",
+   "ls": "-0.664444px",
+   "color": "rgb(255, 89, 73)",
+   "pad": "0px 0px 7.66667px"
+  },
+  {
+   "tag": "div",
+   "x": 517,
+   "y": 364,
+   "w": 487,
+   "h": 69,
+   "bg": "rgb(255, 89, 73)",
+   "transform": "matrix(1, 0, 0, 1, 491.586, 0)"
+  },
+  {
+   "tag": "p",
+   "x": 26,
+   "y": 883,
+   "w": 403,
+   "h": 201,
+   "text": "Integrates enclosures, structure, and processes within an in",
+   "font": "500 23px/28.75px \"Neue Corp\"",
+   "ls": "-0.306667px",
+   "color": "rgb(159, 157, 160)"
+  },
+  {
+   "tag": "div",
+   "x": 933,
+   "y": 216,
+   "w": 907,
+   "h": 2500,
+   "border": "0px 0px 1px rgb(255, 89, 73)"
+  },
+  {
+   "tag": "div",
+   "x": 934,
+   "y": 216,
+   "w": 906,
+   "h": 2500,
+   "bg": "rgb(11, 11, 16)"
+  },
+  {
+   "tag": "div",
+   "x": 934,
+   "y": 216,
+   "w": 906,
+   "h": 1000,
+   "grid": "906.234px",
+   "gap": "normal",
+   "pos": "sticky top 0px"
+  },
+  {
+   "tag": "div",
+   "x": 934,
+   "y": 216,
+   "w": 906,
+   "h": 1000,
+   "grid": "906.234px",
+   "gap": "normal"
+  },
+  {
+   "tag": "canvas",
+   "x": 934,
+   "y": 263,
+   "w": 906,
+   "h": 906,
+   "media": "",
+   "fit": "fill"
+  },
+  {
+   "tag": "div",
+   "x": 934,
+   "y": 1088,
+   "w": 493,
+   "h": 128,
+   "flex": "row",
+   "gap": "normal",
+   "border": "1px 0px 0px rgba(255, 89, 73, 0.6)",
+   "transform": "matrix(1, 0, 0, 1, 0, -128.297)"
+  },
+  {
+   "tag": "svg",
+   "x": 959,
+   "y": 1106,
+   "w": 92,
+   "h": 92
+  },
+  {
+   "tag": "div",
+   "x": 1077,
+   "y": 1089,
+   "w": 349,
+   "h": 127,
+   "flex": "column",
+   "gap": "normal",
+   "border": "0px 0px 1px rgb(255, 89, 73)"
+  },
+  {
+   "tag": "span",
+   "x": 1078,
+   "y": 1089,
+   "w": 348,
+   "h": 42,
+   "text": "Standard floor plan and axonometrics",
+   "font": "600 16px/21.3344px \"Neue Corp\"",
+   "ls": "0.16px",
+   "color": "rgb(255, 89, 73)",
+   "tt": "uppercase",
+   "pad": "10.2222px 20.4444px 10.2222px 15.3333px"
+  },
+  {
+   "tag": "span",
+   "x": 1078,
+   "y": 1130,
+   "w": 348,
+   "h": 43,
+   "text": "Drawing No.: 158.01.00",
+   "font": "600 16px/21.3344px \"Neue Corp\"",
+   "ls": "0.16px",
+   "color": "rgb(255, 89, 73)",
+   "tt": "uppercase",
+   "pad": "10.2222px 20.4444px 10.2222px 15.3333px",
+   "border": "1px 0px 0px rgba(255, 89, 73, 0.6)"
+  },
+  {
+   "tag": "span",
+   "x": 1078,
+   "y": 1173,
+   "w": 348,
+   "h": 43,
+   "text": "Scale: 1/100",
+   "font": "600 16px/21.3344px \"Neue Corp\"",
+   "ls": "0.16px",
+   "color": "rgb(255, 89, 73)",
+   "tt": "uppercase",
+   "pad": "10.2222px 20.4444px 10.2222px 15.3333px",
+   "border": "1px 0px 0px rgba(255, 89, 73, 0.6)"
+  }
+ ]
+}

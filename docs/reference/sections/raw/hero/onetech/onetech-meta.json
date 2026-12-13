@@ -1,0 +1,337 @@
+{
+  "title": "Home — OneTech",
+  "description": "OneTech Coatings delivers intelligent coating solutions for automotive and industrial applications — combining precision, efficiency, and long-term performance trusted by professionals worldwide.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en-DE",
+  "htmlClass": "w-mod-js w-mod-ix lenis lenis-autoToggle",
+  "body": {
+    "background": "rgb(13, 13, 13)",
+    "color": "rgb(241, 241, 241)",
+    "family": "\"Suisse Intl\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Suisse Intl",
+      10824
+    ],
+    [
+      "Neue Montreal",
+      1470
+    ],
+    [
+      "Helvetica Neue",
+      39
+    ]
+  ],
+  "loadedFontFaces": [
+    "webflow-icons 400 normal",
+    "Suisse Intl 400 normal",
+    "Neue Montreal 500 normal",
+    "Neue Montreal 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Solutions and tools for surface preparation and coating",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "59.04px",
+        "lineHeight": "64.944px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(251, 170, 25)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Integrated engineering solutions and in-house equipment",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "60.48px",
+        "lineHeight": "60.48px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(251, 170, 25)"
+      },
+      {
+        "text": "Two Approaches One Standard",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "60.48px",
+        "lineHeight": "60.48px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 13, 13)"
+      },
+      {
+        "text": "Tools and solutions for your manufacturing needs",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "56.16px",
+        "lineHeight": "56.16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 241, 241)"
+      },
+      {
+        "text": "Trusted Across Industries",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "40.32px",
+        "lineHeight": "44.352px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 13, 13)"
+      },
+      {
+        "text": "Where our solutions work",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "64.8px",
+        "lineHeight": "58.32px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 241, 241)"
+      },
+      {
+        "text": "Core Business Areas",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "172.8px",
+        "lineHeight": "155.52px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(251, 170, 25)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [],
+    "nav": [],
+    "button": [
+      {
+        "text": "Download Catalog",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "11.52px",
+        "lineHeight": "12.672px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(251, 170, 25)"
+      },
+      {
+        "text": "Explore Projects",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "11.52px",
+        "lineHeight": "12.672px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 13, 13)"
+      },
+      {
+        "text": "Download Catalog",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "11.52px",
+        "lineHeight": "12.672px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(251, 170, 25)"
+      },
+      {
+        "text": "Contact Us",
+        "family": "Neue Montreal",
+        "weight": "500",
+        "size": "11.52px",
+        "lineHeight": "12.672px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(13, 13, 13)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(241, 241, 241)",
+      9517
+    ],
+    [
+      "rgb(251, 170, 25)",
+      1390
+    ],
+    [
+      "rgb(13, 13, 13)",
+      547
+    ],
+    [
+      "rgb(34, 34, 34)",
+      512
+    ],
+    [
+      "rgb(223, 218, 213)",
+      289
+    ],
+    [
+      "rgba(0, 0, 0, 0.75)",
+      39
+    ],
+    [
+      "rgb(231, 19, 19)",
+      39
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(13, 13, 13)",
+      18190
+    ],
+    [
+      "rgb(251, 170, 25)",
+      3757
+    ],
+    [
+      "rgb(8, 8, 8)",
+      2593
+    ],
+    [
+      "rgba(8, 8, 8, 0)",
+      1018
+    ],
+    [
+      "rgba(36, 32, 34, 0)",
+      877
+    ],
+    [
+      "rgba(0, 0, 0, 0.4)",
+      852
+    ],
+    [
+      "rgb(0, 0, 0)",
+      698
+    ],
+    [
+      "rgba(212, 150, 83, 0)",
+      698
+    ],
+    [
+      "rgb(19, 19, 19)",
+      646
+    ],
+    [
+      "rgba(8, 8, 8, 0.1)",
+      255
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --black": "#0d0d0d",
+    ":root --white": "#f1f1f1",
+    ":root --primary": "#fbaa19"
+  },
+  "headings": [
+    "H1: Solutions and tools for surface preparation and coating",
+    "H2: Integrated engineering solutions and in-house equipment",
+    "H2: Two Approaches One Standard",
+    "H2: Tools and solutions for your manufacturing needs",
+    "H2: Trusted Across Industries",
+    "H2: Where our solutions work",
+    "H2: Core Business Areas",
+    "H2: Essential Projects",
+    "H2: Product range principles",
+    "H2: Essential Products",
+    "H2: What our clients say",
+    "H2: News",
+    "H2: Partners"
+  ],
+  "navLabels": [],
+  "ctaLabels": [
+    "Download Catalog",
+    "Explore Projects",
+    "Contact Us",
+    "Learn More",
+    "All projects"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1728x1080",
+      "720x970"
+    ],
+    "videos": 0,
+    "svgs": 0,
+    "images": 32
+  },
+  "url": "https://onetech-tools.com/",
+  "finalUrl": "https://onetech-tools.com/",
+  "capturedAt": "2026-12-11T09:33:15.415Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 15788,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    647,
+    1295,
+    1942,
+    2589,
+    3237,
+    3884,
+    4531,
+    5178,
+    5826,
+    6473,
+    7120,
+    7768,
+    8415,
+    9062,
+    9710,
+    10357,
+    11004,
+    11651,
+    12299,
+    12946,
+    13593,
+    14241,
+    14888
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/68cbc1aa761beb81a0bbf161/68cd64370528e4a2a4bb4d2b_NeueMontreal-Medium.otf",
+    "https://cdn.prod.website-files.com/68cbc1aa761beb81a0bbf161/68cd64626944ad9b7e89d374_SuisseIntl-Regular.ttf",
+    "https://cdn.prod.website-files.com/68cbc1aa761beb81a0bbf161/68cd643723858cb6e5e886c3_NeueMontreal-Regular.otf"
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "title": "Decorative Grating | Stone Grating Products | Jonite®",
+  "description": "Jonite products and designs come in a wide range of collections to bring a fresh vision to hardscapes and interiors. Learn more about our decorative stone…",
+  "generator": "SEOmatic",
+  "themeColor": null,
+  "lang": "en-SG",
+  "htmlClass": "theme--light lenis",
+  "body": {
+    "background": "rgb(230, 231, 232)",
+    "color": "rgb(14, 14, 14)",
+    "family": "\"PP Neue Montreal\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "PP Neue Montreal",
+      21200
+    ],
+    [
+      "Silka Mono",
+      1968
+    ]
+  ],
+  "loadedFontFaces": [
+    "PP Neue Montreal 400 normal",
+    "Silka Mono 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Decorative stone grating for modern urban living.",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "25.5556px",
+        "lineHeight": "33.2222px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "CLIENTS",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "20.4444px",
+        "lineHeight": "30.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "Made to matter",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "191.667px",
+        "lineHeight": "230px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "JONITE SHOP",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "20.4444px",
+        "lineHeight": "30.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 231, 232)"
+      },
+      {
+        "text": "Recognised on two world stages.",
+        "family": "PP Neue Montreal",
+        "weight": "300",
+        "size": "61.3333px",
+        "lineHeight": "67.4667px",
+        "letterSpacing": "-1.53333px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "WHY JONITE?",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "20.4444px",
+        "lineHeight": "30.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "OUR PRODUCTS",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "20.4444px",
+        "lineHeight": "30.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Design your feature wall. Now available to order online.",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "40.8889px",
+        "lineHeight": "49.0667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 231, 232)"
+      },
+      {
+        "text": "We’re changing the way the world sees engineered stone architectural products. And we’re b",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "40.8889px",
+        "lineHeight": "49.0667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "High-performance hardscaping. Consciously crafted + fully customisable.",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "81.7778px",
+        "lineHeight": "98.1333px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "Crafted from natural aggregates. Available in a range of finishes.",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "61.3333px",
+        "lineHeight": "73.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Tessera Breeze Blocks wins the iF Design Award 2026 and Red Dot Award 2026",
+        "family": "PP Neue Montreal",
+        "weight": "300",
+        "size": "16.6213px",
+        "lineHeight": "24.932px",
+        "letterSpacing": "0.166213px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(231, 232, 233, 0.7)"
+      },
+      {
+        "text": "Contemporary engineered stonework solutions. Built for everyday living, from the ground up",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "25.5556px",
+        "lineHeight": "33.2222px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "Browse our breeze block collections, configure your design using the Jonite Visualiser, an",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "20.4444px",
+        "lineHeight": "30.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(230, 231, 232)"
+      },
+      {
+        "text": "IF DESIGN AWARD + RED DOT AWARD 2026",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "20.4444px",
+        "lineHeight": "30.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(104, 101, 99)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "EXPLORE TESSERA ↗",
+        "family": "Silka Mono",
+        "weight": "400",
+        "size": "11.5102px",
+        "lineHeight": "17.2653px",
+        "letterSpacing": "1.61143px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(201, 190, 181)"
+      },
+      {
+        "text": "SPECS",
+        "family": "Silka Mono",
+        "weight": "400",
+        "size": "17.8889px",
+        "lineHeight": "20.3933px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "CASE STUDIES",
+        "family": "Silka Mono",
+        "weight": "400",
+        "size": "17.8889px",
+        "lineHeight": "20.3933px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "CONTACT",
+        "family": "Silka Mono",
+        "weight": "400",
+        "size": "17.8889px",
+        "lineHeight": "20.3933px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Close awards announcement",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "20.4444px",
+        "lineHeight": "30.6667px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(231, 232, 233, 0.6)"
+      },
+      {
+        "text": "PRODUCTS",
+        "family": "Silka Mono",
+        "weight": "400",
+        "size": "17.8889px",
+        "lineHeight": "20.3933px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "ABOUT",
+        "family": "Silka Mono",
+        "weight": "400",
+        "size": "17.8889px",
+        "lineHeight": "20.3933px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      },
+      {
+        "text": "Our projects",
+        "family": "PP Neue Montreal",
+        "weight": "400",
+        "size": "19.1769px",
+        "lineHeight": "21.0946px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(14, 14, 14)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(14, 14, 14)",
+      13556
+    ],
+    [
+      "rgb(230, 231, 232)",
+      2671
+    ],
+    [
+      "rgba(0, 0, 0, 0)",
+      2549
+    ],
+    [
+      "rgba(13, 13, 13, 0.5)",
+      919
+    ],
+    [
+      "rgb(153, 153, 153)",
+      909
+    ],
+    [
+      "rgb(104, 101, 99)",
+      840
+    ],
+    [
+      "rgba(13, 13, 13, 0.6)",
+      781
+    ],
+    [
+      "rgba(231, 232, 233, 0.6)",
+      745
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(121, 119, 98)",
+      8157
+    ],
+    [
+      "rgb(104, 101, 99)",
+      2653
+    ],
+    [
+      "rgba(30, 30, 30, 0.08)",
+      2047
+    ],
+    [
+      "rgb(230, 231, 232)",
+      1760
+    ],
+    [
+      "rgb(31, 31, 31)",
+      1546
+    ],
+    [
+      "rgb(191, 191, 191)",
+      1118
+    ],
+    [
+      "rgba(231, 232, 233, 0.05)",
+      853
+    ],
+    [
+      "rgb(14, 14, 14)",
+      731
+    ],
+    [
+      "rgb(0, 0, 0)",
+      730
+    ],
+    [
+      "rgba(13, 13, 13, 0.7)",
+      21
+    ]
+  ],
+  "cssColorVariables": {
+    ".dark\\:\\[--paragraph-colour\\:theme\\(\\'co --paragraph-colour": "hsla(210,4%,91%,.6)",
+    ":root --fui-color": "#374151",
+    ":root --fui-primary-color": "#516fea",
+    ":root --fui-primary-color-hover": "#2349e5",
+    ":root --fui-error": "#f56565",
+    ":root --fui-success": "#00ae2a",
+    ":root --fui-gray-100": "#f3f4f6",
+    ":root --fui-gray-200": "#e5e7eb",
+    ":root --fui-gray-300": "#d1d5db",
+    ":root --fui-gray-400": "#9ca3af",
+    ":root --fui-gray-500": "#6b7280",
+    ":root --fui-gray-600": "#4b5563",
+    ":root --fui-gray-700": "#374151",
+    ":root --fui-gray-800": "#1f2937",
+    ":root --fui-gray-900": "#111827",
+    ":root --fui-border": "0 solid #d1d5db",
+    ":root --fui-border-color": "#d1d5db",
+    ":root --fui-focus-border-color": "#a4cafe",
+    ":root --fui-focus-shadow": "0 0 0 0.188rem rgba(164,202,254,.45)",
+    ":root --fui-alert-error-bg-color": "#fdf2f2",
+    ":root --fui-alert-error-color": "#771d1d",
+    ":root --fui-alert-success-bg-color": "#f3faf7",
+    ":root --fui-alert-success-color": "#03543f",
+    ":root --fui-submit-btn-color": "#fff",
+    ":root --fui-submit-btn-color-hover": "#fff",
+    ":root --fui-submit-btn-spinner-color": "#fff",
+    ":root --fui-tab-active-bg-color": "#fff",
+    ":root --fui-progress-color": "#fff",
+    ":root --fui-label-error-color": "#771d1d",
+    ":root --fui-label-error-border-color": "#f8b4b4",
+    ":root --fui-check-bg-color": "#f0f1f4",
+    ":root --fui-check-label-bg-color": "#fff",
+    ":root --fui-input-background-color": "#fff",
+    ":root --fui-input-error-color": "#771d1d",
+    ":root --fui-input-error-border-color": "#f8b4b4",
+    ":root --fui-input-error-box-shadow-focus": "0 0 0 0.188rem hsla(0,83%,84%,.45)",
+    ":root --fui-signature-bg": "#f9fafb",
+    ":root --iti-hover-color": "rgba(0,0,0,.05)",
+    ":root --iti-border-color": "#ccc",
+    ":root --iti-dialcode-color": "#999",
+    ":root --iti-dropdown-bg": "#fff",
+    ":root --iti-arrow-color": "#555",
+    ":root --tagify-dd-color-primary": "#3595f6",
+    ":root --tagify-dd-bg-color": "#fff",
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [
+    "H1: Decorative stone grating for modern urban living.",
+    "H2: CLIENTS",
+    "H2: Made to matter",
+    "H2: JONITE SHOP",
+    "H2: Recognised on two world stages.",
+    "H2: WHY JONITE?",
+    "H2: OUR PRODUCTS",
+    "H2: COLOURS",
+    "H2: WALL VISUALISER",
+    "H2: SAMPLES",
+    "H2: CUSTOM SOLUTIONS",
+    "H2: CASE STUDIES",
+    "H2: LATEST INSIGHTS",
+    "H2: PRODUCTS",
+    "H2: INFORMATION",
+    "H2: GET IN TOUCH",
+    "H2: SOCIAL MEDIA",
+    "H2: Everything you need, in one place."
+  ],
+  "navLabels": [
+    "EXPLORE TESSERA ↗",
+    "SPECS",
+    "CASE STUDIES",
+    "CONTACT",
+    "SHOP",
+    "Trench grates",
+    "Pool grates",
+    "Tree grates",
+    "Bathroom grates",
+    "Floor drains",
+    "Sump covers",
+    "Breeze blocks",
+    "Product specs",
+    "Custom solutions",
+    "Sustainability",
+    "Our story"
+  ],
+  "ctaLabels": [
+    "Close awards announcement",
+    "PRODUCTS",
+    "ABOUT",
+    "Our projects",
+    "Shop",
+    "Explore products",
+    "Request samples",
+    "Visit the shop",
+    "Pearl Mist",
+    "Moonstone",
+    "Soft Moss",
+    "Amberwood",
+    "Canyon",
+    "Dune",
+    "Desert Glow",
+    "Terracotta"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "920x906",
+      "920x906"
+    ],
+    "videos": 0,
+    "svgs": 89,
+    "images": 307
+  },
+  "url": "https://www.jonite.com/",
+  "finalUrl": "https://www.jonite.com/",
+  "capturedAt": "2026-12-11T16:57:05.205Z",
+  "viewport": {
+    "width": 1840,
+    "height": 1000
+  },
+  "colorScheme": "light",
+  "pageHeight": 19466,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    879,
+    1784,
+    2638,
+    3517,
+    4396,
+    5276,
+    6155,
+    7034,
+    7914,
+    8793,
+    9672,
+    10551,
+    11431,
+    12310,
+    13189,
+    14069,
+    14948,
+    15827,
+    16706,
+    17586,
+    18466
+  ],
+  "fontFiles": [
+    "https://www.jonite.com/assets/fonts/silka-mono/SilkaMono-Regular.woff2",
+    "https://www.jonite.com/assets/fonts/pp-neue-montreal/PPNeueMontreal-Regular.woff2"
+  ]
+}

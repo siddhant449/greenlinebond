@@ -1,0 +1,372 @@
+{
+  "title": "Monolith Studio • Contemporary Tattoo Studio — Brooklyn, NYC",
+  "description": "Monolith Studio Brooklyn, NYC. Discover best tattoo artists, explore Fine Line Tattoo, Micro Realism Tattoo, Geometric tattoo and book your tattoo appointment.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en-US",
+  "htmlClass": " w-mod-js w-mod-ix",
+  "body": {
+    "background": "rgb(224, 224, 224)",
+    "color": "rgb(1, 1, 1)",
+    "family": "\"SK Modernist\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "SK Modernist",
+      10236
+    ]
+  ],
+  "loadedFontFaces": [
+    "SK Modernist 700 normal",
+    "SK Modernist 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "MONOLITH",
+        "family": "SK Modernist",
+        "weight": "700",
+        "size": "285.12px",
+        "lineHeight": "199.584px",
+        "letterSpacing": "-14.256px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "MEET THE ARTISTS",
+        "family": "SK Modernist",
+        "weight": "700",
+        "size": "216px",
+        "lineHeight": "168.48px",
+        "letterSpacing": "-10.8px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      },
+      {
+        "text": "Artists",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "61.2px",
+        "lineHeight": "55.08px",
+        "letterSpacing": "-3.06px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 241, 241)"
+      },
+      {
+        "text": "Unlock Expert Insights. Dive into our tattoo knowledge hub",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "34.56px",
+        "lineHeight": "34.56px",
+        "letterSpacing": "-1.728px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 241, 241)"
+      },
+      {
+        "text": "Instagram Feed",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "61.2px",
+        "lineHeight": "55.08px",
+        "letterSpacing": "-3.06px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 241, 241)"
+      },
+      {
+        "text": "Collectors say",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "50.4px",
+        "lineHeight": "45.36px",
+        "letterSpacing": "-2.52px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      },
+      {
+        "text": "Latest news",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "50.4px",
+        "lineHeight": "45.36px",
+        "letterSpacing": "-2.52px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Monolith Studio",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "24.48px",
+        "lineHeight": "31.824px",
+        "letterSpacing": "-0.4896px",
+        "transform": "capitalize",
+        "style": "italic",
+        "color": "rgb(241, 241, 241)"
+      }
+    ],
+    "paragraph": [],
+    "nav": [
+      {
+        "text": "MONOLITH STUDIO",
+        "family": "SK Modernist",
+        "weight": "700",
+        "size": "12.96px",
+        "lineHeight": "12.96px",
+        "letterSpacing": "-0.2592px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      },
+      {
+        "text": "ARTISTS",
+        "family": "SK Modernist",
+        "weight": "700",
+        "size": "10.8px",
+        "lineHeight": "10.8px",
+        "letterSpacing": "-0.108px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      },
+      {
+        "text": "STUDIO",
+        "family": "SK Modernist",
+        "weight": "700",
+        "size": "10.8px",
+        "lineHeight": "10.8px",
+        "letterSpacing": "-0.108px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      },
+      {
+        "text": "BOOK EXPERIENCE",
+        "family": "SK Modernist",
+        "weight": "700",
+        "size": "10.8px",
+        "lineHeight": "10.8px",
+        "letterSpacing": "-0.108px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Okan 's bio",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "11.52px",
+        "lineHeight": "11.52px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 241, 241)"
+      },
+      {
+        "text": "Oscar 's bio",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "11.52px",
+        "lineHeight": "11.52px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 241, 241)"
+      },
+      {
+        "text": "Stevo 's bio",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "11.52px",
+        "lineHeight": "11.52px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 241, 241)"
+      },
+      {
+        "text": "Amalie 's bio",
+        "family": "SK Modernist",
+        "weight": "400",
+        "size": "11.52px",
+        "lineHeight": "11.52px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 241, 241)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(1, 1, 1)",
+      4669
+    ],
+    [
+      "rgb(241, 241, 241)",
+      2891
+    ],
+    [
+      "rgba(241, 241, 241, 0.6)",
+      1920
+    ],
+    [
+      "rgb(224, 224, 224)",
+      744
+    ],
+    [
+      "rgb(51, 51, 51)",
+      12
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(1, 1, 1)",
+      13066
+    ],
+    [
+      "rgba(0, 0, 0, 0.1)",
+      1309
+    ],
+    [
+      "rgb(224, 224, 224)",
+      748
+    ],
+    [
+      "rgba(255, 255, 255, 0)",
+      20
+    ],
+    [
+      "rgb(241, 241, 241)",
+      20
+    ],
+    [
+      "rgba(1, 1, 1, 0)",
+      19
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --grey": "#e0e0e0",
+    ":root --black": "#010101",
+    ":root --white": "#f1f1f1"
+  },
+  "headings": [
+    "H1: MONOLITH",
+    "H2: MEET THE ARTISTS",
+    "H2: Artists",
+    "H2: Unlock Expert Insights. Dive into our tattoo knowledge hub",
+    "H2: Instagram Feed",
+    "H2: Collectors say",
+    "H2: Latest news"
+  ],
+  "navLabels": [
+    "MONOLITH STUDIO",
+    "ARTISTS",
+    "STUDIO",
+    "BOOK EXPERIENCE",
+    "BLOG",
+    "AVAILABLE DESIGNS",
+    "LAB (SOON)"
+  ],
+  "ctaLabels": [
+    "Okan 's bio",
+    "Oscar 's bio",
+    "Stevo 's bio",
+    "Amalie 's bio",
+    "George Kalodimas 's bio",
+    "Corey 's bio",
+    "JZ 's bio",
+    "RK 's bio",
+    "DIM 's bio",
+    "Kaylee 's bio",
+    "Oksu 's bio",
+    "Ksusha 's bio",
+    "Low 's bio",
+    "Noore 's bio",
+    "Ari 's bio",
+    "Nadia 's bio"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "44x17",
+      "1440x900"
+    ],
+    "videos": 3,
+    "svgs": 2,
+    "images": 160
+  },
+  "url": "https://monolithstudio.com/",
+  "finalUrl": "https://monolithstudio.com/",
+  "capturedAt": "2026-12-11T09:45:11.705Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 15846,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    504,
+    1008,
+    1612,
+    2116,
+    2620,
+    3124,
+    3628,
+    4233,
+    4738,
+    5344,
+    5747,
+    6352,
+    7561,
+    8771,
+    9779,
+    10485,
+    10989,
+    11694,
+    12400,
+    12904,
+    13710,
+    14214,
+    14946
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/6685a3fd4bf0e0830701419f/6685c6b0ceec68b970b24d5a_sk-modernist-bold-webfont.woff2",
+    "https://cdn.prod.website-files.com/6685a3fd4bf0e0830701419f/6685c6fa31a7224a4af025db_sk-modernist-regular-webfont.woff2"
+  ]
+}

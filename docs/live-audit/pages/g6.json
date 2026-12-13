@@ -1,0 +1,298 @@
+{
+  "url": "https://greenlinebond.com/g6/",
+  "title": "G6 – Greenline Bond",
+  "metaDescription": null,
+  "ogImage": null,
+  "sections": [
+    {
+      "id": null,
+      "background": "rgb(50, 125, 200)",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "WATERPROOF ADHESIVE"
+        }
+      ],
+      "images": [],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [
+        {
+          "tag": "div",
+          "text": "Experience the pinnacle of waterproof adhesion with Greenline Bond’s G6 variant. This cutting-edge adhesive, engineered with advanced Korean technology, epitomizes unrivaled reliability and superior quality. Tailored for marine plywood, the G6 formula excels in securing long-lasting bonds in challenging maritime environments. With exceptional coverage capabilities, it not only assures robust adhesion but also maximizes cost-effectiveness. Trust the expertly engineered G6 adhesive for enduring strength and durability that exceeds industry standards."
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G6-waterproof-300x113.png",
+          "alt": "",
+          "width": 300,
+          "height": 113
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(225, 248, 255)",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "features"
+        },
+        {
+          "tag": "h3",
+          "text": "Water Proof Formula"
+        },
+        {
+          "tag": "h3",
+          "text": "Superior"
+        },
+        {
+          "tag": "h3",
+          "text": "Coverange"
+        },
+        {
+          "tag": "h3",
+          "text": "Advance korean Technology"
+        },
+        {
+          "tag": "h3",
+          "text": "Ideal Adhesive for Marine Playwood"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G6-Water-Proof-Formula.png",
+          "alt": "Water Proof Formula",
+          "width": 113,
+          "height": 112
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G6-Superior-Coverange.png",
+          "alt": "Superior Coverange",
+          "width": 113,
+          "height": 111
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G6-product.png",
+          "alt": "G6",
+          "width": 416,
+          "height": 425
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G6-Advance-korean-Technology.png",
+          "alt": "Advance korean Technology",
+          "width": 114,
+          "height": 112
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G6-Ideal-Adhesive-for-Marine-Playwood.png",
+          "alt": "Ideal Adhesive for Marine Playwood",
+          "width": 113,
+          "height": 112
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgba(0, 0, 0, 0)",
+      "blocks": [],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/10/G6-Available-Size.png",
+          "alt": "G6 Available Sizes",
+          "width": 2032,
+          "height": 949
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    },
+    {
+      "id": null,
+      "background": "rgb(243, 243, 243)",
+      "blocks": [],
+      "images": [
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G6-how-to-use.png",
+          "alt": "G6 How To Use",
+          "width": 1840,
+          "height": 426
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G6-how-to-use-English.png",
+          "alt": "G6 How To Use",
+          "width": 867,
+          "height": 385
+        },
+        {
+          "src": "https://greenlinebond.com/wp-content/uploads/2024/09/G6-how-to-use-Hindi.png",
+          "alt": "G6 How To Use",
+          "width": 871,
+          "height": 319
+        }
+      ],
+      "backgroundImages": [],
+      "videos": []
+    }
+  ],
+  "forms": [],
+  "header": [
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    },
+    {
+      "text": "Home",
+      "href": "https://greenlinebond.com/"
+    },
+    {
+      "text": "About Us",
+      "href": "https://greenlinebond.com/about-us/"
+    },
+    {
+      "text": "Products",
+      "href": "https://greenlinebond.com/products/"
+    },
+    {
+      "text": "Events and Update",
+      "href": "https://greenlinebond.com/events-and-update/"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://greenlinebond.com/contact-us/"
+    }
+  ],
+  "footer": {
+    "id": "footer",
+    "background": "rgba(0, 0, 0, 0)",
+    "blocks": [
+      {
+        "tag": "div",
+        "text": "Unleash the power of enduring strength with Greenline Bond by your side - let's create lasting bonds and strong connections together."
+      },
+      {
+        "tag": "a",
+        "text": "Facebook-square",
+        "href": "https://www.facebook.com/profile.php?id=61559093140269"
+      },
+      {
+        "tag": "a",
+        "text": "Instagram",
+        "href": "https://www.instagram.com/greenlinebond/"
+      },
+      {
+        "tag": "h3",
+        "text": "Quick Links"
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "href": "https://greenlinebond.com/"
+      },
+      {
+        "tag": "a",
+        "text": "About Us",
+        "href": "https://greenlinebond.com/about-us/"
+      },
+      {
+        "tag": "a",
+        "text": "Products",
+        "href": "https://greenlinebond.com/products/"
+      },
+      {
+        "tag": "a",
+        "text": "Contact Us",
+        "href": "https://greenlinebond.com/contact-us/"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Address"
+      },
+      {
+        "tag": "b",
+        "text": "Ruhi Resins and Adhesives"
+      },
+      {
+        "tag": "span",
+        "text": "18, Subhlaxmi Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "Opposite Gopinath Estate,"
+      },
+      {
+        "tag": "span",
+        "text": "NH. Road 8, Besides Sukhram Estate, Rakhial, Ahmedabad"
+      },
+      {
+        "tag": "a",
+        "text": "+91 95125 33333",
+        "href": "tel:919512533333"
+      },
+      {
+        "tag": "a",
+        "text": "info@greenlinedecor.com",
+        "href": "mailto:info@greenlinedecor.com"
+      },
+      {
+        "tag": "h3",
+        "text": "Our Locations​"
+      },
+      {
+        "tag": "div",
+        "text": "© 2025 Greenline Bond"
+      },
+      {
+        "tag": "div",
+        "text": "Developed & Manage By :"
+      },
+      {
+        "tag": "a",
+        "text": "Astriver",
+        "href": "http://www.astriver.com/"
+      }
+    ],
+    "images": [
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/Greenline-Bond-logo-White.jpg",
+        "alt": "",
+        "width": 225,
+        "height": 110
+      },
+      {
+        "src": "https://greenlinebond.com/wp-content/uploads/2021/08/footer-img.png",
+        "alt": "",
+        "width": 800,
+        "height": 455
+      }
+    ],
+    "backgroundImages": [],
+    "videos": []
+  },
+  "status": 200
+}

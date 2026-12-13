@@ -1,0 +1,444 @@
+{
+  "title": "Pidilite - Industrial Adhesives, Pigments, Paints, Bonding and Waterproofing Solutions",
+  "description": "Pidilite is a leading manufacturer of industrial adhesives, pigments, bonding, waterproofing solutions, paints, textile and leather chemicals. Explore a wide range of innovative solutions for construction, DIY projects, and more.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 0, 0)",
+    "family": "articulat-cf"
+  },
+  "fontsByCharacters": [
+    [
+      "articulat-cf",
+      8871
+    ]
+  ],
+  "loadedFontFaces": [
+    "articulat-cf 400 normal",
+    "articulat-cf 500 normal",
+    "articulat-cf 600 normal",
+    "articulat-cf 700 normal",
+    "articulat-cf 800 normal",
+    "swiper-icons 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Pidilite",
+        "family": "articulat-cf",
+        "weight": "700",
+        "size": "119.376px",
+        "lineHeight": "101.424px",
+        "letterSpacing": "-5.12px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "INR 14,553",
+        "family": "articulat-cf",
+        "weight": "800",
+        "size": "32px",
+        "lineHeight": "32px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 173, 233)"
+      },
+      {
+        "text": "8,835",
+        "family": "articulat-cf",
+        "weight": "800",
+        "size": "32px",
+        "lineHeight": "32px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 173, 233)"
+      },
+      {
+        "text": "80+",
+        "family": "articulat-cf",
+        "weight": "800",
+        "size": "32px",
+        "lineHeight": "32px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 173, 233)"
+      },
+      {
+        "text": "25+",
+        "family": "articulat-cf",
+        "weight": "800",
+        "size": "32px",
+        "lineHeight": "32px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 173, 233)"
+      },
+      {
+        "text": "68",
+        "family": "articulat-cf",
+        "weight": "800",
+        "size": "32px",
+        "lineHeight": "32px",
+        "letterSpacing": "-1.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 173, 233)"
+      },
+      {
+        "text": "Our Categories, Brands and Businesses",
+        "family": "articulat-cf",
+        "weight": "800",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 173, 233)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "We are",
+        "family": "articulat-cf",
+        "weight": "700",
+        "size": "60.896px",
+        "lineHeight": "52.96px",
+        "letterSpacing": "-2.56px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      },
+      {
+        "text": "Adhesives, Pigments, Waterproofing and more",
+        "family": "articulat-cf",
+        "weight": "700",
+        "size": "80.624px",
+        "lineHeight": "80.624px",
+        "letterSpacing": "-3.84px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "1,599.80",
+        "family": "articulat-cf",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "87.36px",
+        "letterSpacing": "-4.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 215, 0)"
+      },
+      {
+        "text": "Pidilite Industries Limited",
+        "family": "articulat-cf",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "24px",
+        "letterSpacing": "0.18px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Since 1959, we have been strengthening our bonds with our customers, by continuing to inno",
+        "family": "articulat-cf",
+        "weight": "400",
+        "size": "18.784px",
+        "lineHeight": "30.8px",
+        "letterSpacing": "-0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      },
+      {
+        "text": "Know our story",
+        "family": "articulat-cf",
+        "weight": "400",
+        "size": "18.784px",
+        "lineHeight": "30.8px",
+        "letterSpacing": "-0.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(30, 30, 30)"
+      },
+      {
+        "text": "Crores Net Sales",
+        "family": "articulat-cf",
+        "weight": "800",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 173, 233)"
+      },
+      {
+        "text": "Number of Employees",
+        "family": "articulat-cf",
+        "weight": "800",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.5px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(76, 173, 233)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "About Us",
+        "family": "articulat-cf",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "40px",
+        "letterSpacing": "0.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Our Founder",
+        "family": "articulat-cf",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "40px",
+        "letterSpacing": "0.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Leadership Team",
+        "family": "articulat-cf",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "40px",
+        "letterSpacing": "0.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Domestic JV & Subsidiaries",
+        "family": "articulat-cf",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "40px",
+        "letterSpacing": "0.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "View all brands",
+        "family": "articulat-cf",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "View All",
+        "family": "articulat-cf",
+        "weight": "600",
+        "size": "15px",
+        "lineHeight": "15px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(30, 30, 30)",
+      3799
+    ],
+    [
+      "rgb(255, 255, 255)",
+      3384
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1453
+    ],
+    [
+      "rgb(76, 173, 233)",
+      137
+    ],
+    [
+      "rgb(3, 67, 142)",
+      78
+    ],
+    [
+      "rgb(255, 215, 0)",
+      20
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(255, 255, 255)",
+      5448
+    ],
+    [
+      "rgb(3, 67, 142)",
+      4739
+    ],
+    [
+      "rgb(2, 73, 151)",
+      1814
+    ],
+    [
+      "rgb(76, 173, 233)",
+      1554
+    ],
+    [
+      "rgb(255, 215, 0)",
+      1375
+    ],
+    [
+      "rgb(241, 241, 241)",
+      492
+    ],
+    [
+      "rgb(5, 143, 206)",
+      4
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [
+    "H1: Pidilite",
+    "H2: INR 14,553",
+    "H2: 8,835",
+    "H2: 80+",
+    "H2: 25+",
+    "H2: 68",
+    "H2: Our Categories, Brands and Businesses",
+    "H2: Categories",
+    "H2: Woodworking Adhesives",
+    "H2: Waterproofing",
+    "H2: Tile and Stone fixing",
+    "H2: Maintenance and Repair",
+    "H2: Art, Stationary, Fabric Care",
+    "H2: Industrial Products",
+    "H2: Decorative Paints",
+    "H2: Wood Finishes",
+    "H2: Brands",
+    "H2: Shaping a Better Tomorrow",
+    "H2: Our Community",
+    "H2: Our Environment & Planet",
+    "H2: The Chairman",
+    "H2: Forging a Secure Future",
+    "H2: Pidilite Industries Limited",
+    "H2: Our Latest Quarterly Reports"
+  ],
+  "navLabels": [
+    "About Us",
+    "Our Founder",
+    "Leadership Team",
+    "Domestic JV & Subsidiaries",
+    "Global Presence",
+    "Fevicol",
+    "Dr.Fixit",
+    "M-Seal",
+    "Roff",
+    "Fevicryl",
+    "Fevikwik",
+    "Araldite",
+    "Haisha Paints",
+    "Fevistik & Fevicol MR",
+    "Industrial Business",
+    "Pigments"
+  ],
+  "ctaLabels": [
+    "View all brands",
+    "View All"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 1,
+    "images": 92
+  },
+  "url": "https://www.pidilite.com/",
+  "finalUrl": "https://www.pidilite.com/",
+  "capturedAt": "2026-12-11T09:19:40.926Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 11140,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    788,
+    1575,
+    2363,
+    3151,
+    3938,
+    4726,
+    5513,
+    6301,
+    7089,
+    7877,
+    8665,
+    9452,
+    10240
+  ],
+  "fontFiles": [
+    "https://use.typekit.net/af/7aea2b/00000000000000007735fae8/30/l",
+    "https://use.typekit.net/af/91edd4/00000000000000007735faeb/30/l",
+    "https://use.typekit.net/af/49e098/00000000000000007735faef/30/l",
+    "https://use.typekit.net/af/f3b3e0/00000000000000007735faec/30/l",
+    "https://use.typekit.net/af/2eb95e/00000000000000007735faee/30/l",
+    "https://use.typekit.net/af/c2fe50/00000000000000007735faea/30/l",
+    "https://use.typekit.net/af/912a6a/00000000000000007735fae9/30/l",
+    "https://use.typekit.net/af/a214a0/00000000000000007735faed/30/l",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  ]
+}

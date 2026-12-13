@@ -1,0 +1,484 @@
+{
+  "title": "Aonnoy Sengupta | Webflow developer and design engineer, UK",
+  "description": "I build Webflow sites, web apps and headless Shopify stores for agencies and founders. The whole job, or alongside your team. Portsmouth, UK.",
+  "generator": null,
+  "themeColor": "#0E0D0C",
+  "lang": "en-GB",
+  "htmlClass": "js lenis",
+  "body": {
+    "background": "rgb(14, 13, 12)",
+    "color": "rgb(236, 232, 225)",
+    "family": "\"General Sans\", \"GS Fallback\", Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "General Sans",
+      8273
+    ],
+    [
+      "Commit Mono",
+      4220
+    ],
+    [
+      "Mrs Saint Delafield",
+      68
+    ]
+  ],
+  "loadedFontFaces": [
+    "General Sans 300 normal",
+    "General Sans 400 normal",
+    "General Sans 500 normal",
+    "General Sans 500 italic",
+    "Commit Mono 400 normal",
+    "Commit Mono 700 normal",
+    "Mrs Saint Delafield normal normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "A one-person design and engineering practice.",
+        "family": "General Sans",
+        "weight": "300",
+        "size": "77.76px",
+        "lineHeight": "77.76px",
+        "letterSpacing": "-2.7216px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Selected work.",
+        "family": "General Sans",
+        "weight": "300",
+        "size": "56px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.68px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Four ways I help. Nine things I build.",
+        "family": "General Sans",
+        "weight": "300",
+        "size": "56px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.68px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Notes from the people I build for.",
+        "family": "General Sans",
+        "weight": "300",
+        "size": "56px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.68px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Built in sprints. Live in weeks.",
+        "family": "General Sans",
+        "weight": "300",
+        "size": "56px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.68px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Real projects, built in the open.",
+        "family": "General Sans",
+        "weight": "300",
+        "size": "56px",
+        "lineHeight": "60px",
+        "letterSpacing": "-1.68px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "About Aonnoy",
+        "family": "General Sans",
+        "weight": "700",
+        "size": "24px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "clients make quick edits in an editor that feels like Webflow",
+        "family": "General Sans",
+        "weight": "300",
+        "size": "34px",
+        "lineHeight": "40px",
+        "letterSpacing": "-1.02px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Marketing sites",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "24px",
+        "lineHeight": "30px",
+        "letterSpacing": "-0.36px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Web apps",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "24px",
+        "lineHeight": "30px",
+        "letterSpacing": "-0.36px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Headless commerce",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "24px",
+        "lineHeight": "30px",
+        "letterSpacing": "-0.36px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "I build websites and web apps for agencies and founders. I'll take the whole job, from the",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(185, 180, 169)"
+      },
+      {
+        "text": "# A Webflow-feel editor on Payload CMS · Scaler Marketing",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "17px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "A client editing kit on Payload, an open-source CMS. I designed and built the custom editi",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(185, 180, 169)"
+      },
+      {
+        "text": "Build it from scratch, finish what's half-built, make it faster and cost less to run, or j",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "19px",
+        "lineHeight": "28px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(185, 180, 169)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Work",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Services",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Build logs",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "About",
+        "family": "General Sans",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Start a project",
+        "family": "General Sans",
+        "weight": "500",
+        "size": "17px",
+        "lineHeight": "17px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(20, 19, 17)"
+      },
+      {
+        "text": "pause",
+        "family": "Commit Mono",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(236, 232, 225)"
+      },
+      {
+        "text": "Hunterbrook migration.md , WordPress to Webflow, behind Cloudflare",
+        "family": "Commit Mono",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(138, 133, 124)"
+      },
+      {
+        "text": "Insure Cryo store.tsx , Headless Shopify on Webflow",
+        "family": "Commit Mono",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "13px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(138, 133, 124)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(236, 232, 225)",
+      6113
+    ],
+    [
+      "rgb(185, 180, 169)",
+      2916
+    ],
+    [
+      "rgb(138, 133, 124)",
+      2108
+    ],
+    [
+      "rgb(20, 19, 17)",
+      671
+    ],
+    [
+      "rgb(143, 138, 129)",
+      421
+    ],
+    [
+      "rgb(102, 97, 90)",
+      273
+    ],
+    [
+      "rgb(14, 13, 12)",
+      39
+    ],
+    [
+      "rgb(255, 91, 31)",
+      20
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(236, 232, 225)",
+      3912
+    ],
+    [
+      "rgb(14, 13, 12)",
+      3824
+    ],
+    [
+      "rgb(20, 19, 17)",
+      2763
+    ],
+    [
+      "rgb(42, 40, 38)",
+      1879
+    ],
+    [
+      "rgb(255, 91, 31)",
+      78
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --bg": "#0e0d0c",
+    ":root --fg": "#ece8e1",
+    ":root --mut": "#8f8a81",
+    ":root --com": "#8a857c",
+    ":root --flt": "#ff5b1f",
+    ":root --body": "#b9b4a9",
+    ":root --line": "#2a2826",
+    ":root --unl": "#66625a",
+    ":root --cell": "#141311",
+    ":root --flare": "#ff5b1f",
+    ":root --ph": "#8f8a81",
+    ".light --bg": "#ece8e1",
+    ".light --fg": "#141311",
+    ".light --mut": "#625d55",
+    ".light --com": "#66615a",
+    ".light --flt": "#a3380c",
+    ".light --body": "#4a4740",
+    ".light --line": "#d6d1c8",
+    ".light --unl": "#87827a",
+    ".light --cell": "#e4dfd7",
+    ".light --ph": "#625d55",
+    ":root --paper": "#ece8e1",
+    ":root --pshadow": "0 .75rem 2.25rem #0000006b,0 1px 0 #0003",
+    ".light --paper": "#f7f4ef",
+    ".light --pshadow": "0 .9rem 2.25rem #14131121,0 .125rem .375rem #1413111a"
+  },
+  "headings": [
+    "H1: A one-person design and engineering practice.",
+    "H2: Selected work.",
+    "H2: Four ways I help. Nine things I build.",
+    "H2: Notes from the people I build for.",
+    "H2: Built in sprints. Live in weeks.",
+    "H2: Real projects, built in the open.",
+    "H2: About Aonnoy",
+    "H2: Your turn. What are we building, or fixing?",
+    "H2: Your cookie options."
+  ],
+  "navLabels": [
+    "Work",
+    "Services",
+    "Build logs",
+    "About",
+    "Start a project",
+    "Build it 5 services",
+    "Fix it 2 services",
+    "Make it faster 1 service"
+  ],
+  "ctaLabels": [
+    "Start a project",
+    "pause",
+    "Case study",
+    "// pause",
+    "Send",
+    "Cookie settings"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "0x0",
+      "1440x720",
+      "1440x900"
+    ],
+    "videos": 0,
+    "svgs": 110,
+    "images": 40
+  },
+  "url": "https://aonnoysengupta.com/",
+  "finalUrl": "https://aonnoysengupta.com/",
+  "capturedAt": "2026-12-11T09:35:30.950Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 13883,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    864,
+    1126,
+    2341,
+    3556,
+    3556,
+    4771,
+    6047,
+    6910,
+    7774,
+    8638,
+    9502,
+    10386,
+    11252,
+    12117,
+    12983
+  ],
+  "fontFiles": [
+    "https://aonnoysengupta.com/fonts/GeneralSans-MediumItalic.woff2",
+    "https://aonnoysengupta.com/fonts/commit-mono-700.woff2",
+    "https://aonnoysengupta.com/fonts/GeneralSans-Light.woff2",
+    "https://aonnoysengupta.com/fonts/GeneralSans-Medium.woff2",
+    "https://aonnoysengupta.com/fonts/commit-mono-400.woff2",
+    "https://aonnoysengupta.com/fonts/GeneralSans-Regular.woff2",
+    "https://aonnoysengupta.com/fonts/MrsSaintDelafield-Regular.ttf"
+  ]
+}

@@ -1,0 +1,1398 @@
+{
+  "url": "https://more-nutrition.webflow.io/",
+  "finalUrl": "https://more-nutrition.webflow.io/",
+  "title": "More Nutrition - Matcha meets Protein",
+  "capturedAt": "2026-12-11T10:54:09.823Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "more-nutrition.mp4",
+    "seconds": 116.1,
+    "frames": 918
+  },
+  "phases": {
+    "load": [
+      0,
+      9.7
+    ],
+    "scroll": [
+      9.7,
+      107.6
+    ],
+    "hover": [
+      109.5,
+      114.5
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.04,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.09,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 1.78,
+      "event": "window-load"
+    },
+    {
+      "t": 9.11,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 9.68,
+      "event": "scroll-started",
+      "pageHeight": 14291,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 17.75,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 27.49,
+      "event": "scroll-position",
+      "y": 2700
+    },
+    {
+      "t": 43.6,
+      "event": "scroll-position",
+      "y": 4050
+    },
+    {
+      "t": 59.76,
+      "event": "scroll-position",
+      "y": 5400
+    },
+    {
+      "t": 73.45,
+      "event": "scroll-position",
+      "y": 6750
+    },
+    {
+      "t": 84.44,
+      "event": "scroll-position",
+      "y": 8100
+    },
+    {
+      "t": 90.39,
+      "event": "scroll-position",
+      "y": 9450
+    },
+    {
+      "t": 96.79,
+      "event": "scroll-position",
+      "y": 10800
+    },
+    {
+      "t": 102.53,
+      "event": "scroll-position",
+      "y": 12150
+    },
+    {
+      "t": 107.63,
+      "event": "scroll-ended",
+      "y": 13391,
+      "pageHeight": 14291
+    },
+    {
+      "t": 109.49,
+      "event": "back-at-top"
+    },
+    {
+      "t": 110.32,
+      "event": "hover",
+      "target": "button: Shop all"
+    },
+    {
+      "t": 112.88,
+      "event": "hover",
+      "target": "button: Buy now"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 20,
+      "infinite": 20,
+      "easings": [
+        [
+          "linear",
+          20
+        ]
+      ],
+      "durationsMs": [
+        [
+          "800",
+          19
+        ],
+        [
+          "1000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "rotation",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.loader",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 50,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.stage-deco-text.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 150,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.stage-deco-arrow.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.subline-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-signature-text-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-signature-arrow-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.first-statement-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.second-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.third-statement-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.fourth-statement-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 50,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 75,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 25,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 20,
+      "infinite": 20,
+      "easings": [
+        [
+          "linear",
+          20
+        ]
+      ],
+      "durationsMs": [
+        [
+          "800",
+          19
+        ],
+        [
+          "1000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "rotation",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.loader",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 50,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.stage-deco-text.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 150,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.stage-deco-arrow.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.subline-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-signature-text-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-signature-arrow-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.first-statement-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.second-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.third-statement-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.fourth-statement-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 50,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 75,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 25,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 20,
+      "infinite": 20,
+      "easings": [
+        [
+          "linear",
+          20
+        ]
+      ],
+      "durationsMs": [
+        [
+          "800",
+          19
+        ],
+        [
+          "1000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "rotation",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.loader",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 50,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.stage-deco-text.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 150,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.stage-deco-arrow.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 200,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.subline-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-signature-text-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-signature-arrow-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.first-statement-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.second-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.third-statement-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.fourth-statement-icon-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 50,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 75,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "wiggle",
+          "duration": 800,
+          "delay": 25,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "img.sequence-final-signature-img.is-wiggle",
+          "properties": [
+            "transform"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.15.0",
+      "tweens": 17,
+      "eases": [
+        [
+          "none",
+          6
+        ],
+        [
+          "power1.inOut",
+          5
+        ],
+        [
+          "custom-function",
+          3
+        ],
+        [
+          "sine.inOut",
+          2
+        ],
+        [
+          "expoScale(0.5,7,power2.out)",
+          1
+        ]
+      ],
+      "durations": [
+        [
+          "1",
+          4
+        ],
+        [
+          "1.5",
+          4
+        ],
+        [
+          "3.55",
+          2
+        ],
+        [
+          "1.25",
+          2
+        ],
+        [
+          "1.38",
+          2
+        ],
+        [
+          "0",
+          1
+        ],
+        [
+          "3.7",
+          1
+        ],
+        [
+          "0.5",
+          1
+        ]
+      ],
+      "staggered": 3,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        },
+        {
+          "target": "div#w-node-_2b1d1553-2e40-4f8e-6012-8b41219152b8-0ac01850.statement-ca",
+          "targets": 4,
+          "duration": 3.55,
+          "ease": "custom-function",
+          "delay": 0,
+          "stagger": 0.85,
+          "props": [
+            "yPercent",
+            "y",
+            "xPercent",
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.top-smiley.is-card",
+          "targets": 4,
+          "duration": 3.55,
+          "ease": "custom-function",
+          "delay": 0,
+          "stagger": 0.85,
+          "props": [
+            "rotate",
+            "parent"
+          ]
+        },
+        {
+          "target": "path",
+          "targets": 3,
+          "duration": 3.7,
+          "ease": "none",
+          "delay": 0,
+          "stagger": 1.35,
+          "props": [
+            "keyframes",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "div.sequence-inner-signature",
+          "targets": 1,
+          "duration": 1.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "keyframes",
+            "parent"
+          ]
+        },
+        {
+          "target": "h2.sequence-title",
+          "targets": 1,
+          "duration": 1.5,
+          "ease": "expoScale(0.5,7,power2.out)",
+          "delay": 0,
+          "props": [
+            "y",
+            "scale",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.sequence-final-signature",
+          "targets": 4,
+          "duration": 1,
+          "ease": "power1.inOut",
+          "delay": 0,
+          "props": [
+            "y",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.sequence-final-cookie",
+          "targets": 1,
+          "duration": 1.25,
+          "ease": "power1.inOut",
+          "delay": 0,
+          "props": [
+            "y",
+            "x",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.sequence-final-strawberry",
+          "targets": 1,
+          "duration": 1.25,
+          "ease": "power1.inOut",
+          "delay": 0,
+          "props": [
+            "y",
+            "x",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.sequence-final-cookie.is-second",
+          "targets": 1,
+          "duration": 1.5,
+          "ease": "power1.inOut",
+          "delay": 0,
+          "props": [
+            "y",
+            "x",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.sequence-final-strawberry.is-second",
+          "targets": 1,
+          "duration": 1.5,
+          "ease": "power1.inOut",
+          "delay": 0,
+          "props": [
+            "y",
+            "x",
+            "parent"
+          ]
+        },
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0.5,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "frame",
+            "snap"
+          ]
+        },
+        {
+          "target": "canvas.sequence-canvas",
+          "targets": 1,
+          "duration": 1,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "keyframes"
+          ]
+        },
+        {
+          "target": "textpath",
+          "targets": 1,
+          "duration": 1,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "attr",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "img.testimonial-top-img",
+          "targets": 2,
+          "duration": 1,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "parent"
+          ]
+        },
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 1.38,
+          "ease": "sine.inOut",
+          "delay": 0,
+          "props": [
+            "frame",
+            "snap",
+            "yoyo",
+            "repeat",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "canvas.stage-canvas",
+          "targets": 1,
+          "duration": 1.38,
+          "ease": "sine.inOut",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "rotate",
+            "rotateX",
+            "rotateY",
+            "repeat",
+            "yoyo"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 19,
+      "pinned": 0,
+      "scrubbed": 5,
+      "scrubValues": [
+        "true",
+        "0.7"
+      ],
+      "samples": [
+        {
+          "trigger": "div.sequence-scroll-wrap",
+          "pin": false,
+          "scrub": true,
+          "start": 2058,
+          "end": 7953,
+          "length": 5895
+        },
+        {
+          "trigger": "div.sequence-scroll-wrap",
+          "pin": false,
+          "scrub": 0.7,
+          "start": 2418,
+          "end": 8178,
+          "length": 5760
+        },
+        {
+          "trigger": "div.sequence-scroll-wrap",
+          "pin": false,
+          "scrub": true,
+          "start": 2598,
+          "end": 8178,
+          "length": 5580
+        },
+        {
+          "trigger": "div.marquee",
+          "pin": false,
+          "scrub": true,
+          "start": 99,
+          "end": 1441,
+          "length": 1342
+        },
+        {
+          "trigger": "div.top-smiley.is-benefit",
+          "pin": false,
+          "start": 8259,
+          "end": 9166,
+          "length": 907
+        },
+        {
+          "trigger": "svg",
+          "pin": false,
+          "start": 12478,
+          "end": 13470,
+          "length": 992
+        },
+        {
+          "trigger": "img.check",
+          "pin": false,
+          "start": 8994,
+          "end": 9000,
+          "length": 6
+        },
+        {
+          "trigger": "img.check",
+          "pin": false,
+          "start": 9061,
+          "end": 9067,
+          "length": 6
+        },
+        {
+          "trigger": "img.check",
+          "pin": false,
+          "start": 9128,
+          "end": 9134,
+          "length": 6
+        },
+        {
+          "trigger": "img.check",
+          "pin": false,
+          "start": 9195,
+          "end": 9201,
+          "length": 6
+        },
+        {
+          "trigger": "img.check",
+          "pin": false,
+          "start": 9262,
+          "end": 9268,
+          "length": 6
+        },
+        {
+          "trigger": "img.check",
+          "pin": false,
+          "start": 9329,
+          "end": 9335,
+          "length": 6
+        },
+        {
+          "trigger": "img.check",
+          "pin": false,
+          "start": 9396,
+          "end": 9402,
+          "length": 6
+        },
+        {
+          "trigger": "div.bg-img-wrapper",
+          "pin": false,
+          "scrub": true,
+          "start": 9034,
+          "end": 11185,
+          "length": 2151
+        },
+        {
+          "trigger": "video",
+          "pin": false,
+          "start": 905,
+          "end": 2481,
+          "length": 1576
+        },
+        {
+          "trigger": "video",
+          "pin": false,
+          "start": 1057,
+          "end": 2589,
+          "length": 1532
+        },
+        {
+          "trigger": "video",
+          "pin": false,
+          "start": 817,
+          "end": 2364,
+          "length": 1547
+        },
+        {
+          "trigger": "span.heading-line",
+          "pin": false,
+          "start": 12686,
+          "end": 13627,
+          "length": 941
+        },
+        {
+          "trigger": "?",
+          "pin": false,
+          "start": -900,
+          "end": 14291,
+          "length": 15191
+        }
+      ]
+    },
+    "lenis": {
+      "present": true,
+      "options": "not exposed on window"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": true,
+    "stickyElements": 1,
+    "blendModes": [
+      "color-burn"
+    ],
+    "viewTransitions": true,
+    "willChangeCount": 9,
+    "splitTextHint": 24
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Shop all",
+      "changed": {
+        "div(^1).transform": "none -> matrix(1.0582, 0, 0, 1.0929, 0, 0)",
+        "div(^1).scale": "none -> 0.945 0.915"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Buy now",
+      "changed": {
+        "div(^1).transform": "none -> matrix(1.0582, 0, 0, 1.0929, 0, 0)",
+        "div(^1).scale": "none -> 0.945 0.915"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.72, 0.17, 0.17, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.32, 0.72, 0, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.34, 1.42, 0.64, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease-out",
+          48
+        ],
+        [
+          "ease",
+          7
+        ],
+        [
+          "linear",
+          3
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".725s",
+          30
+        ],
+        [
+          ".75s",
+          6
+        ],
+        [
+          ".15s",
+          6
+        ],
+        [
+          ".3s",
+          3
+        ],
+        [
+          "0s",
+          3
+        ],
+        [
+          ".8s",
+          2
+        ],
+        [
+          ".45s",
+          2
+        ],
+        [
+          ".6s",
+          2
+        ],
+        [
+          ".95s",
+          2
+        ],
+        [
+          ".1s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          ".8s",
+          2
+        ],
+        [
+          "1s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "spin",
+        "swiper-preloader-spin",
+        "wiggle"
+      ],
+      "linearEasingFunctions": 1,
+      "easeVariables": {
+        "--default-ease": "cubic-bezier(.72, .17, .17, 1)",
+        "--smooth-ease": "cubic-bezier(.32, .72, 0, 1)",
+        "--bouncy-ease": "cubic-bezier(.34, 1.42, .64, 1)",
+        "--elastic-ease-out": "linear( 0, .5737 7.6%, .8382 11.87%, .9463 14.19%, 1.0292 16.54%, 1.08",
+        "--credits-animation-speed": ".825s"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "none",
+          13
+        ],
+        [
+          "power1.inOut",
+          5
+        ],
+        [
+          "sine.inOut",
+          4
+        ],
+        [
+          "power2.out",
+          3
+        ],
+        [
+          "sine.out",
+          2
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ],
+        [
+          "expoScale(0.5,7,power2.out)",
+          1
+        ],
+        [
+          "Expo.easeOut",
+          1
+        ],
+        [
+          "power2.in",
+          1
+        ],
+        [
+          "elastic.out(1,0.4)",
+          1
+        ]
+      ],
+      "bezierEases": [
+        [
+          "CustomEase 0.32, 0.72, 0, 1",
+          1
+        ],
+        [
+          "CustomEase M0,0 C0,0.201 0.098,0.459 0.5,0.5 0.904,0.541 1,0.805 1,1 ",
+          1
+        ]
+      ],
+      "durationsSeconds": [
+        [
+          "1",
+          11
+        ],
+        [
+          ".5",
+          6
+        ],
+        [
+          ".85",
+          6
+        ],
+        [
+          ".8",
+          5
+        ],
+        [
+          "1.5",
+          4
+        ],
+        [
+          "1.38",
+          4
+        ],
+        [
+          "1.4",
+          3
+        ],
+        [
+          ".45",
+          3
+        ],
+        [
+          "1.25",
+          2
+        ],
+        [
+          "1.15",
+          2
+        ],
+        [
+          ".6",
+          2
+        ],
+        [
+          ".25",
+          2
+        ]
+      ],
+      "staggers": [
+        [
+          ".039",
+          7
+        ],
+        [
+          "0",
+          2
+        ],
+        [
+          ".85",
+          2
+        ],
+        [
+          "1.35",
+          1
+        ],
+        [
+          ".076",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [
+        [
+          ".18",
+          1
+        ]
+      ],
+      "springHints": 0,
+      "libraries": [
+        "gsap",
+        "splitText",
+        "lenis",
+        "lottie"
+      ]
+    }
+  }
+}

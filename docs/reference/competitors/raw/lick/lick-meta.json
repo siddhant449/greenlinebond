@@ -1,0 +1,482 @@
+{
+  "title": "Designer Home Interiors - Designer Paint & Wallpaper | Lick",
+  "description": "Lick makes it easy to decorate. Order everything you need, from designer paint to modern & contemporary wallpaper and decorating supplies online.",
+  "generator": null,
+  "themeColor": "#ffffff",
+  "lang": "en",
+  "htmlClass": "csm-cookie-embed",
+  "body": {
+    "background": "rgb(244, 243, 237)",
+    "color": "rgb(53, 65, 71)",
+    "family": "\"Basis Grotesque Pro\", system-ui, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Basis Grotesque Pro",
+      16608
+    ],
+    [
+      "Clearface",
+      525
+    ],
+    [
+      "Basis Grotesque Pro Mono",
+      513
+    ]
+  ],
+  "loadedFontFaces": [
+    "Clearface 700 normal",
+    "Basis Grotesque Pro 400 normal",
+    "Basis Grotesque Pro 500 normal",
+    "Basis Grotesque Pro Mono 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [
+      {
+        "text": "Your basket",
+        "family": "Basis Grotesque Pro",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "28.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      },
+      {
+        "text": "Pairs perfectly with",
+        "family": "Basis Grotesque Pro",
+        "weight": "500",
+        "size": "18px",
+        "lineHeight": "28.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      },
+      {
+        "text": "Holidays at Lick",
+        "family": "Clearface",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Peel & Stick Samples",
+        "family": "Clearface",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Need your paint ASAP?",
+        "family": "Clearface",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "The 2027 Colour Edit",
+        "family": "Clearface",
+        "weight": "700",
+        "size": "44px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "YOU MAY ALSO LIKE",
+        "family": "Basis Grotesque Pro Mono",
+        "weight": "700",
+        "size": "13px",
+        "lineHeight": "20.8px",
+        "letterSpacing": "2px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      },
+      {
+        "text": "SHOP",
+        "family": "Basis Grotesque Pro Mono",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "13px",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "INSPIRATION AND ADVICE",
+        "family": "Basis Grotesque Pro Mono",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "13px",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "ABOUT US",
+        "family": "Basis Grotesque Pro Mono",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "13px",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Take our free colour quiz here",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "0.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Whether you're getting your house ready for hosting or wrapping up this year's project lis",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.85)"
+      },
+      {
+        "text": "Choose your colour with our Peel & Stick samples, made with real paint for 100% colour acc",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.85)"
+      },
+      {
+        "text": "Our samples are moveable, so you can try them out on different walls, in different lights,",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.85)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Samples",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      },
+      {
+        "text": "Paint",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      },
+      {
+        "text": "Wallpaper",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      },
+      {
+        "text": "Tools",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      }
+    ],
+    "button": [
+      {
+        "text": "🇬🇧 UK shop",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "13px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Colour quiz",
+        "family": "Basis Grotesque Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      },
+      {
+        "text": "Samples",
+        "family": "Basis Grotesque Pro",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      },
+      {
+        "text": "Paint",
+        "family": "Basis Grotesque Pro",
+        "weight": "500",
+        "size": "16px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(53, 65, 71)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(53, 65, 71)",
+      14110
+    ],
+    [
+      "rgba(255, 255, 255, 0.85)",
+      1971
+    ],
+    [
+      "rgb(143, 150, 153)",
+      665
+    ],
+    [
+      "rgb(255, 255, 255)",
+      616
+    ],
+    [
+      "rgb(158, 158, 158)",
+      278
+    ],
+    [
+      "rgb(0, 0, 0)",
+      6
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgba(0, 0, 0, 0.4)",
+      3888
+    ],
+    [
+      "rgb(244, 243, 237)",
+      3453
+    ],
+    [
+      "rgba(0, 0, 0, 0.25)",
+      1296
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1281
+    ],
+    [
+      "rgb(53, 65, 71)",
+      1085
+    ],
+    [
+      "rgb(242, 242, 235)",
+      1080
+    ],
+    [
+      "rgb(133, 123, 66)",
+      42
+    ],
+    [
+      "rgb(231, 224, 208)",
+      5
+    ],
+    [
+      "rgb(235, 236, 237)",
+      4
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-brand-teal": "#354147",
+    ":root --color-brand-white": "#ffffff",
+    ":root --color-brand-coral": "#ff6b64",
+    ":root --color-brand-green": "#c6cdbf",
+    ":root --color-brand-green-soft": "#e3e6df",
+    ":root --color-brand-accent-white": "#f2f2eb",
+    ":root --color-brand-white-05": "#e7e0d0",
+    ":root --color-grey-10": "#fafafa",
+    ":root --color-grey-30": "#ebeced",
+    ":root --color-grey-40": "#dfe1e2",
+    ":root --color-grey-50": "#c2c6c8",
+    ":root --color-grey-80": "#8f9699",
+    ":root --color-grey-100": "#1a2023",
+    ":root --color-photo-backdrop": "#dddddb",
+    ":root --color-red-10": "#ffe5e5",
+    ":root --color-red-100": "#ff0000",
+    ":root --color-green-10": "#e9fcf2",
+    ":root --color-green-100": "#1db86a",
+    ":root --color-yellow": "#e8be62",
+    ":root --color-blue": "#275dc5",
+    ":root --dash-colour": "rgb(194, 198, 200)",
+    ":root --color-page": "#f4f3ed",
+    ":root --header-btn-bg": "#FFFFFF"
+  },
+  "headings": [
+    "H2: Your basket",
+    "H2: Pairs perfectly with",
+    "H2: Holidays at Lick",
+    "H2: Peel & Stick Samples",
+    "H2: Need your paint ASAP?",
+    "H2: The 2027 Colour Edit",
+    "H2: Shop by room",
+    "H2: Popular Colours",
+    "H2: Find your perfect match",
+    "H2: Designed for busy homes",
+    "H2: Need help choosing the perfect palette?",
+    "H2: Shop by colour",
+    "H2: Proud to be a B Corp",
+    "H2: Lick Supreme",
+    "H2: Shop by product",
+    "H2: Help and inspiration",
+    "H2: Let's chat colour",
+    "H2: Paint your radiators and woodwork",
+    "H2: Inside a colourful seaside home",
+    "H2: How to tell if your room is north, east, south or west facing"
+  ],
+  "navLabels": [
+    "Samples",
+    "Paint",
+    "Wallpaper",
+    "Tools",
+    "Colour quiz",
+    "Consultations",
+    "About",
+    "Trade",
+    "Account"
+  ],
+  "ctaLabels": [
+    "🇬🇧 UK shop",
+    "Colour quiz",
+    "0",
+    "Samples",
+    "Paint",
+    "Wallpaper",
+    "Tools",
+    "Consultations",
+    "About",
+    "Trade",
+    "ADD",
+    "ADD TO CART",
+    "Shop Paint",
+    "Shop Samples",
+    "Find your colours",
+    "Shop the offer"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": true,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 4,
+    "svgs": 51,
+    "images": 100
+  },
+  "url": "https://lick.com/",
+  "finalUrl": "https://lick.com/",
+  "capturedAt": "2026-12-11T09:30:58.908Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 5993,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    728,
+    1455,
+    2183,
+    2910,
+    3638,
+    4365,
+    5093
+  ],
+  "fontFiles": [
+    "https://lick.com/cdn/shop/t/7/assets/Monotype_Clearface_Bold.woff2",
+    "https://lick.com/cdn/shop/t/7/assets/basis-grotesque-medium-pro.woff2",
+    "https://lick.com/cdn/shop/t/7/assets/basis-grotesque-regular-pro.woff2",
+    "https://lick.com/cdn/shop/t/7/assets/basis-grotesque-mono-regular-pro.woff2"
+  ]
+}

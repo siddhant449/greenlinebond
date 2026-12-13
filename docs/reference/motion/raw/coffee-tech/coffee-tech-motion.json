@@ -1,0 +1,518 @@
+{
+  "url": "https://coffee-tech.com/",
+  "finalUrl": "https://www.coffee-tech.com/",
+  "title": "CoffeeTech® - Advanced Commercial Coffee Roasters",
+  "capturedAt": "2026-12-11T11:52:06.173Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "coffee-tech.mp4",
+    "seconds": 30.8,
+    "frames": 160
+  },
+  "phases": {
+    "load": [
+      0,
+      8.5
+    ],
+    "scroll": [
+      8.5,
+      24.9
+    ],
+    "hover": [
+      26.4,
+      30.4
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.06,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.07,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 0.07,
+      "event": "window-load"
+    },
+    {
+      "t": 8.1,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 8.52,
+      "event": "scroll-started",
+      "pageHeight": 8309,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 11.17,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 14.05,
+      "event": "scroll-position",
+      "y": 2700
+    },
+    {
+      "t": 17.21,
+      "event": "scroll-position",
+      "y": 4050
+    },
+    {
+      "t": 19.74,
+      "event": "scroll-position",
+      "y": 5400
+    },
+    {
+      "t": 22.69,
+      "event": "scroll-position",
+      "y": 6750
+    },
+    {
+      "t": 24.87,
+      "event": "scroll-ended",
+      "y": 7425,
+      "pageHeight": 8374
+    },
+    {
+      "t": 26.4,
+      "event": "back-at-top"
+    },
+    {
+      "t": 26.8,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 28.08,
+      "event": "hover",
+      "target": "nav-link: About"
+    },
+    {
+      "t": 29.49,
+      "event": "hover",
+      "target": "nav-link: Technology"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 2,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2500",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "text-link-fadein",
+          "duration": 2500,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.text-link.w-inline-block",
+          "properties": [
+            "clipPath",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "text-link-fadein",
+          "duration": 2500,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.text-link.w-inline-block",
+          "properties": [
+            "clipPath",
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 2,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          2
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2500",
+          2
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "text-link-fadein",
+          "duration": 2500,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.text-link.w-inline-block",
+          "properties": [
+            "clipPath",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "text-link-fadein",
+          "duration": 2500,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.text-link.w-inline-block",
+          "properties": [
+            "clipPath",
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 6,
+      "infinite": 0,
+      "easings": [
+        [
+          "cubic-bezier(0.35, 0.01, 0, 0.99)",
+          2
+        ],
+        [
+          "linear",
+          2
+        ],
+        [
+          "cubic-bezier(0.63, 0, 0, 0.99)",
+          1
+        ],
+        [
+          "cubic-bezier(0.6, 0.5, 0, 1)",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "2500",
+          2
+        ],
+        [
+          "600",
+          1
+        ],
+        [
+          "650",
+          1
+        ],
+        [
+          "914",
+          1
+        ],
+        [
+          "959",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 959,
+          "delay": 0,
+          "easing": "cubic-bezier(0.35, 0.01, 0, 0.99)",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 600,
+          "delay": 0,
+          "easing": "cubic-bezier(0.63, 0, 0, 0.99)",
+          "iterations": 1,
+          "target": "div.product-image",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 914,
+          "delay": 0,
+          "easing": "cubic-bezier(0.35, 0.01, 0, 0.99)",
+          "iterations": 1,
+          "target": "img",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSTransition",
+          "name": "transform",
+          "duration": 650,
+          "delay": 0,
+          "easing": "cubic-bezier(0.6, 0.5, 0, 1)",
+          "iterations": 1,
+          "target": "a.text-link.w-inline-block",
+          "properties": [
+            "transform"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "text-link-fadein",
+          "duration": 2500,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.text-link.w-inline-block",
+          "properties": [
+            "clipPath",
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "text-link-fadein",
+          "duration": 2500,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "a.text-link.w-inline-block",
+          "properties": [
+            "clipPath",
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": false,
+    "stickyElements": 0,
+    "blendModes": [
+      "difference"
+    ],
+    "viewTransitions": true,
+    "willChangeCount": 114,
+    "splitTextHint": 0
+  },
+  "cursor": {
+    "nativeCursor": "default",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "opacity 0.5s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "nav-link",
+      "text": "About",
+      "changed": {
+        "a.opacity": "1 -> 0.6"
+      },
+      "transition": "opacity 0.3s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "nav-link",
+      "text": "Technology",
+      "changed": {
+        "a.opacity": "1 -> 0.6"
+      },
+      "transition": "opacity 0.3s",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.36, 0.18, 0, 0.99)",
+          6
+        ],
+        [
+          "cubic-bezier(0.46, 0, 0, 0.99)",
+          4
+        ],
+        [
+          "cubic-bezier(0.36, 0, 0.15, 0.99)",
+          4
+        ],
+        [
+          "cubic-bezier(0.6, 0, 0, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.6, 0.5, 0, 1)",
+          2
+        ],
+        [
+          "cubic-bezier(0.5, 0, 0, 0.99)",
+          2
+        ],
+        [
+          "cubic-bezier(0.63, 0, 0, 0.99)",
+          2
+        ],
+        [
+          "cubic-bezier(0.35, 0.01, 0, 0.99)",
+          2
+        ],
+        [
+          "cubic-bezier(0.36, 0.15, 0, 0.99)",
+          2
+        ],
+        [
+          "cubic-bezier(0.34, 1.56, 0.64, 1)",
+          2
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          68
+        ],
+        [
+          "ease-out",
+          4
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          47
+        ],
+        [
+          ".2s",
+          10
+        ],
+        [
+          ".6s",
+          10
+        ],
+        [
+          ".35s",
+          4
+        ],
+        [
+          ".15s",
+          4
+        ],
+        [
+          "1s",
+          4
+        ],
+        [
+          "650ms",
+          4
+        ],
+        [
+          ".5s",
+          4
+        ],
+        [
+          ".7s",
+          4
+        ],
+        [
+          "0.5s",
+          2
+        ]
+      ],
+      "animationDurations": [
+        [
+          ".8s",
+          5
+        ],
+        [
+          "1.2s",
+          4
+        ],
+        [
+          "2.5s",
+          2
+        ],
+        [
+          "1.5s",
+          2
+        ]
+      ],
+      "keyframes": [
+        "spin",
+        "text-link-fadein",
+        "modelScaleIn",
+        "heroGlowScaleIn"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--cta-motion-easing": "cubic-bezier(.60,.50,0,1)",
+        "--motion-duration": "0.6s",
+        "--header-theme-transition-duration": "0.5s",
+        "--slider-duration": "0.5",
+        "--catalog-animation-duration": "0.8",
+        "--standard-easing": "cubic-bezier(.50,0,0,.99)",
+        "--simple-easing": "ease",
+        "--short-duration": "0.3s",
+        "--overlay-duration": "0.8s"
+      }
+    },
+    "js": {
+      "easeNames": [
+        [
+          "ease",
+          1
+        ]
+      ],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "500",
+          1
+        ]
+      ],
+      "staggers": [],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": [
+        "gsap",
+        "splitText"
+      ]
+    }
+  }
+}

@@ -1,0 +1,305 @@
+{
+ "url": "https://enerblock.net/en/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "with certainty",
+ "note": "",
+ "scrollY": 1526,
+ "elements": [
+  {
+   "tag": "div",
+   "x": 26,
+   "y": 191,
+   "w": 1789,
+   "h": 1036,
+   "grid": "125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px 125.656px",
+   "gap": "normal 25.5556px"
+  },
+  {
+   "tag": "picture",
+   "x": 0,
+   "y": 1206,
+   "w": 933,
+   "h": 28
+  },
+  {
+   "tag": "img",
+   "x": -88,
+   "y": 94,
+   "w": 1108,
+   "h": 1231,
+   "transform": "matrix(1.1881, 0, 0, 1.1881, 0, 0)",
+   "media": "a25fd0eaeb77b7fa2223af-1920x1920.jpg?w=1024&q=80&auto=format",
+   "fit": "cover"
+  },
+  {
+   "tag": "div",
+   "x": 0,
+   "y": 191,
+   "w": 27,
+   "h": 1036,
+   "bg": "rgb(240, 239, 235)"
+  },
+  {
+   "tag": "div",
+   "x": 0,
+   "y": 191,
+   "w": 933,
+   "h": 27,
+   "bg": "rgb(240, 239, 235)",
+   "border": "0px 1px 0px rgb(115, 112, 116)"
+  },
+  {
+   "tag": "div",
+   "x": 681,
+   "y": 956,
+   "w": 6,
+   "h": 6,
+   "bg": "rgb(12, 11, 17)",
+   "transform": "matrix(1, 0, 0, 1, 683.803, 767.431)"
+  },
+  {
+   "tag": "div",
+   "x": 933,
+   "y": 191,
+   "w": 882,
+   "h": 1036,
+   "border": "0px 0px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 217,
+   "w": 633,
+   "h": 69,
+   "text": "Industrialized vision and",
+   "font": "500 66.4444px/61.4611px \"Neue Corp\"",
+   "ls": "-0.664444px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 7.66667px"
+  },
+  {
+   "tag": "div",
+   "x": 1599,
+   "y": 217,
+   "w": 633,
+   "h": 69,
+   "bg": "rgb(12, 11, 17)",
+   "transform": "matrix(1, 0, 0, 1, 639.709, 0)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 278,
+   "w": 661,
+   "h": 69,
+   "text": "digital control to execute",
+   "font": "500 66.4444px/61.4611px \"Neue Corp\"",
+   "ls": "-0.664444px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 7.66667px"
+  },
+  {
+   "tag": "div",
+   "x": 1627,
+   "y": 278,
+   "w": 661,
+   "h": 69,
+   "bg": "rgb(12, 11, 17)",
+   "transform": "matrix(1, 0, 0, 1, 667.215, 0)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 340,
+   "w": 373,
+   "h": 69,
+   "text": "with certainty",
+   "font": "500 66.4444px/61.4611px \"Neue Corp\"",
+   "ls": "-0.664444px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 7.66667px"
+  },
+  {
+   "tag": "div",
+   "x": 1336,
+   "y": 340,
+   "w": 373,
+   "h": 69,
+   "bg": "rgb(12, 11, 17)",
+   "transform": "matrix(1, 0, 0, 1, 376.777, 0)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 664,
+   "w": 409,
+   "h": 74,
+   "text": "Governable, replicable, and sustainable processes.",
+   "font": "500 30.6667px/36.8px \"Neue Corp\"",
+   "ls": "-0.306667px",
+   "color": "rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 934,
+   "y": 763,
+   "w": 906,
+   "h": 464,
+   "flex": "row",
+   "gap": "normal",
+   "border": "1px 0px 0px rgb(159, 157, 160)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 790,
+   "w": 111,
+   "h": 23,
+   "text": "A p p r o a c h",
+   "font": "600 23px/23px \"Neue Corp\"",
+   "ls": "0.23px",
+   "color": "rgb(12, 11, 17)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "span",
+   "x": 1351,
+   "y": 796,
+   "w": 10,
+   "h": 10,
+   "font": "500 20.4444px/0px \"Neue Corp\"",
+   "ls": "-0.306667px",
+   "color": "rgb(12, 11, 17)",
+   "bg": "rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 966,
+   "w": 402,
+   "h": 144,
+   "text": "An industrialized and digital process that integrates archit",
+   "font": "500 23px/28.75px \"Neue Corp\"",
+   "ls": "-0.306667px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 25.5556px 0px 0px"
+  },
+  {
+   "tag": "div",
+   "x": 959,
+   "y": 1151,
+   "w": 402,
+   "h": 51,
+   "border": "1px 1px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "span",
+   "x": 976,
+   "y": 1167,
+   "w": 319,
+   "h": 22,
+   "text": "Learn more",
+   "font": "600 19.1667px/19.1667px \"Neue Corp\"",
+   "ls": "0.191667px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 2.55556px"
+  },
+  {
+   "tag": "span",
+   "x": 976,
+   "y": 1145,
+   "w": 93,
+   "h": 22,
+   "text": "Learn more",
+   "font": "600 19.1667px/19.1667px \"Neue Corp\"",
+   "ls": "0.191667px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 0px 2.55556px"
+  },
+  {
+   "tag": "div",
+   "x": 1310,
+   "y": 1152,
+   "w": 50,
+   "h": 49,
+   "border": "0px 0px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "svg",
+   "x": 1328,
+   "y": 1169,
+   "w": 15,
+   "h": 15
+  },
+  {
+   "tag": "div",
+   "x": 1262,
+   "y": 1152,
+   "w": 50,
+   "h": 49,
+   "bg": "rgb(255, 89, 73)",
+   "pad": "16.6111px"
+  },
+  {
+   "tag": "svg",
+   "x": 1278,
+   "y": 1169,
+   "w": 16,
+   "h": 15
+  },
+  {
+   "tag": "div",
+   "x": 1386,
+   "y": 764,
+   "w": 454,
+   "h": 463,
+   "border": "0px 0px 1px rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 1413,
+   "y": 790,
+   "w": 101,
+   "h": 23,
+   "text": "C o m p a n y",
+   "font": "600 23px/23px \"Neue Corp\"",
+   "ls": "0.23px",
+   "color": "rgb(12, 11, 17)",
+   "tt": "uppercase"
+  },
+  {
+   "tag": "span",
+   "x": 1804,
+   "y": 796,
+   "w": 10,
+   "h": 10,
+   "font": "500 20.4444px/0px \"Neue Corp\"",
+   "ls": "-0.306667px",
+   "color": "rgb(12, 11, 17)",
+   "bg": "rgb(12, 11, 17)"
+  },
+  {
+   "tag": "div",
+   "x": 1413,
+   "y": 966,
+   "w": 402,
+   "h": 115,
+   "text": "Operating as a single structure, aligning teams and processe",
+   "font": "500 23px/28.75px \"Neue Corp\"",
+   "ls": "-0.306667px",
+   "color": "rgb(12, 11, 17)",
+   "pad": "0px 25.5556px 0px 0px"
+  },
+  {
+   "tag": "div",
+   "x": 1413,
+   "y": 1151,
+   "w": 402,
+   "h": 51,
+   "border": "1px 1px 1px rgb(12, 11, 17)"
+  }
+ ]
+}

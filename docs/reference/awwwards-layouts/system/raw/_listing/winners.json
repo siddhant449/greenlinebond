@@ -1,0 +1,636 @@
+{
+ "6minded": {
+  "url": "https://www.6minded.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "6minded by 6Minded"
+ },
+ "alethia": {
+  "url": "https://www.alethia.earth/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Aug 5, 2026",
+  "level": "SOTD",
+  "score": "7.34",
+  "agency": "Alethia by ++hellohello"
+ },
+ "apexarank-ai-ai-visibility": {
+  "url": "https://apexarank.ai",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "ApexaRank AI \u2013 AI Visibility by ApexaRank"
+ },
+ "cal-com-2": {
+  "url": "https://cal.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Cal.com by andreas-kruszakin-liboska"
+ },
+ "cerebrium": {
+  "url": "https://cerebrium.ai/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Sep 10, 2026",
+  "level": "SOTD",
+  "score": "7.39",
+  "agency": "Cerebrium by Louis Paquet"
+ },
+ "cyera-ai-guardian": {
+  "url": "https://secure-the-unknown.cyera.com/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Nov 11, 2026",
+  "level": "SOTD",
+  "score": "7.52",
+  "agency": "Cyera AI Guardian by Active Theory"
+ },
+ "dc-carpentry-construction": {
+  "url": "https://dcspaces.co.uk/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "DC Carpentry &amp; Construction by awmedia-marketing"
+ },
+ "disability-in": {
+  "url": "https://disabilityin.org/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Disability:IN by social-driver"
+ },
+ "enerblock": {
+  "url": "https://enerblock.net/en/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "May 16, 2026",
+  "level": "SOTD",
+  "score": "7.29",
+  "agency": "Enerblock by BANILA Studio"
+ },
+ "everswap": {
+  "url": "https://everswap.com/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Jun 22, 2026",
+  "level": "SOTD",
+  "score": "7.58",
+  "agency": "EverSwap by Lusion"
+ },
+ "fauna-robotics": {
+  "url": "https://faunarobotics.com",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Jun 16, 2026",
+  "level": "SOTD",
+  "score": "7.39",
+  "agency": "Fauna Robotics by O0"
+ },
+ "futurist-iq": {
+  "url": "https://www.futurist-iq.com",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Futurist-IQ by futurist-iq"
+ },
+ "hashgraph-ventures": {
+  "url": "https://hashgraphvc.com/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Jun 1, 2026",
+  "level": "SOTD",
+  "score": null,
+  "agency": "Hashgraph Ventures by Glenn Catteeuw"
+ },
+ "honeyquote": {
+  "url": "https://www.honeyquote.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "HoneyQuote by Flexxi Studio"
+ },
+ "icomat": {
+  "url": "https://www.icomat.co.uk/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Apr 9, 2026",
+  "level": "SOTD",
+  "score": "7.56",
+  "agency": "ICOMAT by REJOUICE\u00ae"
+ },
+ "jb-energies": {
+  "url": "https://jbenergies.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "JB ENERGIES by jbenergies"
+ },
+ "kerny": {
+  "url": "https://www.kerny.io/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Kerny by Peppermint"
+ },
+ "kohen-avocats-1": {
+  "url": "https://kohenavocats.fr/avocats-droit-immobilier-paris/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Kohen Avocats by reda-kohen"
+ },
+ "kore-ai": {
+  "url": "https://kore-ai-v2-52c01b1877aaab58c7fe490f00d2.webflow.io/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Kore.ai by harry-williams-4"
+ },
+ "likova": {
+  "url": "https://likova.space",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Aug 19, 2026",
+  "level": "SOTD",
+  "score": "7.33",
+  "agency": "LIKOVA by Vide Infra"
+ },
+ "marble-imaging": {
+  "url": "https://www.marble-imaging.de/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Marble Imaging by smalltribe"
+ },
+ "markage360": {
+  "url": "https://www.markage360.com",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "MarkAge360 by MarkAge360 Digital Marketing"
+ },
+ "nitehawk": {
+  "url": "https://nitehawk.co/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Nitehawk by cabanacode"
+ },
+ "nrg-build-your-data-center": {
+  "url": "https://business.nrg.com/campaigns/build-your-data-center/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Jun 30, 2026",
+  "level": "SOTD",
+  "score": "7.37",
+  "agency": "NRG | Build Your Data Center by Rogue Studio"
+ },
+ "osborne-systems": {
+  "url": "https://www.osborne-systems.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Osborne Systems by LA RAMPE"
+ },
+ "paypool": {
+  "url": "https://www.pay-pool.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Paypool by social-driver"
+ },
+ "primero": {
+  "url": "https://primero.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Primero by Jos Galeano"
+ },
+ "process-street": {
+  "url": "https://www.process.st/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Process Street by processstreet"
+ },
+ "safeworld": {
+  "url": "https://www.safeworld.ai/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "SafeWorld by Miraj Mohsin"
+ },
+ "sauren": {
+  "url": "https://www.sauren.de/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Sauren by pechschwarz\u00ae"
+ },
+ "serif-health": {
+  "url": "https://www.serifhealth.com",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Serif Health by MichellePederson"
+ },
+ "serve-robotics": {
+  "url": "https://www.serverobotics.com/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Jun 11, 2026",
+  "level": "SOTD",
+  "score": null,
+  "agency": "Serve Robotics by WILD Mach Studio"
+ },
+ "sharplink": {
+  "url": "https://www.sharplink.com/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Aug 27, 2026",
+  "level": "SOTD",
+  "score": "7.38",
+  "agency": "Sharplink by Studio Freight"
+ },
+ "stellar-management": {
+  "url": "https://www.stellarmanagement.com",
+  "awards": [
+   "Honorable Mention"
+  ],
+  "date": "Oct 30, 2026",
+  "level": "Honorable",
+  "score": null,
+  "agency": "Stellar Management by Bigly Studio"
+ },
+ "sui": {
+  "url": "https://www.sui.io/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Jun 23, 2026",
+  "level": "SOTD",
+  "score": "7.38",
+  "agency": "Sui by HOLOGRAPHIK"
+ },
+ "tonal": {
+  "url": "https://tonal.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Tonal by Anchour"
+ },
+ "union-properties": {
+  "url": "https://up.ae/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Union Properties by Wondertabs"
+ },
+ "united-carriers": {
+  "url": "https://unitedcarriers.com/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "Sep 6, 2026",
+  "level": "SOTD",
+  "score": "7.28",
+  "agency": "United Carriers by Bearplus"
+ },
+ "viewz": {
+  "url": "https://www.viewz.co",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Viewz by Ecrin Digital"
+ },
+ "we-are-adaptive": {
+  "url": "https://weareadaptive.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "We Are Adaptive by Webheads - London Web Agency"
+ },
+ "yendo": {
+  "url": "https://www.yendo.com/",
+  "awards": [],
+  "date": null,
+  "level": "Nominee",
+  "score": null,
+  "agency": "Yendo by MichellePederson"
+ },
+ "zettajoule": {
+  "url": "https://zetta-joule.com/",
+  "awards": [
+   "Site of the Day"
+  ],
+  "date": "May 30, 2026",
+  "level": "SOTD",
+  "score": "7.25",
+  "agency": "ZettaJoule by Zypsy"
+ },
+ "breakthrough-energy": {
+  "url": "https://www.breakthroughenergy.org/",
+  "level": "SOTD",
+  "score": "7.38",
+  "date": "Jan 15, 2026",
+  "agency": "Breakthrough Energy by Resn"
+ },
+ "caeli-energie": {
+  "url": "https://www.caeli-energie.com/",
+  "level": "SOTD",
+  "score": "7.21",
+  "date": "Sep 21, 2025",
+  "agency": "Caeli Energie by Beaucoup."
+ },
+ "dapper": {
+  "url": "https://www.dapper.agency/",
+  "level": "SOTD",
+  "score": "7.38",
+  "date": "Aug 8, 2025",
+  "agency": "Dapper by Dennis Snellenberg PRO Dylan Brouwer"
+ },
+ "digilab": {
+  "url": "https://digilab.co/",
+  "level": "SOTD",
+  "score": "7.36",
+  "date": "Nov 18, 2025",
+  "agency": "Digilab by Numbered"
+ },
+ "eddie": {
+  "url": "https://eddie.eco/",
+  "level": "SOTD",
+  "score": "7.18",
+  "date": "Oct 5, 2025",
+  "agency": null
+ },
+ "glyphic-biotechnologies": {
+  "url": "https://www.glyphic.bio/",
+  "level": "SOTD",
+  "score": "7.56",
+  "date": "Nov 27, 2025",
+  "agency": "Glyphic Biotechnologies by Obys"
+ },
+ "heidelberg-ccus": {
+  "url": "https://ccus.heidelbergmaterials.com/en/",
+  "level": "SOTD",
+  "score": "7.65",
+  "date": "Sep 15, 2025",
+  "agency": "Heidelberg CCUS by Ashfall Studio"
+ },
+ "heimdall-power": {
+  "url": "https://www.heimdallpower.com/",
+  "level": "SOTD",
+  "score": "7.29",
+  "date": "Oct 17, 2025",
+  "agency": "Heimdall Power by Refokus INT"
+ },
+ "integratedbio": {
+  "url": "https://integratedbiosciences.com/",
+  "level": "SOTD",
+  "score": "7.19",
+  "date": "Jan 10, 2026",
+  "agency": "IntegratedBio by Elliott Mangham PRO Accomplice LLC Louis Saville"
+ },
+ "jonite": {
+  "url": "https://www.jonite.com/",
+  "level": "SOTD",
+  "score": "7.19",
+  "date": "Oct 11, 2025",
+  "agency": "Jonite by Series Eight"
+ },
+ "lightship-1": {
+  "url": "https://www.lightshiprv.com/",
+  "level": "SOTD",
+  "score": "7.37",
+  "date": "Jan 13, 2026",
+  "agency": "Lightship by Locomotive"
+ },
+ "madar": {
+  "url": "https://madarplatform.com/en",
+  "level": "SOTD",
+  "score": "7.29",
+  "date": "Sep 19, 2025",
+  "agency": "Madar by Vide Infra"
+ },
+ "mastercard-business-outcomes": {
+  "url": "https://www.mastercard.com/businessoutcomes/",
+  "level": "SOTD",
+  "score": "7.51",
+  "date": "Sep 16, 2025",
+  "agency": null
+ },
+ "metamask": {
+  "url": "https://metamask.io/",
+  "level": "SOTD",
+  "score": "7.39",
+  "date": "Aug 13, 2025",
+  "agency": "MetaMask by Antinomy Studio Ingamana"
+ },
+ "microsoft-ai": {
+  "url": "https://microsoft.ai/",
+  "level": "SOTD",
+  "score": "7.16",
+  "date": "Nov 30, 2025",
+  "agency": "Microsoft AI by Microsoft AI"
+ },
+ "new-genre-studio": {
+  "url": "https://newgenre.studio",
+  "level": "SOTD",
+  "score": null,
+  "date": "Nov 28, 2025",
+  "agency": "New Genre Studio by New Genre"
+ },
+ "on-energy": {
+  "url": "https://www.on.energy/",
+  "level": "SOTD",
+  "score": "7.44",
+  "date": "Mar 9, 2026",
+  "agency": null
+ },
+ "pedestal": {
+  "url": "https://www.pedestal.com/",
+  "level": "SOTD",
+  "score": "7.23",
+  "date": "Jan 30, 2026",
+  "agency": "Pedestal by Good City"
+ },
+ "quiet-cubes": {
+  "url": "https://quietcubes.com",
+  "level": "SOTD",
+  "score": "7.19",
+  "date": "Dec 6, 2025",
+  "agency": "Quiet Cubes by ADELT Agency"
+ },
+ "shift-5": {
+  "url": "https://shift5.io",
+  "level": "SOTD",
+  "score": null,
+  "date": "Mar 2, 2026",
+  "agency": null
+ },
+ "telkom-ot": {
+  "url": "https://www.telkom-ot.si/en/home",
+  "level": "SOTD",
+  "score": "7.17",
+  "date": "Nov 16, 2025",
+  "agency": "Telkom-OT by .RAW"
+ },
+ "vast": {
+  "url": "https://vastspace.com",
+  "level": "SOTD",
+  "score": "7.65",
+  "date": "Apr 1, 2026",
+  "agency": "Vast by Antinomy Studio"
+ },
+ "waabi": {
+  "url": "https://waabi.ai",
+  "level": "SOTD",
+  "score": "7.24",
+  "date": "Mar 7, 2026",
+  "agency": "Waabi by Antinomy Studio"
+ },
+ "20-years-inspired-by-people": {
+  "url": "https://inspiring.nk.studio/es",
+  "level": "SOTD",
+  "score": "7.28",
+  "date": "Aug 7, 2026",
+  "agency": "20 Years Inspired by People by /nk.studio"
+ },
+ "aether-1": {
+  "url": "https://www.aether1.ai/",
+  "level": "SOTD",
+  "score": "7.59",
+  "date": "Aug 14, 2025",
+  "agency": "Aether 1 by OFF+BRAND."
+ },
+ "avatr-vision-xpectra": {
+  "url": "https://vision.avatr.com/",
+  "level": "SOTD",
+  "score": "7.26",
+  "date": "Nov 12, 2025",
+  "agency": "AVATR VISION XPECTRA by Mubien PRO CSS_killer PRO Workshop Built PRO AVATR"
+ },
+ "ciridae": {
+  "url": "https://www.ciridae.com/",
+  "level": "SOTD",
+  "score": "7.26",
+  "date": "Feb 6, 2026",
+  "agency": "Ciridae by newkid\u00ae PRO Isabel Moranta PRO Stas Bondar"
+ },
+ "compsych-brand-hub": {
+  "url": "https://compsych.konpo.co/",
+  "level": "SOTD",
+  "score": "7.29",
+  "date": "Aug 26, 2025",
+  "agency": "ComPsych Brand Hub by Konpo"
+ },
+ "copy-haste": {
+  "url": "https://copyhaste.app/",
+  "level": "Nominee",
+  "score": null,
+  "date": null,
+  "agency": "Copy Haste by marcel-pirosca"
+ },
+ "d2c-life-science": {
+  "url": "https://www.d2c-lifescience.com/",
+  "level": "SOTD",
+  "score": "7.28",
+  "date": "Feb 22, 2026",
+  "agency": "D2C Life Science by Iron Velvet"
+ },
+ "farm-minerals": {
+  "url": "https://www.farmminerals.com/promo",
+  "level": "SOTD",
+  "score": "7.42",
+  "date": "Feb 19, 2026",
+  "agency": "Farm Minerals by ADELT Agency"
+ },
+ "gnista": {
+  "url": "https://www.gnista.sh/",
+  "level": "Nominee",
+  "score": null,
+  "date": null,
+  "agency": "Gnista by daniel-zander"
+ },
+ "haoqi-design": {
+  "url": "https://haoqi.design",
+  "level": "SOTD",
+  "score": "7.36",
+  "date": "Aug 14, 2026",
+  "agency": "HAOQI.DESIGN by curiosity-wen"
+ },
+ "ova-investment": {
+  "url": "https://ova-investment.com",
+  "level": "SOTD",
+  "score": "7.24",
+  "date": "Oct 25, 2025",
+  "agency": null
+ },
+ "produx-design": {
+  "url": "https://www.produx.design",
+  "level": "SOTD",
+  "score": "7.19",
+  "date": "Aug 9, 2026",
+  "agency": "Produx Design by Pr\u00f8dux Design Yousuf Soomro Alex Socoloff"
+ },
+ "springs": {
+  "url": "https://springs.estate/",
+  "level": "SOTD",
+  "score": "7.23",
+  "date": "Mar 8, 2026",
+  "agency": "Springs by Vide Infra"
+ },
+ "the-state-of-the-gallery": {
+  "url": "https://mesh3d.gallery/the-state-of-the-gallery",
+  "level": "SOTD",
+  "score": null,
+  "date": "Aug 22, 2026",
+  "agency": "The state of the gallery by Majo Puterka"
+ },
+ "titangate-equity": {
+  "url": "https://titangatequity.com/",
+  "level": "SOTD",
+  "score": null,
+  "date": "Dec 5, 2025",
+  "agency": "TitanGate Equity by Somefolk\u00ae PRO Eduard Bodak"
+ }
+}

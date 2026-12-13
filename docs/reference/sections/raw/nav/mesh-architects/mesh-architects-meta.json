@@ -1,0 +1,292 @@
+{
+  "title": "Mesh Architects - Chapel Allerton, Leeds",
+  "description": "Hello. We’re Mesh Architects. We design great places that lift your spirits. We bring together creative thinking and masses of experience to give our clients exciting ideas and frank advice. Our goal is to make buildings that are more than our clients hoped they would be.",
+  "generator": null,
+  "themeColor": null,
+  "lang": null,
+  "htmlClass": "w-mod-js show-loader w-mod-ix lenis lenis-smooth",
+  "body": {
+    "background": "rgb(241, 236, 218)",
+    "color": "rgb(0, 0, 0)",
+    "family": "\"Roobert Pro\", sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Roobert Pro",
+      5563
+    ],
+    [
+      "Reckless",
+      29
+    ]
+  ],
+  "loadedFontFaces": [
+    "webflow-icons 400 normal",
+    "Roobert Pro 500 normal",
+    "Roobert Pro 400 normal",
+    "Reckless 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Hello. We’re Mesh Architects. We design great places that lift your spirits. We bring toge",
+        "family": "Roobert Pro",
+        "weight": "400",
+        "size": "64px",
+        "lineHeight": "64px",
+        "letterSpacing": "-2.56px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Get in touch to talk about your project",
+        "family": "Roobert Pro",
+        "weight": "500",
+        "size": "50px",
+        "lineHeight": "50px",
+        "letterSpacing": "-1px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(241, 236, 218)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "We offer a number of services so no-one’s left out",
+        "family": "Roobert Pro",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.72px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "We've worked with some amazing people…",
+        "family": "Roobert Pro",
+        "weight": "500",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.72px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [],
+    "nav": [
+      {
+        "text": "Dark mode",
+        "family": "Roobert Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "button": [
+      {
+        "text": "MORE ABOUT US",
+        "family": "Roobert Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "VIEW ALL PROJECTS VIEW ALL PROJECTS",
+        "family": "Roobert Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "MORE ON OUR PROCESS MORE ON OUR PROCESS",
+        "family": "Roobert Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "MORE ON OUR SERVICES MORE ON OUR SERVICES",
+        "family": "Roobert Pro",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      4302
+    ],
+    [
+      "rgb(244, 239, 226)",
+      336
+    ],
+    [
+      "rgb(255, 255, 255)",
+      303
+    ],
+    [
+      "rgb(241, 236, 218)",
+      259
+    ],
+    [
+      "rgb(33, 33, 31)",
+      125
+    ],
+    [
+      "rgb(26, 26, 26)",
+      111
+    ],
+    [
+      "rgb(51, 51, 51)",
+      104
+    ],
+    [
+      "rgb(155, 155, 155)",
+      52
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(221, 221, 221)",
+      1283
+    ],
+    [
+      "rgb(26, 26, 26)",
+      926
+    ],
+    [
+      "rgba(237, 237, 237, 0)",
+      422
+    ],
+    [
+      "rgb(241, 236, 218)",
+      186
+    ],
+    [
+      "rgb(247, 115, 70)",
+      40
+    ],
+    [
+      "rgb(0, 0, 0)",
+      15
+    ],
+    [
+      "rgb(193, 191, 174)",
+      2
+    ],
+    [
+      "rgb(211, 211, 206)",
+      2
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --dark": "#1a1a1a",
+    ":root --steel-blue": "#417fb7",
+    ":root --orange": "#f77346",
+    ":root --green": "#8f9175",
+    ":root --pale": "#f1ecda",
+    ":root --clay": "#a6615c",
+    ":root --brown": "#bfa187",
+    ":root --line": "#c1bfae",
+    ":root --accessible-components-dark-grey": "#9b9b9b",
+    ":root --light": "#f7f2e0"
+  },
+  "headings": [
+    "H1: Hello. We’re Mesh Architects. We design great places that lift your spirits. We bring together creative thinki",
+    "H2: Get in touch to talk about your project"
+  ],
+  "navLabels": [
+    "Dark mode"
+  ],
+  "ctaLabels": [
+    "MORE ABOUT US",
+    "VIEW ALL PROJECTS VIEW ALL PROJECTS",
+    "Architecture for Homeowners",
+    "Architecture for Developers",
+    "Commercial Architecture",
+    "Garden Rooms",
+    "Next Step ✓"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 14,
+    "images": 53
+  },
+  "url": "https://www.mesharchitects.co.uk/",
+  "finalUrl": "https://www.mesharchitects.co.uk/",
+  "capturedAt": "2026-12-11T09:25:45.879Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7605,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1330,
+    2671,
+    4012,
+    5353,
+    6694
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/646797c698f01ff62c521484/64b691b09873cf26fc00c058_RecklessTRIAL-RegularItalic.otf",
+    "https://cdn.prod.website-files.com/646797c698f01ff62c521484/646797c698f01ff62c5214d5_RoobertPRO-Regular.otf",
+    "https://cdn.prod.website-files.com/646797c698f01ff62c521484/646797c698f01ff62c5214d6_RoobertPRO-Medium.otf"
+  ]
+}

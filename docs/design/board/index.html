@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenline Bond · Home page direction board</title>
+<style>
+@font-face{font-family:"Newsreader Display";src:url("/research/reference/type/build/NewsreaderDisplay-wght.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:block}
+@font-face{font-family:"Newsreader Display";src:url("/research/reference/type/build/NewsreaderDisplay-Italic-wght.woff2") format("woff2");font-weight:200 800;font-style:italic;font-display:block}
+@font-face{font-family:"Geist";src:url("/research/reference/type/specimens/fonts/geist-latin-normal-100_900.woff2") format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"Geist Mono";src:url("/research/reference/type/specimens/fonts/geist-mono-latin-normal-100_900.woff2") format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"Noto Serif Devanagari";src:url("/research/reference/type/specimens/fonts/noto-serif-devanagari-w-devanagari-normal-100_900.woff2") format("woff2");font-weight:100 900;font-display:block}
+
+:root{
+  --ground:#F5F2E9;--surface:#EAE6DB;--elevated:#FCFAF4;--ink:#1A1E19;--ink-2:#585C52;--hairline:#D8D1C2;--control:#7F7A6C;
+  --brand:#1F5233;--brand-text:#1F5233;--cta:#1F5233;--cta-ink:#F5F2E9;--band:#1F5233;--band-ink:#F5F2E9;--band-ink-2:#C5CEC2;
+  --accent:#A07E34;--accent-text:#7D6224;--band-label:#D4B46A;
+  --gold:linear-gradient(100deg,#8C6E2C,#D4B46A 45%,#F1DFA4 55%,#AB883A);
+  --stage:radial-gradient(120% 90% at 62% 42%,#1F5233 0%,#163a25 32%,#0E120F 78%);
+  --d:"Newsreader Display",Georgia,serif;--s:"Geist",system-ui,sans-serif;--m:"Geist Mono",ui-monospace,monospace;--deva:"Noto Serif Devanagari",serif;
+}
+.dk{--ground:#141613;--surface:#1D201C;--elevated:#262A25;--ink:#EEEADF;--ink-2:#A9A598;--hairline:#30342E;--control:#6E7268;--brand-text:#7DB58E;--cta:#7DB58E;--cta-ink:#141613;--accent:#C9A24E;--accent-text:#C9A24E}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#F5F2E9}
+body{font-family:var(--s);color:#1A1E19;background:#F5F2E9;-webkit-font-smoothing:antialiased;font-size:15px;line-height:1.5}
+.page{max-width:1600px;margin:0 auto;padding:0 56px 120px}
+.lbl{font-family:var(--m);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.rule{height:1px;background:#D8D1C2}
+em{font-style:italic}
+
+/* masthead */
+.mast{display:flex;justify-content:space-between;align-items:center;padding:28px 0 20px;border-bottom:1px solid #1A1E19}
+.mast img{height:34px}
+.mast .lbl{color:#585C52}
+.concept{display:grid;grid-template-columns:7fr 5fr;gap:56px;padding:64px 0 56px;border-bottom:1px solid #D8D1C2}
+.concept h1{font-family:var(--d);font-weight:300;font-size:132px;line-height:.92;letter-spacing:-.04em}
+.concept h1 em{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.concept .sub{font-family:var(--d);font-weight:300;font-size:34px;line-height:1.12;letter-spacing:-.02em;margin-top:28px;max-width:16em}
+.concept p{font-size:16px;line-height:1.6;color:#3a3e37;margin-top:16px}
+.concept .lbl{color:#7D6224;margin-bottom:18px;display:block}
+
+/* system */
+.sys{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:48px 0;border-bottom:1px solid #D8D1C2}
+.sys h3{font-family:var(--m);font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#585C52;margin-bottom:16px}
+.sw-row{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:10px}
+.sw{height:84px;border-radius:0;padding:8px;display:flex;flex-direction:column;justify-content:flex-end;font-family:var(--m);font-size:10px;letter-spacing:.04em;border:1px solid rgba(0,0,0,.06)}
+.sw b{font-weight:500;text-transform:uppercase;letter-spacing:.08em}
+.theme-tag{font-family:var(--m);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#585C52;margin:14px 0 6px}
+.lids{display:flex;gap:8px;margin-top:12px;align-items:center}
+.lids span{width:22px;height:22px;border-radius:50%;display:inline-block}
+.lids .lbl{color:#585C52;margin-left:8px}
+.spec{border-top:1px solid #D8D1C2;padding-top:18px}
+.spec .l1{font-family:var(--d);font-weight:300;font-size:64px;letter-spacing:-.035em;line-height:.98}
+.spec .l1 em{color:#1F5233}
+.spec .l2{font-family:var(--s);font-size:18px;margin-top:12px;color:#3a3e37}
+.spec .l3{font-family:var(--deva);font-weight:300;font-size:40px;margin-top:8px;line-height:1.3}
+.spec .l4{margin-top:10px;color:#585C52}
+.spec .fig{font-family:var(--d);font-weight:300;font-size:56px;letter-spacing:-.03em;font-variant-numeric:lining-nums tabular-nums}
+.ease{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:6px}
+.ease div{border-top:1px solid #1A1E19;padding-top:6px}
+.ease svg{width:100%;height:64px;display:block}
+.ease .lbl{font-size:10px;display:block}
+.ease small{font-family:var(--m);font-size:9.5px;color:#585C52;display:block;line-height:1.35}
+.rhythm{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rhythm ol{list-style:none;border:1px solid #D8D1C2}
+.rhythm li{display:flex;justify-content:space-between;padding:0 10px;height:23px;align-items:center;font-family:var(--m);font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.facts div{border-top:1px solid #1A1E19;padding-top:8px;font-size:13px;line-height:1.45;color:#3a3e37}
+.facts .lbl{display:block;color:#1A1E19;margin-bottom:4px}
+
+/* section block */
+.blk{padding:72px 0 40px;border-bottom:1px solid #D8D1C2}
+.blk-head{display:flex;align-items:baseline;gap:24px;margin-bottom:24px}
+.blk-head .n{font-family:var(--m);font-size:12px;color:#7D6224;letter-spacing:.08em}
+.blk-head h2{font-family:var(--d);font-weight:300;font-size:54px;letter-spacing:-.03em;line-height:1}
+.blk-head h2 em{color:#1F5233}
+.blk-head .ground{margin-left:auto;font-family:var(--m);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#585C52;display:flex;align-items:center;gap:8px}
+.blk-head .ground i{width:14px;height:14px;display:inline-block;border:1px solid rgba(0,0,0,.15)}
+.blk-body{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:40px;align-items:start}
+.refs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.refs figure{margin:0}
+.refs figure.wide{grid-column:1/-1}
+.refs img{width:100%;display:block;border:1px solid #D8D1C2;background:#fff;aspect-ratio:16/10;object-fit:cover;object-position:top center}
+.refs figure.wide img{aspect-ratio:auto}
+.refs figcaption{font-size:12px;line-height:1.4;margin-top:6px;color:#3a3e37}
+.refs figcaption b{font-family:var(--m);font-weight:500;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#1A1E19;display:block}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:22px}
+.notes div{border-top:1px solid #1A1E19;padding-top:8px;font-size:13px;line-height:1.5;color:#3a3e37}
+.notes .lbl{display:block;color:#1A1E19;margin-bottom:4px}
+.notes code{font-family:var(--m);font-size:11.5px;background:#EAE6DB;padding:0 3px}
+
+/* wireframes: sizes in container units */
+.wf{container-type:inline-size;position:relative;overflow:hidden;background:var(--ground);color:var(--ink);border:1px solid #1A1E19;aspect-ratio:16/10;font-family:var(--s)}
+.wf.tall{aspect-ratio:16/12}
+.wf *{line-height:1.15}
+.wf .hdr{position:absolute;left:0;right:0;top:0;height:6cqw;display:flex;align-items:center;padding:0 3.4cqw;gap:2cqw;font-size:1.05cqw;font-weight:500}
+.wf .hdr .logo{font-family:var(--d);font-size:1.7cqw;font-weight:400;letter-spacing:-.01em;margin-right:auto}
+.wf .hdr .pill{border-radius:99px;padding:.6cqw 1.3cqw;background:var(--cta);color:var(--cta-ink)}
+.wf .tog{width:1.9cqw;height:1.9cqw;border-radius:50%;background:linear-gradient(90deg,currentColor 50%,transparent 50%);border:1px solid currentColor}
+.wf .lab{font-family:var(--m);font-weight:500;font-size:.95cqw;letter-spacing:.08em;text-transform:uppercase}
+.wf .rowlab{position:absolute;left:3.4cqw;right:3.4cqw;display:flex;justify-content:space-between;padding-bottom:.6cqw;border-bottom:1px solid var(--hairline);color:var(--ink-2)}
+.wf .d{font-family:var(--d);font-weight:300;letter-spacing:-.03em}
+.wf .btn{display:inline-flex;align-items:center;gap:.6cqw;border-radius:99px;padding:.8cqw 1.6cqw;font-size:1.1cqw;font-weight:500;background:var(--cta);color:var(--cta-ink)}
+.wf .btn.o{background:transparent;color:inherit;border:1px solid currentColor}
+.wf .chip{display:inline-block;border:1px solid var(--hairline);border-radius:99px;padding:.35cqw .9cqw;font-size:.95cqw;margin:0 .4cqw .4cqw 0;color:var(--ink)}
+.wf .p{font-size:1.2cqw;line-height:1.45;color:var(--ink-2)}
+.wf .ann{position:absolute;font-family:var(--m);font-size:.9cqw;letter-spacing:.04em;color:#7D6224;background:rgba(245,242,233,.92);border:1px dashed #A07E34;padding:.25cqw .6cqw;text-transform:uppercase;z-index:5}
+.wf.stage .ann,.wf.band .ann{background:rgba(20,22,19,.75);color:#D4B46A;border-color:#D4B46A}
+.wf.stage{background:var(--stage);color:#F5F2E9}
+.wf.band{background:var(--band);color:var(--band-ink)}
+.wf.band .rowlab{border-color:rgba(245,242,233,.22);color:var(--band-label)}
+.wf.surface{background:var(--surface)}
+.gold{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.arrow{width:1cqw;height:1cqw}
+
+/* hero boards */
+.board{position:absolute;transform:skewX(-28deg) rotate(-8deg);box-shadow:0 3cqw 4cqw rgba(0,0,0,.55)}
+.board.a{left:47%;top:43%;width:27%;height:20%;background:linear-gradient(160deg,#6d5a3c,#4a3b26 70%);}
+.board.b{left:70%;top:52%;width:34%;height:20%;background:linear-gradient(160deg,#3a2618,#22150d 70%);}
+.board.a::after,.board.b::after{content:"";position:absolute;left:0;right:0;bottom:-2.2cqw;height:2.2cqw;background:repeating-linear-gradient(180deg,#5e4b30 0 .35cqw,#3f321f .35cqw .7cqw)}
+.board.b::after{background:repeating-linear-gradient(180deg,#4a3a26 0 .35cqw,#2b2116 .35cqw .7cqw)}
+.seam{position:absolute;left:69.3%;top:49%;width:.35cqw;height:24%;transform:skewX(-28deg) rotate(-8deg);background:linear-gradient(180deg,#F1DFA4,#D4B46A 60%,transparent);box-shadow:0 0 1.4cqw .3cqw rgba(212,180,106,.55)}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="mast">
+  <img src="img/logo.svg" alt="Greenline Bond">
+  <span class="lbl">Home page · art direction board · v1 · December 2026</span>
+  <span class="lbl">Spec: docs/design/direction.md</span>
+</header>
+
+<!-- CONCEPT -->
+<section class="concept">
+  <div>
+    <span class="lbl">Concept</span>
+    <h1>The <em>seam.</em></h1>
+    <div class="sub">The page is built the way a joint is: surfaces first, then the thin line between them that does the work.</div>
+  </div>
+  <div>
+    <p><b>Paper and green are the two surfaces; gold is only ever the light at the joint.</b> Greenline Bond comes from a group that knew the board before it made the bond. The type has two voices that meet: Newsreader roman and its italic, English and Devanagari.</p>
+    <p>The motion has one gesture. Parts arrive separately, close on a firm in-out curve (<code style="font-family:var(--m);font-size:12px">ease.join</code>) and settle without bounce. One WebGL stage, straight after load, shows the joint literally: a board, a bead along the ply edge, a second board closing, and light running along the seam.</p>
+    <p>Nothing wobbles, nothing glows for decoration, nothing is cartoon-bright. It should feel like a well-made cabinet door closing: weight, precision, a quiet click.</p>
+  </div>
+</section>
+
+<!-- SYSTEM -->
+<section class="sys">
+  <div>
+    <h3>Palette · green holds, gold travels as light</h3>
+    <div class="theme-tag">Light theme</div>
+    <div class="sw-row">
+      <div class="sw" style="background:#F5F2E9"><b>Ground</b>#F5F2E9</div>
+      <div class="sw" style="background:#EAE6DB"><b>Surface</b>#EAE6DB</div>
+      <div class="sw" style="background:#1A1E19;color:#F5F2E9"><b>Ink</b>#1A1E19</div>
+      <div class="sw" style="background:#1F5233;color:#F5F2E9"><b>Brand / band</b>#1F5233</div>
+      <div class="sw" style="background:#A07E34;color:#F5F2E9"><b>Accent</b>#A07E34</div>
+      <div class="sw" style="background:var(--gold);color:#1A1E19"><b>Gold light</b>gradient only</div>
+    </div>
+    <div class="theme-tag">Dark theme</div>
+    <div class="sw-row">
+      <div class="sw" style="background:#141613;color:#EEEADF"><b>Ground</b>#141613</div>
+      <div class="sw" style="background:#1D201C;color:#EEEADF"><b>Surface</b>#1D201C</div>
+      <div class="sw" style="background:#EEEADF"><b>Ink</b>#EEEADF</div>
+      <div class="sw" style="background:#1F5233;color:#EEEADF"><b>Band (field)</b>#1F5233</div>
+      <div class="sw" style="background:#7DB58E;color:#141613"><b>CTA / brand text</b>#7DB58E</div>
+      <div class="sw" style="background:#C9A24E;color:#141613"><b>Accent</b>#C9A24E</div>
+    </div>
+    <div class="lids"><span style="background:#E88D28"></span><span style="background:#327DC8"></span><span style="background:#0E0E0E"></span><span style="background:#AB883A"></span><span class="lbl" style="flex:1;white-space:nowrap">Lid colours G3 · G6 · G9 · G11: inside the product module only</span></div>
+    <div class="facts">
+      <div><span class="lbl">Proportion</span>Ground 65–75%. Green 15–30%, in two bands. Accent ≤ 3%.</div>
+      <div><span class="lbl">Gold</span>Never a fill, never a CTA, never inside the product module. Used twice as text, once in the WebGL light.</div>
+      <div><span class="lbl">Grid</span>12 columns, max 1440. Margin clamp(20, 4vw, 64). Gutter 16–24. Section padding 96–192.</div>
+      <div><span class="lbl">Device</span>Every section opens with a hairline that draws, under a mono label row: index · name · context.</div>
+    </div>
+  </div>
+  <div>
+    <h3>Type · Newsreader Display 300 + italic · Geist · Geist Mono · Noto Serif Devanagari</h3>
+    <div class="spec">
+      <div class="l1">First the board. <em>Now the bond.</em></div>
+      <div class="l2">Greenline Bond comes from a group that worked in plywood, veneer and laminate before it made adhesive.</div>
+      <div class="l3">चलो जोड़े मजबूती से</div>
+      <div style="display:flex;gap:28px;align-items:baseline;margin-top:6px"><span class="fig">51 <span style="font-family:var(--s);font-size:18px;letter-spacing:0">tons a day</span></span><span class="fig">2–3 <span style="font-family:var(--s);font-size:18px;letter-spacing:0">hours</span></span><span class="lbl l4">G9 · Bond in 2–3 h · Full strength in 24 h</span></div>
+    </div>
+    <h3 style="margin-top:26px">Motion · named easings (merged spec)</h3>
+    <div class="ease">
+      <div><svg viewBox="0 0 100 60"><path d="M4 56 C20.5 6.4 48 0 96 0" transform="translate(0,2)" fill="none" stroke="#1A1E19" stroke-width="1.5"/></svg><span class="lbl">settle</span><small>.165 .84 .44 1<br>reveals · default</small></div>
+      <div><svg viewBox="0 0 100 60"><path d="M4 56 C50 56 4 2 96 2" fill="none" stroke="#1A1E19" stroke-width="1.5"/></svg><span class="lbl">set</span><small>.5 0 0 1<br>cards · images · panels</small></div>
+      <div><svg viewBox="0 0 100 60"><path d="M4 56 C18.7 -2 31.6 2 96 2" fill="none" stroke="#1A1E19" stroke-width="1.5"/></svg><span class="lbl">arrive</span><small>.16 1 .3 1<br>headlines · wordmark</small></div>
+      <div><svg viewBox="0 0 100 60"><path d="M4 56 C74 56 26 2 96 2" fill="none" stroke="#1F5233" stroke-width="2"/></svg><span class="lbl" style="color:#1F5233">join</span><small>.76 0 .24 1<br>surfaces · the closing</small></div>
+      <div><svg viewBox="0 0 100 60"><path d="M4 56 C40.8 56 22.4 2 96 2" fill="none" stroke="#1A1E19" stroke-width="1.5"/></svg><span class="lbl">ui</span><small>.4 0 .2 1<br>colour · hover</small></div>
+      <div><svg viewBox="0 0 100 60"><path d="M4 56 C40.8 56 96 2 96 2" fill="none" stroke="#1A1E19" stroke-width="1.5"/></svg><span class="lbl">exit</span><small>.4 0 1 1<br>anything leaving</small></div>
+      <div><svg viewBox="0 0 100 60"><path d="M4 56 C35.3 -6 62.9 -6 96 2" fill="none" stroke="#A07E34" stroke-width="1.5"/></svg><span class="lbl" style="color:#7D6224">seat · once</span><small>.34 1.15 .64 1<br>one per screen · never WebGL</small></div>
+    </div>
+    <div class="facts" style="grid-template-columns:repeat(3,1fr)">
+      <div><span class="lbl">Durations</span>0.2 · 0.3 · 0.45 · 0.7 · 1.2 s. Nothing played-once runs longer than 1.2 s. The intro is 1.6 s in total.</div>
+      <div><span class="lbl">Stagger · Lenis · rule</span>char .03 · word .05 · line .08 · item .12, with each group capped at 0.6 s. Lenis lerp 0.1, native touch, no snap. The object is scrubbed; the words that explain it play once.</div>
+      <div><span class="lbl">Scrub · pins</span>Two pins: hero (250 vh) and statement (180 vh). Scrubbed values go through a spring (100 / 30). Played-once animations trigger at 82% of the viewport.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sys" style="grid-template-columns:5fr 7fr">
+  <div>
+    <h3>Section rhythm · light / dark</h3>
+    <div class="rhythm">
+      <ol>
+        <li style="background:#F5F2E9">00 Intro<span>paper</span></li>
+        <li style="background:#0E120F;color:#F5F2E9;background:radial-gradient(80% 140% at 70% 50%,#1F5233,#0E120F)">01 Hero · seam stage<span>stage</span></li>
+        <li style="background:#F5F2E9">02 Statement<span>paper</span></li>
+        <li style="background:#F5F2E9">03 Story<span>paper</span></li>
+        <li style="background:#EAE6DB">04 Range<span>surface + tints</span></li>
+        <li style="background:#F5F2E9">05 Selector<span>paper</span></li>
+        <li style="background:#1F5233;color:#F5F2E9">06 Benefits<span>green</span></li>
+        <li style="background:#F5F2E9">07 Numbers<span>paper</span></li>
+        <li style="background:#141613;color:#F5F2E9">08 Film<span>stage</span></li>
+        <li style="background:#F5F2E9">09 How to use<span>paper</span></li>
+        <li style="background:#EAE6DB">10 Market<span>surface</span></li>
+        <li style="background:#F5F2E9">11 News<span>paper</span></li>
+        <li style="background:#1F5233;color:#F5F2E9">12 CTA + footer<span>green</span></li>
+      </ol>
+      <ol style="color:#EEEADF">
+        <li style="background:#141613">00 Intro<span>ground</span></li>
+        <li style="background:radial-gradient(80% 140% at 70% 50%,#1F5233,#0E120F)">01 Hero<span>stage</span></li>
+        <li style="background:#141613">02 Statement<span>ground</span></li>
+        <li style="background:#141613">03 Story<span>ground</span></li>
+        <li style="background:#1D201C">04 Range<span>dark tints</span></li>
+        <li style="background:#141613">05 Selector<span>ground</span></li>
+        <li style="background:#1F5233">06 Benefits<span>green</span></li>
+        <li style="background:#141613">07 Numbers<span>ground</span></li>
+        <li style="background:#0E0F0D">08 Film<span>stage</span></li>
+        <li style="background:#141613">09 How to use<span>ground</span></li>
+        <li style="background:#1D201C">10 Market<span>surface</span></li>
+        <li style="background:#141613">11 News<span>ground</span></li>
+        <li style="background:#1F5233">12 CTA + footer<span>green</span></li>
+      </ol>
+    </div>
+  </div>
+  <div>
+    <h3>Global behaviour</h3>
+    <div class="facts" style="grid-template-columns:1fr 1fr;margin-top:0">
+      <div><span class="lbl">Header</span>Fixed and never hidden (0 of 11 Awwwards sites hide theirs). Transparent over the stage. After the hero it collapses once from 72 to 56 px and turns paper with a hairline.</div>
+      <div><span class="lbl">Theme toggle</span>A 32 px disc split in two halves, placed in the header between the links and the dealer pill. A circle view-transition wipe opens from the disc (0.7 s join). Without View Transitions it cross-fades; with reduced motion it switches instantly.</div>
+      <div><span class="lbl">Phones</span>A Menu chip grows into a full sheet (Thread). Links rise from masks (Inversa), products are numbered (Chesapeake), and "Light / Dark" is the last line. After the hero, a fixed Call · WhatsApp bar.</div>
+      <div><span class="lbl">Cursor · hover</span>Native cursor throughout. A labelled 88 px disc (PLAY · VIEW · READ) appears over the film, product cards and news cards only. Link underlines draw in. Buttons fill from the bottom and their arrow moves 4 px. Cards never scale; only their image goes to 1.03.</div>
+      <div><span class="lbl">Reduced motion</span>No intro, no Lenis, no pins, no scrub. The hero is an AVIF still. Reveals become 0.2 s fades and counters show their final values.</div>
+      <div><span class="lbl">Imagery</span>The live site has the same tub render four times, at 420 px, plus event photos. Commission the tubs, material macros, the plant, and the hands doing the five steps. Light it low-key with one raking key.</div>
+      <div><span class="lbl">WebGL</span>Used in the hero only: three.js vanilla, under 160 KB gzip, lazy-loaded. Studio low-key light with chamfered boards and scanned ply. The only gold is the seam light. Phones get a still or a 5 s loop.</div>
+      <div><span class="lbl">Quality bar</span>The page must sit beside Arclin, Q Industrial, Dinesen and Kōzōwood. One idea per screen, named easings only, and the 3D should read as photographed, not modelled.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 00 INTRO -->
+<section class="blk">
+  <div class="blk-head"><span class="n">00</span><h2>Intro · <em>Bonding, Bonded.</em></h2><span class="ground"><i style="background:#F5F2E9"></i>paper · first visit only · 1.6 s</span></div>
+  <div class="blk-body">
+    <div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px">
+        <div class="wf" style="aspect-ratio:16/11"><div class="d" style="position:absolute;left:8cqw;top:30cqw;font-size:19cqw;letter-spacing:-.04em;line-height:.92">Bond<span style="opacity:.25">ing</span></div><div style="position:absolute;left:8cqw;right:8cqw;top:52cqw;height:1px;background:var(--ink)"></div><div style="position:absolute;left:62%;right:8cqw;top:52cqw;height:1px;background:var(--hairline)"></div><div class="lab" style="position:absolute;right:8cqw;top:54cqw;font-size:3.2cqw">062</div><div class="ann" style="left:4cqw;bottom:4cqw;font-size:3cqw">0.1–0.9 s · letters rise · line draws</div></div>
+        <div class="wf" style="aspect-ratio:16/11"><div class="d" style="position:absolute;left:8cqw;top:30cqw;font-size:19cqw;letter-spacing:-.04em;line-height:.92">Bond<em>ed.</em></div><div style="position:absolute;left:8cqw;right:8cqw;top:52cqw;height:1px;background:var(--ink)"></div><div class="lab" style="position:absolute;right:8cqw;top:54cqw;font-size:3.2cqw">100</div><div class="ann" style="left:4cqw;bottom:4cqw;font-size:3cqw">0.9–1.1 s · "ing" drops · "ed." italic</div></div>
+        <div class="wf stage" style="aspect-ratio:16/11"><div style="position:absolute;left:0;right:0;top:0;height:30%;background:#F5F2E9"></div><div style="position:absolute;left:0;right:0;bottom:0;height:30%;background:#F5F2E9"></div><div style="position:absolute;left:8cqw;right:8cqw;top:52cqw;height:2px;background:var(--gold);box-shadow:0 0 2cqw rgba(212,180,106,.6)"></div><div class="d" style="position:absolute;left:8cqw;top:36cqw;font-size:6cqw;color:#F5F2E9">First the board.</div><div class="ann" style="left:4cqw;bottom:4cqw;font-size:3cqw">1.1–1.6 s · paper splits at the line</div></div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Load</span>A 1 px line draws at 58% of the height. "Bonding" rises letter by letter out of the baseline mask (stagger .05, arrive) while a three-digit count runs at the right end of the line.</div>
+        <div><span class="lbl">Hand-off</span>At 100 the word becomes "Bonded.". The paper then splits along the line (0.5 s join), opening a seam onto the hero, where the first board is already settling. The line stays as a gold glint for 0.2 s.</div>
+        <div><span class="lbl">Rules</span>The hero HTML renders underneath, so LCP is the headline. Skipped on repeat visits, with reduced motion, and when the URL has a hash. Any input skips it. The intro covers the WebGL shader warm-up.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="wide"><img src="img/intro-originkit.jpg" alt=""><figcaption><b>Originkit · Masthead Reveal</b>One word rising out of a baseline mask over a hairline with a count. Rebuilt by hand.</figcaption></figure>
+      <figure><img src="img/intro-inversa.jpg" alt=""><figcaption><b>Inversa · intro</b>A line and a readout on a dark ground. The image grows out of the line and becomes the hero.</figcaption></figure>
+      <figure><img src="img/intro-chesapeake.jpg" alt=""><figcaption><b>Chesapeake Plywood · intro</b>A plywood brand on a green ground. The loader becomes the site in under 2 s.</figcaption></figure>
+      <figure class="wide"><img src="img/intro-lightweight.jpg" alt=""><figcaption><b>Lightweight · hairline loader</b>A hairline fills, then retracts from both ends before the product assembles. Quieter than a counter, and on brand for a line of glue.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 01 HERO -->
+<section class="blk">
+  <div class="blk-head"><span class="n">01</span><h2>Hero · the <em>seam</em> stage</h2><span class="ground"><i style="background:#0E120F"></i>stage in both themes · pinned 250 vh</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf stage">
+        <div class="hdr" style="color:#F5F2E9"><span class="logo">Greenline Bond</span><span>Products</span><span>Which adhesive</span><span>Story</span><span>News</span><span>Contact</span><span class="tog"></span><span class="pill" style="background:#F5F2E9;color:#1F5233">Become a dealer</span></div>
+        <div class="lab" style="position:absolute;left:3.4cqw;top:12cqw;color:#D4B46A">Banaye Har Jod Majboot · <span style="opacity:.7">Make every joint strong.</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:15.5cqw;font-size:7.4cqw;line-height:.98;letter-spacing:-.035em;width:60%">First the board.<br><em class="gold">Now the bond.</em></div>
+        <div class="p" style="position:absolute;left:3.4cqw;top:34cqw;width:30%;color:#C5CEC2">Greenline Bond comes from a group that worked in plywood, veneer and laminate before it made adhesive, and every adhesive in the range is made for a named material.</div>
+        <div style="position:absolute;left:3.4cqw;top:44cqw;display:flex;gap:1cqw"><span class="btn" style="background:#F5F2E9;color:#1F5233">See the range <svg class="arrow" viewBox="0 0 12 12"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span><span class="btn o">Become a dealer</span></div>
+        <div class="board a"></div><div class="board b"></div><div class="seam"></div>
+        <div style="position:absolute;left:3.4cqw;right:3.4cqw;bottom:2.6cqw;display:grid;grid-template-columns:1fr 1fr 1fr 1.2fr;border-top:1px solid rgba(245,242,233,.22);padding-top:1cqw">
+          <div><span class="d" style="font-size:2.6cqw">51</span> <span class="lab" style="color:#C5CEC2">tons a day</span></div>
+          <div><span class="d" style="font-size:2.6cqw">2–3 h</span> <span class="lab" style="color:#D4B46A">bond · G9</span></div>
+          <div><span class="d" style="font-size:2.6cqw">800 g–60 kg</span> <span class="lab" style="color:#C5CEC2">sizes</span></div>
+          <div class="lab" style="text-align:right;color:#C5CEC2">Scroll —</div>
+        </div>
+        <div class="ann" style="left:50%;top:22cqw">WebGL · low-key studio · chamfered ply · seam light only gold</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Load</span>"First the board." rises from its mask (0.7 s arrive). The first board settles as the camera dollies in 4% (1.2 s settle). The copy and CTAs follow at an item stagger of 0.12.</div>
+        <div><span class="lbl">Scroll (scrubbed, pinned)</span>0–30%: the bead is laid along the ply edge. 30–65%: the second board closes on <code>join</code>, and "Now the bond." rises in gold. 65–85%: a thin line of light runs along the seam. 85–100%: the G9 proof lights up and the pin releases.</div>
+        <div><span class="lbl">Phones · dark · RM</span>Capable phones keep the stage in the lower half (DPR 1.5, 160 vh pin), as Lightweight does. Others get a 4:5 AVIF still, or a 5 s loop. Dark mode is identical. Reduced motion gets the still with no pin. The canvas never reacts to the pointer.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure><img src="img/hero-arclin.jpg" alt=""><figcaption><b>Arclin · hero</b>Sentence-case serif display on a full-bleed colour stage. A materials company that speaks plainly.</figcaption></figure>
+      <figure><img src="img/hero-q.jpg" alt=""><figcaption><b>Q Industrial · hero</b>One dark studio object, low-key light, corner HUD text. The lighting bar to meet.</figcaption></figure>
+      <figure><img src="img/hero-lw-apart.jpg" alt=""><figcaption><b>Lightweight · apart, then together</b>The wheel comes apart into its layers and closes back into one under scroll. The object is scrubbed; each heading plays once.</figcaption></figure>
+      <figure><img src="img/hero-lw-mobile.jpg" alt=""><figcaption><b>Lightweight · on a phone</b>The scrubbed reassembly survives on a phone, pinned in the lower half while the copy swaps above it.</figcaption></figure>
+      <figure><img src="img/hero-ply.jpg" alt=""><figcaption><b>Photo target · ply edges</b>Real ply edges, chamfers and glue lines. The relit WebGL must read like these photographs.</figcaption></figure>
+      <figure class="wide"><img src="img/hero-spike.jpg" alt=""><figcaption><b>Our spike · /lab/webgl</b>Keep the animation the lead liked, which is the choreography. Replace the bright, toy-like lighting and the soft geometry.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- NAV -->
+<section class="blk">
+  <div class="blk-head"><span class="n">01b</span><h2>Header, menu, <em>theme</em></h2><span class="ground"><i style="background:#F5F2E9"></i>paper after the hero</span></div>
+  <div class="blk-body">
+    <div>
+      <div style="display:grid;grid-template-columns:2.2fr 1fr;gap:10px">
+        <div class="wf" style="aspect-ratio:16/7.5">
+          <div class="hdr" style="border-bottom:1px solid var(--hairline);background:rgba(245,242,233,.92)"><span class="logo">Greenline Bond</span><span>Products</span><span>Which adhesive</span><span>Story</span><span>News</span><span>Contact</span><span class="tog"></span><span class="pill">Become a dealer</span></div>
+          <div style="position:absolute;left:62%;top:3cqw;width:22cqw;height:22cqw;border-radius:50%;border:1px dashed #A07E34"></div>
+          <div class="ann" style="left:46%;top:16cqw">circle wipe grows from the toggle · 0.7 s join</div>
+          <div class="d" style="position:absolute;left:3.4cqw;top:14cqw;font-size:4.6cqw">The part <em>between</em> the parts.</div>
+          <div class="ann" style="left:3.4cqw;bottom:3cqw">fixed · collapses once 72 → 56 px after the hero · never hides</div>
+        </div>
+        <div class="wf" style="aspect-ratio:9/16;container-type:inline-size">
+          <div style="position:absolute;inset:0;padding:6cqw;display:flex;flex-direction:column">
+            <div style="display:flex;justify-content:space-between;align-items:center"><span class="d" style="font-size:7cqw;font-weight:400">Greenline Bond</span><span class="chip" style="font-size:4cqw;padding:1.2cqw 3cqw;background:var(--ink);color:var(--ground);border:0">Close</span></div>
+            <div style="margin-top:16cqw" class="d"><div style="font-size:12cqw;border-bottom:1px solid var(--hairline);padding:2cqw 0">Products</div><div style="font-size:12cqw;border-bottom:1px solid var(--hairline);padding:2cqw 0">Which adhesive</div><div style="font-size:12cqw;border-bottom:1px solid var(--hairline);padding:2cqw 0">Story</div><div style="font-size:12cqw;border-bottom:1px solid var(--hairline);padding:2cqw 0">News</div><div style="font-size:12cqw;padding:2cqw 0">Contact</div></div>
+            <div class="lab" style="font-size:3.6cqw;margin-top:6cqw;line-height:1.7;color:var(--ink-2)">01 G3 Synthetic Wood<br>02 G6 Waterproof<br>03 G9 Advanced Waterproof<br>04 G11 Acrylic, PVC, charcoal</div>
+            <div class="lab" style="font-size:4cqw;margin-top:auto">Light / <span style="opacity:.45">Dark</span></div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;margin:6cqw -6cqw -6cqw;border-top:1px solid var(--hairline)"><span style="padding:4cqw;font-size:4.4cqw;font-weight:500;text-align:center;border-right:1px solid var(--hairline)">Call</span><span style="padding:4cqw;font-size:4.4cqw;font-weight:500;text-align:center;background:var(--cta);color:var(--cta-ink)">WhatsApp</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Header</span>72 px, collapsing to 56 after the hero, and never hidden. Over the stage it is transparent with paper ink; after the hero it turns paper with a hairline. Links in Geist 500 15 px, with underlines that draw in. The "Become a dealer" pill fills from the bottom on hover.</div>
+        <div><span class="lbl">Menu (phones)</span>The sheet grows from the chip in 0.7 s on join. Links rise from masks at a line stagger of 0.08. The product list is numbered in mono, and "Light / Dark" is the last line.</div>
+        <div><span class="lbl">Bottom bar</span>A fixed Call · WhatsApp bar on phones, shown after the hero and hidden over the footer. It needs the WhatsApp number confirmed.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure><img src="img/nav-mesh.jpg" alt=""><figcaption><b>Mesh Architects · menu</b>The dark-mode switch sits beside Close, and the links are set large between hairlines.</figcaption></figure>
+      <figure><img src="img/nav-thread.jpg" alt=""><figcaption><b>Thread · menu</b>The menu grows out of the chip, with "Dark / Light" as its last line.</figcaption></figure>
+      <figure><img src="img/nav-hubtown.jpg" alt=""><figcaption><b>Hubtown · HUD</b>"Chat with us" WhatsApp cell in the fixed corner frame. An Indian developer.</figcaption></figure>
+      <figure><img src="img/nav-toggler.jpg" alt=""><figcaption><b>Magic UI · Animated Theme Toggler</b>A circle view-transition wipe from the button. Install route: <span style="font-family:var(--m)">@magicui/animated-theme-toggler</span>.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 02 STATEMENT -->
+<section class="blk">
+  <div class="blk-head"><span class="n">02</span><h2>Brand statement · <em>ink-in</em></h2><span class="ground"><i style="background:#F5F2E9"></i>paper · sticky 180 vh</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf">
+        <div class="rowlab lab" style="top:4cqw"><span>02 · Statement</span><span>Ruhi Resins and Adhesives · Ahmedabad</span></div>
+        <div class="d" style="position:absolute;left:10cqw;right:10cqw;top:17cqw;font-size:4.6cqw;line-height:1.12;letter-spacing:-.02em">The surface gets the compliments, <em style="color:var(--brand-text)">the thin line of adhesive</em> beneath it does the work, <span style="opacity:.18">and we learned the surface before we made the line.</span></div>
+        <div style="position:absolute;left:10cqw;width:52%;top:46cqw;height:1px;background:#A07E34"></div><div style="position:absolute;left:calc(10cqw + 52%);right:10cqw;top:46cqw;height:1px;border-top:1px dashed #D8D1C2"></div>
+        <div class="ann" style="left:10cqw;bottom:3cqw">scrubbed · words 18% to 100% · rule draws over the last 15%</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Scroll</span>Words ink in from 18% to 100% opacity in reading order as the block passes (Magic UI Text Reveal mechanism). The italic phrase turns brand green.</div>
+        <div><span class="lbl">The line</span>Over the last 15% of the scroll, a 1 px accent rule draws under the sentence. It is the "green line", made visible once.</div>
+        <div><span class="lbl">Phones · dark</span>On phones the text is 28 px and there is no sticky; lines ink in once (stagger .08). In dark mode, ghost words sit at 22% and the weight goes to 360.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="wide"><img src="img/st-kozowood.jpg" alt=""><figcaption><b>Kōzōwood · text reveal</b>A serif statement on a warm wood-toned ground, with the end of the sentence still grey and inking in.</figcaption></figure>
+      <figure><img src="img/st-zero.jpg" alt=""><figcaption><b>Zero · statement</b>Two-tone sentence: ink and ghost words held together.</figcaption></figure>
+      <figure><img src="img/st-lando.jpg" alt=""><figcaption><b>Lando Norris · mixed type</b>Two voices inside one statement. Only the idea is taken, not the colours.</figcaption></figure>
+      <figure class="wide"><img src="img/story-sweettape.jpg" alt=""><figcaption><b>Sweet Tape · strip unrolling</b>A tape strip unrolls down over the content, scrubbed. Ours is one accent rule laid under the sentence like a bead.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 03 STORY -->
+<section class="blk">
+  <div class="blk-head"><span class="n">03</span><h2>Story · the part <em>between</em> the parts</h2><span class="ground"><i style="background:#F5F2E9"></i>paper</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf">
+        <div class="rowlab lab" style="top:4cqw"><span>03 · Story</span><span>Handcraft → surfaces → adhesive</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:11cqw;width:40%;font-size:4.8cqw;line-height:1.02">The part <em>between</em> the parts.</div>
+        <div class="p" style="position:absolute;left:3.4cqw;top:25cqw;width:36%">We started with handcraft. The work grew into plywood, veneer, laminate and decorative surfaces. One thing was still missing: the adhesive that holds them together. So we made it. Greenline Bond is the newest name in the group, and it goes where all the others meet.</div>
+        <div style="position:absolute;left:3.4cqw;top:46cqw;font-size:1.2cqw;font-weight:500;border-bottom:1px solid var(--ink)">Our story</div>
+        <div style="position:absolute;left:55%;top:12cqw;bottom:6cqw;width:1px;background:var(--hairline)"></div>
+        <div style="position:absolute;left:55%;right:3.4cqw;top:11cqw;display:grid;gap:3cqw">
+          <div style="display:flex;gap:2cqw;align-items:center;padding-left:2.4cqw"><span class="lab" style="color:var(--ink-2)">01</span><div style="width:8cqw;height:8cqw;background:#d8cdb6"></div><span class="d" style="font-size:3cqw">Handcraft</span></div>
+          <div style="display:flex;gap:2cqw;align-items:center;padding-left:2.4cqw;transform:translateX(1.5cqw)"><span class="lab" style="color:var(--ink-2)">02</span><div style="width:8cqw;height:8cqw;background:repeating-linear-gradient(180deg,#c9b48c 0 .5cqw,#a68a5f .5cqw 1cqw)"></div><span class="d" style="font-size:3cqw">Plywood, veneer, laminate</span></div>
+          <div style="display:flex;gap:2cqw;align-items:center;padding-left:2.4cqw"><span class="lab" style="color:var(--ink-2)">03</span><div style="width:8cqw;height:8cqw;background:#EDE6D2;border:1px solid var(--hairline)"></div><span class="d" style="font-size:3cqw;color:var(--brand-text)"><em>Adhesive</em></span></div>
+        </div>
+        <div class="ann" style="right:3.4cqw;bottom:3cqw">phrases close in from alternate sides · join · hairline draws down</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Load (once)</span>The three phrases close in from alternate sides (32 px, 0.7 s join, item stagger .12). The vertical hairline then draws down to join them. The images clip-reveal.</div>
+        <div><span class="lbl">Images</span>Commissioned macros: a hand tool on wood, a ply edge, and a bead of glue. No stock photography. Until they exist, use plain tint blocks.</div>
+        <div><span class="lbl">Phones · dark</span>One column: headline, body, then the phrases. In dark mode, image grades are unchanged.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure><img src="img/story-santal.jpg" alt=""><figcaption><b>Santal · statement</b>A quiet material statement: one object, small-caps labels, lots of air.</figcaption></figure>
+      <figure><img src="img/story-vendredi.jpg" alt=""><figcaption><b>Vendredi Society · statement</b>A light serif paragraph with a single small media square.</figcaption></figure>
+      <figure class="wide"><img src="img/story-vooma.jpg" alt=""><figcaption><b>Vooma · scroll</b>Separate pieces gather into one mark as you scroll. Only the idea is taken, for three parts becoming one.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 04 RANGE -->
+<section class="blk">
+  <div class="blk-head"><span class="n">04</span><h2>Range · a range you can keep <em>in your head</em></h2><span class="ground"><i style="background:#EAE6DB"></i>surface + lid tints</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf surface tall">
+        <div class="rowlab lab" style="top:4cqw"><span>04 · The range</span><span>G3 · G6 · G9 · G11</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:9cqw;width:50%;font-size:4.4cqw;line-height:1.02">A range you can keep <em>in your head.</em></div>
+        <div class="p" style="position:absolute;left:58%;right:3.4cqw;top:10cqw">Orange lid for furniture work. Blue for marine plywood. Black for marine plywood, veneer and laminate. Gold for acrylic, PVC and charcoal panels. Each reaches full strength in 24 hours.</div>
+        <div style="position:absolute;left:5cqw;right:5cqw;top:22cqw;height:10cqw;background:#F9EBD7;border-top:.5cqw solid #E88D28;transform:scale(.94);transform-origin:top;opacity:.85"></div>
+        <div style="position:absolute;left:4cqw;right:4cqw;top:24cqw;height:10cqw;background:#E0E9EE;border-top:.5cqw solid #327DC8;transform:scale(.97);transform-origin:top"></div>
+        <div style="position:absolute;left:3.4cqw;right:3.4cqw;top:26.5cqw;bottom:3.4cqw;background:#EBE9E4;border-top:.5cqw solid #0E0E0E;display:grid;grid-template-columns:1fr 1fr">
+          <div style="position:relative;overflow:hidden"><div class="d" style="position:absolute;left:2cqw;top:-1cqw;font-size:18cqw;opacity:.08">G9</div><img src="img/tub-g9.png" alt="" style="position:absolute;left:50%;transform:translateX(-50%);top:14%;height:70%"></div>
+          <div style="padding:3cqw 3cqw 3cqw 0">
+            <div class="lab" style="color:var(--ink-2)">G9 · Advanced Waterproof Adhesive</div>
+            <div class="d" style="font-size:3.2cqw;margin-top:1cqw">Waterproof, <em>cross-linking</em></div>
+            <div style="margin-top:1.6cqw"><span class="chip">Marine ply · veneer · laminate</span><span class="chip">Waterproof, cross-linking</span><span class="chip">Bond in 2–3 h</span><span class="chip">1 to 60 kg</span><span class="chip">Full strength in 24 h</span></div>
+            <div class="p" style="margin-top:1.2cqw">Choose G9 when veneer or laminate is going onto the board, or when the job cannot wait: it forms its bond in 2 to 3 hours.</div>
+            <div style="margin-top:1.6cqw;display:flex;gap:1cqw"><span class="btn">View G9</span><span class="btn o">Enquire</span></div>
+          </div>
+        </div>
+        <div style="position:absolute;left:30%;top:46cqw;width:8cqw;height:8cqw;border-radius:50%;background:var(--elevated);display:flex;align-items:center;justify-content:center" class="lab">View</div>
+        <div class="ann" style="right:3.4cqw;top:19cqw">sticky stack · each card slides over · previous dims to 85%</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Scroll</span>Cards are sticky at 96 px, not pinned, and laminate (Vendredi): each new card is pressed over the last one on <code>set</code>, which scales to 0.97 and dims. On arrival, the tub rises 24 px and settles, and the chips stagger in at .12.</div>
+        <div><span class="lbl">Colour</span>Lid colour appears only as the 4 px top rule. Each card ground is its light tint (or dark tint), and G9 sits on #646763 in dark mode. No gold in this module.</div>
+        <div><span class="lbl">Assets</span>The live cut-outs are 420 px: placeholders only. Commission the tubs, or render concept B (a 6 s tub-assembly loop) per card.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="wide"><img src="img/rng-bucks.jpg" alt=""><figcaption><b>Bucks Sauce · four products</b>Four products side by side, each in its own colour field. The colour does the sorting.</figcaption></figure>
+      <figure><img src="img/rng-seasats.jpg" alt=""><figcaption><b>Seasats · feature switcher</b>The product large on a pale tint, with four small labelled features.</figcaption></figure>
+      <figure><img src="img/rng-vendredi.jpg" alt=""><figcaption><b>Vendredi Society · laminating cards</b>Sticky cards slide over one another and the covered card fades back, like sheets pressed onto the last.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 05 SELECTOR -->
+<section class="blk">
+  <div class="blk-head"><span class="n">05</span><h2>Selector · name the material</h2><span class="ground"><i style="background:#F5F2E9"></i>paper · sticky result card</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf">
+        <div class="rowlab lab" style="top:4cqw"><span>05 · Which adhesive</span><span>8 materials · 4 answers</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:9cqw;width:46%;font-size:3.8cqw;line-height:1.02">Name the material. <em>We'll name the adhesive.</em></div>
+        <div style="position:absolute;left:3.4cqw;width:42%;top:22cqw;font-size:1.7cqw;font-weight:500">
+          <div style="display:flex;justify-content:space-between;padding:.9cqw 0;border-top:1px solid var(--hairline);color:var(--ink-2)"><span><span class="lab">01</span>&nbsp; General furniture</span></div>
+          <div style="display:flex;justify-content:space-between;padding:.9cqw 0;border-top:1px solid var(--hairline);color:var(--ink-2)"><span><span class="lab">02</span>&nbsp; Marine plywood</span></div>
+          <div style="display:flex;justify-content:space-between;padding:.9cqw 0;border-top:1px solid var(--hairline);color:var(--ink-2)"><span><span class="lab">03</span>&nbsp; Veneer</span></div>
+          <div style="display:flex;justify-content:space-between;padding:.9cqw 0;border-top:1px solid var(--ink)"><span><span class="lab">04</span>&nbsp; Laminate</span><svg class="arrow" viewBox="0 0 12 12" style="width:1.6cqw;height:1.6cqw"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></div>
+          <div style="display:flex;justify-content:space-between;padding:.9cqw 0;border-top:1px solid var(--hairline);color:var(--ink-2)"><span><span class="lab">05</span>&nbsp; Acrylic · PVC · charcoal</span></div>
+        </div>
+        <div style="position:absolute;left:54%;right:3.4cqw;top:9cqw;bottom:4cqw;background:var(--elevated);border:1px solid var(--hairline);display:grid;grid-template-rows:1fr auto">
+          <div style="background:#EBE9E4;position:relative"><img src="img/tub-g9.png" alt="" style="position:absolute;left:50%;transform:translateX(-50%);top:8%;height:84%"></div>
+          <div style="padding:2cqw">
+            <div class="d" style="font-size:3.4cqw">Laminate. <em>Use G9.</em></div>
+            <div class="p" style="margin-top:.6cqw">Waterproof, cross-linking. Bond in 2 to 3 hours.</div>
+            <div style="margin-top:1cqw"><span class="chip" style="background:#0E0E0E;color:#fff;border-color:#0E0E0E">G9</span><span class="chip">1–60 kg</span><span class="chip">24 h full strength</span></div>
+          </div>
+        </div>
+        <div class="ann" style="left:54%;top:5.6cqw">direction-aware swap · G9 chip seats (seat, once)</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Select</span>The card content slides in from the side you moved toward (0.45 s settle). The tub cross-fades in 0.3 s. The product chip seats with <code>ease.seat</code>, its one use on this screen.</div>
+        <div><span class="lbl">Access</span>The list is a radiogroup with arrow keys. The result is announced with aria-live. A fallback line points to WhatsApp.</div>
+        <div><span class="lbl">Phones</span>The list becomes a horizontal chip row (snap inside the row only), with the card below it.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="wide"><img src="img/sel-cominvi.jpg" alt=""><figcaption><b>CoMinVi · selector</b>A material list on the left with one selected, and its object large in the middle.</figcaption></figure>
+      <figure><img src="img/sel-nora.jpg" alt=""><figcaption><b>NO-RA · filter</b>The categories as type, with the selection in ink and the rest grey.</figcaption></figure>
+      <figure><img src="img/sel-plnty.jpg" alt=""><figcaption><b>Plnty · finder</b>The question on the left, the answer card on the right.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 06 BENEFITS -->
+<section class="blk">
+  <div class="blk-head"><span class="n">06</span><h2>Benefits · water, deadlines, <em>termites</em></h2><span class="ground"><i style="background:#1F5233"></i>green band · both themes</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf band">
+        <div class="rowlab lab" style="top:4cqw"><span>06 · Why it holds</span><span>Three problems the trade already has</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:11cqw;width:62%;font-size:6cqw;line-height:1">Water, deadlines, <em>termites.</em></div>
+        <div style="position:absolute;left:70%;right:3.4cqw;top:10cqw;height:18cqw;background:linear-gradient(160deg,#2b5c3e,#173F27)"><span class="lab" style="position:absolute;left:1cqw;bottom:1cqw;color:#D4B46A">macro · water bead on veneer</span></div>
+        <div style="position:absolute;left:3.4cqw;right:3.4cqw;top:33cqw;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.4cqw;border-top:1px solid rgba(245,242,233,.22);padding-top:1.6cqw">
+          <div><div class="lab" style="color:#D4B46A">01 · G6 · G9</div><div class="d" style="font-size:2.8cqw;font-weight:400;margin-top:.8cqw">Holds when wet.</div><div style="font-size:1.15cqw;color:#C5CEC2;margin-top:.8cqw;line-height:1.45">G6 and G9 are waterproof adhesives made for marine plywood, and G9 adds cross-linking for veneer and laminate.</div></div>
+          <div style="opacity:.55"><div class="lab" style="color:#D4B46A">02 · All four</div><div class="d" style="font-size:2.8cqw;font-weight:400;margin-top:.8cqw">Full strength in 24.</div><div style="font-size:1.15cqw;color:#C5CEC2;margin-top:.8cqw;line-height:1.45">Join 5 to 10 minutes after spreading. The bond forms in as little as 2 to 3 hours with G9.</div></div>
+          <div style="opacity:.55"><div class="lab" style="color:#D4B46A">03 · G3 · G11</div><div class="d" style="font-size:2.8cqw;font-weight:400;margin-top:.8cqw">Termites leave it alone.</div><div style="font-size:1.15cqw;color:#C5CEC2;margin-top:.8cqw;line-height:1.45">G3 and G11 are anti-termite adhesives. [CONFIRM the basis]</div></div>
+        </div>
+        <div class="ann" style="left:3.4cqw;bottom:3cqw">hover one column · the others dim to 60%</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Load (once)</span>The rule draws, then the three columns rise 24 px at an item stagger of .12. The headline lines rise from their masks.</div>
+        <div><span class="lbl">Colour</span>The ground is green in both themes. Labels are in band gold (#D4B46A) and body text in #C5CEC2. No lid colours on green, ever: products are named as text.</div>
+        <div><span class="lbl">Phones</span>Three stacked rows, each opened by its own hairline. The macro image drops below the headline.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="wide"><img src="img/ben-arclin.jpg" alt=""><figcaption><b>Arclin · tabs</b>A serif headline over a quiet list of three, with a thin progress rule. A direct industrial peer.</figcaption></figure>
+      <figure><img src="img/ben-bao.jpg" alt=""><figcaption><b>By Association Only · list</b>Serif list items in descending opacity on a dark field.</figcaption></figure>
+      <figure><img src="img/ben-x.jpg" alt=""><figcaption><b>X Advertising · three</b>Three fine-line marks over three short columns.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 07 NUMBERS -->
+<section class="blk">
+  <div class="blk-head"><span class="n">07</span><h2>Numbers · measured, <em>not described</em></h2><span class="ground"><i style="background:#F5F2E9"></i>paper</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf">
+        <div class="rowlab lab" style="top:4cqw"><span>07 · Numbers</span><span>Checkable figures</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:10cqw;width:50%;font-size:4.6cqw;line-height:1.02">Measured, <em>not described.</em></div>
+        <div class="p" style="position:absolute;left:58%;right:3.4cqw;top:11cqw">What we can show you: a plant, its capacity, and a clock on every bond.</div>
+        <div style="position:absolute;left:3.4cqw;right:3.4cqw;top:22cqw;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)">
+          <div style="padding:1.4cqw 1.4cqw 0 0;border-right:1px solid var(--hairline)"><span class="d" style="font-size:5.4cqw">51</span> <span style="font-size:1.6cqw">tons</span><div style="font-size:1.1cqw;color:var(--ink-2);margin-top:.6cqw">Production capacity, every day.</div></div>
+          <div style="padding:1.4cqw 1.4cqw 0;border-right:1px solid var(--hairline)"><span class="d" style="font-size:5.4cqw">7,000</span> <span style="font-size:1.6cqw">sq ft</span><div style="font-size:1.1cqw;color:var(--ink-2);margin-top:.6cqw">The plant it comes from.</div></div>
+          <div style="padding:1.4cqw 1.4cqw 0;border-right:1px solid var(--hairline)"><span class="d" style="font-size:5.4cqw">2–3</span> <span style="font-size:1.6cqw">hours</span><div style="font-size:1.1cqw;color:var(--ink-2);margin-top:.6cqw">For G9 to form its bond.</div></div>
+          <div style="padding:1.4cqw 0 0 1.4cqw"><span class="d" style="font-size:5.4cqw">24</span> <span style="font-size:1.6cqw">hours</span><div style="font-size:1.1cqw;color:var(--ink-2);margin-top:.6cqw">To full strength, all four.</div></div>
+        </div>
+        <div style="position:absolute;left:0;right:0;bottom:0;height:17cqw;background:linear-gradient(180deg,#cfc6b2,#8d8573)"><span class="lab" style="position:absolute;left:3.4cqw;bottom:1.4cqw;color:#F5F2E9">full-width plant photograph · commission</span></div>
+        <div class="ann" style="right:3.4cqw;top:33cqw">digits roll · NumberFlow · 1.2 s settle</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Load (once)</span>Figures roll to their values digit by digit (NumberFlow, 1.2 s settle, stagger .12). The plant photograph clip-reveals underneath. Figures use lining, tabular numerals.</div>
+        <div><span class="lbl">Not here</span>Pack sizes (already in the hero and the cards) and a count of states, because a count invites comparison with rivals' "14+ states".</div>
+        <div><span class="lbl">Phones · dark</span>A 2 × 2 grid with hairlines on phones. Dark mode is unchanged.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="wide"><img src="img/num-lilac.jpg" alt=""><figcaption><b>Lilac Solutions · aerial</b>Figure cells laid across an aerial photograph of the plant. An industrial peer.</figcaption></figure>
+      <figure><img src="img/num-cominvi.jpg" alt=""><figcaption><b>CoMinVi · statement + numbers</b>A statement beside a figure grid with mono labels.</figcaption></figure>
+      <figure><img src="img/num-sika.jpg" alt=""><figcaption><b>Sika · numbers</b>A chemicals company with figures in plain cells. Take the cells, not the yellow.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 08 FILM -->
+<section class="blk">
+  <div class="blk-head"><span class="n">08</span><h2>Film · 51 tons a day <em>looks like this</em></h2><span class="ground"><i style="background:#141613"></i>stage · both themes</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf" style="background:#141613;color:#F5F2E9">
+        <div class="rowlab lab" style="top:4cqw;border-color:#30342E;color:#A9A598"><span>08 · Film</span><span>Corporate film · YouTube</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:9cqw;font-size:4.4cqw;line-height:1.02">51 tons a day <em>looks like this.</em></div>
+        <div class="p" style="position:absolute;left:62%;right:3.4cqw;top:10cqw;color:#A9A598">Our film from the 7,000 sq ft plant where Greenline Bond is made.</div>
+        <div style="position:absolute;left:3.4cqw;right:3.4cqw;top:19cqw;bottom:4cqw;background:linear-gradient(170deg,#4a4033,#1f1b16);border:1px solid #30342E"></div>
+        <div style="position:absolute;left:46%;top:34%;width:11cqw;height:11cqw;border-radius:50%;background:#F5F2E9;color:#141613;display:flex;align-items:center;justify-content:center" class="lab">Play</div>
+        <div class="lab" style="position:absolute;left:5cqw;bottom:6cqw;color:#A9A598">Corporate film · [length]</div>
+        <div class="ann" style="right:5cqw;bottom:6cqw">dialog grows from the poster · 0.7 s join</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Scroll</span>The poster clip-reveals, then slowly scales from 1.08 to 1 as the section passes (scrubbed). It needs a poster frame pulled from the film.</div>
+        <div><span class="lbl">Hover · click</span>On fine pointers, a PLAY disc follows the pointer over the poster. Click opens a dialog that grows from the poster's rectangle. youtube-nocookie loads only at that point. Esc closes the dialog (0.45 s exit).</div>
+        <div><span class="lbl">Phones</span>A 4:5 crop with a visible "Play film" pill. The dialog opens full screen.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="wide"><img src="img/film-dinesen.jpg" alt=""><figcaption><b>Dinesen · film frame</b>A wide wood film frame with one serif line on it. Our materials peer.</figcaption></figure>
+      <figure><img src="img/film-vendredi.jpg" alt=""><figcaption><b>Vendredi · reel</b>The round "Play reel" disc over the film.</figcaption></figure>
+      <figure><img src="img/film-aonnoy.jpg" alt=""><figcaption><b>Aonnoy · playlist</b>A serif title with an italic second half beside the film, on a dark ground.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 09 HOW -->
+<section class="blk">
+  <div class="blk-head"><span class="n">09</span><h2>How to use · clean, spread, <em>join</em>, press, tape</h2><span class="ground"><i style="background:#F5F2E9"></i>paper</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf tall">
+        <div class="rowlab lab" style="top:4cqw"><span>09 · How to use</span><span>English / हिंदी</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:9cqw;font-size:4.6cqw;line-height:1.02"><span style="opacity:.3">Clean. Spread.</span> <em>Join.</em> <span style="opacity:.3">Press. Tape.</span></div>
+        <div style="position:absolute;left:3.4cqw;width:38%;top:18cqw;height:22cqw;background:linear-gradient(160deg,#cdbf9f,#9c8a68)"><span class="lab" style="position:absolute;left:1cqw;bottom:1cqw;color:#F5F2E9">top-down hands · step 3</span></div>
+        <div style="position:absolute;left:46%;top:18cqw;bottom:20cqw;width:1px;background:var(--hairline)"></div>
+        <div style="position:absolute;left:46%;top:18cqw;height:12cqw;width:1px;background:var(--ink)"></div>
+        <div style="position:absolute;left:49%;right:3.4cqw;top:17.5cqw;display:grid;gap:1.1cqw;font-size:1.15cqw">
+          <div style="color:var(--ink-2)"><span class="lab">01</span> <b style="font-weight:500">Clean.</b> Clear dust and grease from the surface.</div>
+          <div style="color:var(--ink-2)"><span class="lab">02</span> <b style="font-weight:500">Spread.</b> Stir, then spread evenly on both surfaces.</div>
+          <div><span class="lab">03</span> <b style="font-weight:500">Join.</b> Wait 5 to 10 minutes, then bring the two coated surfaces together.</div>
+          <div style="color:var(--ink-2)"><span class="lab">04</span> <b style="font-weight:500">Press.</b> Press down with a wet cloth, squeezed out.</div>
+          <div style="color:var(--ink-2)"><span class="lab">05</span> <b style="font-weight:500">Tape.</b> Masking tape round the edges, then leave it.</div>
+        </div>
+        <div style="position:absolute;left:3.4cqw;right:3.4cqw;bottom:4cqw;display:grid;grid-template-columns:1.3fr repeat(4,1fr);font-size:1.1cqw;border-top:1px solid var(--ink)">
+          <div style="padding:.8cqw 0;color:var(--ink-2)" class="lab">Bond forms in</div><div style="padding:.8cqw 0"><b>G3</b> 6–8 h</div><div style="padding:.8cqw 0"><b>G6</b> 4–6 h</div><div style="padding:.8cqw 0;color:var(--accent-text)"><b>G9</b> 2–3 h · shortest</div><div style="padding:.8cqw 0"><b>G11</b> 6–8 h</div>
+          <div style="padding:.8cqw 0;border-top:1px solid var(--hairline);color:var(--ink-2)" class="lab">Full strength</div><div style="padding:.8cqw 0;border-top:1px solid var(--hairline)">24 h</div><div style="padding:.8cqw 0;border-top:1px solid var(--hairline)">24 h</div><div style="padding:.8cqw 0;border-top:1px solid var(--hairline)">24 h</div><div style="padding:.8cqw 0;border-top:1px solid var(--hairline)">24 h</div>
+        </div>
+        <div class="ann" style="left:49%;top:36cqw">active step turns its verb to ink · hairline draws (scrubbed)</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Scroll</span>As each step row crosses mid-viewport, its verb in the headline turns to ink and the photo cross-fades (0.45 s settle). The progress hairline beside the steps is scrubbed.</div>
+        <div><span class="lbl">Table</span>Hairlines only. G9's cell carries the accent "shortest" mark. Rows rise at .12. On phones the G-code column stays sticky while the table scrolls sideways.</div>
+        <div><span class="lbl">Business</span>Hindi step text, to be typed out from the live how-to images. Hands photography for the five steps.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="wide"><img src="img/how-bondtite.jpg" alt=""><figcaption><b>Bondtite · three steps</b>A direct competitor's Prepare / Apply / Press switcher beside the tub. Ours has five verbs and real photographs.</figcaption></figure>
+      <figure class="wide"><img src="img/how-terminal.jpg" alt=""><figcaption><b>Terminal Industries · sticky media</b>Sticky media on one side while the text inks in beside it.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 10 MARKET -->
+<section class="blk">
+  <div class="blk-head"><span class="n">10</span><h2>Market · from Ahmedabad, <em>outward</em></h2><span class="ground"><i style="background:#EAE6DB"></i>surface</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf surface">
+        <div class="rowlab lab" style="top:4cqw"><span>10 · Where to buy</span><span>Gujarat · Rajasthan · Maharashtra · Madhya Pradesh</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:10cqw;width:40%;font-size:4.6cqw;line-height:1.02">From Ahmedabad, <em>outward.</em></div>
+        <div class="p" style="position:absolute;left:3.4cqw;top:24cqw;width:34%">Greenline Bond is on sale across Gujarat, Rajasthan, Maharashtra and Madhya Pradesh. [CONFIRM two or four]</div>
+        <div class="p" style="position:absolute;left:3.4cqw;top:33cqw;width:34%;color:var(--ink)">Your town is not on the map yet. Stock Greenline Bond and put it there.</div>
+        <div style="position:absolute;left:3.4cqw;top:43cqw;font-size:1.2cqw;font-weight:500;border-bottom:1px solid var(--ink)">Become a dealer</div>
+        <svg viewBox="0 0 100 70" style="position:absolute;left:44%;right:3.4cqw;top:8cqw;width:52%;height:auto">
+          <defs><pattern id="dots" width="2.2" height="2.2" patternUnits="userSpaceOnUse"><circle cx="1.1" cy="1.1" r=".5" fill="#7F7A6C" opacity=".45"/></pattern>
+          <pattern id="dots2" width="2.2" height="2.2" patternUnits="userSpaceOnUse"><circle cx="1.1" cy="1.1" r=".55" fill="#1A1E19"/></pattern></defs>
+          <path d="M18 8 L46 4 L70 10 L88 22 L84 40 L66 50 L52 66 L40 58 L30 44 L12 36 L8 20 Z" fill="url(#dots)"/>
+          <path d="M8 22 L30 18 L34 36 L18 40 L10 32Z" fill="url(#dots2)"/>
+          <path d="M22 6 L48 6 L50 20 L30 18Z" fill="url(#dots2)" opacity=".9"/>
+          <path d="M30 36 L56 30 L60 46 L40 52 Z" fill="url(#dots2)" opacity=".9"/>
+          <path d="M50 18 L76 16 L78 32 L56 30Z" fill="url(#dots2)" opacity=".9"/>
+          <g fill="none" stroke="#1F5233" stroke-width=".45" stroke-dasharray="1.2 1"><path d="M22 30 Q30 12 38 12"/><path d="M22 30 Q34 34 46 42"/><path d="M22 30 Q44 18 64 24" /></g>
+          <circle cx="22" cy="30" r="1.6" fill="#1F5233"/><text x="24.5" y="33.5" font-family="Geist Mono" font-size="2" fill="#1A1E19" letter-spacing=".15">AHMEDABAD</text>
+        </svg>
+        <div class="ann" style="right:3.4cqw;bottom:3cqw">routes draw outward with scroll · states darken on arrival</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Scroll (scrubbed)</span>Dashed routes draw out from Ahmedabad to each state (stroke-dashoffset). Each state's dots darken as its line arrives, and the mono state labels fade in.</div>
+        <div><span class="lbl">Map</span>Use dotted-map limited to India, cropped to the west and centre and precomputed on the server. It replaces the live dotted world map. No globe.</div>
+        <div><span class="lbl">Phones · dark</span>Map above the copy, 1:1. In dark mode the dots use the control colour and the states use ink.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure class="wide"><img src="img/map-net.jpg" alt=""><figcaption><b>Northeast Tomato · route</b>A dashed route that draws across the page as you scroll.</figcaption></figure>
+      <figure><img src="img/map-era.jpg" alt=""><figcaption><b>ERA Residence · route line</b>A single route line with small mono place labels.</figcaption></figure>
+      <figure><img src="img/map-sondaven.jpg" alt=""><figcaption><b>Son Daven · map</b>A muted map on a warm dark ground, with a single figure.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 11 NEWS -->
+<section class="blk">
+  <div class="blk-head"><span class="n">11</span><h2>News · <em>workshop</em> notes</h2><span class="ground"><i style="background:#F5F2E9"></i>paper</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf" style="aspect-ratio:16/8">
+        <div class="rowlab lab" style="top:4cqw"><span>11 · Workshop notes</span><span style="color:var(--ink);border-bottom:1px solid var(--ink)">All notes</span></div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:9cqw;font-size:4.6cqw">Workshop <em>notes.</em></div>
+        <div style="position:absolute;left:3.4cqw;right:3.4cqw;top:19cqw;display:grid;grid-template-columns:repeat(4,1fr);gap:2cqw">
+          <div style="border-top:1px solid var(--ink);padding-top:1cqw"><div style="aspect-ratio:4/3;background:#d9cfbb"></div><div class="lab" style="margin-top:1cqw;color:var(--ink-2)">19 Aug 2024</div><div style="font-size:1.35cqw;font-weight:500;margin-top:.4cqw">Five things to check before you choose an adhesive</div></div>
+          <div style="border-top:1px solid var(--hairline);padding-top:1cqw"><div style="aspect-ratio:4/3;background:#cbd3d0"></div><div class="lab" style="margin-top:1cqw;color:var(--ink-2)">12 Aug 2024</div><div style="font-size:1.35cqw;font-weight:500;margin-top:.4cqw">Inside Greenline Bond's waterproof adhesives</div></div>
+          <div style="border-top:1px solid var(--hairline);padding-top:1cqw"><div style="aspect-ratio:4/3;background:#ddd3c0"></div><div class="lab" style="margin-top:1cqw;color:var(--ink-2)">5 Aug 2024</div><div style="font-size:1.35cqw;font-weight:500;margin-top:.4cqw">Six questions to ask of any adhesive</div></div>
+          <div style="border-top:1px solid var(--hairline);padding-top:1cqw"><div style="aspect-ratio:4/3;background:#bfb6a3"></div><div class="lab" style="margin-top:1cqw;color:var(--ink-2)">4 Aug 2024</div><div style="font-size:1.35cqw;font-weight:500;margin-top:.4cqw">The Greenline Bond launch, in photographs</div></div>
+        </div>
+        <div class="ann" style="left:3.4cqw;bottom:2.4cqw">hover: hairline to ink · image 1.03 · READ disc</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Load (once)</span>Cards appear at an item stagger of .12, with a clip-reveal on each image. On hover the top hairline turns to ink, the image scales to 1.03 and the READ disc shows.</div>
+        <div><span class="lbl">Stale</span>All four posts are dated August 2024. One new post is needed before launch, and the post bodies need the claim edits listed in the copy deck.</div>
+        <div><span class="lbl">Phones</span>A horizontal scroll row with the next card peeking in. Dark mode is unchanged.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure><img src="img/news-lilac.jpg" alt=""><figcaption><b>Lilac · news</b>Plain cards with a mono date and the title only.</figcaption></figure>
+      <figure><img src="img/news-sondaven.jpg" alt=""><figcaption><b>Son Daven · news</b>A serif title over a row of image cards on a warm ground.</figcaption></figure>
+      <figure class="wide"><img src="img/news-ibio.jpg" alt=""><figcaption><b>Integrated Biosciences · newsroom</b>Category label, date and title, with calm cards.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 12 CTA + FOOTER -->
+<section class="blk">
+  <div class="blk-head"><span class="n">12</span><h2>Closing CTA + footer · a joint takes <em>two sides</em></h2><span class="ground"><i style="background:#1F5233"></i>one green sheet · both themes</span></div>
+  <div class="blk-body">
+    <div>
+      <div class="wf band" style="aspect-ratio:16/13">
+        <div class="rowlab lab" style="top:4cqw"><span>12 · For dealers and distributors</span><span>+91 95125 33333</span></div>
+        <div style="position:absolute;left:3.4cqw;top:8.5cqw;font-family:var(--deva);font-weight:300;font-size:4.4cqw;color:#D4B46A;line-height:1.3">चलो जोड़े मजबूती से</div>
+        <div class="d" style="position:absolute;left:3.4cqw;top:16cqw;width:56%;font-size:6cqw;line-height:.98">A joint takes<br><em>two sides.</em></div>
+        <div style="position:absolute;left:3.4cqw;top:31cqw;width:46%;font-size:1.15cqw;color:#C5CEC2;line-height:1.45">Come, let's bond with strength: we bring the adhesive and a plant that can make 51 tons of it a day, you bring the market you know.</div>
+        <div style="position:absolute;left:3.4cqw;top:38cqw;display:flex;gap:1cqw"><span class="btn" style="background:#F5F2E9;color:#1F5233">Become a dealer <svg class="arrow" viewBox="0 0 12 12"><path d="M1 6h9M6.5 2.5 10 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span><span class="btn o">Call +91 95125 33333</span></div>
+        <div style="position:absolute;left:62%;right:3.4cqw;top:9cqw;display:grid;gap:1.6cqw;font-size:1.1cqw">
+          <div style="border-bottom:1px solid rgba(245,242,233,.4);padding-bottom:.6cqw"><span class="lab" style="color:#D4B46A">Name</span></div>
+          <div style="border-bottom:1px solid rgba(245,242,233,.4);padding-bottom:.6cqw"><span class="lab" style="color:#D4B46A">Business name</span></div>
+          <div style="border-bottom:1px solid rgba(245,242,233,.4);padding-bottom:.6cqw"><span class="lab" style="color:#D4B46A">Town and state</span></div>
+          <div style="border-bottom:1px solid rgba(245,242,233,.4);padding-bottom:.6cqw"><span class="lab" style="color:#D4B46A">Phone</span></div>
+          <div><span class="lab" style="color:#D4B46A">I am a</span><div style="margin-top:.6cqw"><span class="chip" style="background:#F5F2E9;color:#1F5233;border-color:#F5F2E9">Dealer</span><span class="chip" style="color:#F5F2E9;border-color:rgba(245,242,233,.4)">Distributor</span><span class="chip" style="color:#F5F2E9;border-color:rgba(245,242,233,.4)">Carpenter</span></div></div>
+          <span class="btn" style="background:#F5F2E9;color:#1F5233;justify-content:center">Send enquiry</span>
+        </div>
+        <div style="position:absolute;left:3.4cqw;right:3.4cqw;top:50cqw;display:grid;grid-template-columns:repeat(4,1fr);gap:2cqw;border-top:1px solid rgba(245,242,233,.22);padding-top:1.4cqw;font-size:1.05cqw;line-height:1.6;color:#C5CEC2">
+          <div><div class="lab" style="color:#D4B46A">Products</div>G3 Synthetic Wood<br>G6 Waterproof<br>G9 Advanced Waterproof<br>G11 Acrylic, PVC, charcoal</div>
+          <div><div class="lab" style="color:#D4B46A">Greenline Bond</div>Story<br>Film<br>News<br>Contact</div>
+          <div><div class="lab" style="color:#D4B46A">For the trade</div>Become a dealer<br>Which adhesive<br>How to use</div>
+          <div><div class="lab" style="color:#D4B46A">Contact</div>Rakhial, Ahmedabad<br>+91 95125 33333<br>info@greenlinedecor.com<br>WhatsApp [confirm]</div>
+        </div>
+        <div class="d" style="position:absolute;left:2.4cqw;bottom:-3.6cqw;font-size:13.6cqw;letter-spacing:-.045em;line-height:1;white-space:nowrap">Greenline <span class="gold" style="font-style:italic">Bond</span></div>
+        <div class="ann" style="left:62%;top:49cqw;transform:translateY(-130%)">footer uncovered from beneath · wordmark rises</div>
+      </div>
+      <div class="notes">
+        <div><span class="lbl">Close</span>"A joint takes" and "two sides." slide toward each other and meet (0.7 s join): the page's closing gesture. The two buttons are magnetic on fine pointers (intensity 0.2).</div>
+        <div><span class="lbl">Footer</span>Sticky under the last section, so it is uncovered as the page scrolls away (scrubbed). At 60% revealed, the wordmark rises from its mask (arrive, char .03) and one gold glint passes across it.</div>
+        <div><span class="lbl">Form · phones</span>Underlined inputs on green, with "I am a" as pill radios. On success the button seats as a tick (seat) and reads "Received. We will be in touch." On phones everything stacks and the wordmark is set to 100vw.</div>
+      </div>
+    </div>
+    <div class="refs">
+      <figure><img src="img/cta-net.jpg" alt=""><figcaption><b>Northeast Tomato · CTA</b>One big closing line with two pills on a coloured field.</figcaption></figure>
+      <figure><img src="img/cta-terminal.jpg" alt=""><figcaption><b>Terminal Industries · form</b>The enquiry form as a panel beside the pitch.</figcaption></figure>
+      <figure><img src="img/cta-woodfix.jpg" alt=""><figcaption><b>Wood Fix · WhatsApp order</b>An Indian wood-adhesive brand that sends the order to WhatsApp, with Call and WhatsApp corner buttons.</figcaption></figure>
+      <figure><img src="img/ft-waxyweb.jpg" alt=""><figcaption><b>WaxyWeb · footer</b>"Whatsapp" as a display heading, with the number beneath it.</figcaption></figure>
+      <figure><img src="img/ft-vooma.jpg" alt=""><figcaption><b>Vooma · footer order</b>The closing line, then contact, then a giant wordmark over a link row.</figcaption></figure>
+      <figure><img src="img/ft-inversa.jpg" alt=""><figcaption><b>Inversa · footer</b>Hairline cells above a full-width wordmark.</figcaption></figure>
+      <figure><img src="img/cta-net-edges.jpg" alt=""><figcaption><b>Northeast Tomato · opposite edges</b>Objects enter from opposite edges and meet toward the headline. This is the source for the two halves of the CTA closing in.</figcaption></figure>
+      <figure><img src="img/ft-inversa-uncover.jpg" alt=""><figcaption><b>Inversa · footer uncover</b>The footer is uncovered from beneath, and the wordmark rises as it is revealed.</figcaption></figure>
+      <figure class="wide"><img src="img/ft-sweettape.jpg" alt=""><figcaption><b>Sweet Tape · discs pile (not adopted as shown)</b>Product discs fall and pile in the footer. Lid colours may not sit on green, and the bounce breaks the rule. A restrained version (mono paper discs settling with no bounce) is an open question for the lead.</figcaption></figure>
+      <figure class="wide"><img src="img/ft-watts.jpg" alt=""><figcaption><b>Watts · footer uncover</b>The footer is uncovered from beneath and the wordmark rises (scroll filmstrip).</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sys" style="grid-template-columns:1fr 1fr 1fr;border-bottom:0">
+  <div><h3>Build order</h3><div style="font-size:13.5px;line-height:1.7">1 Foundation: tokens, fonts, theme wipe, Lenis, header, shell<br>2 WebGL stage, in parallel from day one (relight + remodel)<br>3 Hero + intro<br>4 Statement + Story<br>5 Range + Selector<br>6 Benefits + Numbers<br>7 Film + How to use<br>8 Market + News<br>9 CTA + Footer<br>10 Integration and QA against the references</div></div>
+  <div><h3>Needed from the business</h3><div style="font-size:13.5px;line-height:1.7">WhatsApp number · states (two or four) · G15 and Nail Free · anti-termite basis · waterproof grade · Korean technology · founding and launch years · film contents and poster · form routing and privacy · legal line · Hindi how-to text · ambassador rights · one new post</div></div>
+  <div><h3>Shoot list</h3><div style="font-size:13.5px;line-height:1.7">Four tubs, studio low-key, 4000 px · ply, veneer, laminate and glue-bead macros, plus samples for texture scans · plant: reactor, filling line, stacks · hands doing the five steps, top-down · film poster frame or a 6 s loop</div></div>
+</section>
+
+</div>
+</body>
+</html>

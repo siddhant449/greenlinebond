@@ -1,0 +1,478 @@
+{
+  "title": "Agency Habitat | We Build Brands for Culture & Commerce",
+  "description": "Agency Habitat was created so culture and commerce could finally coexist. Our creative strategy and digital marketing drive long-term loyalty. ",
+  "generator": "WordPress 7.1.5",
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "js lenis",
+  "body": {
+    "background": "rgb(79, 23, 36)",
+    "color": "rgba(243, 180, 201, 0.9)",
+    "family": "argent-cf, serif"
+  },
+  "fontsByCharacters": [
+    [
+      "argent-cf",
+      7447
+    ],
+    [
+      "nunito",
+      1458
+    ]
+  ],
+  "loadedFontFaces": [
+    "nunito 400 normal",
+    "argent-cf 300 normal",
+    "argent-cf 400 normal",
+    "swiper-icons 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "A culture-first social, content, and creator agency.",
+        "family": "argent-cf",
+        "weight": "300",
+        "size": "70px",
+        "lineHeight": "70px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Our Work",
+        "family": "argent-cf",
+        "weight": "300",
+        "size": "57.9069px",
+        "lineHeight": "57.9069px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "Because we’re integrated, the websites we build (Interactive) feel like the videos we shoo",
+        "family": "argent-cf",
+        "weight": "300",
+        "size": "47.66px",
+        "lineHeight": "47.66px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Brand",
+        "family": "argent-cf",
+        "weight": "300",
+        "size": "39.2263px",
+        "lineHeight": "47.0716px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "Organic Social Media",
+        "family": "argent-cf",
+        "weight": "300",
+        "size": "39.2263px",
+        "lineHeight": "47.0716px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "Production",
+        "family": "argent-cf",
+        "weight": "300",
+        "size": "39.2263px",
+        "lineHeight": "47.0716px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "Interactive",
+        "family": "argent-cf",
+        "weight": "300",
+        "size": "39.2263px",
+        "lineHeight": "47.0716px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "A creative agency for beauty and wellness brands, handling brand strategy, social media, p",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "25.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(243, 180, 201, 0.9)"
+      },
+      {
+        "text": "SELECT CLIENTS",
+        "family": "nunito",
+        "weight": "400",
+        "size": "12.1933px",
+        "lineHeight": "normal",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgba(243, 180, 201, 0.9)"
+      },
+      {
+        "text": "For consumers who move fast, scroll faster, and reject inauthenticity in a single swipe.",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "25.2px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(243, 180, 201, 0.9)"
+      },
+      {
+        "text": "ABOUT US",
+        "family": "nunito",
+        "weight": "400",
+        "size": "12.1933px",
+        "lineHeight": "normal",
+        "letterSpacing": "1px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgba(243, 180, 201, 0.9)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Services",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "Work",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "About Us",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "Culture",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Services",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "Work",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "About Us",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      },
+      {
+        "text": "Culture",
+        "family": "nunito",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(243, 180, 201)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(243, 180, 201)",
+      4376
+    ],
+    [
+      "rgba(243, 180, 201, 0.9)",
+      4126
+    ],
+    [
+      "rgb(79, 23, 36)",
+      210
+    ],
+    [
+      "rgb(243, 241, 232)",
+      125
+    ],
+    [
+      "rgb(255, 255, 255)",
+      68
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(79, 23, 36)",
+      11066
+    ],
+    [
+      "rgba(134, 75, 88, 0.6)",
+      1296
+    ],
+    [
+      "rgb(32, 29, 29)",
+      951
+    ],
+    [
+      "rgb(243, 180, 201)",
+      637
+    ],
+    [
+      "rgb(90, 32, 45)",
+      12
+    ],
+    [
+      "rgb(255, 255, 255)",
+      4
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --wp--preset--color--black": "#000000",
+    ":root --wp--preset--color--cyan-bluish-gray": "#abb8c3",
+    ":root --wp--preset--color--white": "#ffffff",
+    ":root --wp--preset--color--pale-pink": "#f78da7",
+    ":root --wp--preset--color--vivid-red": "#cf2e2e",
+    ":root --wp--preset--color--luminous-vivid-orange": "#ff6900",
+    ":root --wp--preset--color--luminous-vivid-amber": "#fcb900",
+    ":root --wp--preset--color--light-green-cyan": "#7bdcb5",
+    ":root --wp--preset--color--vivid-green-cyan": "#00d084",
+    ":root --wp--preset--color--pale-cyan-blue": "#8ed1fc",
+    ":root --wp--preset--color--vivid-cyan-blue": "#0693e3",
+    ":root --wp--preset--color--vivid-purple": "#9b51e0",
+    ":root --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+    ":root --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+    ":root --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+    ":root --wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+    ":root --wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+    ":root --wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%",
+    ":root --wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 10",
+    ":root --wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) ",
+    ":root --wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+    ":root --wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+    ":root --wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+    ":root --wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+    ":root --wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+    ":root --shadow-ring": "0 0 0 1px hsla(0, 0%, 0%, 0.05)",
+    ":root --shadow-xs": "0 0 0 1px hsla(0, 0%, 0%, 0.02),0 1px 3px -1px hsla(0, 0%, 0%, 0.2)",
+    ":root --shadow-sm": "0 0.3px 0.4px hsla(0, 0%, 0%, 0.02),0 0.9px 1.5px hsla(0, 0%, 0%, 0.045),0 3.5px",
+    ":root --shadow-md": "0 0.9px 1.25px hsla(0, 0%, 0%, 0.025),0 3px 5px hsla(0, 0%, 0%, 0.05),0 12px 20p",
+    ":root --shadow-lg": "0 1.2px 1.9px -1px hsla(0, 0%, 0%, 0.01),0 3px 5px -1px hsla(0, 0%, 0%, 0.015),0",
+    ":root --shadow-xl": "0 1.5px 2.1px -6px hsla(0, 0%, 0%, 0.009),0 3.6px 5.2px -6px hsla(0, 0%, 0%, 0.0",
+    ":root --inner-glow": "inset 0 0 0.5px 1px hsla(0, 0%, 100%, 0.075)",
+    ":root --inner-glow-top": "inset 0 1px 0.5px hsla(0, 0%, 100%, 0.075)",
+    ":root, [data-theme=\"default\"] --color-primary-darker": "hsl(346, 55%, 8%)",
+    ":root, [data-theme=\"default\"] --color-primary-dark": "hsl(346, 55%, 14%)",
+    ":root, [data-theme=\"default\"] --color-primary": "hsl(346, 55%, 20%)",
+    ":root, [data-theme=\"default\"] --color-primary-light": "hsl(346, 55%, 26%)",
+    ":root, [data-theme=\"default\"] --color-primary-lighter": "hsl(346, 55%, 32%)",
+    ":root, [data-theme=\"default\"] --color-accent-darker": "hsl(13, 81%, 50%)",
+    ":root, [data-theme=\"default\"] --color-accent-dark": "hsl(13, 81%, 56%)",
+    ":root, [data-theme=\"default\"] --color-accent": "hsl(13, 81%, 62%)",
+    ":root, [data-theme=\"default\"] --color-accent-light": "hsl(13, 81%, 68%)",
+    ":root, [data-theme=\"default\"] --color-accent-lighter": "hsl(13, 81%, 74%)",
+    ":root, [data-theme=\"default\"] --color-black": "hsl(230, 13%, 9%)",
+    ":root, [data-theme=\"default\"] --color-white": "hsl(0, 0%, 100%)",
+    ":root, [data-theme=\"default\"] --color-warning-darker": "hsl(35, 79%, 48%)",
+    ":root, [data-theme=\"default\"] --color-warning-dark": "hsl(35, 79%, 56%)",
+    ":root, [data-theme=\"default\"] --color-warning": "hsl(35, 79%, 66%)",
+    ":root, [data-theme=\"default\"] --color-warning-light": "hsl(35, 79%, 74%)",
+    ":root, [data-theme=\"default\"] --color-warning-lighter": "hsl(35, 79%, 82%)",
+    ":root, [data-theme=\"default\"] --color-success-darker": "hsl(170, 78%, 26%)",
+    ":root, [data-theme=\"default\"] --color-success-dark": "hsl(170, 78%, 31%)",
+    ":root, [data-theme=\"default\"] --color-success": "hsl(170, 78%, 36%)",
+    ":root, [data-theme=\"default\"] --color-success-light": "hsl(170, 78%, 42%)",
+    ":root, [data-theme=\"default\"] --color-success-lighter": "hsl(170, 78%, 47%)",
+    ":root, [data-theme=\"default\"] --color-error-darker": "hsl(342, 89%, 38%)",
+    ":root, [data-theme=\"default\"] --color-error-dark": "hsl(342, 89%, 43%)",
+    ":root, [data-theme=\"default\"] --color-error": "hsl(342, 89%, 48%)",
+    ":root, [data-theme=\"default\"] --color-error-light": "hsl(342, 89%, 56%)",
+    ":root, [data-theme=\"default\"] --color-error-lighter": "hsl(342, 89%, 62%)",
+    ":root, [data-theme=\"default\"] --color-bg-darker": "hsl(25, 23%, 86%)",
+    ":root, [data-theme=\"default\"] --color-bg-dark": "hsl(34, 24%, 89%)",
+    ":root, [data-theme=\"default\"] --color-bg": "hsl(49, 31%, 93%)",
+    ":root, [data-theme=\"default\"] --color-bg-light": "hsl(34, 24%, 97%)",
+    ":root, [data-theme=\"default\"] --color-bg-lighter": "hsl(25, 23%, 100%)",
+    ":root, [data-theme=\"default\"] --color-contrast-lower": "hsl(19, 20%, 82%)",
+    ":root, [data-theme=\"default\"] --color-contrast-low": "hsl(6, 17%, 67%)",
+    ":root, [data-theme=\"default\"] --color-contrast-medium": "hsl(358, 16%, 54%)",
+    ":root, [data-theme=\"default\"] --color-contrast-high": "hsl(353, 29%, 33%)",
+    ":root, [data-theme=\"default\"] --color-contrast-higher": "hsl(346, 55%, 20%)",
+    "[data-theme=\"dark\"] --color-primary-darker": "hsl(13, 81%, 50%)",
+    "[data-theme=\"dark\"] --color-primary-dark": "hsl(13, 81%, 56%)",
+    "[data-theme=\"dark\"] --color-primary": "hsl(13, 81%, 62%)",
+    "[data-theme=\"dark\"] --color-primary-light": "hsl(13, 81%, 68%)",
+    "[data-theme=\"dark\"] --color-primary-lighter": "hsl(13, 81%, 74%)",
+    "[data-theme=\"dark\"] --color-accent-darker": "hsl(49, 31%, 81%)",
+    "[data-theme=\"dark\"] --color-accent-dark": "hsl(49, 31%, 87%)",
+    "[data-theme=\"dark\"] --color-accent": "hsl(49, 31%, 93%)",
+    "[data-theme=\"dark\"] --color-accent-light": "hsl(49, 31%, 96%)",
+    "[data-theme=\"dark\"] --color-accent-lighter": "hsl(49, 31%, 100%)",
+    "[data-theme=\"dark\"] --color-black": "hsl(230, 13%, 9%)",
+    "[data-theme=\"dark\"] --color-white": "hsl(0, 0%, 100%)",
+    "[data-theme=\"dark\"] --color-warning-darker": "hsl(35, 79%, 48%)",
+    "[data-theme=\"dark\"] --color-warning-dark": "hsl(35, 79%, 56%)",
+    "[data-theme=\"dark\"] --color-warning": "hsl(35, 79%, 66%)",
+    "[data-theme=\"dark\"] --color-warning-light": "hsl(35, 79%, 74%)"
+  },
+  "headings": [
+    "H1: A culture-first social, content, and creator agency.",
+    "H2: Our Work",
+    "H2: Because we’re integrated, the websites we build (Interactive) feel like the videos we shoot (Production), whic"
+  ],
+  "navLabels": [
+    "Services",
+    "Work",
+    "About Us",
+    "Culture",
+    "Careers",
+    "Contact Us",
+    "Internships",
+    "Brand",
+    "Social",
+    "Interactive",
+    "Production",
+    "TikTok",
+    "Instagram",
+    "Facebook",
+    "LinkedIn"
+  ],
+  "ctaLabels": [
+    "Services",
+    "Work",
+    "About Us",
+    "Culture",
+    "Careers",
+    "Contact Us",
+    "View Our Work",
+    "All Services"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": true,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 21,
+    "svgs": 50,
+    "images": 36
+  },
+  "url": "https://agencyhabitat.com/",
+  "finalUrl": "https://agencyhabitat.com/",
+  "capturedAt": "2026-12-11T09:44:35.991Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 6375,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    782,
+    1564,
+    2346,
+    3129,
+    3911,
+    4693,
+    5475
+  ],
+  "fontFiles": [
+    "https://use.typekit.net/af/b18cf9/00000000000000007735f8a7/31/l",
+    "https://use.typekit.net/af/a24fc8/00000000000000007753c3ae/31/l",
+    "https://use.typekit.net/af/6c6331/00000000000000007735f8a6/31/l",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  ]
+}

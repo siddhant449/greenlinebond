@@ -1,0 +1,53 @@
+{
+ "url": "https://www.nfinitenano.com/",
+ "viewport": {
+  "width": 1840,
+  "height": 1000
+ },
+ "probe": "designed to replace",
+ "note": "two-tone statement: first clause 400 white, second clause <strong> 500 at 60% opacity; 70px/84 (1.2) tracking -0.03em; centred 1505 wide over full-bleed film with bottom gradient to 40% ink",
+ "scrollY": 430,
+ "elements": [
+  {
+   "tag": "div",
+   "x": 0,
+   "y": -430,
+   "w": 1840,
+   "h": 1000,
+   "flex": "column",
+   "gap": "normal",
+   "pad": "0px 15.3333px"
+  },
+  {
+   "tag": "div",
+   "x": 0,
+   "y": 70,
+   "w": 1840,
+   "h": 500,
+   "bgi": "linear-gradient(rgba(0, 0, 0, 0) 0%, oklab(0.185908 -0.00229879 -0.0155266 / 0.4) 100%)"
+  },
+  {
+   "tag": "p",
+   "x": 167,
+   "y": 205,
+   "w": 1505,
+   "h": 252,
+   "text": "100% Curbside Recyclable, sealable, printable ultra high bar",
+   "font": "400 70.125px/84.15px mainFont",
+   "ls": "-2.10375px",
+   "color": "rgb(255, 250, 246)"
+  },
+  {
+   "tag": "strong",
+   "x": 533,
+   "y": 300,
+   "w": 1054,
+   "h": 147,
+   "text": "designed to replace flexible plastic packaging.",
+   "font": "500 70.125px/84.15px mainFont",
+   "ls": "-2.10375px",
+   "color": "rgb(255, 250, 246)",
+   "opacity": "0.6"
+  }
+ ]
+}

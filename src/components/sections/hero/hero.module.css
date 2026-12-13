@@ -1,0 +1,648 @@
+/*
+ * 1. Hero + seam stage (direction 4.1). Layout, pin and the CSS-only load motion.
+ *
+ * html[data-seam] (boot script) decides the first paint: "live" pins the track and shows the CSS
+ * poster under the canvas; "still" / "loop" (and no attribute, i.e. no JS) show the AVIF still of the
+ * set state, no pin, with "Now the bond." and the G9 set label shown.
+ * html.intro: "First the board." is already in place under the intro (it is the LCP), and the rest
+ * fades up as the seam opens (--hero-base 1.2 s instead of 0.1 s).
+ * The track's data attributes (HeroStage): data-bond (once), data-set, data-scrolled, data-ready.
+ */
+
+.track {
+  --hero-base: 0.1s;
+  position: relative;
+}
+
+:global(html.intro) .track {
+  --hero-base: 1.2s;
+}
+
+/* Pin: while the stage is live and motion is allowed, the track is 230 svh (170 on phones) and the
+   stage is one sticky screen; scroll through the track scrubs the seam. Otherwise one screen. */
+.track[data-scrub] {
+  height: 230svh;
+}
+
+@media (max-width: 767px) {
+  .track[data-scrub] {
+    height: 170svh;
+  }
+}
+
+.sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 34rem;
+  overflow: clip;
+}
+
+/* ---- media: poster, still, loop, canvas --------------------------------- */
+.media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background-color: var(--stage);
+}
+
+/* The canvas's first frame before it is warm: the stage ground with the key's green falloff. */
+.poster {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    120% 90% at 62% 58%,
+    color-mix(in oklab, var(--stage-key) 38%, var(--stage)) 0%,
+    color-mix(in oklab, var(--stage-key) 16%, var(--stage)) 45%,
+    var(--stage) 100%
+  );
+}
+
+.still {
+  display: none;
+}
+
+:global(html:not([data-seam="live"])) .still {
+  display: block;
+}
+
+.still img,
+.loop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The night chapter's painted light over the stage: a faint warm light top right (gold as light),
+   a prussian shade bottom left. Part of the ground, not a decoration (palette roles glow / shade). */
+.light {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(52% 60% at 96% -6%, color-mix(in oklab, var(--gold-300) 16%, transparent), transparent 72%),
+    radial-gradient(64% 70% at -4% 108%, color-mix(in oklab, var(--indigo-950) 62%, transparent), transparent 74%);
+}
+
+:global([data-theme="light"]) .light {
+  background:
+    radial-gradient(52% 60% at 96% -6%, color-mix(in oklab, var(--gold-200) 22%, transparent), transparent 72%),
+    radial-gradient(64% 70% at -4% 108%, color-mix(in oklab, var(--indigo-900) 34%, transparent), transparent 74%);
+}
+
+/* Keeps the copy column readable where the boards pass under it (desktop only). */
+.scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    color-mix(in oklab, var(--stage) 80%, transparent) 0%,
+    color-mix(in oklab, var(--stage) 58%, transparent) 24%,
+    color-mix(in oklab, var(--stage) 18%, transparent) 40%,
+    transparent 54%
+  );
+}
+
+/* Film grain, 3–5 %, CSS only (direction 5). */
+.grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ---- copy: headline top-left from 18 % of the height ---------------------- */
+.copy {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  padding-top: max(18svh, calc(var(--header-h) + 40px));
+  pointer-events: none;
+}
+
+.copyGrid > * {
+  pointer-events: auto;
+}
+
+.lockup {
+  grid-column: 1 / span 7;
+}
+
+.title {
+  grid-column: 1 / span 7;
+  margin-top: 24px;
+}
+
+.lede {
+  grid-column: 1 / span 4;
+  margin-top: 32px;
+  max-width: 44ch;
+}
+
+.ctas {
+  grid-column: 1 / -1;
+  margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 1099px) {
+  .lockup,
+  .title {
+    grid-column: 1 / -1;
+  }
+  /* Four of eight columns: on tablets in landscape the boards come in from the right half. */
+  .lede {
+    grid-column: 1 / span 4;
+  }
+}
+
+/* The mask: as LineReveal (padding keeps descenders and the italic overhang inside the clip). */
+.mask {
+  display: block;
+  overflow: clip;
+  padding: 0.12em 0.08em 0.12em 0;
+  margin: -0.12em -0.08em -0.12em 0;
+}
+
+/* Line 1: mask rise 0.7 s ease.arrive on load; under the intro it is already in place. */
+.l1 {
+  display: block;
+  animation:
+    rise var(--dur-l) var(--ease-arrive) var(--hero-base) both,
+    fade-in var(--dur-s) var(--ease-ui) var(--hero-base) both;
+}
+
+:global(html.intro) .l1 {
+  animation: none;
+}
+
+/* Line 2: gold light, played once when the joint closes (data-bond, 62 %). The highlight crosses once. */
+.title .l2 {
+  display: block;
+  opacity: 0;
+  transform: translateY(110%);
+  background-position: 100% 50%;
+  transition:
+    transform var(--dur-l) var(--ease-arrive),
+    opacity var(--dur-s) var(--ease-ui),
+    background-position var(--dur-xl) var(--ease-join) 0.15s;
+}
+
+.track[data-bond] .title .l2 {
+  opacity: 1;
+  transform: none;
+  background-position: 45% 50%;
+}
+
+/* No live stage (still, loop, no JS): the set state is on screen, so line 2 plays at load. */
+:global(html:not([data-seam="live"])) .title .l2 {
+  background-position: 45% 50%;
+  animation:
+    rise var(--dur-l) var(--ease-arrive) calc(var(--hero-base) + 0.08s) both,
+    fade-in var(--dur-s) var(--ease-ui) calc(var(--hero-base) + 0.08s) both;
+}
+
+/* Supporting copy, CTAs, proofs: fade up 16 px at item stagger 0.12. */
+.item {
+  animation: fade-up var(--dur-l) var(--ease-settle) calc(var(--hero-base) + 0.25s + var(--i, 0) * 0.12s) both;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(110%);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---- proofs: the corner HUD row ------------------------------------------ */
+.proofsBox {
+  position: absolute;
+  inset-inline: 0;
+  bottom: clamp(24px, 4.5svh, 48px);
+  pointer-events: none;
+}
+
+.proofs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 15.5rem));
+  margin: 0;
+  pointer-events: auto;
+}
+
+.proof {
+  position: relative;
+  border-top: 1px solid var(--hairline);
+  padding: 16px 20px 0;
+  margin: 0;
+}
+
+.proof:first-child {
+  padding-left: 0;
+}
+
+.proof + .proof {
+  border-left: 1px solid var(--hairline);
+}
+
+.proof dd {
+  margin: 0;
+}
+
+/* Display face below 36 px is set at 400 (direction 2.2). */
+.figure {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--ink);
+}
+
+.proofLabel {
+  display: block;
+  margin-top: 10px;
+}
+
+/* G9 at the set state: a gold rule draws across the cell (rule draw) and the label reads the clock. */
+.proofG9::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-image: var(--gold-light);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--dur-l) var(--ease-settle);
+}
+
+.swapLabel {
+  display: grid;
+}
+
+.labelIdle,
+.labelSet {
+  grid-area: 1 / 1;
+  transition: opacity var(--dur-s) var(--ease-ui);
+}
+
+.labelSet {
+  opacity: 0;
+  color: var(--ink);
+}
+
+.track[data-set] .proofG9::before,
+:global(html:not([data-seam="live"])) .proofG9::before {
+  transform: scaleX(1);
+}
+
+.track[data-set] .labelIdle,
+:global(html:not([data-seam="live"])) .labelIdle {
+  opacity: 0;
+}
+
+.track[data-set] .labelSet,
+:global(html:not([data-seam="live"])) .labelSet {
+  opacity: 1;
+}
+
+/* ---- scroll cue: the page's only loop (CSS, 2 s) ---------------------------- */
+.cue {
+  position: absolute;
+  right: var(--margin);
+  bottom: clamp(24px, 4.5svh, 48px);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink-2);
+  animation: fade-in var(--dur-m) var(--ease-settle) calc(var(--hero-base) + 0.8s) both;
+}
+
+.cue > * {
+  transition: opacity var(--dur-m) var(--ease-settle);
+}
+
+.track[data-scrolled] .cue > * {
+  opacity: 0;
+}
+
+:global(html:not([data-seam="live"])) .cue {
+  display: none;
+}
+
+.cueLine {
+  display: block;
+  width: 24px;
+  height: 1px;
+  background-color: currentColor;
+  animation: cue 2s var(--ease-settle) infinite;
+}
+
+@keyframes cue {
+  0% {
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
+  50% {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+  50.01% {
+    transform: scaleX(1);
+    transform-origin: right center;
+  }
+  100% {
+    transform: scaleX(0);
+    transform-origin: right center;
+  }
+}
+
+.ledeAfter {
+  display: none;
+}
+
+/* ---- phones and portrait screens: copy above, stage in the lower part ------- */
+@media (max-width: 767px), (max-aspect-ratio: 1/1) {
+  .sticky {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .copy {
+    position: relative;
+    order: 1;
+    padding-top: calc(var(--header-h) + 20px);
+  }
+
+  .copyGrid > * {
+    grid-column: 1 / -1;
+  }
+
+  .title {
+    margin-top: 16px;
+  }
+
+  /* The sentence moves below the pinned stage (.ledeAfter); this copy stays for screen readers. */
+  .lede {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .ctas {
+    margin-top: 20px;
+    gap: 8px;
+  }
+
+  .proofsBox {
+    position: relative;
+    order: 2;
+    bottom: auto;
+    margin-top: 20px;
+  }
+
+  .proofs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .proof {
+    padding: 12px 12px 0;
+  }
+
+  .figure {
+    font-size: 1.5rem;
+    /* "51 tons / a day", not "51 tons a / day" in a third of a phone. */
+    text-wrap: balance;
+  }
+
+  .proofLabel {
+    margin-top: 8px;
+  }
+
+  .wide {
+    display: none;
+  }
+
+  .media {
+    position: relative;
+    order: 3;
+    flex: 1 1 0;
+    min-height: 0;
+    margin-top: 12px;
+  }
+
+  /* Callouts above the stage: as a flex item with `order: 3` the stage paints after them. */
+  .callout {
+    z-index: 1;
+  }
+
+  .scrim {
+    display: none;
+  }
+
+  .ledeAfter {
+    display: block;
+    padding-block: 48px 64px;
+  }
+}
+
+/* ---- reduced motion: opacity only (the stage is the still; no pin, no loop) -- */
+@media (prefers-reduced-motion: reduce) {
+  .l1,
+  .title .l2,
+  .item,
+  .cue {
+    animation-name: fade-in !important;
+    animation-duration: var(--dur-xs) !important;
+    transform: none !important;
+  }
+  .cueLine {
+    animation: none;
+  }
+}
+
+/* ---- the step rail (top right, the lockup's line) -------------------------------------------- */
+.rail {
+  grid-column: 9 / -1;
+  grid-row: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  align-self: start;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.railItem {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--ink-2);
+  transition: color var(--dur-s) var(--ease-ui);
+}
+
+.railBar {
+  position: relative;
+  display: block;
+  height: 2px;
+  background: color-mix(in oklab, var(--ink) 16%, transparent);
+  overflow: hidden;
+}
+
+.railBar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--gold-light);
+  transform-origin: 0 50%;
+  scale: clamp(0, (var(--hp, 0) - var(--a)) / (var(--b) - var(--a)), 1) 1;
+}
+
+@media (max-width: 1099px) {
+  .rail {
+    display: none;
+  }
+}
+
+/* 1100–1279: four of twelve columns cannot hold "02 Spread" on one line; take five. */
+@media (min-width: 1100px) and (max-width: 1279px) {
+  .rail {
+    grid-column: 8 / -1;
+  }
+}
+
+/* ---- callouts pinned to the boards (three.js css2d_label pattern) ----------------------------- */
+.callout {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  translate: var(--x, -100px) var(--y, -100px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-s) var(--ease-ui);
+}
+
+.callout[data-on] {
+  opacity: 1;
+}
+
+/* The point: a small gold ring on the board. */
+.callout::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: -5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1.5px var(--gold-300), 0 0 0 4px color-mix(in oklab, var(--gold-300) 18%, transparent);
+}
+
+/* The leader: up from the point. */
+.callout::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 7px;
+  width: 1px;
+  height: 64px;
+  background: linear-gradient(to top, color-mix(in oklab, var(--ink) 60%, transparent), transparent);
+  transform-origin: 50% 100%;
+  scale: 1 0;
+  transition: scale var(--dur-m) var(--ease-settle);
+}
+
+.callout[data-on]::after {
+  scale: 1 1;
+}
+
+.calloutText {
+  position: absolute;
+  left: 10px;
+  bottom: 62px;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: var(--text-label);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  padding: 6px 9px;
+  border-radius: 6px;
+  background: color-mix(in oklab, var(--stage) 62%, transparent);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  translate: 0 6px;
+  transition: translate var(--dur-m) var(--ease-settle);
+}
+
+.callout[data-on] .calloutText {
+  translate: 0 0;
+}
+
+/* Near the right edge the label hangs to the left of its leader. */
+.callout[data-flip] .calloutText {
+  left: auto;
+  right: -10px;
+}
+
+@media (max-width: 767px) {
+  .callout {
+    display: none;
+  }
+}
+
+/* Short landscape screens (1366x768, 1280x800, 1024x768): the copy starts higher and its gaps
+ * tighten, so the CTAs keep clear of the proof row pinned to the bottom. */
+@media (min-width: 768px) and (min-aspect-ratio: 1/1) and (max-height: 820px) {
+  .copy {
+    padding-top: calc(var(--header-h) + 28px);
+  }
+  .title {
+    margin-top: 16px;
+  }
+  .lede {
+    margin-top: 20px;
+  }
+  .ctas {
+    margin-top: 20px;
+  }
+}

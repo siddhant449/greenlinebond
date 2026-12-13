@@ -1,0 +1,454 @@
+{
+  "title": "Tesoro – The Rewards Platform Powering the $125 Billion Gaming Economy",
+  "description": "Connect your brand with gamers in a whole new way. Tesoro’s patented platform seamlessly turns real-world spending into in-game currency for brands, studios, and players alike.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "w-mod-js lenis",
+  "body": {
+    "background": "rgb(248, 208, 246)",
+    "color": "rgb(85, 40, 88)",
+    "family": "Systemia, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Systemia",
+      9751
+    ],
+    [
+      "Polymath Display",
+      253
+    ]
+  ],
+  "loadedFontFaces": [
+    "Polymath Display 700 normal",
+    "Systemia 500 normal",
+    "Systemia 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "The rewards platform built for the $125+ Billion gaming economy.",
+        "family": "Polymath Display",
+        "weight": "700",
+        "size": "39.9952px",
+        "lineHeight": "37.9954px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 248, 243)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Your brand. Their game. ‍Everyone wins. Everyone wins.",
+        "family": "Polymath Display",
+        "weight": "700",
+        "size": "92.0144px",
+        "lineHeight": "87.4137px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 40, 88)"
+      },
+      {
+        "text": "Connecting brands to gamers like never before.",
+        "family": "Polymath Display",
+        "weight": "700",
+        "size": "92.0144px",
+        "lineHeight": "87.4137px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 40, 88)"
+      },
+      {
+        "text": "Where real-world spending fuels in-game rewards.",
+        "family": "Polymath Display",
+        "weight": "700",
+        "size": "92.0144px",
+        "lineHeight": "87.4137px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 40, 88)"
+      },
+      {
+        "text": "Turn every purchase into the in-game currency you want.",
+        "family": "Polymath Display",
+        "weight": "700",
+        "size": "92.0144px",
+        "lineHeight": "87.4137px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 40, 88)"
+      },
+      {
+        "text": "Footer",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "18.0048px",
+        "lineHeight": "25.2067px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 248, 243)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Connect",
+        "family": "Polymath Display",
+        "weight": "700",
+        "size": "28.0096px",
+        "lineHeight": "33.6115px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 40, 88)"
+      },
+      {
+        "text": "Activate",
+        "family": "Polymath Display",
+        "weight": "700",
+        "size": "28.0096px",
+        "lineHeight": "33.6115px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 40, 88)"
+      },
+      {
+        "text": "Spend",
+        "family": "Polymath Display",
+        "weight": "700",
+        "size": "28.0096px",
+        "lineHeight": "33.6115px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 40, 88)"
+      },
+      {
+        "text": "Reward",
+        "family": "Polymath Display",
+        "weight": "700",
+        "size": "28.0096px",
+        "lineHeight": "33.6115px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(85, 40, 88)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "HOME",
+        "family": "Systemia",
+        "weight": "500",
+        "size": "14.0048px",
+        "lineHeight": "16.8058px",
+        "letterSpacing": "-0.280096px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(42, 73, 53)"
+      },
+      {
+        "text": "Our patented system connects brands to gamers like never before.",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "24.0096px",
+        "lineHeight": "31.2125px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "color(srgb 0.333333 0.156863 0.345098 / 0.7)"
+      },
+      {
+        "text": "Gamers connect their Visa / Mastercard cards to Tesoro within their favorite games.",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "18.0048px",
+        "lineHeight": "25.2067px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "color(srgb 0.333333 0.156863 0.345098 / 0.7)"
+      },
+      {
+        "text": "Gamers activate offers at participating merchants nearby to earn in-game currency.",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "18.0048px",
+        "lineHeight": "25.2067px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "color(srgb 0.333333 0.156863 0.345098 / 0.7)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "MERCHANTS",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "18.0048px",
+        "lineHeight": "25.2067px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 248, 243)"
+      },
+      {
+        "text": "GAME STUDIOS",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "18.0048px",
+        "lineHeight": "25.2067px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 248, 243)"
+      },
+      {
+        "text": "GAMERS",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "18.0048px",
+        "lineHeight": "25.2067px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 248, 243)"
+      },
+      {
+        "text": "Merchants",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "18.0048px",
+        "lineHeight": "25.2067px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 248, 243)"
+      }
+    ],
+    "button": [
+      {
+        "text": "JOIN THE WAITLIST",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "18.0048px",
+        "lineHeight": "25.2067px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(34, 34, 34)"
+      },
+      {
+        "text": "Submit",
+        "family": "Systemia",
+        "weight": "400",
+        "size": "18.0048px",
+        "lineHeight": "25.2067px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(253, 248, 243)"
+      },
+      {
+        "text": "CREDITS",
+        "family": "Systemia",
+        "weight": "500",
+        "size": "14.0048px",
+        "lineHeight": "16.8058px",
+        "letterSpacing": "-0.280096px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "color(srgb 0.992157 0.972549 0.952941 / 0.5)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(85, 40, 88)",
+      4317
+    ],
+    [
+      "rgb(253, 248, 243)",
+      3885
+    ],
+    [
+      "rgb(34, 34, 34)",
+      1393
+    ],
+    [
+      "color(srgb 0.333333 0.156863 0.345098 / 0.7)",
+      355
+    ],
+    [
+      "color(srgb 0.992157 0.972549 0.952941 / 0.5)",
+      50
+    ],
+    [
+      "rgb(42, 73, 53)",
+      4
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(248, 208, 246)",
+      8143
+    ],
+    [
+      "rgb(253, 248, 243)",
+      1960
+    ],
+    [
+      "rgb(34, 34, 34)",
+      1306
+    ],
+    [
+      "rgb(58, 206, 103)",
+      583
+    ],
+    [
+      "rgb(255, 182, 39)",
+      581
+    ],
+    [
+      "rgb(212, 100, 220)",
+      473
+    ],
+    [
+      "rgb(0, 0, 0)",
+      397
+    ],
+    [
+      "rgb(255, 107, 74)",
+      108
+    ],
+    [
+      "rgb(0, 184, 169)",
+      108
+    ],
+    [
+      "color(srgb 0.992157 0.972549 0.952941 / 0.1)",
+      53
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --swatch--dark-card": "#1b1b1b",
+    ":root --swatch--dark-base": "#222",
+    ":root --swatch--green-light": "#94ffb4",
+    ":root --swatch--green": "#3ace67",
+    ":root --swatch--coral-light": "#ffc7bb",
+    ":root --swatch--coral": "#ff6b4a",
+    ":root --swatch--gold-light": "#ffdfa0",
+    ":root --swatch--gold": "#ffb627",
+    ":root --swatch--teal-light": "#99e3dd",
+    ":root --swatch--teal": "#00b8a9",
+    ":root --swatch--fuchsia-light": "#f3a9f9",
+    ":root --swatch--fuchsia": "#d464dc",
+    ":root --swatch--light-base": "#fdf8f3",
+    ":root --swatch--green-dark": "#2a4935",
+    ":root --swatch--fuchsia-dark": "#552858",
+    ":root --swatch--light-base-o20": "color-mix(in srgb,var(--swatch--light-base)20%,transparent)",
+    ":root --swatch--dark-base-o20": "color-mix(in srgb,var(--swatch--dark-card)20%,transparent)",
+    ":root --swatch--green-dark-o20": "color-mix(in srgb,var(--swatch--green-dark)20%,transparent)",
+    ":root --swatch--green-base": "#c8fbd4",
+    ":root --swatch--coral-dark": "#9c3123",
+    ":root --swatch--coral-dark-o20": "color-mix(in srgb,var(--swatch--coral-dark)20%,transparent)",
+    ":root --swatch--coral-base": "#fee0d7",
+    ":root --swatch--gold-dark": "#664910",
+    ":root --swatch--gold-dark-o20": "color-mix(in srgb,var(--swatch--gold-dark)20%,transparent)",
+    ":root --swatch--gold-base": "#feebc9",
+    ":root --swatch--fuchsia-dark-o20": "color-mix(in srgb,var(--swatch--fuchsia-dark)20%,transparent)",
+    ":root --swatch--fuchsia-base": "#f8d0f6",
+    ":root --swatch--teal-dark": "#1c413e",
+    ":root --swatch--teal-dark-o20": "color-mix(in srgb,var(--swatch--teal-dark)20%,transparent)",
+    ":root --swatch--teal-base": "#cbede8"
+  },
+  "headings": [
+    "H2: Get in touch.",
+    "H1: The rewards platform built for the $125+ Billion gaming economy.",
+    "H2: Your brand. Their game. ‍Everyone wins. Everyone wins.",
+    "H2: Connecting brands to gamers like never before.",
+    "H2: Where real-world spending fuels in-game rewards.",
+    "H2: Turn every purchase into the in-game currency you want.",
+    "H2: Footer"
+  ],
+  "navLabels": [
+    "MERCHANTS",
+    "GAME STUDIOS",
+    "GAMERS",
+    "Merchants",
+    "Game Studios",
+    "Gamers",
+    "About",
+    "FAQs"
+  ],
+  "ctaLabels": [
+    "JOIN THE WAITLIST",
+    "Submit",
+    "CREDITS"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": true,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1442x1127"
+    ],
+    "videos": 2,
+    "svgs": 24,
+    "images": 4
+  },
+  "url": "https://www.tesoroxp.com/",
+  "finalUrl": "https://www.tesoroxp.com/",
+  "capturedAt": "2026-12-11T09:55:03.267Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7904,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    778,
+    1556,
+    2335,
+    3113,
+    3891,
+    4669,
+    5448,
+    6226,
+    7004
+  ],
+  "fontFiles": [
+    "https://cdn.prod.website-files.com/68e6392a59d31f870cef56f9/68e662e7bd6293bc00a7dd36_Systemia-Medium.woff2",
+    "https://cdn.prod.website-files.com/68e6392a59d31f870cef56f9/68e66298e4a1471744898aa3_PolymathDisp-Bold.woff2",
+    "https://cdn.prod.website-files.com/68e6392a59d31f870cef56f9/68e662e7fb39e032e71a0cdd_Systemia-Regular.woff2"
+  ]
+}

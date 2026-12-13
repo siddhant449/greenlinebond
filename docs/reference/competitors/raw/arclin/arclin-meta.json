@@ -1,0 +1,423 @@
+{
+  "title": "Home - Arclin",
+  "description": null,
+  "generator": "NitroPack",
+  "themeColor": null,
+  "lang": "en-US",
+  "htmlClass": "",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(44, 11, 2)",
+    "family": "Affairs, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\""
+  },
+  "fontsByCharacters": [
+    [
+      "Affairs",
+      7745
+    ],
+    [
+      "Arclin Serif",
+      603
+    ],
+    [
+      "General Grotesque Mono Demi",
+      343
+    ],
+    [
+      "General Grotesque Mono",
+      263
+    ]
+  ],
+  "loadedFontFaces": [
+    "General Grotesque Mono normal normal",
+    "General Grotesque Mono Demi 600 normal",
+    "Affairs normal normal",
+    "Arclin Serif normal normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Innovate with leading materials for a better tomorrow",
+        "family": "Arclin Serif",
+        "weight": "400",
+        "size": "124px",
+        "lineHeight": "124px",
+        "letterSpacing": "-4.96px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Vital beyond measure",
+        "family": "Arclin Serif",
+        "weight": "400",
+        "size": "124px",
+        "lineHeight": "124px",
+        "letterSpacing": "-4.96px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Find the products you need",
+        "family": "Arclin Serif",
+        "weight": "400",
+        "size": "64px",
+        "lineHeight": "76.8px",
+        "letterSpacing": "-1.92px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(44, 11, 2)"
+      },
+      {
+        "text": "Our impact is all around",
+        "family": "Arclin Serif",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "56px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(44, 11, 2)"
+      },
+      {
+        "text": "We’re moving towards a more sustainable future",
+        "family": "Arclin Serif",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "88px",
+        "letterSpacing": "-2.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 247)"
+      },
+      {
+        "text": "Collaborate with a hands-on partner (not just another supplier)",
+        "family": "Arclin Serif",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "80px",
+        "letterSpacing": "-2.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(44, 11, 2)"
+      },
+      {
+        "text": "We’re committed to uplifting our community",
+        "family": "Arclin Serif",
+        "weight": "400",
+        "size": "64px",
+        "lineHeight": "76.8px",
+        "letterSpacing": "-1.92px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(44, 11, 2)"
+      },
+      {
+        "text": "Bring your project to life",
+        "family": "Arclin Serif",
+        "weight": "400",
+        "size": "80px",
+        "lineHeight": "88px",
+        "letterSpacing": "-2.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(252, 252, 247)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "From housing to pharmaceuticals, our cutting-edge technologies drive essential products th",
+        "family": "Affairs",
+        "weight": "400",
+        "size": "24px",
+        "lineHeight": "38.4px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "You can find Arclin everywhere. Our technologies make your homes and cars safe, your food ",
+        "family": "Affairs",
+        "weight": "400",
+        "size": "24px",
+        "lineHeight": "38.4px",
+        "letterSpacing": "-0.48px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Search by product type",
+        "family": "Arclin Serif",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "56px",
+        "letterSpacing": "-1.2px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(44, 11, 2)"
+      },
+      {
+        "text": "Browse our Engineered Building Solutions and Performance Polymer technologies, sorted by p",
+        "family": "Affairs",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "25.6px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(122, 101, 94)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "GET STARTED",
+        "family": "General Grotesque Mono Demi",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(96, 71, 63)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Skip to Content",
+        "family": "Affairs",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "PRODUCTS",
+        "family": "General Grotesque Mono Demi",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 11, 2)"
+      },
+      {
+        "text": "BRANDS",
+        "family": "General Grotesque Mono Demi",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 11, 2)"
+      },
+      {
+        "text": "INDUSTRIES",
+        "family": "General Grotesque Mono Demi",
+        "weight": "600",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(44, 11, 2)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(44, 11, 2)",
+      4771
+    ],
+    [
+      "rgb(96, 71, 63)",
+      1525
+    ],
+    [
+      "rgb(122, 101, 94)",
+      1338
+    ],
+    [
+      "rgb(255, 255, 255)",
+      504
+    ],
+    [
+      "rgb(252, 252, 247)",
+      256
+    ],
+    [
+      "rgba(252, 252, 248, 0.75)",
+      240
+    ],
+    [
+      "rgb(148, 132, 125)",
+      161
+    ],
+    [
+      "rgb(174, 162, 155)",
+      104
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(252, 252, 247)",
+      6137
+    ],
+    [
+      "rgb(44, 11, 2)",
+      4283
+    ],
+    [
+      "rgb(226, 222, 216)",
+      1656
+    ],
+    [
+      "rgb(239, 237, 232)",
+      627
+    ],
+    [
+      "rgb(150, 41, 1)",
+      410
+    ],
+    [
+      "rgb(255, 44, 0)",
+      63
+    ],
+    [
+      "rgba(238, 236, 231, 0.1)",
+      55
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --wp-block-synced-color": "#7a00df",
+    ":root --wp-editor-canvas-background": "#ddd",
+    ":root --wp-admin-theme-color": "#007cba",
+    ":root --wp-admin-theme-color-darker-10": "#006ba1",
+    ":root --wp-admin-theme-color-darker-20": "#005a87",
+    ":root --wp--preset--color--black": "#000",
+    ":root --wp--preset--color--cyan-bluish-gray": "#abb8c3",
+    ":root --wp--preset--color--white": "#fff",
+    ":root --wp--preset--color--pale-pink": "#f78da7",
+    ":root --wp--preset--color--vivid-red": "#cf2e2e",
+    ":root --wp--preset--color--luminous-vivid-orange": "#ff6900",
+    ":root --wp--preset--color--luminous-vivid-amber": "#fcb900",
+    ":root --wp--preset--color--light-green-cyan": "#7bdcb5",
+    ":root --wp--preset--color--vivid-green-cyan": "#00d084",
+    ":root --wp--preset--color--pale-cyan-blue": "#8ed1fc",
+    ":root --wp--preset--color--vivid-cyan-blue": "#0693e3",
+    ":root --wp--preset--color--vivid-purple": "#9b51e0",
+    ":root --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,#0693e3 0%,#9b51e0 100%)",
+    ":root --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,#7adcb4 0%,#00d082 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,#fcb900 0%,#ff6900 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,#ff6900 0%,#cf2e2e 100%)",
+    ":root --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,#eee 0%,#a9b8c3 100%)",
+    ":root --wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,#4aeadc 0%,#9778d1 20%,#cf2aba 40%,#ee2c82 60%,#fb6962 80",
+    ":root --wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,#ffceec 0%,#9896f0 100%)",
+    ":root --wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,#fecda5 0%,#fe2d2d 50%,#6b003e 100%)",
+    ":root --wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,#ffcb70 0%,#c751c0 50%,#4158d0 100%)",
+    ":root --wp--preset--gradient--pale-ocean": "linear-gradient(135deg,#fff5cb 0%,#b6e3d4 50%,#33a7b5 100%)",
+    ":root --wp--preset--gradient--electric-grass": "linear-gradient(135deg,#caf880 0%,#71ce7e 100%)",
+    ":root --wp--preset--gradient--midnight": "linear-gradient(135deg,#020381 0%,#2874fc 100%)",
+    ":root --wp--preset--shadow--natural": "6px 6px 9px rgba(0,0,0,.2)",
+    ":root --wp--preset--shadow--deep": "12px 12px 50px rgba(0,0,0,.4)",
+    ":root --wp--preset--shadow--sharp": "6px 6px 0px rgba(0,0,0,.2)",
+    ":root --wp--preset--shadow--outlined": "6px 6px 0px -3px #fff,6px 6px #000",
+    ":root --wp--preset--shadow--crisp": "6px 6px 0px #000",
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [
+    "H1: Innovate with leading materials for a better tomorrow",
+    "H1: Vital beyond measure",
+    "H2: Find the products you need",
+    "H2: Our impact is all around",
+    "H2: We’re moving towards a more sustainable future",
+    "H2: Collaborate with a hands-on partner (not just another supplier)",
+    "H2: Build with materials that stand the test of time",
+    "H2: Create with industry-leading technologies",
+    "H2: We’re committed to uplifting our community",
+    "H2: Bring your project to life",
+    "H2: Search Arclin"
+  ],
+  "navLabels": [
+    "GET STARTED"
+  ],
+  "ctaLabels": [
+    "Skip to Content",
+    "PRODUCTS",
+    "BRANDS",
+    "INDUSTRIES",
+    "COMPANY",
+    "GET STARTED",
+    "ABOUT ARCLIN",
+    "EXPLORE OUR FOOTPRINT",
+    "LEARN HOW"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": true,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 3,
+    "svgs": 45,
+    "images": 12
+  },
+  "url": "https://www.arclin.com/",
+  "finalUrl": "https://www.arclin.com/",
+  "capturedAt": "2026-12-11T09:42:37.946Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 11745,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    986,
+    1972,
+    2958,
+    3944,
+    4930,
+    5915,
+    6901,
+    7887,
+    8873,
+    9859,
+    10845
+  ],
+  "fontFiles": [
+    "https://www.arclin.com/wp-content/themes/launchframe/public/fonts/Affairs-Regular.woff2",
+    "https://www.arclin.com/wp-content/themes/launchframe/public/fonts/ArclinSerif-Display.woff2",
+    "https://www.arclin.com/wp-content/themes/launchframe/public/fonts/GeneralGrotesqueMono-Regular.woff2",
+    "https://www.arclin.com/wp-content/themes/launchframe/public/fonts/GeneralGrotesqueMono-Demi.woff2"
+  ]
+}

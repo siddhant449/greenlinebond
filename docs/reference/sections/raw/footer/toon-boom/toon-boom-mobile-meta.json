@@ -1,0 +1,450 @@
+{
+  "title": "Toon Boom | Pre-Production and Animation Software",
+  "description": "Toon Boom Animation has been the global leader in pre-production and 2D animation software with clients in over 140 countries. The best animation studios and schools in the world use Toon Boom software.",
+  "generator": "WordPress 7.1.4",
+  "themeColor": null,
+  "lang": "en-CA",
+  "htmlClass": "has-js",
+  "body": {
+    "background": "rgb(0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "family": "Mulish, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Mulish",
+      5614
+    ],
+    [
+      "Bionix Fat",
+      443
+    ],
+    [
+      "Arial",
+      177
+    ],
+    [
+      "Material Symbols Outlined",
+      159
+    ],
+    [
+      "-apple-system",
+      110
+    ]
+  ],
+  "loadedFontFaces": [
+    "Mulish 200 1000 normal",
+    "Material Icons 400 normal",
+    "Bionix Fat normal normal",
+    "Material Symbols Outlined 100 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Your choice regarding cookies on this site",
+        "family": "Arial",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "NEWS",
+        "family": "Mulish",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "0.232727px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 148, 77)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "DISCOVER OUR NEW FUNCTIONALITIES",
+        "family": "Bionix Fat",
+        "weight": "500",
+        "size": "38.386px",
+        "lineHeight": "33.071px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "CREATE WITHOUT LIMITS",
+        "family": "Bionix Fat",
+        "weight": "500",
+        "size": "32.191px",
+        "lineHeight": "29.6157px",
+        "letterSpacing": "0.412045px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "FOCUS ON THE CREATIVE PROCESS",
+        "family": "Bionix Fat",
+        "weight": "500",
+        "size": "32.191px",
+        "lineHeight": "29.6157px",
+        "letterSpacing": "0.412045px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "EVERY PRODUCTION — ON TIME AND ON BUDGET",
+        "family": "Bionix Fat",
+        "weight": "500",
+        "size": "32.191px",
+        "lineHeight": "29.6157px",
+        "letterSpacing": "0.412045px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "YOUR GOALS. OUR EXPERTS.",
+        "family": "Bionix Fat",
+        "weight": "500",
+        "size": "32.191px",
+        "lineHeight": "29.6157px",
+        "letterSpacing": "0.412045px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "DELIVERING WORLD CLASS TRAINING",
+        "family": "Bionix Fat",
+        "weight": "500",
+        "size": "28.247px",
+        "lineHeight": "33.8964px",
+        "letterSpacing": "0.338964px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "We use cookies to optimise site functionality and give you the best possible experience.",
+        "family": "Arial",
+        "weight": "400",
+        "size": "14.4px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Harmony, Storyboard Pro, and Ember: three updates that let you create with more freedom, f",
+        "family": "Mulish",
+        "weight": "400",
+        "size": "20.042px",
+        "lineHeight": "25.8876px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "The best animation studios in the world use Toon Boom software. From major animation compa",
+        "family": "Mulish",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Toon Boom Ember, introduced as a beta test in early spring, is now available as an add-on ",
+        "family": "Mulish",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Discover arrow_forward",
+        "family": "Mulish",
+        "weight": "600",
+        "size": "14px",
+        "lineHeight": "24px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Logo",
+        "family": "Mulish",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 118, 255)"
+      },
+      {
+        "text": "HARMONY CREATING WORLDS OF 2D ANIMATION",
+        "family": "Mulish",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.16px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "STORYBOARD PRO WHERE EVERY GREAT STORY BEGINS",
+        "family": "Mulish",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "0.16px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "I Accept Cookies",
+        "family": "Arial",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "I Do Not Accept Cookies",
+        "family": "Arial",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Settings",
+        "family": "Arial",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "close",
+        "family": "Mulish",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(255, 255, 255)",
+      4399
+    ],
+    [
+      "rgb(0, 0, 0)",
+      2080
+    ],
+    [
+      "rgb(0, 118, 255)",
+      20
+    ],
+    [
+      "rgb(255, 148, 77)",
+      4
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(0, 0, 0)",
+      2852
+    ],
+    [
+      "rgb(28, 28, 28)",
+      1520
+    ],
+    [
+      "rgba(0, 0, 0, 0.4)",
+      406
+    ],
+    [
+      "rgb(49, 49, 71)",
+      116
+    ],
+    [
+      "rgb(255, 255, 255)",
+      55
+    ],
+    [
+      "rgb(255, 148, 77)",
+      44
+    ],
+    [
+      "rgb(54, 54, 54)",
+      26
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-black": "#000",
+    ":root --color-white": "#fff",
+    ":root --color-red": "#F35177",
+    ":root --color-purple": "#553E89",
+    ":root --color-green": "#7CEE00",
+    ":root --color-orange": "#FF944D",
+    ":root --color-blue": "#0076FF",
+    ":root --color-pink": "#FF4DFF",
+    ":root --color-teal": "#008594",
+    ":root --color-yellow": "#FFD800",
+    ":root --color-magenta": "#960E77",
+    ":root --color-deep-red": "#FF2D16",
+    ":root --color-text-rgb": "var(--color-white-rgb)",
+    ":root --color-background-rgb": "var(--color-black-rgb)",
+    ":root --color-background-elevated": "#1c1c1c",
+    ":root --color-background-elevated-higher": "#363636",
+    ":root --form-placeholder-color": "#ebebeb",
+    ":root --form-checkbox-bg-color": "#fff",
+    ":root --form-radio-bg-color": "#fff"
+  },
+  "headings": [
+    "H1: Your choice regarding cookies on this site",
+    "H1: NEWS",
+    "H2: DISCOVER OUR NEW FUNCTIONALITIES",
+    "H2: CREATE WITHOUT LIMITS",
+    "H2: FOCUS ON THE CREATIVE PROCESS",
+    "H2: EVERY PRODUCTION — ON TIME AND ON BUDGET",
+    "H2: YOUR GOALS. OUR EXPERTS.",
+    "H2: DELIVERING WORLD CLASS TRAINING",
+    "H2: FORGING THE FUTURE OF ANIMATION",
+    "H2: FROM OUR BLOG",
+    "H2: Toon Boom Leaders Explore AI’s Role in Animation at Kidscreen Summit 2026",
+    "H2: Global Superstardom Meets the Supernatural in KPop Demon Hunters",
+    "H2: Behind-the-scenes with WildBrain Studios on the Snoopy Presents specials for Apple TV"
+  ],
+  "navLabels": [
+    "Discover arrow_forward",
+    "Logo",
+    "SERVICES",
+    "LEARN PORTAL arrow_outward",
+    "INSTRUCTOR-LED ONLINE COURSES",
+    "3D ANIMATION COURSES",
+    "STUDENTS",
+    "TEACHERS",
+    "INSTITUTIONS",
+    "AUTHORIZED TRAINING CENTRES",
+    "CENTRE OF EXCELLENCE",
+    "ASSOCIATE CERTIFICATION",
+    "BLOG",
+    "COMMUNITY",
+    "CUSTOMER SUCCESS STORIES",
+    "HELP CENTRE arrow_outward"
+  ],
+  "ctaLabels": [
+    "I Accept Cookies",
+    "I Do Not Accept Cookies",
+    "Settings",
+    "close",
+    "PRODUCTS",
+    "LEARNING",
+    "EDUCATION",
+    "RESOURCES",
+    "SHOP SHOP",
+    "SIGN IN SIGN IN",
+    "EN",
+    "DISCOVER arrow_forward",
+    "play_arrow",
+    "LEARN MORE LEARN MORE",
+    "GET STARTED GET STARTED",
+    "VIEW ALL VIEW ALL"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": true,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 12,
+    "images": 145
+  },
+  "url": "https://www.toonboom.com/",
+  "finalUrl": "https://www.toonboom.com/",
+  "capturedAt": "2026-12-11T09:43:24.725Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "colorScheme": "light",
+  "pageHeight": 7573,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    829,
+    1659,
+    2488,
+    3318,
+    4147,
+    4976,
+    5806,
+    6634
+  ],
+  "fontFiles": [
+    "https://fonts.gstatic.com/s/mulish/v18/1Ptvg83HX_SGhgqk3wot.woff2",
+    "https://www.toonboom.com/wp-content/themes/toonboom2025/assets/built/fonts/8f6889041e396ce4d96e.woff2",
+    "https://fonts.gstatic.com/s/materialicons/v145/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2",
+    "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "https://fonts.gstatic.com/s/materialsymbolsoutlined/v391/kJEhBvYX7BgnkSrUwT8OhrdQw4oELdPIeeII9v6oFsI.woff2"
+  ]
+}

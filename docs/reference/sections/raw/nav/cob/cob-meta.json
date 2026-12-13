@@ -1,0 +1,607 @@
+{
+  "title": "Cob | Sorghum-Based Snack Food for Energy, Digestion & Performance",
+  "description": "Cob makes foods powered by ancient supergrain sorghum that deliver steady energy, gut-friendly prebiotic fiber, antioxidants, and natural GLP-1 support. Made with simple ingredients you’d find in your own kitchen. Corn-free, gluten-free, and co-founded by tennis legend Novak Djokovic.",
+  "generator": null,
+  "themeColor": "",
+  "lang": "en",
+  "htmlClass": "chrome has-scroll-init has-scroll-smooth wf-inter-n4-active wf-active",
+  "body": {
+    "background": "rgb(252, 251, 228)",
+    "color": "rgb(59, 0, 23)",
+    "family": "\"Subtil Grotesk\", Georgia, serif"
+  },
+  "fontsByCharacters": [
+    [
+      "Subtil Grotesk",
+      4108
+    ],
+    [
+      "Obviously",
+      2914
+    ],
+    [
+      "IBM Plex Sans",
+      7
+    ]
+  ],
+  "loadedFontFaces": [
+    "Obviously 700 normal",
+    "Obviously 400 normal",
+    "Subtil Grotesk 400 normal",
+    "IBM Plex Sans 400 normal",
+    "IBM Plex Sans 500 normal",
+    "Inter 400 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "YOUR GIFT LIST JUST MET ITS MATCH",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "58.88px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "YOUR GIFT LIST JUST MET ITS MATCH",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "58.88px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "YOUR GIFT LIST JUST MET ITS MATCH",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "58.88px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "YOUR GIFT LIST JUST MET ITS MATCH",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "58.88px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "SNACK LIKE NOVAK",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "80px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "THE SNACK CLUB IS OPEN.",
+        "family": "Obviously",
+        "weight": "400",
+        "size": "40px",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.4px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(252, 251, 228)"
+      },
+      {
+        "text": "JOIN THE 32,000+ COBSTOMERS",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "64px",
+        "lineHeight": "64px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "THE GRAIN WITH GAME",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "200px",
+        "lineHeight": "180px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(163, 206, 69)"
+      },
+      {
+        "text": "NOVAK DJOKOVIC & A MOM ON A MISSION WALK INTO A SORGHUM FIELD",
+        "family": "Obviously",
+        "weight": "400",
+        "size": "64px",
+        "lineHeight": "64px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "SUBSCRIBE & SAVE 20% CORN-FREE SNACKS MADE WITH ANCIENT SUPERGRAIN POPPED SORGHUM",
+        "family": "Subtil Grotesk",
+        "weight": "400",
+        "size": "100px",
+        "lineHeight": "90px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "SUBSCRIBE TO OUR NEWSLETTER AND GET 15% OFF YOUR FIRST ORDER",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "48px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "15%",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "54px",
+        "lineHeight": "54px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "GUT-FRIENDLY",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(163, 206, 69)"
+      },
+      {
+        "text": "NUTRIENT-RICH",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "36px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(163, 206, 69)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Plus, get the inside scoop on upcoming sales, new products, recipes & more!",
+        "family": "Subtil Grotesk",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "25px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "32,000+ COBSTOMERS",
+        "family": "Obviously",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "25px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "Save 30% on holiday bundles for the hard-to-shop-for, the snack-obsessed, and everyone in ",
+        "family": "Subtil Grotesk",
+        "weight": "500",
+        "size": "24px",
+        "lineHeight": "36px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "32,000+ COBSTOMERS",
+        "family": "Obviously",
+        "weight": "500",
+        "size": "20px",
+        "lineHeight": "25px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "SEARCH",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "ACCOUNT & SUBSCRIPTIONS",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "SHOP",
+        "family": "Obviously",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "25px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "CORN-FREE TORTILLA CHIPS",
+        "family": "Obviously",
+        "weight": "400",
+        "size": "26px",
+        "lineHeight": "32.5px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      }
+    ],
+    "button": [
+      {
+        "text": "SEARCH",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "ACCOUNT & SUBSCRIPTIONS",
+        "family": "Obviously",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "14px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "SHOP ALL",
+        "family": "Subtil Grotesk",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      },
+      {
+        "text": "SHOP ALL",
+        "family": "Subtil Grotesk",
+        "weight": "400",
+        "size": "18px",
+        "lineHeight": "18px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(59, 0, 23)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(59, 0, 23)",
+      6464
+    ],
+    [
+      "rgb(252, 251, 228)",
+      232
+    ],
+    [
+      "rgb(255, 222, 23)",
+      121
+    ],
+    [
+      "rgb(163, 206, 69)",
+      81
+    ],
+    [
+      "rgb(239, 152, 193)",
+      73
+    ],
+    [
+      "rgb(255, 255, 255)",
+      50
+    ],
+    [
+      "rgb(138, 198, 237)",
+      8
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(59, 0, 23)",
+      6579
+    ],
+    [
+      "rgb(247, 144, 84)",
+      2604
+    ],
+    [
+      "rgb(252, 251, 228)",
+      2557
+    ],
+    [
+      "rgb(239, 152, 193)",
+      2286
+    ],
+    [
+      "rgb(255, 222, 23)",
+      1730
+    ],
+    [
+      "rgb(248, 241, 219)",
+      1302
+    ],
+    [
+      "rgb(138, 198, 237)",
+      989
+    ],
+    [
+      "rgb(163, 206, 69)",
+      961
+    ],
+    [
+      "rgb(154, 202, 63)",
+      438
+    ],
+    [
+      "rgb(241, 240, 203)",
+      52
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --swiper-theme-color": "#007aff",
+    ":root --color-black": "#000",
+    ":root --color-white": "#fff",
+    ":root --color-primary": "#3b0017",
+    ":root --color-secondary": "#ffde17",
+    ":root --color-burgundy": "#3b0017",
+    ":root --color-pink": "#ef98c1",
+    ":root --color-blue": "#8ac6ed",
+    ":root --color-green": "#9aca3f",
+    ":root --color-yellow": "#ffde17",
+    ":root --color-pale-yellow": "#fcfbe4",
+    ":root --color-beige": "#f1f0cb",
+    ":root --color-orange": "#f79054",
+    ":root --color-purple": "#ae76b2",
+    ":root --gray-100": "#f7fafc",
+    ":root --gray-400": "#8d8d85",
+    ":root --gray-700": "#4a5568",
+    "body --body-bg-color": "#fcfbe4",
+    "body --body-text-color": "#3b0017",
+    ":root --oke-button-backgroundColor": "#3b0017",
+    ":root --oke-button-backgroundColorHover": "#3b0017",
+    ":root --oke-button-backgroundColorActive": "#3b0017",
+    ":root --oke-button-textColor": "#ef98c1",
+    ":root --oke-button-textColorHover": "#ef98c1",
+    ":root --oke-button-textColorActive": "#ef98c1",
+    ":root --oke-button-borderColor": "#3b0017",
+    ":root --oke-button-borderColorHover": "#3b0017",
+    ":root --oke-button-borderColorActive": "#3b0017",
+    ":root --oke-border-color": "#e5e5eb",
+    ":root --oke-text-primaryColor": "#3b0017",
+    ":root --oke-text-secondaryColor": "#3b0017",
+    ":root --oke-avatar-backgroundColor": "#ef98c1",
+    ":root --oke-avatar-placeholderTextColor": "#3b0017",
+    ":root --oke-highlightColor": "#3b0017",
+    ":root --oke-shadingColor": "#3b0017",
+    ":root --oke-attributeBar-shadingColor": "#9a9db1",
+    ":root --oke-attributeBar-backgroundColor": "#d3d4dd",
+    ":root --oke-attributeBar-markerColor": "#3b0017",
+    ":root --oke-filter-backgroundColor": "#fcfbe4",
+    ":root --oke-filter-backgroundColorActive": "#3b0017",
+    ":root --oke-filter-borderColor": "#e0deb2",
+    ":root --oke-filter-borderColorActive": "#3b0017",
+    ":root --oke-filter-textColor": "#3b0017",
+    ":root --oke-filter-textColorActive": "#ef98c1",
+    ":root --oke-filter-searchHighlightColor": "#b2f9e9",
+    ":root --oke-mediaGrid-chevronColor": "#676986",
+    ":root --oke-stars-foregroundColor": "#ffcf2a",
+    ":root --oke-stars-backgroundColor": "#e5e5e5",
+    "body .okeLoyalty--floatingWidget --loyalty-brand-primary-color": "#FFDE17",
+    "body .okeLoyalty--floatingWidget --loyalty-brand-secondary-color": "#A3CE45",
+    "body .okeLoyalty--floatingWidget --loyalty-brand-secondary-color-contrast": "#3B0017",
+    "body .okeLoyalty--floatingWidget --loyalty-primary-text-color": "#3B0017",
+    "body .okeLoyalty--floatingWidget --loyalty-secondary-text-color": "#6B5A61",
+    "body .okeLoyalty--floatingWidget --loyalty-header-text-color": "#3B0017",
+    "body .okeLoyalty--floatingWidget --loyalty-link-text-color": "#3B0017",
+    "body .okeLoyalty--floatingWidget --loyalty-button-background-color": "#3B0017",
+    "body .okeLoyalty--floatingWidget --loyalty-button-text-color": "#FCFBE4",
+    "body .okeLoyalty--floatingWidget --loyalty-button-border-color": "#3B0017",
+    "body .okeLoyalty--floatingWidget --loyalty-button-background-hover-color": "#A3CE45",
+    "body .okeLoyalty--floatingWidget --loyalty-button-text-hover-color": "#3B0017",
+    "body .okeLoyalty--floatingWidget --loyalty-button-border-hover-color": "#FFDE17",
+    "body .okeLoyalty--floatingWidget --loyalty-bubble-background-color": "#FCFBE4",
+    "body .okeLoyalty--floatingWidget --loyalty-bubble-background-hover-color": "#FFDE17",
+    "body .okeLoyalty--floatingWidget --loyalty-bubble-bubble-color": "#A3CE45",
+    "body .okeLoyalty--floatingWidget --loyalty-bubble-text-color": "#3B0017",
+    "body .okeLoyalty--floatingWidget --loyalty-bubble-text-hover-color": "#3B0017",
+    "body .okeLoyalty--bannerWidget --loyalty-brand-primary-color": "#FFDE17",
+    "body .okeLoyalty--bannerWidget --loyalty-brand-secondary-color": "#A3CE45",
+    "body .okeLoyalty--bannerWidget --loyalty-brand-secondary-color-contrast": "#3B0017",
+    "body .okeLoyalty--bannerWidget --loyalty-primary-text-color": "#3B0017",
+    "body .okeLoyalty--bannerWidget --loyalty-secondary-text-color": "#6B5A61",
+    "body .okeLoyalty--bannerWidget --loyalty-link-text-color": "#3B0017",
+    "body .okeLoyalty--bannerWidget --loyalty-banner-background-color": "#FFDE17",
+    "body .okeLoyalty--bannerWidget --loyalty-banner-background-hover-color": "#2D0011",
+    "body .okeLoyalty--bannerWidget --loyalty-banner-text-color": "#3B0017",
+    "body .okeLoyalty--bannerWidget --loyalty-banner-text-hover-color": "#FFDE17",
+    "body .okeLoyalty--bannerWidget --loyalty-button-background-color": "#3B0017",
+    "body .okeLoyalty--bannerWidget --loyalty-button-text-color": "#FCFBE4",
+    "body .okeLoyalty--bannerWidget --loyalty-button-border-color": "#3B0017",
+    "body .okeLoyalty--bannerWidget --loyalty-button-background-hover-color": "#FFDE17",
+    "body .okeLoyalty--bannerWidget --loyalty-button-text-hover-color": "#3B0017",
+    "body .okeLoyalty--bannerWidget --loyalty-button-border-hover-color": "#FFDE17",
+    "body .okeLoyalty--embeddedWidget --loyalty-brand-primary-color": "#3B0017",
+    "body .okeLoyalty--embeddedWidget --loyalty-brand-secondary-color": "#3B0017",
+    "body .okeLoyalty--embeddedWidget --loyalty-brand-secondary-color-contrast": "#ffffff",
+    "body .okeLoyalty--embeddedWidget --loyalty-primary-text-color": "#3B0017",
+    "body .okeLoyalty--embeddedWidget --loyalty-secondary-text-color": "#3B0017",
+    "body .okeLoyalty--embeddedWidget --loyalty-link-text-color": "#4e34e0",
+    "body .okeLoyalty--embeddedWidget --loyalty-primary-text-customisable-color": "#3B0017",
+    "body .okeLoyalty--embeddedWidget --loyalty-secondary-text-customisable-color": "#3B0017"
+  },
+  "headings": [
+    "H1: YOUR GIFT LIST JUST MET ITS MATCH",
+    "H2: SNACK LIKE NOVAK",
+    "H2: THE SNACK CLUB IS OPEN.",
+    "H2: JOIN THE 32,000+ COBSTOMERS",
+    "H2: THE GRAIN WITH GAME",
+    "H2: NOVAK DJOKOVIC & A MOM ON A MISSION WALK INTO A SORGHUM FIELD",
+    "H2: SUBSCRIBE & SAVE 20% CORN-FREE SNACKS MADE WITH ANCIENT SUPERGRAIN POPPED SORGHUM",
+    "H1: SORGHUM > EVERYTHING ELSE",
+    "H2: GAME. SET. SNACK.",
+    "H2: A POP OF JOY",
+    "H2: NOW PLAYING COB THEATER",
+    "H2: OUR FAVE RECIPES",
+    "H2: 32,000+ HAPPY COBSTOMERS.",
+    "H2: TINY GRAIN. BIG INBOX ENERGY. GET 10% OFF YOUR FIRST ORDER."
+  ],
+  "navLabels": [
+    "SEARCH",
+    "ACCOUNT & SUBSCRIPTIONS",
+    "SHOP",
+    "CORN-FREE TORTILLA CHIPS",
+    "CORN-FREE MINI POPCORN",
+    "SAMPLERS",
+    "SHOP ALL",
+    "GIFTS & MERCH",
+    "GIFT BUNDLES",
+    "GIFT CARDS",
+    "MERCH",
+    "THE INSIDE SCOOP",
+    "WHY SORGHUM",
+    "RECIPES",
+    "FAQ",
+    "CONTACT"
+  ],
+  "ctaLabels": [
+    "SHOP GIFTS →",
+    "SEARCH",
+    "ACCOUNT & SUBSCRIPTIONS",
+    "SHOP ALL",
+    "CART",
+    "CLOSE",
+    "JOIN NOW",
+    "SHOP NOW",
+    "JOIN THE CLUB",
+    "OUR STORY",
+    "COB CRISPY TREATS GET COOKING",
+    "Rewards"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": true,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": true,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": true,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1646x109",
+      "720x720",
+      "720x720",
+      "1646x109",
+      "1646x109",
+      "1646x109",
+      "1646x109"
+    ],
+    "videos": 16,
+    "svgs": 112,
+    "images": 61
+  },
+  "url": "https://cobfoods.com/",
+  "finalUrl": "https://cobfoods.com/",
+  "capturedAt": "2026-12-11T09:39:49.791Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 14080,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    1726,
+    4029,
+    6523,
+    9113,
+    11751
+  ],
+  "fontFiles": [
+    "https://cobfoods.com/cdn/shop/t/12/assets/font-69130470425c85950313.woff2",
+    "https://cobfoods.com/cdn/shop/t/12/assets/font-ea9181547d67e56abd65.woff2",
+    "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYY.woff2",
+    "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiA.woff2"
+  ]
+}

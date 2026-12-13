@@ -1,0 +1,1665 @@
+{
+  "url": "https://www.polpharmabiologics.com/",
+  "finalUrl": "https://www.polpharmabiologics.com/",
+  "title": "Polpharma Biologics | Global Biosimilar Developer & Manufacturer",
+  "capturedAt": "2026-12-11T11:49:41.824Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "polpharma.mp4",
+    "seconds": 522.9,
+    "frames": 3381
+  },
+  "phases": {
+    "load": [
+      0,
+      24.8
+    ],
+    "scroll": [
+      24.8,
+      251.2
+    ],
+    "hover": [
+      256.3,
+      508.4
+    ],
+    "menu": null
+  },
+  "timeline": [
+    {
+      "t": 0.08,
+      "event": "recording-started"
+    },
+    {
+      "t": 0.59,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 21.21,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 23.67,
+      "event": "window-load"
+    },
+    {
+      "t": 24.83,
+      "event": "scroll-started",
+      "pageHeight": 26105,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 133.02,
+      "event": "scroll-position",
+      "y": 1609
+    },
+    {
+      "t": 144.26,
+      "event": "scroll-position",
+      "y": 3228
+    },
+    {
+      "t": 159.06,
+      "event": "scroll-position",
+      "y": 4852
+    },
+    {
+      "t": 167.88,
+      "event": "scroll-position",
+      "y": 6464
+    },
+    {
+      "t": 173.95,
+      "event": "scroll-position",
+      "y": 8084
+    },
+    {
+      "t": 179.26,
+      "event": "scroll-position",
+      "y": 9703
+    },
+    {
+      "t": 185.7,
+      "event": "scroll-position",
+      "y": 11326
+    },
+    {
+      "t": 195.54,
+      "event": "scroll-position",
+      "y": 12949
+    },
+    {
+      "t": 206.38,
+      "event": "scroll-position",
+      "y": 14569
+    },
+    {
+      "t": 215.11,
+      "event": "scroll-position",
+      "y": 16184
+    },
+    {
+      "t": 221.45,
+      "event": "scroll-position",
+      "y": 17801
+    },
+    {
+      "t": 228.54,
+      "event": "scroll-position",
+      "y": 19424
+    },
+    {
+      "t": 234.06,
+      "event": "scroll-position",
+      "y": 21043
+    },
+    {
+      "t": 239.52,
+      "event": "scroll-position",
+      "y": 22663
+    },
+    {
+      "t": 244.77,
+      "event": "scroll-position",
+      "y": 24282
+    },
+    {
+      "t": 251.16,
+      "event": "scroll-ended",
+      "y": 25205,
+      "pageHeight": 26105
+    },
+    {
+      "t": 256.28,
+      "event": "back-at-top"
+    },
+    {
+      "t": 285.9,
+      "event": "hover",
+      "target": "button: Contact"
+    },
+    {
+      "t": 319.03,
+      "event": "hover",
+      "target": "button: Get in touch"
+    },
+    {
+      "t": 353.3,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 399.09,
+      "event": "hover",
+      "target": "nav-link: Company"
+    },
+    {
+      "t": 439.4,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 482.35,
+      "event": "hover",
+      "target": "link: "
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 24,
+      "infinite": 24,
+      "easings": [
+        [
+          "linear",
+          24
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1400",
+          24
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 1050,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 700,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 1050,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 700,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 1050,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 700,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 24,
+      "infinite": 24,
+      "easings": [
+        [
+          "linear",
+          24
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1400",
+          24
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 1050,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 700,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 1050,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 700,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 1050,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 700,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 24,
+      "infinite": 24,
+      "easings": [
+        [
+          "linear",
+          24
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1400",
+          24
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 1050,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 700,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 1050,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 700,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 1050,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 700,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dotPulse",
+          "duration": 1400,
+          "delay": 350,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "div.readmore_dot",
+          "properties": [
+            "opacity"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "gsap": {
+      "version": "3.15.1",
+      "tweens": 35,
+      "eases": [
+        [
+          "none",
+          12
+        ],
+        [
+          "power2.out",
+          12
+        ],
+        [
+          "custom-function",
+          6
+        ],
+        [
+          "expo.out",
+          3
+        ],
+        [
+          "power1.inOut",
+          2
+        ]
+      ],
+      "durations": [
+        [
+          "0.3",
+          8
+        ],
+        [
+          "0.6",
+          7
+        ],
+        [
+          "4",
+          3
+        ],
+        [
+          "3",
+          2
+        ],
+        [
+          "9",
+          2
+        ],
+        [
+          "7.2",
+          2
+        ],
+        [
+          "0.25",
+          2
+        ],
+        [
+          "0",
+          1
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          "5",
+          1
+        ],
+        [
+          "8",
+          1
+        ],
+        [
+          "12",
+          1
+        ]
+      ],
+      "staggered": 5,
+      "samples": [
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 0,
+          "ease": "custom-function",
+          "delay": 0.2,
+          "props": [
+            "onReverseComplete",
+            "onCompleteParams",
+            "onReverseCompleteParams",
+            "callbackScope"
+          ]
+        },
+        {
+          "target": "div.home-hero_background",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "div.home-hero_overlay",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "power2.out",
+          "delay": 0,
+          "props": [
+            "opacity"
+          ]
+        },
+        {
+          "target": "?",
+          "targets": 1,
+          "duration": 12,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "progress",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.home-how-it-works_header",
+          "targets": 1,
+          "duration": 8,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "opacity",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.ai-badge.is-home",
+          "targets": 1,
+          "duration": 5,
+          "ease": "power1.inOut",
+          "delay": 0,
+          "props": [
+            "autoAlpha",
+            "parent"
+          ]
+        },
+        {
+          "target": "div",
+          "targets": 4,
+          "duration": 7.8,
+          "ease": "expo.out",
+          "delay": 0,
+          "stagger": 0.6,
+          "props": [
+            "yPercent",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.home-how-it-works_stat-line",
+          "targets": 3,
+          "duration": 7.2,
+          "ease": "power2.out",
+          "delay": 0,
+          "stagger": 0.6,
+          "props": [
+            "scaleX",
+            "parent"
+          ]
+        },
+        {
+          "target": "div",
+          "targets": 6,
+          "duration": 9,
+          "ease": "expo.out",
+          "delay": 0,
+          "stagger": 0.6,
+          "props": [
+            "yPercent",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.home-how-it-works_stats",
+          "targets": 1,
+          "duration": 3,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "autoAlpha",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.home-how-it-works_stats.is-set-2",
+          "targets": 1,
+          "duration": 3,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "autoAlpha",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.home-how-it-works_stat-line",
+          "targets": 3,
+          "duration": 7.2,
+          "ease": "power2.out",
+          "delay": 0,
+          "stagger": 0.6,
+          "props": [
+            "scaleX",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "div",
+          "targets": 6,
+          "duration": 9,
+          "ease": "expo.out",
+          "delay": 0,
+          "stagger": 0.6,
+          "props": [
+            "yPercent",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "div.home-how-it-works_stats.is-set-2",
+          "targets": 1,
+          "duration": 4,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "autoAlpha",
+            "parent"
+          ]
+        },
+        {
+          "target": "div",
+          "targets": 4,
+          "duration": 4,
+          "ease": "custom-function",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.ai-badge.is-home",
+          "targets": 1,
+          "duration": 4,
+          "ease": "power1.inOut",
+          "delay": 0,
+          "props": [
+            "autoAlpha",
+            "parent"
+          ]
+        },
+        {
+          "target": "div.section-bg_wrapper",
+          "targets": 1,
+          "duration": 0.6,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "yPercent",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "div.feature-shape_bottles",
+          "targets": 2,
+          "duration": 0.22,
+          "ease": "none",
+          "delay": 0,
+          "props": [
+            "autoAlpha",
+            "rotation",
+            "parent",
+            "startAt"
+          ]
+        },
+        {
+          "target": "img.feature-shape_bottle",
+          "targets": 1,
+          "duration": 0.3,
+          "ease": "power2.out",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "yPercent",
+            "scale",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.feature-shape_bottle",
+          "targets": 1,
+          "duration": 0.3,
+          "ease": "power2.out",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "yPercent",
+            "scale",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.feature-shape_bottle",
+          "targets": 1,
+          "duration": 0.3,
+          "ease": "power2.out",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "yPercent",
+            "scale",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.feature-shape_bottle",
+          "targets": 1,
+          "duration": 0.3,
+          "ease": "power2.out",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "yPercent",
+            "scale",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.feature-shape_bottle",
+          "targets": 1,
+          "duration": 0.3,
+          "ease": "power2.out",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "yPercent",
+            "scale",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.feature-shape_bottle",
+          "targets": 1,
+          "duration": 0.3,
+          "ease": "power2.out",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "yPercent",
+            "scale",
+            "parent"
+          ]
+        },
+        {
+          "target": "img.feature-shape_bottle",
+          "targets": 1,
+          "duration": 0.3,
+          "ease": "power2.out",
+          "delay": 0,
+          "props": [
+            "xPercent",
+            "yPercent",
+            "scale",
+            "parent"
+          ]
+        }
+      ]
+    },
+    "scrollTrigger": {
+      "count": 66,
+      "pinned": 0,
+      "scrubbed": 13,
+      "scrubValues": [
+        "true",
+        "1"
+      ],
+      "samples": [
+        {
+          "trigger": "section.section.is-home-hero",
+          "pin": false,
+          "start": -50,
+          "end": 850,
+          "length": 900
+        },
+        {
+          "trigger": "div.hiw_video-scroll",
+          "pin": false,
+          "start": 850,
+          "end": 1750,
+          "length": 900
+        },
+        {
+          "trigger": "div.vector_shape-wrapper",
+          "pin": false,
+          "start": 850,
+          "end": 1750,
+          "length": 900
+        },
+        {
+          "trigger": "div.home-we-know_apla-bg",
+          "pin": false,
+          "start": 6250,
+          "end": 7150,
+          "length": 900
+        },
+        {
+          "trigger": "div.home-we-know_stage",
+          "pin": false,
+          "start": 7150,
+          "end": 8050,
+          "length": 900
+        },
+        {
+          "trigger": "section.section.is-home-key-pillars-intro",
+          "pin": false,
+          "start": 11200,
+          "end": 16270,
+          "length": 5070
+        },
+        {
+          "trigger": "div.supply-section_parallax-wrapper",
+          "pin": false,
+          "start": 16270,
+          "end": 17170,
+          "length": 900
+        },
+        {
+          "trigger": "section.section.is-dark",
+          "pin": false,
+          "start": 17170,
+          "end": 18802,
+          "length": 1632
+        },
+        {
+          "trigger": "section.section",
+          "pin": false,
+          "start": 18802,
+          "end": 20386,
+          "length": 1584
+        },
+        {
+          "trigger": "section.section.is-meet",
+          "pin": false,
+          "start": 20386,
+          "end": 21367,
+          "length": 981
+        },
+        {
+          "trigger": "section.section.is-insights",
+          "pin": false,
+          "start": 21367,
+          "end": 22563,
+          "length": 1196
+        },
+        {
+          "trigger": "section.section.is-join",
+          "pin": false,
+          "start": 22563,
+          "end": 23463,
+          "length": 900
+        },
+        {
+          "trigger": "section.section.is-home-cta",
+          "pin": false,
+          "start": 23463,
+          "end": 24363,
+          "length": 900
+        },
+        {
+          "trigger": "section.section.is-footer-bottle-reveal",
+          "pin": false,
+          "start": 24363,
+          "end": 25155,
+          "length": 792
+        },
+        {
+          "trigger": "div.footer_wrapper",
+          "pin": false,
+          "start": 25155,
+          "end": 26055,
+          "length": 900
+        },
+        {
+          "trigger": "div.footer_wrapper",
+          "pin": false,
+          "start": 24305,
+          "end": 25205,
+          "length": 900
+        },
+        {
+          "trigger": "div.home-hero_background",
+          "pin": false,
+          "scrub": true,
+          "start": 0,
+          "end": 1035,
+          "length": 1035
+        },
+        {
+          "trigger": "section.section.is-home-hero",
+          "pin": false,
+          "scrub": true,
+          "start": 180,
+          "end": 900,
+          "length": 720
+        },
+        {
+          "trigger": "section#section-hiw.section.is-home-how-it-works",
+          "pin": false,
+          "scrub": true,
+          "start": 1125,
+          "end": 8100,
+          "length": 6975
+        },
+        {
+          "trigger": "section#section-hiw.section.is-home-how-it-works",
+          "pin": false,
+          "scrub": true,
+          "start": 0,
+          "end": 1125,
+          "length": 1125
+        },
+        {
+          "trigger": "div.hwk_scroll-block",
+          "pin": false,
+          "scrub": true,
+          "start": 7200,
+          "end": 11250,
+          "length": 4050
+        },
+        {
+          "trigger": "div.hiw_vector-trigger",
+          "pin": false,
+          "scrub": true,
+          "start": 5400,
+          "end": 8100,
+          "length": 2700
+        },
+        {
+          "trigger": "div.home-we-know_apla-bg",
+          "pin": false,
+          "scrub": true,
+          "start": 6300,
+          "end": 7200,
+          "length": 900
+        },
+        {
+          "trigger": "div.hwk_scroll-block",
+          "pin": false,
+          "scrub": true,
+          "start": 7200,
+          "end": 11250,
+          "length": 4050
+        },
+        {
+          "trigger": "div.hwk_scroll-block",
+          "pin": false,
+          "scrub": true,
+          "start": 7200,
+          "end": 11250,
+          "length": 4050
+        },
+        {
+          "trigger": "div.supply-section_parallax-wrapper",
+          "pin": false,
+          "start": 16320,
+          "end": 17220,
+          "length": 900
+        },
+        {
+          "trigger": "div.kp_scroll-block",
+          "pin": false,
+          "scrub": true,
+          "start": 11820,
+          "end": 15420,
+          "length": 3600
+        },
+        {
+          "trigger": "div.pipeline_table_header",
+          "pin": false,
+          "start": 18742,
+          "end": 19502,
+          "length": 760
+        },
+        {
+          "trigger": "div.pipeline_table_row_wrapper",
+          "pin": false,
+          "start": 18790,
+          "end": 19614,
+          "length": 824
+        },
+        {
+          "trigger": "div.pipeline_table_row_wrapper",
+          "pin": false,
+          "start": 18894,
+          "end": 19695,
+          "length": 801
+        }
+      ]
+    },
+    "lenis": {
+      "lerp": 0.05,
+      "wheelMultiplier": 1.2,
+      "smoothWheel": true,
+      "syncTouch": false,
+      "orientation": "vertical"
+    },
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": true,
+    "stickyElements": 8,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 15,
+    "splitTextHint": 57
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Contact",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Get in touch",
+      "changed": {
+        "button(^2).background": "rgba(255, 255, 255, 0.12) -> rgba(255, 255, 255, 0.42)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "Company",
+      "changed": {},
+      "transition": "color 0.3s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {
+        "a.color": "rgb(0, 84, 83) -> rgb(255, 255, 255)",
+        "a.background": "rgba(0, 0, 0, 0) -> rgba(230, 239, 239, 0.12)",
+        "a.borderRadius": "0px -> 160px",
+        "a.boxShadow": "none -> rgba(255, 255, 255, 0.15) -1.129px 1.129px 2.257px 0px inset",
+        "a.cursor": "auto -> pointer",
+        "div(^1).color": "rgb(0, 84, 83) -> rgb(255, 255, 255)",
+        "div(^2).color": "rgb(0, 84, 83) -> rgb(255, 255, 255)"
+      },
+      "transition": "opacity 0.25s, transform 0.25s, color 0.3s, background-color 0.3s, border-color 0.3s",
+      "cursor": "pointer"
+    },
+    {
+      "n": 6,
+      "kind": "link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    }
+  ],
+  "menu": null,
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [],
+      "namedEasings": [
+        [
+          "ease",
+          27
+        ],
+        [
+          "linear",
+          4
+        ],
+        [
+          "ease-out",
+          2
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          31
+        ],
+        [
+          ".2s",
+          11
+        ],
+        [
+          ".35s",
+          7
+        ],
+        [
+          ".25s",
+          6
+        ],
+        [
+          ".1s",
+          2
+        ],
+        [
+          ".15s",
+          2
+        ],
+        [
+          ".32s",
+          1
+        ],
+        [
+          ".34s",
+          1
+        ],
+        [
+          ".24s",
+          1
+        ]
+      ],
+      "animationDurations": [
+        [
+          "1s",
+          1
+        ],
+        [
+          ".8s",
+          1
+        ]
+      ],
+      "keyframes": [
+        "swiper-preloader-spin",
+        "spin"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {}
+    },
+    "js": {
+      "easeNames": [
+        [
+          "power2.out",
+          31
+        ],
+        [
+          "none",
+          26
+        ],
+        [
+          "expo.out",
+          23
+        ],
+        [
+          "power3.out",
+          13
+        ],
+        [
+          "power2.inOut",
+          9
+        ],
+        [
+          "power1.out",
+          4
+        ],
+        [
+          "parallax",
+          3
+        ],
+        [
+          "power1.inOut",
+          3
+        ],
+        [
+          "back.out(1.7)",
+          2
+        ],
+        [
+          "power2.in",
+          2
+        ],
+        [
+          "expo",
+          1
+        ],
+        [
+          "power4",
+          1
+        ],
+        [
+          "osmo",
+          1
+        ],
+        [
+          "power4.in",
+          1
+        ]
+      ],
+      "bezierEases": [
+        [
+          "CustomEase 0.7, 0.05, 0.13, 1",
+          2
+        ],
+        [
+          "CustomEase 0.625, 0.05, 0, 1",
+          1
+        ]
+      ],
+      "durationsSeconds": [
+        [
+          "1",
+          15
+        ],
+        [
+          "0.8",
+          15
+        ],
+        [
+          "0.4",
+          11
+        ],
+        [
+          "1.2",
+          10
+        ],
+        [
+          "0.5",
+          7
+        ],
+        [
+          "6",
+          6
+        ],
+        [
+          "1.5",
+          6
+        ],
+        [
+          "4",
+          4
+        ],
+        [
+          "0.2",
+          3
+        ],
+        [
+          "0.9",
+          3
+        ],
+        [
+          "0.6",
+          3
+        ],
+        [
+          "0.3",
+          3
+        ]
+      ],
+      "staggers": [
+        [
+          "0.1",
+          10
+        ],
+        [
+          "0",
+          7
+        ],
+        [
+          "0.6",
+          6
+        ],
+        [
+          "0.06",
+          5
+        ],
+        [
+          "0.15",
+          1
+        ],
+        [
+          "0.25",
+          1
+        ],
+        [
+          "0.11",
+          1
+        ],
+        [
+          "0.05",
+          1
+        ]
+      ],
+      "smoothScrollLerp": [
+        [
+          "0.05",
+          1
+        ]
+      ],
+      "springHints": 0,
+      "libraries": [
+        "barba",
+        "gsap",
+        "splitText",
+        "lenis",
+        "curtains",
+        "three"
+      ]
+    }
+  }
+}

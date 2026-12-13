@@ -1,0 +1,591 @@
+{
+  "url": "https://coatpaints.com/",
+  "finalUrl": "https://coatpaints.com/",
+  "title": "Climate Positive Paint | High-Grade Interior & Exterior Paint | COAT – COAT Paints",
+  "capturedAt": "2026-12-11T10:51:34.471Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "video": {
+    "file": "coat.mp4",
+    "seconds": 46,
+    "frames": 369
+  },
+  "phases": {
+    "load": [
+      0,
+      9.1
+    ],
+    "scroll": [
+      9.1,
+      27.8
+    ],
+    "hover": [
+      29.4,
+      39.9
+    ],
+    "menu": [
+      41.2,
+      46
+    ]
+  },
+  "timeline": [
+    {
+      "t": 0.08,
+      "event": "recording-started"
+    },
+    {
+      "t": 1.34,
+      "event": "dom-content-loaded"
+    },
+    {
+      "t": 5.72,
+      "event": "window-load"
+    },
+    {
+      "t": 8.67,
+      "event": "load-hold-ended"
+    },
+    {
+      "t": 9.13,
+      "event": "scroll-started",
+      "pageHeight": 8184,
+      "nativeScroll": true,
+      "pxPerSecond": 900
+    },
+    {
+      "t": 12.92,
+      "event": "scroll-position",
+      "y": 1350
+    },
+    {
+      "t": 16.32,
+      "event": "scroll-position",
+      "y": 2700
+    },
+    {
+      "t": 19.18,
+      "event": "scroll-position",
+      "y": 4050
+    },
+    {
+      "t": 22.39,
+      "event": "scroll-position",
+      "y": 5400
+    },
+    {
+      "t": 25.54,
+      "event": "scroll-position",
+      "y": 6750
+    },
+    {
+      "t": 27.77,
+      "event": "scroll-ended",
+      "y": 7284,
+      "pageHeight": 8184
+    },
+    {
+      "t": 29.43,
+      "event": "back-at-top"
+    },
+    {
+      "t": 30,
+      "event": "hover",
+      "target": "button: Explore all colours"
+    },
+    {
+      "t": 31.84,
+      "event": "hover",
+      "target": "button: Explore all colours"
+    },
+    {
+      "t": 33.58,
+      "event": "hover",
+      "target": "button: Explore 2027 colours"
+    },
+    {
+      "t": 35.39,
+      "event": "hover",
+      "target": "nav-link: "
+    },
+    {
+      "t": 37.09,
+      "event": "hover",
+      "target": "nav-link: All Colours"
+    },
+    {
+      "t": 38.84,
+      "event": "hover",
+      "target": "nav-link: Bestsellers"
+    },
+    {
+      "t": 41.16,
+      "event": "menu-click",
+      "label": ""
+    },
+    {
+      "t": 45.77,
+      "event": "menu-closed"
+    }
+  ],
+  "runningAnimations": {
+    "during-load": {
+      "count": 5,
+      "infinite": 4,
+      "easings": [
+        [
+          "linear",
+          5
+        ]
+      ],
+      "durationsMs": [
+        [
+          "1000",
+          4
+        ],
+        [
+          "5000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "dots",
+          "duration": 1000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.coat-dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dots",
+          "duration": 1000,
+          "delay": 250,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.coat-dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dots",
+          "duration": 1000,
+          "delay": 500,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.coat-dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "dots",
+          "duration": 1000,
+          "delay": 750,
+          "easing": "linear",
+          "iterations": "infinite",
+          "target": "span.coat-dot",
+          "properties": [
+            "opacity"
+          ]
+        },
+        {
+          "kind": "CSSAnimation",
+          "name": "coat-reviews-carousel-progress",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span.progress",
+          "properties": [
+            "width"
+          ]
+        }
+      ]
+    },
+    "after-load": {
+      "count": 1,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "5000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "coat-reviews-carousel-progress",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span.progress",
+          "properties": [
+            "width"
+          ]
+        }
+      ]
+    },
+    "mid-scroll": {
+      "count": 1,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "5000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "coat-reviews-carousel-progress",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span.progress",
+          "properties": [
+            "width"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "locomotive": false,
+    "scrollBehavior": "auto",
+    "scrollSnap": true,
+    "stickyElements": 2,
+    "blendModes": [],
+    "viewTransitions": true,
+    "willChangeCount": 2,
+    "splitTextHint": 0
+  },
+  "cursor": {
+    "nativeCursor": "auto",
+    "custom": []
+  },
+  "hovers": [
+    {
+      "n": 1,
+      "kind": "button",
+      "text": "Explore all colours",
+      "changed": {
+        "span.color": "rgb(37, 37, 37) -> rgb(248, 247, 242)",
+        "a(^1).color": "rgb(37, 37, 37) -> rgb(248, 247, 242)",
+        "a(^1).background": "rgb(248, 247, 242) -> rgb(37, 37, 37)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 2,
+      "kind": "button",
+      "text": "Explore all colours",
+      "changed": {
+        "span.color": "rgb(37, 37, 37) -> rgb(248, 247, 242)",
+        "a(^1).color": "rgb(37, 37, 37) -> rgb(248, 247, 242)",
+        "a(^1).background": "rgb(248, 247, 242) -> rgb(37, 37, 37)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 3,
+      "kind": "button",
+      "text": "Explore 2027 colours",
+      "changed": {
+        "span.color": "rgb(248, 247, 242) -> rgb(37, 37, 37)",
+        "a(^1).color": "rgb(248, 247, 242) -> rgb(37, 37, 37)",
+        "a(^1).background": "rgba(0, 0, 0, 0) -> rgb(248, 247, 242)"
+      },
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 4,
+      "kind": "nav-link",
+      "text": "",
+      "changed": {},
+      "transition": "all",
+      "cursor": "pointer"
+    },
+    {
+      "n": 5,
+      "kind": "nav-link",
+      "text": "All Colours",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    },
+    {
+      "n": 6,
+      "kind": "nav-link",
+      "text": "Bestsellers",
+      "changed": {},
+      "transition": "all",
+      "cursor": "auto"
+    }
+  ],
+  "menu": {
+    "label": "",
+    "animations": {
+      "count": 1,
+      "infinite": 0,
+      "easings": [
+        [
+          "linear",
+          1
+        ]
+      ],
+      "durationsMs": [
+        [
+          "5000",
+          1
+        ]
+      ],
+      "samples": [
+        {
+          "kind": "CSSAnimation",
+          "name": "coat-reviews-carousel-progress",
+          "duration": 5000,
+          "delay": 0,
+          "easing": "linear",
+          "iterations": 1,
+          "target": "span.progress",
+          "properties": [
+            "width"
+          ]
+        }
+      ]
+    }
+  },
+  "vocabulary": {
+    "css": {
+      "cubicBeziers": [
+        [
+          "cubic-bezier(0.4, 0, 0.2, 1)",
+          15
+        ],
+        [
+          "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+          8
+        ],
+        [
+          "cubic-bezier(0, 150, 1, 150)",
+          4
+        ],
+        [
+          "cubic-bezier(0.25, 0.46, 0.45, 1.1)",
+          4
+        ],
+        [
+          "cubic-bezier(0.34, 1.15, 0.64, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.6, 0, 0.4, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.38, 0.7, 0.125, 1)",
+          1
+        ],
+        [
+          "cubic-bezier(0.5, 0, 0.5, 1)",
+          1
+        ]
+      ],
+      "namedEasings": [
+        [
+          "ease",
+          55
+        ],
+        [
+          "ease-in-out",
+          13
+        ],
+        [
+          "linear",
+          5
+        ],
+        [
+          "ease-out",
+          3
+        ]
+      ],
+      "transitionDurations": [
+        [
+          ".3s",
+          38
+        ],
+        [
+          ".2s",
+          9
+        ],
+        [
+          "0s",
+          9
+        ],
+        [
+          ".5s",
+          8
+        ],
+        [
+          "150ms",
+          6
+        ],
+        [
+          "0.2s",
+          5
+        ],
+        [
+          "1s",
+          3
+        ],
+        [
+          "100ms",
+          3
+        ],
+        [
+          "300ms",
+          2
+        ],
+        [
+          ".15s",
+          2
+        ]
+      ],
+      "animationDurations": [
+        [
+          "1s",
+          13
+        ],
+        [
+          "300ms",
+          8
+        ],
+        [
+          ".3s",
+          6
+        ],
+        [
+          "0.4s",
+          6
+        ],
+        [
+          "1.5s",
+          4
+        ],
+        [
+          "250ms",
+          4
+        ],
+        [
+          "0.35s",
+          3
+        ],
+        [
+          "1.4s",
+          2
+        ],
+        [
+          "4s",
+          2
+        ],
+        [
+          "1.2s",
+          2
+        ]
+      ],
+      "keyframes": [
+        "shopify-rotator",
+        "shopify-dash",
+        "acceleratedCheckoutLoadingSkeleton",
+        "dots",
+        "collabs-fade-in",
+        "collabs-fade-out",
+        "reveal",
+        "fadeIn",
+        "coat-reviews-carousel-progress",
+        "fadeInFromLeft",
+        "fadeinout",
+        "cartIn",
+        "cartOut",
+        "upsell-item-open",
+        "upsell-item-inner-open",
+        "cart-upsell-dots",
+        "Loading-spinner-xaWbs",
+        "routing-slideInFromRight-tVyLe",
+        "routing-slideOutToLeft-SvKrC",
+        "routing-slideInFromLeft-XeDnc",
+        "routing-slideOutToRight-HF0Dk",
+        "routing-slideOverFromRight-Z0xU3",
+        "routing-slideOutOverRight-niC6j",
+        "Drawer-expandToPanel-YY1b8",
+        "Drawer-collapseToWidget-iIHGa",
+        "Loading-shimmer-zWMos",
+        "ProgressBar-animateEmpty-busgb",
+        "Input-horizontalShaking-jH2gy",
+        "FavoritesIcon-big-burst-LTFmP",
+        "FavoritesIcon-small-burst-D1NJs",
+        "FavoritesIcon-grow-Bolb_",
+        "FavoritesIcon-heart-grow-H9CXC",
+        "TypingIndicator-shimmer-move-XsfPl",
+        "TypingIndicator-bounce-y8S81",
+        "HubLauncher-bounceLeft-Bould",
+        "HubLauncher-bounceRight-lmsZy",
+        "HubLauncher-bounceBottomLeft-Tv5Lz",
+        "HubLauncher-bounceBottomRight-iYwXE",
+        "HubLauncherButton-oldFavoritesSlide-S7SEs",
+        "HubLauncherButton-newFavoriteGrow-j8Klz"
+      ],
+      "linearEasingFunctions": 0,
+      "easeVariables": {
+        "--kl-local-keyboard-duration": "0s",
+        "--kl-local-keyboard-easing": "cubic-bezier(0.38, 0.7, 0.125, 1)",
+        "--kl-local-animation-timing": "0.7s"
+      }
+    },
+    "js": {
+      "easeNames": [],
+      "bezierEases": [],
+      "durationsSeconds": [
+        [
+          "0",
+          4
+        ],
+        [
+          "25",
+          1
+        ]
+      ],
+      "staggers": [],
+      "smoothScrollLerp": [],
+      "springHints": 0,
+      "libraries": []
+    }
+  }
+}

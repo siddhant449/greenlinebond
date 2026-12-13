@@ -1,0 +1,509 @@
+{
+  "title": "SSTR — Friction Reduction Systems",
+  "description": "Friction, vibration, and load-transfer control in oil drilling. FRS, SVR, T&D modeling, on-site engineering support.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "lenis",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(51, 51, 51)",
+    "family": "Arial, \"Helvetica Neue\", Helvetica, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "ABC Monument Grotesk",
+      4587
+    ],
+    [
+      "Arial",
+      835
+    ],
+    [
+      "Abc Monument Grotesk",
+      366
+    ],
+    [
+      "ABC Monument Grotesk Cyrillic Mono Variable",
+      213
+    ],
+    [
+      "-apple-system",
+      64
+    ]
+  ],
+  "loadedFontFaces": [
+    "Abc Monument Grotesk 200 1000 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "PUSHING THE LIMITS OF DRILLING",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "48px",
+        "lineHeight": "49.008px",
+        "letterSpacing": "-1.68px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(239, 240, 241)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "FROM WELL DATA TO VERIFIED FIELD RESULTS — ONE ENGINEERING LOOP.",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "48px",
+        "lineHeight": "49.008px",
+        "letterSpacing": "-1.68px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(12, 12, 12)"
+      },
+      {
+        "text": "RESULTS, PROVEN ON REAL PROJECTS",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "48px",
+        "lineHeight": "49.008px",
+        "letterSpacing": "-1.68px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(239, 240, 241)"
+      },
+      {
+        "text": "FRICTION REDUCTION WHILE DRILLING. PROVEN BY DATA.",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "48px",
+        "lineHeight": "49.008px",
+        "letterSpacing": "-1.68px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(239, 240, 241)"
+      },
+      {
+        "text": "SSTR EQUIPMENT",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "48px",
+        "lineHeight": "49.008px",
+        "letterSpacing": "-1.68px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(12, 12, 12)"
+      },
+      {
+        "text": "// FRS",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "96px",
+        "lineHeight": "96px",
+        "letterSpacing": "-3.36px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(12, 12, 12)"
+      },
+      {
+        "text": "// SVR",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "96px",
+        "lineHeight": "96px",
+        "letterSpacing": "-3.36px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(12, 12, 12)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "EQUIPMENT",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "24px",
+        "lineHeight": "28.008px",
+        "letterSpacing": "-0.48px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(12, 12, 12)"
+      },
+      {
+        "text": "ENGINEERING & MODELING",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "24px",
+        "lineHeight": "28.008px",
+        "letterSpacing": "-0.48px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(12, 12, 12)"
+      },
+      {
+        "text": "FIELD SUPPORT",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "24px",
+        "lineHeight": "28.008px",
+        "letterSpacing": "-0.48px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(12, 12, 12)"
+      },
+      {
+        "text": "BIT TORQUE",
+        "family": "ABC Monument Grotesk Cyrillic Mono Variable",
+        "weight": "400",
+        "size": "10.8px",
+        "lineHeight": "11.88px",
+        "letterSpacing": "-0.378px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(116, 117, 118)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Engineered systems that control friction, vibration, and load transfer — so the BHA stays ",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20px",
+        "letterSpacing": "0.16px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(239, 240, 241)"
+      },
+      {
+        "text": "We own the full cycle — design, manufacturing, deployment, field support. So we can adapt ",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20.006px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(47, 48, 50)"
+      },
+      {
+        "text": "We model the run for the specific well — all constraints, all risks — and turn that into a",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20.006px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(47, 48, 50)"
+      },
+      {
+        "text": "Our engineers are on site during the run. We track placement, adjust scenarios on the fly,",
+        "family": "ABC Monument Grotesk",
+        "weight": "400",
+        "size": "14px",
+        "lineHeight": "20.006px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(47, 48, 50)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "CASES",
+        "family": "Abc Monument Grotesk",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "20px",
+        "letterSpacing": "0.48px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(239, 240, 241)"
+      },
+      {
+        "text": "ABOUT",
+        "family": "Abc Monument Grotesk",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "20px",
+        "letterSpacing": "0.48px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(239, 240, 241)"
+      },
+      {
+        "text": "PRODUCTS",
+        "family": "Abc Monument Grotesk",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "20px",
+        "letterSpacing": "0.48px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(239, 240, 241)"
+      },
+      {
+        "text": "ENGINEERING",
+        "family": "Abc Monument Grotesk",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "20px",
+        "letterSpacing": "0.48px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(239, 240, 241)"
+      }
+    ],
+    "button": [
+      {
+        "text": "VIEW CASES VIEW CASES",
+        "family": "Arial",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 238)"
+      },
+      {
+        "text": "LEARN MORE LEARN MORE",
+        "family": "Arial",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 238)"
+      },
+      {
+        "text": "VIEW CASE VIEW CASE",
+        "family": "Arial",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 238)"
+      },
+      {
+        "text": "VIEW CASE VIEW CASE",
+        "family": "Arial",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 238)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(239, 240, 241)",
+      1682
+    ],
+    [
+      "rgb(47, 48, 50)",
+      1198
+    ],
+    [
+      "rgb(12, 12, 12)",
+      1196
+    ],
+    [
+      "rgb(195, 196, 200)",
+      980
+    ],
+    [
+      "rgb(116, 117, 118)",
+      698
+    ],
+    [
+      "rgb(51, 51, 51)",
+      240
+    ],
+    [
+      "rgb(255, 255, 255)",
+      64
+    ],
+    [
+      "rgb(254, 91, 42)",
+      7
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(239, 240, 241)",
+      55432
+    ],
+    [
+      "rgb(24, 25, 27)",
+      14323
+    ],
+    [
+      "rgb(195, 196, 200)",
+      5717
+    ],
+    [
+      "rgb(47, 48, 50)",
+      4084
+    ],
+    [
+      "rgba(0, 0, 0, 0.7)",
+      2390
+    ],
+    [
+      "rgb(224, 225, 227)",
+      1572
+    ],
+    [
+      "rgba(24, 25, 27, 0.5)",
+      1461
+    ],
+    [
+      "rgba(239, 240, 241, 0)",
+      1296
+    ],
+    [
+      "rgba(0, 0, 0, 0.2)",
+      1296
+    ],
+    [
+      "rgb(0, 0, 0)",
+      1296
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --brand-orange-50": "#ffefea",
+    ":root --brand-orange-100": "#ffccbd",
+    ":root --brand-orange-200": "#ffb49d",
+    ":root --brand-orange-300": "#fe9170",
+    ":root --brand-orange-400": "#fe7c55",
+    ":root --brand-orange-500": "#fe5b2a",
+    ":root --brand-orange-600": "#e75326",
+    ":root --brand-orange-700": "#b4411e",
+    ":root --brand-orange-800": "#8c3217",
+    ":root --brand-orange-900": "#6b2612",
+    ":root --brand-grey-100": "#eff0f1",
+    ":root --brand-grey-150": "#e0e1e3",
+    ":root --brand-grey-200": "#c3c4c8",
+    ":root --brand-grey-250": "#b5b5b5",
+    ":root --brand-grey-300": "#a3a3a4",
+    ":root --brand-grey-400": "#8b8c8d",
+    ":root --brand-grey-500": "#747576",
+    ":root --brand-grey-600": "#464749",
+    ":root --brand-grey-700": "#2f3032",
+    ":root --brand-grey-750": "#222326",
+    ":root --brand-grey-800": "#18191b",
+    ":root --brand-grey-850": "#141415",
+    ":root --brand-grey-900": "#0c0c0c",
+    ":root --brand-grey-100-alpha": "#eff0f11a",
+    ":root --brand-grey-900-alpha": "#0c0c0c1a",
+    ":root --mapped-text-error": "#fe2a2a",
+    ":root --mapped-text-success": "#7bfe2a",
+    ":root --mapped-surface-error": "#ffcccc",
+    ":root --mapped-surface-success": "#e0ffcc",
+    ":root --mapped-border-error": "#fe2a2a",
+    ":root --mapped-border-success": "#7bfe2a",
+    ":root --mapped-icon-error": "#fe2a2a",
+    ":root --mapped-icon-success": "#7bfe2a",
+    ":root --button-color-focus": "#000"
+  },
+  "headings": [
+    "H1: PUSHING THE LIMITS OF DRILLING",
+    "H2: FROM WELL DATA TO VERIFIED FIELD RESULTS — ONE ENGINEERING LOOP.",
+    "H2: RESULTS, PROVEN ON REAL PROJECTS",
+    "H2: FRICTION REDUCTION WHILE DRILLING. PROVEN BY DATA.",
+    "H2: SSTR EQUIPMENT",
+    "H2: // FRS",
+    "H2: // SVR",
+    "H2: // TRANSFER X3",
+    "H2: CASE STUDIES",
+    "H2: TRUSTED BY",
+    "H2: RUN THE NUMBERS ON YOUR WELL"
+  ],
+  "navLabels": [
+    "CASES",
+    "ABOUT",
+    "PRODUCTS",
+    "ENGINEERING",
+    "CONTACTS",
+    "CONTACT"
+  ],
+  "ctaLabels": [
+    "VIEW CASES VIEW CASES",
+    "LEARN MORE LEARN MORE",
+    "VIEW CASE VIEW CASE",
+    "ALL CASES ALL CASES",
+    "CONTACT US CONTACT US"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": true,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x830",
+      "1440x830"
+    ],
+    "videos": 3,
+    "svgs": 40,
+    "images": 40
+  },
+  "url": "https://sstr.tech/en/",
+  "finalUrl": "https://sstr.tech/en/",
+  "capturedAt": "2026-12-11T09:53:47.897Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 14094,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    767,
+    1546,
+    2319,
+    3092,
+    3865,
+    4638,
+    5411,
+    6184,
+    6958,
+    7731,
+    8504,
+    9277,
+    10050,
+    10866,
+    11642,
+    12418,
+    13194
+  ],
+  "fontFiles": [
+    "https://sstr.tech/fonts/ABC-Monument-Grotesk.woff2"
+  ]
+}

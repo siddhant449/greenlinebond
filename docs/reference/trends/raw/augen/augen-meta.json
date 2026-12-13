@@ -1,0 +1,389 @@
+{
+  "title": "Augen Pro",
+  "description": "We design Pro-Human, AI-driven Invisible Computing that works effortlessly for you, enhancing life and unlocking limitless potential.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "lenis lenis-smooth",
+  "body": {
+    "background": "rgb(239, 239, 239)",
+    "color": "rgb(15, 16, 18)",
+    "family": "\"PP Neue Montreal\""
+  },
+  "fontsByCharacters": [
+    [
+      "PP Neue Montreal",
+      2763
+    ]
+  ],
+  "loadedFontFaces": [
+    "PP Neue Montreal 350 normal",
+    "PP Neue Montreal 300 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Beyond Humanware.",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "27px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-0.54px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 16, 18)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Overview Breakthrough",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "14px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "-0.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 16, 18)"
+      },
+      {
+        "text": "Invisible Approach",
+        "family": "PP Neue Montreal",
+        "weight": "300",
+        "size": "140px",
+        "lineHeight": "168px",
+        "letterSpacing": "1.12px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 113, 227)"
+      },
+      {
+        "text": "Our Progress",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "14px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "-0.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 242, 244)"
+      },
+      {
+        "text": "Our Aim",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "14px",
+        "lineHeight": "16.8px",
+        "letterSpacing": "-0.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 242, 244)"
+      },
+      {
+        "text": "Scientific Evidence",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "38px",
+        "lineHeight": "45.6px",
+        "letterSpacing": "-0.76px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 242, 244)"
+      },
+      {
+        "text": "Driven by People",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "27px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-0.54px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 16, 18)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "At Augen Pro We make humans better",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 242, 244)"
+      },
+      {
+        "text": "The new Method",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "27px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-0.54px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 242, 244)"
+      },
+      {
+        "text": "Where the future is wearable",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 242, 244)"
+      },
+      {
+        "text": "A Radical Impact for our Life",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "27px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-0.54px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 242, 244)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Augen Pro is the first to engineer AI-driven, general-purpose Computing designed to improv",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "27px",
+        "lineHeight": "32.4px",
+        "letterSpacing": "-0.54px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 16, 18)"
+      },
+      {
+        "text": "We’re currently in Research & Development phase on two innovative devices that will Enhanc",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "18px",
+        "lineHeight": "21.6px",
+        "letterSpacing": "-0.36px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 16, 18)"
+      },
+      {
+        "text": "At the intersection of innovation and insight, we redefine human enhancement and experienc",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 242, 244)"
+      },
+      {
+        "text": "Through advancements in Invisible Sense, Spatial, and Neural Computing, we aim to elevate ",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(242, 242, 244)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Updates",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 16, 18)"
+      },
+      {
+        "text": "A¹ Sense",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "10px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 16, 18)"
+      },
+      {
+        "text": "B¹ Eye",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "10px",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 16, 18)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Wearable",
+        "family": "PP Neue Montreal",
+        "weight": "350",
+        "size": "16px",
+        "lineHeight": "19.2px",
+        "letterSpacing": "-0.32px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(15, 16, 18)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(242, 242, 244)",
+      1515
+    ],
+    [
+      "rgb(15, 16, 18)",
+      1050
+    ],
+    [
+      "rgb(0, 113, 227)",
+      182
+    ],
+    [
+      "rgb(255, 255, 255)",
+      16
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(15, 16, 18)",
+      4312
+    ],
+    [
+      "rgb(242, 242, 244)",
+      3475
+    ],
+    [
+      "rgba(255, 255, 255, 0.3)",
+      1296
+    ],
+    [
+      "rgb(253, 253, 253)",
+      1296
+    ],
+    [
+      "rgb(239, 239, 239)",
+      897
+    ],
+    [
+      "rgba(29, 30, 32, 0.5)",
+      846
+    ],
+    [
+      "rgb(0, 113, 227)",
+      670
+    ],
+    [
+      "rgba(120, 120, 120, 0.1)",
+      2
+    ],
+    [
+      "rgba(12, 13, 15, 0.05)",
+      1
+    ],
+    [
+      "rgba(255, 255, 255, 0.2)",
+      1
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --color-black": "#000",
+    ":root --color-blue": "#0071e3",
+    ":root --color-green": "#00b982",
+    ":root --color-greyDark": "#1d1e20",
+    ":root --color-greyLight": "#efefef",
+    ":root --color-greyLighter": "#f8f8f8",
+    ":root --color-offBlack": "#0f1012",
+    ":root --color-offWhite": "#f2f2f4",
+    ":root --color-orange": "#ff5102",
+    ":root --color-yellow": "#fca311",
+    ":root --color-white": "#fff"
+  },
+  "headings": [
+    "H1: Beyond Humanware.",
+    "H2: Overview Breakthrough",
+    "H2: Invisible Approach",
+    "H2: Our Progress",
+    "H2: Our Aim",
+    "H2: Scientific Evidence",
+    "H2: Driven by People",
+    "H2: Get in Touch"
+  ],
+  "navLabels": [
+    "Updates",
+    "A¹ Sense",
+    "B¹ Eye"
+  ],
+  "ctaLabels": [
+    "Wearable"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 33,
+    "images": 3
+  },
+  "url": "https://augen.pro/",
+  "finalUrl": "https://augen.pro/",
+  "capturedAt": "2026-12-11T09:22:28.438Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 6494,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    796,
+    1593,
+    2389,
+    3186,
+    3982,
+    4795,
+    5594
+  ],
+  "fontFiles": [
+    "https://augen.pro/fonts/PPNeueMontreal-Book.woff2",
+    "https://augen.pro/fonts/PPNeueMontreal-Light.woff2"
+  ]
+}

@@ -1,0 +1,559 @@
+{
+ "source": "https://www.breakthroughenergy.org/",
+ "viewport": {
+  "w": 1840,
+  "h": 1000
+ },
+ "pageHeight": 26884,
+ "note": "Computed styles read with playwright-core at the viewport above; rect = document coordinates in CSS px.",
+ "blocks": [
+  {
+   "tag": "div",
+   "cls": "SignupForm-row",
+   "rect": {
+    "x": 32,
+    "y": 25732,
+    "w": 1776,
+    "h": 532
+   },
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "rgb(18, 17, 14)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px 0px",
+   "text": "No Noise. Just Breakthroughs. Breaking Through is your shortcut to clean energy innovation. By clicking to subscribe, you agree to receive newsletters that will",
+   "type": [
+    {
+     "tag": "span",
+     "text": "No Noise.",
+     "font": "Saans",
+     "size": "60px",
+     "weight": "500",
+     "lh": "64.6127px",
+     "ls": "-1.2px",
+     "color": "rgb(18, 17, 14)",
+     "rect": {
+      "x": 32,
+      "y": 25732,
+      "w": 872,
+      "h": 65
+     }
+    },
+    {
+     "tag": "p",
+     "text": "Breaking Through is your shortcut to clean energy innovation",
+     "font": "Saans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "19.1102px",
+     "ls": "normal",
+     "color": "rgb(18, 17, 14)",
+     "rect": {
+      "x": 32,
+      "y": 25877,
+      "w": 430,
+      "h": 96
+     }
+    },
+    {
+     "tag": "label",
+     "text": "YOUR FULL NAME",
+     "font": "ItemsRegular",
+     "size": "12px",
+     "weight": "400",
+     "lh": "12px",
+     "ls": "1.44px",
+     "tt": "uppercase",
+     "color": "rgb(18, 17, 14)",
+     "rect": {
+      "x": 936,
+      "y": 25878,
+      "w": 872,
+      "h": 12
+     }
+    },
+    {
+     "tag": "input",
+     "text": "Enter your full name",
+     "font": "Saans",
+     "size": "32px",
+     "weight": "500",
+     "lh": "54.4px",
+     "ls": "-0.64px",
+     "color": "rgb(18, 17, 14)",
+     "rect": {
+      "x": 936,
+      "y": 25900,
+      "w": 872,
+      "h": 55
+     },
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(18, 17, 14) / bottom 1px rgba(18, 17, 14, 0.3)",
+     "radius": "0px",
+     "pad": "0px",
+     "h": 55
+    },
+    {
+     "tag": "span",
+     "text": "Submit",
+     "font": "Saans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "19.1102px",
+     "ls": "normal",
+     "color": "rgb(18, 17, 14)",
+     "rect": {
+      "x": -9064,
+      "y": 26199,
+      "w": 1,
+      "h": 1
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "SignupForm-row",
+     "display": "grid",
+     "cols": "118.656px 118.656px 118.656px 118.656px 118.656px 118.656px 118.656px 118.656px 118.656px 118.656px 118.656px 118.656px",
+     "gap": "normal / 32px",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 2,
+     "rect": {
+      "x": 32,
+      "y": 25732,
+      "w": 1776,
+      "h": 532
+     }
+    }
+   ],
+   "media": [],
+   "radii": {}
+  },
+  {
+   "tag": "footer",
+   "cls": "TheFooter",
+   "rect": {
+    "x": 0,
+    "y": 26264,
+    "w": 1840,
+    "h": 620
+   },
+   "bg": "rgb(18, 17, 14)",
+   "color": "rgb(128, 128, 128)",
+   "pad": "0px 0px 0px 0px",
+   "margin": "0px 0px",
+   "position": "sticky",
+   "z": "-1",
+   "text": "Portfolio Portfolio People People Programs Programs Perspectives Perspectives Home Privacy Policy Terms Scam Prevention and Awareness \u00a9 2025 Breakthrough Energy",
+   "type": [
+    {
+     "tag": "span",
+     "text": "Portfolio",
+     "font": "Saans",
+     "size": "48px",
+     "weight": "500",
+     "lh": "51.7727px",
+     "ls": "-1.44px",
+     "color": "rgb(250, 251, 248)",
+     "rect": {
+      "x": 29,
+      "y": 26571,
+      "w": 172,
+      "h": 52
+     }
+    },
+    {
+     "tag": "span",
+     "text": "Portfolio",
+     "font": "Saans",
+     "size": "48px",
+     "weight": "500",
+     "lh": "51.7727px",
+     "ls": "-1.44px",
+     "color": "rgb(18, 17, 14)",
+     "rect": {
+      "x": 29,
+      "y": 26571,
+      "w": 172,
+      "h": 52
+     }
+    },
+    {
+     "tag": "span",
+     "text": "Home",
+     "font": "Saans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "19.1102px",
+     "ls": "normal",
+     "color": "rgb(223, 255, 92)",
+     "rect": {
+      "x": 32,
+      "y": 26674,
+      "w": 43,
+      "h": 19
+     }
+    },
+    {
+     "tag": "span",
+     "text": "Privacy Policy",
+     "font": "Saans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "19.1102px",
+     "ls": "normal",
+     "color": "rgb(128, 128, 128)",
+     "rect": {
+      "x": 1381,
+      "y": 26674,
+      "w": 96,
+      "h": 19
+     }
+    },
+    {
+     "tag": "span",
+     "text": "\u00a9 2025 Breakthrough Energy, LLC. All Rights Reserved.",
+     "font": "Saans",
+     "size": "14px",
+     "weight": "400",
+     "lh": "16.1px",
+     "ls": "normal",
+     "color": "rgb(128, 128, 128)",
+     "rect": {
+      "x": 32,
+      "y": 26830,
+      "w": 339,
+      "h": 16
+     }
+    },
+    {
+     "tag": "span",
+     "text": "LinkedIn",
+     "font": "Saans",
+     "size": "16px",
+     "weight": "400",
+     "lh": "19.1102px",
+     "ls": "normal",
+     "color": "rgb(255, 255, 255)",
+     "rect": {
+      "x": -10000,
+      "y": 26829,
+      "w": 1,
+      "h": 1
+     }
+    }
+   ],
+   "layout": [
+    {
+     "tag": "div",
+     "cls": "TheFooter-primarynav",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "normal",
+     "align": "normal",
+     "pad": "0px",
+     "children": 4,
+     "rect": {
+      "x": 0,
+      "y": 26264,
+      "w": 1840,
+      "h": 378
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "TheFooter-primarylinkdefault",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px 19px 18px 29px",
+     "children": 2,
+     "rect": {
+      "x": 0,
+      "y": 26265,
+      "w": 483,
+      "h": 376
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "TheFooter-primarylinkhover",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px 19px 18px 29px",
+     "children": 2,
+     "rect": {
+      "x": 0,
+      "y": 26265,
+      "w": 483,
+      "h": 376
+     },
+     "bg": "rgb(223, 255, 92)"
+    },
+    {
+     "tag": "div",
+     "cls": "TheFooter-primarylinkdefault",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px 19px 18px 29px",
+     "children": 2,
+     "rect": {
+      "x": 484,
+      "y": 26265,
+      "w": 451,
+      "h": 376
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "TheFooter-primarylinkhover",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px 19px 18px 29px",
+     "children": 2,
+     "rect": {
+      "x": 484,
+      "y": 26265,
+      "w": 451,
+      "h": 376
+     },
+     "bg": "rgb(223, 255, 92)"
+    },
+    {
+     "tag": "div",
+     "cls": "TheFooter-primarylinkdefault",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px 19px 18px 29px",
+     "children": 2,
+     "rect": {
+      "x": 936,
+      "y": 26265,
+      "w": 451,
+      "h": 376
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "TheFooter-primarylinkhover",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px 19px 18px 29px",
+     "children": 2,
+     "rect": {
+      "x": 936,
+      "y": 26265,
+      "w": 451,
+      "h": 376
+     },
+     "bg": "rgb(223, 255, 92)"
+    },
+    {
+     "tag": "div",
+     "cls": "TheFooter-primarylinkdefault",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px 19px 18px 29px",
+     "children": 2,
+     "rect": {
+      "x": 1389,
+      "y": 26265,
+      "w": 451,
+      "h": 376
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "TheFooter-primarylinkhover",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "flex-end",
+     "pad": "0px 19px 18px 29px",
+     "children": 2,
+     "rect": {
+      "x": 1389,
+      "y": 26265,
+      "w": 451,
+      "h": 376
+     },
+     "bg": "rgb(223, 255, 92)"
+    },
+    {
+     "tag": "nav",
+     "cls": "TheFooter-secondarynav",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "normal",
+     "pad": "32px 32px 0px",
+     "children": 2,
+     "rect": {
+      "x": 0,
+      "y": 26642,
+      "w": 1840,
+      "h": 51
+     }
+    },
+    {
+     "tag": "div",
+     "cls": "TheFooter-bottom",
+     "display": "flex",
+     "cols": "row",
+     "gap": "normal / normal",
+     "justify": "space-between",
+     "align": "center",
+     "pad": "136px 34px 0px 32px",
+     "children": 3,
+     "rect": {
+      "x": 0,
+      "y": 26693,
+      "w": 1840,
+      "h": 155
+     }
+    }
+   ],
+   "media": [
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 400,
+      "y": 26567,
+      "w": 64,
+      "h": 64
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 400,
+      "y": 26567,
+      "w": 64,
+      "h": 64
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 852,
+      "y": 26567,
+      "w": 64,
+      "h": 64
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 852,
+      "y": 26567,
+      "w": 64,
+      "h": 64
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1305,
+      "y": 26567,
+      "w": 64,
+      "h": 64
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1305,
+      "y": 26567,
+      "w": 64,
+      "h": 64
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1757,
+      "y": 26567,
+      "w": 64,
+      "h": 64
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 1757,
+      "y": 26567,
+      "w": 64,
+      "h": 64
+     },
+     "fit": "fill"
+    },
+    {
+     "tag": "svg",
+     "src": "",
+     "rect": {
+      "x": 840,
+      "y": 26804,
+      "w": 160,
+      "h": 160
+     },
+     "fit": "fill"
+    }
+   ],
+   "radii": {}
+  }
+ ],
+ "crops": [
+  "breakthrough-newsletter.jpg",
+  "breakthrough-newsletter-footer.jpg",
+  "breakthrough-footer-hover.jpg"
+ ],
+ "colours": {
+  "newsletter_ground": "~#7F7F7F flat grey panel (sampled from the frame)",
+  "ink": "#12110E",
+  "field_rule": "1 px rgba(18,17,14,0.3)",
+  "footer_ground": "#12110E",
+  "lime": "#DFFF5C (hover fill of a link tile, active nav link, logo)",
+  "muted": "#808080"
+ },
+ "notes": "Newsletter: 12-column grid (118.7 px columns, 32 px gutters, 32 px margins); headline 60/64.6 Saans 500 -0.02em in columns 1-6; three underline fields in columns 7-12, mono-ish 12 px labels +0.12em, input text 32 px 500, 130 px pitch between fields, arrow submit inside the last field. Footer tiles: four equal cells 451-483 x 376, 1 px rules, 48 px label bottom-left, arrow bottom-right; each cell carries a duplicate lime layer that wipes in on hover."
+}

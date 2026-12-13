@@ -1,0 +1,477 @@
+{
+  "title": "Home | Vendredi Society",
+  "description": "",
+  "generator": "WordPress 7.2",
+  "themeColor": "#ffffff",
+  "lang": "en-GB",
+  "htmlClass": "is-desktop is-loaded is-first-load swup-enabled has-loader-scaled has-loader-precallback has-scrolled has-loader-callback has-loader-ready is-ready has-dom-ready has-dom-ready-callback has-dom-animate",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(0, 41, 33)",
+    "family": "Roobert"
+  },
+  "fontsByCharacters": [
+    [
+      "Roobert",
+      8688
+    ]
+  ],
+  "loadedFontFaces": [
+    "Roobert 300 normal",
+    "Roobert 400 normal",
+    "Roobert 500 normal",
+    "Orbikular 300 normal",
+    "Orbikular 200 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Syncing fast-moving brands with fast-moving audiences.",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "51px",
+        "lineHeight": "51px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "Discover our Shop",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "35px",
+        "lineHeight": "31.5px",
+        "letterSpacing": "-0.7px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "The Merchant Lab",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "27px",
+        "lineHeight": "31.05px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Otio Home",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "27px",
+        "lineHeight": "31.05px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 41, 33)"
+      },
+      {
+        "text": "Press Play On Tape",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "27px",
+        "lineHeight": "31.05px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 41, 33)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "An epic team for every vision",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "65px",
+        "lineHeight": "58.5px",
+        "letterSpacing": "-1.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 41, 33)"
+      },
+      {
+        "text": "Made for big-time returns.",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "65px",
+        "lineHeight": "58.5px",
+        "letterSpacing": "-1.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 41, 33)"
+      },
+      {
+        "text": "Hear It from those who’ve grown",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "65px",
+        "lineHeight": "58.5px",
+        "letterSpacing": "-1.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 41, 33)"
+      },
+      {
+        "text": "TWO WAYS TO WORK WITH US",
+        "family": "Orbikular",
+        "weight": "300",
+        "size": "130px",
+        "lineHeight": "117px",
+        "letterSpacing": "-7%",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(0, 41, 33)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "Syncing fast-moving brands with fast-moving audiences.",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "51px",
+        "lineHeight": "51px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 23, 19)"
+      },
+      {
+        "text": "Plug-and-play mockups created by hot designers for real creators.",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "20.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgba(255, 255, 255, 0.5)"
+      },
+      {
+        "text": "Custom Package",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "One mission. One fixed price.",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "12px",
+        "lineHeight": "13.8px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Home",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "21px",
+        "lineHeight": "18.9px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Work",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "21px",
+        "lineHeight": "18.9px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Services",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "21px",
+        "lineHeight": "18.9px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "About",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "21px",
+        "lineHeight": "18.9px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Menu Close Close Home Work Services About Our Shop Instagram LinkedIn X Contact us",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Book a call",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Send",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Our model",
+        "family": "Roobert",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "14.4px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 23, 19)",
+      3553
+    ],
+    [
+      "rgb(0, 41, 33)",
+      2832
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1050
+    ],
+    [
+      "rgb(51, 51, 51)",
+      857
+    ],
+    [
+      "rgb(128, 148, 144)",
+      254
+    ],
+    [
+      "rgba(255, 255, 255, 0.5)",
+      84
+    ],
+    [
+      "rgb(66, 66, 66)",
+      34
+    ],
+    [
+      "rgba(255, 255, 255, 0.4)",
+      11
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(230, 239, 239)",
+      3240
+    ],
+    [
+      "rgb(0, 41, 33)",
+      2514
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1297
+    ],
+    [
+      "rgb(0, 23, 19)",
+      1172
+    ],
+    [
+      "rgb(192, 216, 215)",
+      1139
+    ],
+    [
+      "rgba(25, 25, 25, 0.4)",
+      1134
+    ],
+    [
+      "rgb(240, 255, 61)",
+      603
+    ],
+    [
+      "rgba(0, 0, 0, 0.6)",
+      317
+    ],
+    [
+      "rgb(242, 247, 247)",
+      303
+    ],
+    [
+      "rgba(0, 40, 32, 0.5)",
+      303
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --wp--preset--color--black": "#000000",
+    ":root --wp--preset--color--cyan-bluish-gray": "#abb8c3",
+    ":root --wp--preset--color--white": "#ffffff",
+    ":root --wp--preset--color--pale-pink": "#f78da7",
+    ":root --wp--preset--color--vivid-red": "#cf2e2e",
+    ":root --wp--preset--color--luminous-vivid-orange": "#ff6900",
+    ":root --wp--preset--color--luminous-vivid-amber": "#fcb900",
+    ":root --wp--preset--color--light-green-cyan": "#7bdcb5",
+    ":root --wp--preset--color--vivid-green-cyan": "#00d084",
+    ":root --wp--preset--color--pale-cyan-blue": "#8ed1fc",
+    ":root --wp--preset--color--vivid-cyan-blue": "#0693e3",
+    ":root --wp--preset--color--vivid-purple": "#9b51e0",
+    ":root --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+    ":root --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+    ":root --wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+    ":root --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+    ":root --wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+    ":root --wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+    ":root --wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%",
+    ":root --wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 10",
+    ":root --wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) ",
+    ":root --wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+    ":root --wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+    ":root --wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+    ":root --wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+    ":root --wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+    ":root --wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+    ":root --wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+    ":root --wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [
+    "H2: Discover our Shop",
+    "H1: Syncing fast-moving brands with fast-moving audiences.",
+    "H2: The Merchant Lab",
+    "H2: Otio Home",
+    "H2: Press Play On Tape"
+  ],
+  "navLabels": [
+    "Home",
+    "Work",
+    "Services",
+    "About",
+    "Our Shop",
+    "Instagram",
+    "LinkedIn",
+    "X"
+  ],
+  "ctaLabels": [
+    "Book a call",
+    "Send",
+    "Our model",
+    "Case Studies",
+    "Our approach",
+    "About us",
+    "hello@vendredi-society.fr",
+    "Accept",
+    "Personalize"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": true,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": true,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [
+      "1440x0",
+      "4608x2592",
+      "260x218",
+      "405x208"
+    ],
+    "videos": 12,
+    "svgs": 90,
+    "images": 161
+  },
+  "url": "https://vendredi-society.com/",
+  "finalUrl": "https://vendredi-society.com/",
+  "capturedAt": "2026-12-11T09:28:07.064Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://vendredi-society.com/wp-content/themes/vendredi-society/assets/fonts/Roobert-Regular.woff2",
+    "https://vendredi-society.com/wp-content/themes/vendredi-society/assets/fonts/Roobert-Medium.woff2",
+    "https://vendredi-society.com/wp-content/themes/vendredi-society/assets/fonts/Orbikular-ExtraLight.woff2",
+    "https://vendredi-society.com/wp-content/themes/vendredi-society/assets/fonts/Roobert-Light.woff2",
+    "https://vendredi-society.com/wp-content/themes/vendredi-society/assets/fonts/Orbikular-Light.woff2"
+  ]
+}

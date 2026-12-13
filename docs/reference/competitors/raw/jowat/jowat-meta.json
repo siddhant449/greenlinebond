@@ -1,0 +1,332 @@
+{
+  "title": "Jowat Adhesives - Jowat",
+  "description": null,
+  "generator": "TYPO3 CMS",
+  "themeColor": "#e6141e",
+  "lang": "en",
+  "htmlClass": "no-js skip-sub-menu-115 header--is-fixed",
+  "body": {
+    "background": "rgb(255, 255, 255)",
+    "color": "rgb(43, 43, 43)",
+    "family": "OpenSansLocal, \"Helvetica Neue\", Helvetica, Arial, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "OpenSansLocal",
+      13955
+    ]
+  ],
+  "loadedFontFaces": [],
+  "type": {
+    "h1": [
+      {
+        "text": "About Jowat",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "50px",
+        "lineHeight": "62.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 43, 43)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "News",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "40px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 43, 43)"
+      },
+      {
+        "text": "Jowat as Employer",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "40px",
+        "lineHeight": "50px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 43, 43)"
+      }
+    ],
+    "h3": [],
+    "paragraph": [
+      {
+        "text": "Bonding Solutions for Modern Interiors",
+        "family": "OpenSansLocal",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 43, 43)"
+      },
+      {
+        "text": "Adhesive Solutions for the Packaging Industry",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "25px",
+        "lineHeight": "37.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Reliable, Efficient and Attractive – from Packaging Material Production to Packing and Tra",
+        "family": "OpenSansLocal",
+        "weight": "400",
+        "size": "20px",
+        "lineHeight": "30px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Adhesive Solutions for the Furniture Industry",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "25px",
+        "lineHeight": "37.5px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "INDUSTRIES",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(43, 43, 43)"
+      },
+      {
+        "text": "Furniture Industry",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "32px",
+        "lineHeight": "48px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 43, 43)"
+      },
+      {
+        "text": "Edgebanding",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 43, 43)"
+      },
+      {
+        "text": "Flat Lamination",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(43, 43, 43)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Furniture Industry",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "18px",
+        "lineHeight": "27px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "TO THE NEWSROOM",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "CAREERS AT JOWAT",
+        "family": "OpenSansLocal",
+        "weight": "700",
+        "size": "14px",
+        "lineHeight": "21px",
+        "letterSpacing": "normal",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(43, 43, 43)",
+      8324
+    ],
+    [
+      "rgb(255, 255, 255)",
+      4977
+    ],
+    [
+      "rgb(153, 153, 153)",
+      345
+    ],
+    [
+      "rgb(77, 77, 77)",
+      166
+    ],
+    [
+      "rgba(255, 255, 255, 0.5)",
+      101
+    ],
+    [
+      "rgb(230, 20, 30)",
+      42
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgba(0, 0, 0, 0.4)",
+      5459
+    ],
+    [
+      "rgb(255, 255, 255)",
+      3593
+    ],
+    [
+      "rgb(230, 20, 30)",
+      2554
+    ],
+    [
+      "rgb(237, 237, 237)",
+      1888
+    ],
+    [
+      "rgb(77, 77, 77)",
+      582
+    ],
+    [
+      "rgb(245, 245, 245)",
+      327
+    ],
+    [
+      "rgb(43, 43, 43)",
+      102
+    ],
+    [
+      "rgba(43, 43, 43, 0.7)",
+      45
+    ],
+    [
+      "rgb(184, 19, 20)",
+      30
+    ],
+    [
+      "rgba(0, 0, 0, 0.6)",
+      6
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [
+    "H1: About Jowat",
+    "H2: News",
+    "H2: Jowat as Employer"
+  ],
+  "navLabels": [
+    "INDUSTRIES",
+    "Furniture Industry",
+    "Edgebanding",
+    "Flat Lamination",
+    "Profile Wrapping",
+    "3D Lamination",
+    "Postforming | Worktop Sealing",
+    "Dowelling and Frame Bonding",
+    "Mattress Manufacturing",
+    "Assembly",
+    "Packaging",
+    "Primer",
+    "ADHESIVES",
+    "COMPANY",
+    "CAREER",
+    "CONTACT"
+  ],
+  "ctaLabels": [
+    "Furniture Industry",
+    "TO THE NEWSROOM",
+    "CAREERS AT JOWAT"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 129,
+    "images": 12
+  },
+  "url": "https://www.jowat.com/en/",
+  "finalUrl": "https://www.jowat.com/en/",
+  "capturedAt": "2026-12-11T09:23:21.779Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 3791,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    723,
+    1446,
+    2168,
+    2891
+  ],
+  "fontFiles": []
+}

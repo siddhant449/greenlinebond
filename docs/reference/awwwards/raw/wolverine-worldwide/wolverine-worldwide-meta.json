@@ -1,0 +1,482 @@
+{
+  "title": "Home | Wolverine Worldwide",
+  "description": "The story of a company that was founded on the simple desire to create good products for good people, whose own footprint can be found in approximately 200 countries and territories throughout the world.",
+  "generator": null,
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "swup-enabled is-first-loaded is-ready is-scrolling-down has-scrolled has-passed-fold    has-reached-footer lenis",
+  "body": {
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "family": "ABCDiatype, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "ABCDiatype",
+      3933
+    ],
+    [
+      "ABCDiatype-Mono",
+      932
+    ]
+  ],
+  "loadedFontFaces": [
+    "ABCDiatype 400 normal",
+    "ABCDiatype 700 normal",
+    "ABCDiatype-Mono 400 700 normal"
+  ],
+  "type": {
+    "h1": [
+      {
+        "text": "Make. Every Day. Better.",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h2": [
+      {
+        "text": "A portfolio built for every step.",
+        "family": "ABCDiatype",
+        "weight": "700",
+        "size": "128px",
+        "lineHeight": "101.12px",
+        "letterSpacing": "-6.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "2025 Annual Report",
+        "family": "ABCDiatype",
+        "weight": "700",
+        "size": "57px",
+        "lineHeight": "51.3px",
+        "letterSpacing": "-2.28px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Many brands, one shared culture, limitless innovation.",
+        "family": "ABCDiatype",
+        "weight": "700",
+        "size": "33px",
+        "lineHeight": "33px",
+        "letterSpacing": "-0.99px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Market Snapshot",
+        "family": "ABCDiatype",
+        "weight": "700",
+        "size": "33px",
+        "lineHeight": "33px",
+        "letterSpacing": "-0.99px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Latest News",
+        "family": "ABCDiatype",
+        "weight": "700",
+        "size": "33px",
+        "lineHeight": "33px",
+        "letterSpacing": "-0.99px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Creating Your Future With Us",
+        "family": "ABCDiatype",
+        "weight": "700",
+        "size": "128px",
+        "lineHeight": "101.12px",
+        "letterSpacing": "-6.4px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "h3": [
+      {
+        "text": "Wolverine World Wide, Inc. (WWW)",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Wolverine Worldwide ranked #26 within the Textiles, Clothing, and Luxury Goods category. T",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "19px",
+        "lineHeight": "22.8px",
+        "letterSpacing": "-0.38px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "The sold-out race gathered 12,000 runners and raised over £110,000 for charitable causes.",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "19px",
+        "lineHeight": "22.8px",
+        "letterSpacing": "-0.38px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "This is the second-consecutive year the Company has received this distinction.",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "19px",
+        "lineHeight": "22.8px",
+        "letterSpacing": "-0.38px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "We design trend-right products, build iconic brands, and shape experiences that inspire pe",
+        "family": "ABCDiatype",
+        "weight": "700",
+        "size": "33px",
+        "lineHeight": "33px",
+        "letterSpacing": "-0.99px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Our 2025 Annual Report provides a comprehensive overview of our company’s performance, str",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Our culture fuels curiosity, creativity, and collaboration. Across our global campuses, te",
+        "family": "ABCDiatype",
+        "weight": "700",
+        "size": "33px",
+        "lineHeight": "33px",
+        "letterSpacing": "-0.99px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "No matter the role, the door is open to you at Wolverine Worldwide to create positive chan",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "19px",
+        "lineHeight": "22.8px",
+        "letterSpacing": "-0.38px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "nav": [
+      {
+        "text": "Home",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "About",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Brands",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "Careers",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "button": [
+      {
+        "text": "Responsibility",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "15px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.3px",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "→ Learn More About Us →",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      },
+      {
+        "text": "→ Explore Our Brands →",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      },
+      {
+        "text": "Explore Career Opportunities",
+        "family": "ABCDiatype",
+        "weight": "400",
+        "size": "16px",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "transform": "none",
+        "style": "normal",
+        "color": "rgb(1, 1, 1)"
+      }
+    ]
+  },
+  "textColors": [
+    [
+      "rgb(0, 0, 0)",
+      2738
+    ],
+    [
+      "rgb(255, 255, 255)",
+      1231
+    ],
+    [
+      "rgb(117, 117, 117)",
+      734
+    ],
+    [
+      "rgb(1, 1, 1)",
+      100
+    ],
+    [
+      "rgb(204, 204, 204)",
+      57
+    ],
+    [
+      "rgb(157, 157, 157)",
+      5
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(1, 1, 1)",
+      4140
+    ],
+    [
+      "color(srgb 0 0 0 / 0.5)",
+      1136
+    ],
+    [
+      "oklab(0.0672042 0.00000306219 0.00000134483 / 0.2)",
+      1037
+    ],
+    [
+      "rgb(255, 255, 255)",
+      322
+    ],
+    [
+      "oklab(0.0672042 0.00000306219 0.00000134483 / 0.1)",
+      84
+    ],
+    [
+      "rgba(255, 255, 255, 0.1)",
+      51
+    ],
+    [
+      "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+      51
+    ],
+    [
+      "rgba(0, 0, 0, 0.1)",
+      34
+    ],
+    [
+      "rgba(0, 0, 0, 0.8)",
+      18
+    ],
+    [
+      "oklab(0 0 0 / 0.1)",
+      6
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --cc-bg": "#fff",
+    ":root --cc-primary-color": "#2c2f31",
+    ":root --cc-secondary-color": "#5e6266",
+    ":root --cc-btn-primary-bg": "#30363c",
+    ":root --cc-btn-primary-color": "#fff",
+    ":root --cc-btn-primary-hover-bg": "#000",
+    ":root --cc-btn-primary-hover-color": "#fff",
+    ":root --cc-btn-secondary-bg": "#eaeff2",
+    ":root --cc-btn-secondary-hover-bg": "#d4dae0",
+    ":root --cc-btn-secondary-hover-color": "#000",
+    ":root --cc-btn-secondary-hover-border-color": "#d4dae0",
+    ":root --cc-separator-border-color": "#f0f4f7",
+    ":root --cc-toggle-off-bg": "#667481",
+    ":root --cc-toggle-on-knob-bg": "#fff",
+    ":root --cc-toggle-readonly-bg": "#d5dee2",
+    ":root --cc-toggle-readonly-knob-bg": "#fff",
+    ":root --cc-cookie-category-block-bg": "#f0f4f7",
+    ":root --cc-cookie-category-block-border": "#f0f4f7",
+    ":root --cc-cookie-category-block-hover-bg": "#e9eff4",
+    ":root --cc-cookie-category-block-hover-border": "#e9eff4",
+    ":root --cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+    ":root --cc-overlay-bg": "rgba(0,0,0,.65)",
+    ":root --cc-footer-border-color": "#e4eaed"
+  },
+  "headings": [
+    "H1: Make. Every Day. Better.",
+    "H2: A portfolio built for every step.",
+    "H2: 2025 Annual Report",
+    "H2: Many brands, one shared culture, limitless innovation.",
+    "H2: Market Snapshot",
+    "H2: Latest News",
+    "H2: Creating Your Future With Us"
+  ],
+  "navLabels": [
+    "Home",
+    "About",
+    "Brands",
+    "Careers",
+    "Investors",
+    "Responsibility",
+    "Contact",
+    "@wolverineworldwide",
+    "@lifeatwww",
+    "wolverineworldwide",
+    "Merrell",
+    "Saucony",
+    "Wolverine",
+    "Sweaty Betty",
+    "CAT Footwear",
+    "Chaco"
+  ],
+  "ctaLabels": [
+    "Responsibility",
+    "→ Learn More About Us →",
+    "→ Explore Our Brands →",
+    "Explore Career Opportunities",
+    "Investor Relations",
+    "View All",
+    "Prev.",
+    "Next",
+    "Work at Wolverine",
+    "MANAGE COOKIES"
+  ],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": false,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": false,
+    "swup": true,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 1,
+    "svgs": 42,
+    "images": 82
+  },
+  "url": "https://www.wolverineworldwide.com/",
+  "finalUrl": "https://wolverineworldwide.com/",
+  "capturedAt": "2026-12-11T10:11:02.241Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 7954,
+  "nativeScroll": true,
+  "framePositions": [
+    0,
+    784,
+    1568,
+    2351,
+    3135,
+    3919,
+    4703,
+    5486,
+    6270,
+    7054
+  ],
+  "fontFiles": [
+    "https://wolverineworldwide.com/fonts/ABCDiatype-Bold.woff2",
+    "https://wolverineworldwide.com/fonts/ABCDiatype-Medium.woff2",
+    "https://wolverineworldwide.com/fonts/ABCDiatype-Mono.woff2"
+  ]
+}

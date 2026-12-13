@@ -1,0 +1,215 @@
+{
+  "title": "House of Corto — Furniture by Jessica Mille",
+  "description": "Discover House of Corto by Jessica Mille — timeless, sculptural furniture pieces blending craftsmanship, emotion, and modern design.",
+  "generator": "Webflow",
+  "themeColor": null,
+  "lang": "en",
+  "htmlClass": "w-mod-js wf-canadatypegibson-n9-active lenis wf-canadatypegibson-n7-active wf-canadatypegibson-n5-active wf-canadatypegibson-n4-active wf-canadatypegibson-n6-active wf-canadatypegibson-n3-active wf-ca",
+  "body": {
+    "background": "rgb(242, 239, 231)",
+    "color": "rgb(43, 62, 13)",
+    "family": "canada-type-gibson, sans-serif"
+  },
+  "fontsByCharacters": [
+    [
+      "canada-type-gibson",
+      2322
+    ]
+  ],
+  "loadedFontFaces": [
+    "canada-type-gibson 700 normal",
+    "canada-type-gibson 400 normal",
+    "canada-type-gibson 600 normal",
+    "canada-type-gibson 300 normal",
+    "canada-type-gibson 500 normal",
+    "canada-type-gibson 900 normal",
+    "canora-frente 400 normal"
+  ],
+  "type": {
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "paragraph": [],
+    "nav": [
+      {
+        "text": "COLLECTION",
+        "family": "canada-type-gibson",
+        "weight": "900",
+        "size": "10.8px",
+        "lineHeight": "10.8px",
+        "letterSpacing": "0.72px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(199, 177, 218)"
+      },
+      {
+        "text": "LA MAISON",
+        "family": "canada-type-gibson",
+        "weight": "900",
+        "size": "10.8px",
+        "lineHeight": "10.8px",
+        "letterSpacing": "0.72px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(199, 177, 218)"
+      },
+      {
+        "text": "CONTACT",
+        "family": "canada-type-gibson",
+        "weight": "900",
+        "size": "10.8px",
+        "lineHeight": "10.8px",
+        "letterSpacing": "0.72px",
+        "transform": "uppercase",
+        "style": "normal",
+        "color": "rgb(199, 177, 218)"
+      }
+    ],
+    "button": []
+  },
+  "textColors": [
+    [
+      "rgb(43, 62, 13)",
+      1395
+    ],
+    [
+      "rgb(99, 105, 43)",
+      478
+    ],
+    [
+      "rgb(242, 239, 231)",
+      275
+    ],
+    [
+      "rgb(199, 177, 218)",
+      87
+    ],
+    [
+      "rgb(0, 0, 0)",
+      52
+    ],
+    [
+      "rgb(82, 20, 20)",
+      18
+    ],
+    [
+      "rgb(255, 255, 255)",
+      17
+    ]
+  ],
+  "backgroundsByArea": [
+    [
+      "rgb(43, 62, 13)",
+      271
+    ],
+    [
+      "rgb(62, 79, 23)",
+      216
+    ],
+    [
+      "rgb(99, 105, 43)",
+      216
+    ],
+    [
+      "rgb(29, 42, 9)",
+      108
+    ],
+    [
+      "rgb(255, 255, 255)",
+      3
+    ]
+  ],
+  "cssColorVariables": {
+    ":root --white-bg": "#f2efe7",
+    ":root --green-main": "#2b3e0d",
+    ":root --purple": "#c7b1da",
+    ":root --beige": "#d8cfb6",
+    ":root --transparent": "#fff0",
+    ":root --lightlight-green": "#63692b",
+    ":root --red": "#521414",
+    ":root --light-green": "#3e4f17",
+    ":root --dark-green": "#1d2a09",
+    ":root --yellow": "#b98531",
+    ":root --swiper-theme-color": "#007aff"
+  },
+  "headings": [],
+  "navLabels": [
+    "COLLECTION",
+    "LA MAISON",
+    "CONTACT"
+  ],
+  "ctaLabels": [],
+  "tech": {
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "svelte": false,
+    "webflow": true,
+    "framerSite": false,
+    "wordpress": false,
+    "shopify": false,
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotiveScroll": false,
+    "three": false,
+    "pixi": false,
+    "motionHint": false,
+    "barba": true,
+    "swup": false,
+    "swiper": false,
+    "lottie": false,
+    "rive": false,
+    "spline": false,
+    "unicornStudio": false,
+    "canvases": [],
+    "videos": 0,
+    "svgs": 7,
+    "images": 416
+  },
+  "url": "https://www.houseofcorto.com/",
+  "finalUrl": "https://www.houseofcorto.com/",
+  "capturedAt": "2026-12-11T09:47:17.074Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "colorScheme": "light",
+  "pageHeight": 900,
+  "nativeScroll": false,
+  "framePositions": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fontFiles": [
+    "https://use.typekit.net/af/cfaa87/0000000000000000775a92b3/31/l",
+    "https://use.typekit.net/af/46250a/0000000000000000775a92b2/31/l",
+    "https://use.typekit.net/af/4475f4/0000000000000000775a92bd/31/l",
+    "https://use.typekit.net/af/b00ba4/00000000000000007759afd3/31/l",
+    "https://use.typekit.net/af/ce8cbe/0000000000000000775a92b0/31/l",
+    "https://use.typekit.net/af/5144b8/0000000000000000775a92af/31/l",
+    "https://use.typekit.net/af/cfea43/0000000000000000775a492f/31/l"
+  ]
+}
