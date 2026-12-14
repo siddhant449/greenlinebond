@@ -72,6 +72,9 @@
   justify-content: space-between;
   gap: 16px;
   padding: 8px 8px 16px;
+  /* Faded out as the next card comes over it (step-deck.tsx writes --head), so a covered card's band
+   * is the card's own ground, never a verb cut by the next card's edge. */
+  opacity: var(--head, 1);
 }
 @media (min-width: 768px) {
   .head {

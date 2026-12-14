@@ -2,7 +2,7 @@
 
 import { useLenis } from "lenis/react";
 import { motion, useMotionValue, useMotionValueEvent, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
-import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { Chip } from "@/components/ui/chip";
 import { TextLink } from "@/components/ui/text-link";
 import { products, type ProductSlug } from "@/data/products";
@@ -48,13 +48,23 @@ const PARALLAX = 24;
  * - The giant code mask-rises (0.7 s ease.arrive): the new one from below when scrolling down, the old
  *   one out of the top; the other way when scrolling up. Within its step it drifts ±24 px with the
  *   scroll (scrubSpring).
- * - The card holds still; its content slides in the scroll direction (32 px, 0.45 s ease.settle), the
- *   old fading out first (0.2 s), the new in after an item step (0.3 s). All four contents share one
- *   grid cell, so the card never changes height.
+ * - The card stays in place; the old content fades out where it is (0.2 s ease.exit, so it is never
+ *   seen cut by the card's edge), and the new slides in from the scroll direction (32 px, 0.45 s
+ *   ease.settle) and fades in after an item step (0.3 s). The card's height eases to the new
+ *   content's (0.45 s ease.settle; range.module.css .cardBody), so no product leaves an empty band
+ *   between its description and its figures.
  * ARIA tabs pattern (arrow keys, Home, End). Reduced motion: 0.2 s fades only, no drift.
  */
 export function RangeShowcase({ intro }: { intro?: ReactNode }) {
-  const [active, setActive] = useState(0);
+  // The active product and the way the reader went to reach it (1 down the range, -1 back up): the new
+  // card content slides in from that side.
+  const [{ active, dir }, setStep] = useState({ active: 0, dir: 1 });
+  const setActive = useCallback(
+    (i: number) => setStep((s) => (s.active === i ? s : { active: i, dir: i > s.active ? 1 : -1 })),
+    [],
+  );
+  const cardBody = useRef<HTMLDivElement>(null);
+  const contents = useRef<(HTMLDivElement | null)[]>([]);
   const reduce = usePrefersReducedMotion();
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const list = useRef<HTMLDivElement>(null);
@@ -91,8 +101,8 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
     const i = Math.min(n - 1, Math.floor(m.p * n));
     list.current?.style.setProperty("--tp", String(Math.min(1, m.p * n - i)));
     pos.set(m.p * n);
-    setActive((a) => (a === i ? a : i));
-  }, [measure, n, pos]);
+    setActive(i);
+  }, [measure, n, pos, setActive]);
   useMotionValueEvent(scrollY, "change", follow);
   useEffect(() => {
     // Read the pin once after mount (a reload mid-section); the state update is the scroll position's.
@@ -103,6 +113,21 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
       window.removeEventListener("resize", follow);
     };
   }, [follow]);
+
+  // The card is as tall as the active product's content: only that one is in flow (the others lie
+  // over it, out of flow), and the body's height is set to it, so the change eases (CSS transition).
+  useLayoutEffect(() => {
+    const el = contents.current[active];
+    const body = cardBody.current;
+    if (!el || !body) return;
+    const fit = () => {
+      body.style.height = `${el.offsetHeight}px`;
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [active]);
 
   const select = (i: number) => {
     setActive(i);
@@ -272,24 +297,32 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
             "float-card mx-auto mt-6 w-full max-w-[420px] md:absolute md:top-1/2 md:right-0 md:mt-0 md:w-[48%] md:-translate-y-1/2 lg:w-[min(340px,40%)] xl:top-auto xl:bottom-[6%] xl:translate-y-0",
           )}
         >
-          <div className={cn(styles.cardBody, "grid")}>
+          <div ref={cardBody} className={cn(styles.cardBody, "relative")}>
             {products.map((q, i) => {
               const on = i === active;
-              const away = i < active ? -moves.close.distance : moves.close.distance;
               return (
                 <motion.div
                   key={q.slug}
+                  ref={(el) => {
+                    contents.current[i] = el;
+                  }}
                   inert={!on}
                   aria-hidden={on ? undefined : true}
-                  className="col-start-1 row-start-1 flex flex-col"
+                  className={cn("flex flex-col", on ? "relative" : "absolute inset-x-0 top-0")}
                   initial={false}
-                  animate={reduce ? { opacity: on ? 1 : 0, y: 0 } : { opacity: on ? 1 : 0, y: on ? 0 : away }}
+                  animate={
+                    reduce
+                      ? { opacity: on ? 1 : 0, y: 0 }
+                      : on
+                        ? { opacity: 1, y: [dir * moves.close.distance, 0] }
+                        : { opacity: 0, y: 0 }
+                  }
                   transition={
                     reduce
                       ? reducedFade
                       : on
                         ? { y: tr("m", "settle"), opacity: tr("s", "ui", stagger.item) }
-                        : { y: tr("m", "settle"), opacity: { duration: duration.xs, ease: ease.exit } }
+                        : { y: { duration: duration.xs, ease: ease.exit }, opacity: { duration: duration.xs, ease: ease.exit } }
                   }
                 >
                   <p className="type-label text-ink-2">
@@ -297,7 +330,7 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
                   </p>
                   <h3 className="mt-2 font-display text-[26px] leading-[1.1] font-light tracking-[-0.01em] text-ink">{q.name}</h3>
                   <p className={cn(styles.reason, "type-small mt-3 text-ink-2")}>{q.reason}</p>
-                  {/* The particulars sit on the card's foot, so they and the links stand still from product to product. */}
+                  {/* The particulars follow the description: the card is as tall as the active product's content. */}
                   <div className="mt-auto pt-5">
                     <dl className={cn(styles.figures, "grid grid-cols-2 gap-3")}>
                       <div className="float-card-row px-3 py-2.5">

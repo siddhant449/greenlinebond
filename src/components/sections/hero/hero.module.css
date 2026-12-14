@@ -679,6 +679,67 @@
   }
 }
 
+/* Landscape screens: the copy and the proofs row stand in one column, the copy from the top and the
+ * proofs on the foot, with at least 32 px between them. They look as they did when absolutely placed,
+ * but the proofs can never print over the CTAs: on a screen too short for both they are pushed below
+ * the frame instead (and the rule under this one keeps that from happening at laptop sizes). */
+@media (min-width: 768px) and (min-aspect-ratio: 1001/1000) {
+  .sticky {
+    display: flex;
+    flex-direction: column;
+  }
+  .copy {
+    position: relative;
+    flex: none;
+    padding-bottom: 32px;
+  }
+  .proofsBox {
+    position: relative;
+    bottom: auto;
+    flex: none;
+    margin-top: auto;
+    padding-bottom: clamp(24px, 4.5svh, 48px);
+  }
+}
+
+/* Laptop heights (1366x657, 1280x720, 1536x730): the title is sized by the screen's height as well as
+ * its width, the gaps tighten, the sentence takes five columns (four lines, not five) and the proofs
+ * row is slimmer, so title, sentence, CTAs and proofs all hold one screen without touching. */
+@media (min-width: 768px) and (min-aspect-ratio: 1001/1000) and (max-height: 760px) {
+  .copy {
+    padding-top: calc(var(--header-h) + 20px);
+    padding-bottom: 24px;
+  }
+  .title {
+    margin-top: 12px;
+    font-size: min(var(--text-display), 13svh);
+  }
+  .lede {
+    margin-top: 16px;
+  }
+  .ctaRow {
+    margin-top: 20px;
+  }
+  .proofsBox {
+    padding-bottom: 24px;
+  }
+  .proof {
+    padding-top: 12px;
+  }
+  .figure {
+    font-size: 1.75rem;
+  }
+  .proofLabel {
+    margin-top: 8px;
+  }
+}
+
+@media (min-width: 1100px) and (min-aspect-ratio: 1001/1000) and (max-height: 760px) {
+  .lede {
+    grid-column: 1 / span 5;
+  }
+}
+
 /* ---- compact: phones and upright tablets (docs/design/mobile.md 1, after Lightweight) ------------------
  * The same query as the `compact:` variant. The pinned frame is one screen: lock-up and title at the
  * top, clear of the header; the stage fills the rest from under the CTA row (about the lower 60 %). Once the scrub
@@ -759,14 +820,15 @@
     margin-top: 0;
   }
 
-  /* The stage's edges feather into the ground: the copy above it, the sentence after the pin. */
+  /* The stage's edges feather into the ground: the copy above it, and from under the boards (which
+     end above about two thirds of the stage) the foot, where the sentence rises in as the pin ends. */
   .scrim {
     display: block;
     background: linear-gradient(
       to bottom,
       var(--stage) 0%,
       color-mix(in oklab, var(--stage) 0%, transparent) 14%,
-      color-mix(in oklab, var(--stage) 0%, transparent) 86%,
+      color-mix(in oklab, var(--stage) 0%, transparent) 70%,
       var(--stage) 100%
     );
   }
@@ -777,6 +839,16 @@
 
   .after {
     padding-block: 40px 64px;
+  }
+
+  /* With the pin, the sentence rises into the stage's empty foot over the last part of the scrub, so
+     when the pin releases it follows the boards about 90 px below them, not after a band of empty
+     ground. The pull grows with the screen's height, as the stage under the boards does (measured at
+     360 x 740 to 430 x 932; tablets below). Over the stage, so it sits above the sticky frame. */
+  .track[data-scrub] ~ .after {
+    position: relative;
+    z-index: 1;
+    margin-top: calc(-1 * clamp(0px, 74svh - 440px, 280px));
   }
 
   .rows {
@@ -800,6 +872,10 @@
 
   .after {
     padding-block: 56px 96px;
+  }
+
+  .track[data-scrub] ~ .after {
+    margin-top: calc(-1 * clamp(0px, 53svh - 400px, 280px));
   }
 
   .ledeAfter {

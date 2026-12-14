@@ -1,24 +1,73 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import { contact, sectionIds } from "@/data/site";
-import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 import { useInViewById, usePastHero, useScrollIntent } from "./use-past-hero";
 
 /**
  * Phones only (< 768 px), after the hero: Call and WhatsApp as a pair of floating pills, inset from
- * the screen edges and the safe area (direction 2.5; Floema keeps one small floating button). It
- * stays out of the way while the reader scrolls down and returns when they scroll up or rest
- * (translate, 0.45 s ease.settle in, ease.exit out; globals.css .bottom-bar), and it hides while the
- * closing section and footer are in view. Reduced motion: no direction hiding, a 0.2 s fade.
+ * the screen edges and the safe area (direction 2.5; Floema keeps one small floating button).
+ *
+ * They never cover what is being read: hidden while the reader scrolls down (and while the page
+ * rests after that), they come back only when the reader scrolls up, as the header does
+ * (translate, 0.45 s ease.settle in, ease.exit out; globals.css .bottom-bar; reduced motion: a
+ * 0.2 s fade). They stay hidden over the closing section and the footer, which carry their own Call
+ * and WhatsApp links. Behind them a short fade of the ground they float over (--bar-ground, read
+ * from the chapter under the bar) with a light blur, so they never sit directly on text; each pill
+ * has a hairline ring and a soft shadow, and WhatsApp takes the chapter's own primary colour, so
+ * both hold on green and night grounds alike.
  */
+/** The tokens read from the chapter under the bar, written as --bar-<token> (globals.css .bottom-bar). */
+const TOKENS = ["ground", "cta", "cta-ink", "ink"] as const;
+
 export function BottomBar() {
+  const ref = useRef<HTMLDivElement>(null);
   const past = usePastHero(0);
   const overFooter = useInViewById(sectionIds.contact);
-  const { dir, idle } = useScrollIntent();
-  const reduce = usePrefersReducedMotion();
-  const shown = past && !overFooter && (reduce || idle || dir !== "down");
+  const { dir } = useScrollIntent();
+  const shown = past && !overFooter && dir === "up";
+
+  // The chapter (or page) under the pills: its --ground for the fade behind them, its --cta and
+  // --cta-ink for the WhatsApp pill (its own primary colour, so the pill never melts into a green
+  // canvas) and its --ink for the hairline ring. Read on scroll (rAF-batched), written on change.
+  useEffect(() => {
+    const bar = ref.current;
+    if (!bar) return;
+    let raf = 0;
+    let last = "";
+    const phone = window.matchMedia("(max-width: 767px)");
+    const read = () => {
+      raf = 0;
+      if (!phone.matches) return;
+      const y = window.innerHeight - 36;
+      const hit = document
+        .elementsFromPoint(window.innerWidth / 2, y)
+        .find((el) => !bar.contains(el) && el !== document.documentElement);
+      const scope = hit?.closest<HTMLElement>("[data-chapter], [data-ground]") ?? document.documentElement;
+      const cs = getComputedStyle(scope);
+      const values = TOKENS.map((t) => cs.getPropertyValue(`--${t}`).trim());
+      const key = values.join("|");
+      if (values[0] && key !== last) {
+        last = key;
+        TOKENS.forEach((t, i) => bar.style.setProperty(`--bar-${t}`, values[i]));
+      }
+    };
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(read);
+    };
+    read();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
+  }, []);
+
   return (
     <div
+      ref={ref}
       id="bottom-bar"
       aria-hidden={!shown || undefined}
       inert={!shown || undefined}

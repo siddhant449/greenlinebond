@@ -52,7 +52,11 @@ export function Closing() {
             index="12"
             name="For dealers and distributors"
             context={
-              <a href={contact.phoneHref} className="transition-colors duration-300 ease-ui hover:text-ink">
+              // The line is 16 px tall: an invisible hit area takes the link to 48 px for a finger.
+              <a
+                href={contact.phoneHref}
+                className="relative transition-colors duration-300 ease-ui after:absolute after:-inset-x-2 after:-inset-y-4 after:content-[''] hover:text-ink"
+              >
                 {contact.phoneDisplay}
               </a>
             }

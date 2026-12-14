@@ -1833,7 +1833,8 @@ select {
 .site-header[data-hidden]:not(:focus-within) {
   translate: 0 calc(-100% - 2px);
 }
-/* Call and WhatsApp as two floating pills, inset 12 px from the edges and above the safe area. */
+/* Call and WhatsApp as two floating pills, inset 12 px from the edges and above the safe area.
+ * --bar-ground, --bar-cta, --bar-cta-ink, --bar-ink: the chapter under the bar (bottom-bar.tsx). */
 .bottom-bar {
   position: fixed;
   inset-inline: 0;
@@ -1846,8 +1847,26 @@ select {
   pointer-events: none;
   transition: translate var(--dur-m) var(--ease-settle);
 }
+/* A short fade of the ground behind the pills (lightly blurred), solid under them and gone 40 px
+ * above them, inside the canvas inset: the pills never sit directly on a line of text. */
+.bottom-bar::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset-inline: var(--canvas-inset, 8px);
+  bottom: 0;
+  height: calc(100% + 40px);
+  background-color: color-mix(in oklab, var(--bar-ground, var(--ground)) 94%, transparent);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  -webkit-mask-image: linear-gradient(to top, #000 calc(36px + env(safe-area-inset-bottom)), transparent);
+  mask-image: linear-gradient(to top, #000 calc(36px + env(safe-area-inset-bottom)), transparent);
+  pointer-events: none;
+  transition: background-color var(--dur-s) var(--ease-ui);
+}
+/* Hidden: down by its own height plus the fade above it. */
 .bottom-bar[data-hidden] {
-  translate: 0 calc(100% + 4px);
+  translate: 0 calc(100% + 48px);
   transition-timing-function: var(--ease-exit);
 }
 .bar-pill {
@@ -1866,30 +1885,32 @@ select {
   line-height: 1;
   white-space: nowrap;
   -webkit-tap-highlight-color: transparent;
+  /* A hairline ring in the ground's own ink (dark on paper, light on green and night), then a soft
+   * shadow: the pill keeps its edge on any chapter. */
   box-shadow:
-    0 1px 2px color-mix(in oklab, var(--neutral-975) 8%, transparent),
-    0 12px 28px -12px color-mix(in oklab, var(--neutral-975) 34%, transparent);
-  transition: background-color var(--dur-s) var(--ease-ui);
+    0 0 0 1px color-mix(in oklab, var(--bar-ink, var(--ink)) 18%, transparent),
+    0 1px 2px color-mix(in oklab, var(--neutral-975) 10%, transparent),
+    0 12px 28px -12px color-mix(in oklab, var(--neutral-975) 40%, transparent);
+  transition:
+    background-color var(--dur-s) var(--ease-ui),
+    color var(--dur-s) var(--ease-ui);
 }
 .bar-pill-call {
-  background-color: color-mix(in oklab, var(--card-bg) 90%, transparent);
+  background-color: color-mix(in oklab, var(--card-bg) 92%, transparent);
   color: var(--card-ink);
-  box-shadow:
-    inset 0 0 0 1px var(--card-line),
-    0 1px 2px color-mix(in oklab, var(--neutral-975) 8%, transparent),
-    0 12px 28px -12px color-mix(in oklab, var(--neutral-975) 34%, transparent);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
 }
 .bar-pill-call:active {
   background-color: var(--card-fill);
 }
+/* The chapter's own primary colour (paper on the green canvas, moss on night), as its buttons are. */
 .bar-pill-wa {
-  background-color: var(--cta);
-  color: var(--cta-ink);
+  background-color: var(--bar-cta, var(--cta));
+  color: var(--bar-cta-ink, var(--cta-ink));
 }
 .bar-pill-wa:active {
-  background-color: var(--cta-hover);
+  background-color: color-mix(in oklab, var(--bar-cta, var(--cta)) 88%, var(--bar-cta-ink, var(--cta-ink)));
 }
 @media (prefers-reduced-motion: reduce) {
   .site-header {

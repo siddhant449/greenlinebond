@@ -370,7 +370,7 @@ function FilmBadge({ length }: { length: string }) {
       <defs>
         <path id="film-badge-ring" d="M80,80 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0" />
       </defs>
-      <text className="fill-current font-mono text-[11px] font-medium uppercase">
+      <text className="fill-current font-mono text-[12px] font-medium uppercase compact:text-[13px]">
         <textPath href="#film-badge-ring" startOffset="0" textLength={412} lengthAdjust="spacing">
           {text}
         </textPath>

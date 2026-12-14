@@ -18,17 +18,24 @@ import styles from "./how-to-use.module.css";
  * is left of a covered card is a clean 12 px band of the card itself, not a sliver of photograph.
  *
  * As the next card slides over, the covered card dims (a dark overlay, its opacity scrubbed with the
- * scroll: colour only, nothing moves or scales). The cards are plain CSS sticky; the dim is written
- * as --dim on each card from one scroll listener (scrubSpring). Reduced motion: plain sticky, no dim.
+ * scroll: colour only, nothing moves or scales), and its number and verb fade out before the next
+ * card's edge reaches them (--head, from the live scroll, not the spring, so it is never late), so
+ * the band left of a covered card is only the card's dark ground, never a verb cut mid-letter.
+ * The cards are plain CSS sticky; --dim and --head are written on each card from one scroll
+ * listener. Reduced motion: plain sticky, no dim; the verb still fades (opacity only, nothing moves).
  */
+/** How far above the verb's foot the covering card's edge is when the verb has faded out, and over how many px it fades. */
+const HEAD_CLEAR = 8;
+const HEAD_FADE = 56;
 export function StepDeck({ steps }: { steps: readonly PanelStep[] }) {
   const list = useRef<HTMLOListElement>(null);
   const compact = useCompact();
   const reduce = usePrefersReducedMotion();
   const on = compact && !reduce;
-  // The deck's geometry, measured on mount and resize: the card height and pitch, and each card's
-  // sticky top. (Where the list starts is read live: sections above can change height after mount.)
-  const geo = useRef({ h: 1, pitch: 1, stick: [] as number[] });
+  // The deck's geometry, measured on mount and resize: the card height and pitch, each card's sticky
+  // top, and the foot of the number-and-verb row within a card. (Where the list starts is read live:
+  // sections above can change height after mount.)
+  const geo = useRef({ h: 1, pitch: 1, stick: [] as number[], head: 0 });
 
   const { scrollY } = useScroll();
   const y = useSpring(scrollY, scrubSpring);
@@ -54,24 +61,49 @@ export function StepDeck({ steps }: { steps: readonly PanelStep[] }) {
     }
   };
 
+  /**
+   * The covered card's number and verb: opaque until the next card's top edge (where it is on screen
+   * now: in flow, or stuck at its own sticky top) comes within HEAD_FADE px of the verb's foot, gone
+   * by the time it is HEAD_CLEAR px from it. From the live layout, so it is in step with the cover.
+   */
+  const fadeHeads = () => {
+    const ol = list.current;
+    if (!ol) return;
+    const cards = Array.from(ol.children) as HTMLElement[];
+    const { head } = geo.current;
+    // Every read before any write, so the loop never forces a style pass per card.
+    const tops = cards.map((c) => c.getBoundingClientRect().top);
+    for (let i = 0; i < cards.length - 1; i++) {
+      const k = Math.min(1, Math.max(0, (tops[i + 1] - tops[i] - head - HEAD_CLEAR) / HEAD_FADE));
+      cards[i].style.setProperty("--head", k.toFixed(3));
+    }
+  };
+
   useEffect(() => {
     const ol = list.current;
     if (!ol) return;
     const cards = Array.from(ol.children) as HTMLElement[];
-    if (!on) {
-      for (const c of cards) c.style.removeProperty("--dim");
+    if (!compact) {
+      for (const c of cards) {
+        c.style.removeProperty("--dim");
+        c.style.removeProperty("--head");
+      }
       return;
     }
+    if (!on) for (const c of cards) c.style.removeProperty("--dim");
     const measure = () => {
       const first = cards[0];
       if (!first) return;
       const gap = parseFloat(getComputedStyle(ol).rowGap) || 0;
+      const row = first.firstElementChild as HTMLElement | null;
       geo.current = {
         h: first.offsetHeight,
         pitch: first.offsetHeight + gap,
         stick: cards.map((c) => parseFloat(getComputedStyle(c).top) || 0),
+        head: row ? row.offsetTop + row.offsetHeight : 0,
       };
-      paint(y.get());
+      if (on) paint(y.get());
+      fadeHeads();
     };
     measure();
     const ro = new ResizeObserver(measure);
@@ -81,12 +113,15 @@ export function StepDeck({ steps }: { steps: readonly PanelStep[] }) {
       ro.disconnect();
       window.removeEventListener("resize", measure);
     };
-    // paint reads refs only; y is stable.
+    // paint and fadeHeads read refs only; y is stable.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [on]);
+  }, [on, compact]);
 
   useMotionValueEvent(y, "change", (v) => {
     if (on) paint(v);
+  });
+  useMotionValueEvent(scrollY, "change", () => {
+    if (compact) fadeHeads();
   });
 
   const count = String(steps.length).padStart(2, "0");

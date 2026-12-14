@@ -141,6 +141,13 @@
 .cardBody {
   overflow: clip;
   overflow-clip-margin: clamp(16px, 1.2vw, 22px);
+  /* The height of the active product's content (range-showcase.tsx), eased between products. */
+  transition: height var(--dur-m, 0.45s) var(--ease-settle, ease);
+}
+@media (prefers-reduced-motion: reduce) {
+  .cardBody {
+    transition: none;
+  }
 }
 
 /* ------------------------------------------------------------------ */
