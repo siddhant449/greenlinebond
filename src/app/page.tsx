@@ -1,5 +1,6 @@
 import { BottomBar } from "@/components/site/bottom-bar";
 import { Header } from "@/components/site/header";
+import { ImageWarmup } from "@/components/site/image-warmup";
 import { Benefits } from "@/components/sections/benefits";
 import { Closing } from "@/components/sections/closing";
 import { Film } from "@/components/sections/film";
@@ -45,6 +46,7 @@ export default function Home() {
         <Closing />
       </main>
       <BottomBar />
+      <ImageWarmup />
     </>
   );
 }

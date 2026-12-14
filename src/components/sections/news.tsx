@@ -19,7 +19,7 @@ const pictures: Record<string, NewsRow["image"]> = {
   "/media/news/five-things.jpg": { stock: "lumber-shelves", focus: "50% 50%" },
   "/media/news/waterproof.jpg": { stock: "veneer-curve", focus: "50% 60%" },
   "/media/news/six-questions.jpg": { stock: "type-blocks", focus: "50% 50%" },
-  "/media/news/launch.jpg": { src: "/media/news/launch.jpg" },
+  "/media/news/launch.jpg": { src: "/media/news/launch.jpg", webp: "/media/news/launch" },
 };
 
 /**
