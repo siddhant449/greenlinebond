@@ -1,0 +1,94 @@
+/*
+ * How to use, compact (docs/design/mobile.md 9; Floema's stacked category panels): the five steps as
+ * cards that stick and stack. Each card sticks just under the fixed header, 12 px further down than
+ * the card before, so the deck shows its edges as the next card slides over it. Pure position: sticky
+ * (no pin script, nothing scales). Only rendered in the compact layout (how-to-use.tsx).
+ */
+.deck {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+/* A short hold once the fifth card arrives: the finished deck stays a moment before it leaves. A flex
+ * item, so it lengthens the list (the sticky cards' containing block) instead of collapsing away. */
+.deck::after {
+  content: "";
+  height: 8svh;
+  margin-top: -20px;
+}
+
+.card {
+  position: sticky;
+  /* The header is 56 px once past the hero (--header-h-compact); 12 px of air, then 12 px a card. */
+  top: calc(var(--header-h-compact) + 12px + var(--i, 0) * 12px);
+  height: 58svh;
+  min-height: 320px;
+  overflow: clip;
+  border-radius: var(--radius-media);
+  background: var(--surface);
+  color: var(--neutral-25);
+  /* The edge of the card above reads as a separate sheet. */
+  box-shadow: 0 -10px 24px -14px color-mix(in oklab, var(--neutral-975) 55%, transparent);
+}
+@media (min-width: 768px) {
+  .card {
+    height: 52svh;
+    border-radius: var(--radius-card);
+  }
+}
+
+.photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* The foot carries the words: dark from about the middle down, a touch of shade at the top edge so
+ * the 12 px strips of the stacked cards stay distinct. */
+.shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    color-mix(in oklab, var(--neutral-975) 30%, transparent) 0%,
+    transparent 18%,
+    transparent 42%,
+    color-mix(in oklab, var(--neutral-975) 86%, transparent) 100%
+  );
+}
+
+.foot {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 20px 20px 22px;
+}
+@media (min-width: 768px) {
+  .foot {
+    padding: 32px 32px 34px;
+  }
+}
+
+.verb {
+  margin-top: 10px;
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(40px, 7.4vw, 64px);
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+
+.foot .line {
+  margin-top: 12px;
+  max-width: 40ch;
+  color: color-mix(in oklab, var(--neutral-25) 86%, transparent);
+}
+/* Upright tablets: the sentence a step larger (the type-small token stays the phone size). */
+@media (min-width: 768px) {
+  .foot .line {
+    max-width: 46ch;
+    font-size: 1.0625rem;
+  }
+}

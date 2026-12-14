@@ -1,0 +1,11 @@
+/*
+ * The benefits on compact screens (docs/design/mobile.md 6). Media query = COMPACT_QUERY
+ * (src/lib/use-media-query.ts), the same as Tailwind's `compact:`.
+ */
+
+/* A shorter chapter pad keeps the three rows to one screen. */
+@media (max-width: 767px), (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  .chapter {
+    --chapter-pad: clamp(44px, 6svh, 80px);
+  }
+}

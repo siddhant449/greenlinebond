@@ -1,0 +1,263 @@
+/*
+ * 3. Story, compact (phones and upright tablets; docs/design/mobile.md 3, after Floema's category
+ * screens). The same query as the `compact:` variant; nothing here applies to desktop or landscape
+ * tablets, whose layout stays in story.tsx's utilities.
+ *
+ * The carpenter's portrait runs full bleed across the top of the umber canvas (62 svh; upright 56 svh)
+ * and opens with the image reveal; the chapter head, the headline and "Our story" sit over its foot on
+ * a scrim that runs into the canvas, and the paragraph follows below (upright: two columns). The
+ * workshop photo is a small inset at the portrait's top corner that trails the page (ScrollDrift). The
+ * group's path becomes one line of five stops that fills with the scroll (CraftLine).
+ *
+ * Doubled selectors outrank the utilities they replace, whatever the stylesheet order.
+ */
+
+/* Compact-only pieces, off by default. */
+.leadLink,
+.scrim,
+.craft {
+  display: none;
+}
+
+@media (max-width: 767px), (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  .grid.grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    row-gap: 0;
+    column-gap: 0;
+    align-items: end;
+  }
+
+  /* The copy column dissolves: the lead (head, headline, link) and the paragraph place themselves. */
+  .copy.copy {
+    display: contents;
+  }
+
+  /* The portrait: full bleed from the canvas's top edge, under the lead. */
+  .media.media {
+    grid-area: 1 / 1;
+    align-self: stretch;
+    z-index: 0;
+    height: 62svh;
+    margin-top: calc(-1 * var(--chapter-pad));
+    margin-inline: calc(-1 * var(--margin));
+  }
+
+  .far.far {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .farReveal.farReveal {
+    border-radius: 0;
+  }
+
+  /* The workshop: a small inset at the portrait's top corner, above the scrim. */
+  .near.near {
+    top: 72px;
+    right: var(--margin);
+    bottom: auto;
+    left: auto;
+    width: 36%;
+    z-index: 2;
+  }
+
+  .scrim {
+    display: block;
+    position: absolute;
+    inset-inline: 0;
+    bottom: -1px;
+    height: 70%;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(
+      to top,
+      var(--ground) 0%,
+      color-mix(in oklab, var(--ground) 84%, transparent) 30%,
+      color-mix(in oklab, var(--ground) 40%, transparent) 62%,
+      color-mix(in oklab, var(--ground) 0%, transparent) 100%
+    );
+  }
+
+  .lead {
+    grid-area: 1 / 1;
+    position: relative;
+    z-index: 2;
+    padding-bottom: 28px;
+  }
+
+  .title.title {
+    margin-top: 16px;
+    font-size: clamp(40px, 0.4rem + 8.4vw, 76px);
+  }
+
+  .leadLink {
+    display: block;
+    margin-top: 20px;
+  }
+
+  .body.body {
+    grid-area: 2 / 1;
+    margin-top: 28px;
+    max-width: 52ch;
+  }
+
+  .bodyLink.bodyLink,
+  .pathWide.pathWide {
+    display: none;
+  }
+
+  .craft {
+    display: block;
+    margin-top: 48px;
+  }
+}
+
+/* Upright tablets: the same at tablet size, the paragraph set two columns wide. */
+@media (min-width: 768px) and (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  .media.media {
+    height: 56svh;
+  }
+
+  .near.near {
+    top: 96px;
+    width: 30%;
+  }
+
+  .lead {
+    padding-bottom: 36px;
+  }
+
+  .body.body {
+    max-width: none;
+    margin-top: 36px;
+    columns: 2;
+    column-gap: var(--gutter);
+  }
+
+  .craft {
+    margin-top: 64px;
+  }
+}
+
+/* ---- the craft line (CraftLine) ---------------------------------------------------------------- */
+.craft {
+  --p: 1;
+  --line-y: 0px;
+  position: relative;
+}
+
+.craftRail {
+  position: absolute;
+  left: 4.5px;
+  right: 4.5px;
+  top: calc(var(--line-y) + 4px);
+  height: 1px;
+  background: var(--hairline);
+}
+
+.craftFill {
+  position: absolute;
+  inset: 0;
+  background: var(--gold-tick, var(--gold-light));
+  transform-origin: 0 50%;
+  scale: var(--p) 1;
+}
+
+.craftStops {
+  position: relative;
+  height: 52px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.craftStop {
+  position: absolute;
+  top: var(--line-y);
+  left: calc(4.5px + (100% - 9px) * var(--x));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  translate: -50% 0;
+  color: var(--ink-2);
+  transition: color var(--dur-s) var(--ease-ui);
+}
+
+.craftStop:first-child {
+  align-items: flex-start;
+  translate: -4.5px 0;
+}
+
+.craftLast {
+  align-items: flex-end;
+  text-align: right;
+  translate: calc(-100% + 4.5px) 0;
+}
+
+/* A ring on the line; the canvas's ground inside it, so the line passes behind. */
+.craftNode {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background-color: var(--ground);
+  box-shadow: inset 0 0 0 1.5px var(--ink-2);
+  transition:
+    box-shadow var(--dur-m) var(--ease-settle),
+    background-color var(--dur-m) var(--ease-settle);
+}
+
+.craftLabel {
+  position: relative;
+  margin-top: 12px;
+  white-space: nowrap;
+}
+
+.craftLabelLine {
+  display: block;
+}
+
+/* Phones: five labels in a single row collide below 430 px, so the stations alternate: Plywood and
+   Laminate are labelled above the line, the others below it (the adhesive on two lines). */
+@media (max-width: 767px) {
+  .craft {
+    --line-y: 26px;
+  }
+
+  .craftStops {
+    height: 82px;
+  }
+
+  .craftStop:nth-child(even) {
+    flex-direction: column-reverse;
+    translate: -50% calc(-100% + 9px);
+  }
+
+  .craftStop:nth-child(even) .craftLabel {
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+}
+
+/* Reached (and always, before hydration or without JS): the ring takes the gold light, the label the ink. */
+.craft:not([data-live]) .craftStop,
+.craftStop[data-on] {
+  color: var(--ink);
+}
+
+.craft:not([data-live]) .craftNode,
+.craftStop[data-on] .craftNode {
+  box-shadow: inset 0 0 0 1.5px var(--node-stroke);
+}
+
+.craft:not([data-live]) .craftLast,
+.craftLast[data-on] {
+  color: var(--highlight);
+}
+
+.craft:not([data-live]) .craftLast .craftNode,
+.craftLast[data-on] .craftNode {
+  background-color: var(--node-fill);
+}

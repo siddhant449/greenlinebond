@@ -10,15 +10,22 @@ import {
   useScroll,
   useSpring,
   useTransform,
+  type MotionValue,
 } from "motion/react";
 import { useLenis } from "lenis/react";
 import { useEffect, useRef, useState, type FocusEvent, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import { duration, ease, reducedFade, scrubSpring, stagger, staggerStep } from "@/lib/motion";
+import { useTouch } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 
 /** Share of the footer that must be uncovered before the wordmark rises (direction 4.12). */
 const RISE_AT = 0.6;
+/** Touch: the uncovered share over which the light sweeps across the wordmark, after the rise. */
+const SWEEP: [number, number] = [0.7, 1];
+/** Touch, footer in normal flow (phones): the wordmark's own travel into view (its top at the screen's
+ * foot → its foot there, about 140 px on a phone, where it is set in two lines for the purpose). */
+const SWEEP_FLOW: [number, number] = [0.55, 1];
 /** How dark the footer sits while it is still under the sheet: a shade, not a glow. */
 const SHADE = 0.32;
 
@@ -97,7 +104,7 @@ export function FooterUncover({ children, className }: { children: ReactNode; cl
         className={cn("relative z-0 data-[uncover=on]:sticky data-[uncover=on]:bottom-0", className)}
       >
         {children}
-        <Wordmark play={risen} uncover={uncover} />
+        <Wordmark play={risen} uncover={uncover} revealed={revealed} />
         {uncover && (
           <motion.div aria-hidden className="pointer-events-none absolute inset-0 bg-film" style={{ opacity: shade }} />
         )}
@@ -113,14 +120,22 @@ const WORDS = [
 const CHAR_COUNT = 13;
 
 /**
- * "Greenline Bond" across the full width, cut by the bottom edge by 12% (direction 4.12). Letters
+ * "Greenline Bond" across the full width, cut by the bottom edge by 12% (direction 4.12); on a phone
+ * in two lines, each across the width, so it holds the foot of a narrow screen. Letters
  * rise from the mask (0.7 s ease.arrive, char stagger 0.03), then a gold glint passes once
  * (1.2 s ease.settle): gold as light over --band-ink letters, never a resting gold fill.
  * The accessible name is the plain text; the split letters are hidden from assistive tech.
+ *
+ * Touch (docs/design/mobile.md 11): there is no pointer for the spotlight, so the glint is the light,
+ * and instead of playing on its own it sweeps once across the letters scrubbed by the scroll: by the
+ * uncovered share while the footer is uncovered from beneath, or by the wordmark's own way into view
+ * when the footer is in normal flow (taller than the screen). Reduced motion: no glint at all.
  */
-function Wordmark({ play, uncover }: { play: boolean; uncover: boolean }) {
+function Wordmark({ play, uncover, revealed }: { play: boolean; uncover: boolean; revealed: MotionValue<number> }) {
   const ref = useRef<HTMLDivElement>(null);
   const reduce = usePrefersReducedMotion();
+  const touch = useTouch();
+  const sweep = touch && !reduce;
   const inView = useInView(ref, { once: true, amount: 0.6 });
   // While the footer is uncovered from beneath, the wordmark is "in view" behind the sheet long
   // before it can be seen, so only the reveal share starts it; in normal flow, entering view does.
@@ -142,6 +157,8 @@ function Wordmark({ play, uncover }: { play: boolean; uncover: boolean }) {
   const sx = useMotionTemplate`${smx}px`;
   const sy = useMotionTemplate`${smy}px`;
   const onMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    // A mouse only: a finger dragging over the letters would leave the light lit where it lifted.
+    if (e.pointerType !== "mouse") return;
     const r = box.current?.getBoundingClientRect();
     if (!r) return;
     const x = e.clientX - r.left;
@@ -159,14 +176,39 @@ function Wordmark({ play, uncover }: { play: boolean; uncover: boolean }) {
   const pos = useMotionValue(100);
   const maskPosition = useMotionTemplate`${pos}% 0%`;
   useEffect(() => {
-    if (!go || reduce) return;
+    if (!go || reduce || sweep) return;
     const controls = animate(pos, 0, { duration: duration.xl, ease: ease.settle, delay: riseEnd });
     return () => controls.stop();
-  }, [go, reduce, pos, riseEnd]);
+  }, [go, reduce, sweep, pos, riseEnd]);
+
+  // Touch: the same band, its position scrubbed (linear progress, then scrubSpring).
+  const { scrollYProgress: travel } = useScroll({ target: ref, offset: ["start end", "end end"] });
+  const sweepTarget = useMotionValue(100);
+  const swept = useSpring(sweepTarget, scrubSpring);
+  const sweepFrom = (v: number, [a, b]: [number, number]) => 100 * (1 - Math.min(1, Math.max(0, (v - a) / (b - a))));
+  useMotionValueEvent(revealed, "change", (r) => {
+    if (sweep && uncover) sweepTarget.set(sweepFrom(r, SWEEP));
+  });
+  useMotionValueEvent(travel, "change", (t) => {
+    if (sweep && !uncover) sweepTarget.set(sweepFrom(t, SWEEP_FLOW));
+  });
+  useMotionValueEvent(swept, "change", (v) => {
+    if (sweep) pos.set(v);
+  });
 
   const letters = (glint: boolean) =>
     WORDS.map((w, wi) => (
-      <span key={w.text} className={cn("inline-block whitespace-nowrap", w.italic && "italic", wi > 0 && "ml-[0.18em]")}>
+      <span
+        key={w.text}
+        className={cn(
+          "inline-block whitespace-nowrap",
+          w.italic && "italic",
+          wi > 0 && "ml-[0.18em]",
+          // Phones: one word a line, Bond set to the right edge (the closing headline's lockup).
+          "max-md:block",
+          wi > 0 && "max-md:ml-0 max-md:text-right",
+        )}
+      >
         {Array.from(w.text).map((ch, ci) => {
           const i = w.start + ci;
           if (glint) {
@@ -210,7 +252,7 @@ function Wordmark({ play, uncover }: { play: boolean; uncover: boolean }) {
         onPointerLeave={() => setLit(false)}
         className="relative overflow-x-visible overflow-y-clip @container"
       >
-        <div className="relative mb-[var(--wm-cut)] font-display text-[length:var(--wm-size)] leading-none font-light tracking-[-0.04em] whitespace-nowrap text-ink [--wm-cut:-0.29em] [--wm-size:calc(100cqw/6.08)]">
+        <div className="relative mb-[var(--wm-cut)] font-display text-[length:var(--wm-size)] leading-none font-light tracking-[-0.04em] whitespace-nowrap text-ink [--wm-cut:-0.29em] [--wm-size:calc(100cqw/6.08)] max-md:[--wm-size:calc(100cqw/3.86)]">
           <span className="block">{letters(false)}</span>
           {!reduce && (
             <motion.span

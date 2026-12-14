@@ -9,6 +9,9 @@ import { TextLink } from "@/components/ui/text-link";
 import { sectionIds } from "@/data/site";
 import { Floating, FloatingElement } from "@/components/fx/parallax-floating";
 import { ImageReveal } from "./macro/image-reveal";
+import { CraftLine } from "./story/craft-line";
+import { ScrollDrift } from "./story/scroll-drift";
+import styles from "./story/story.module.css";
 
 /** The group's path (copy deck 5): each material came first, the adhesive last, where they all meet. */
 const PATH = ["Handcraft", "Plywood", "Veneer", "Laminate"] as const;
@@ -19,25 +22,38 @@ const PATH = ["Handcraft", "Plywood", "Veneer", "Laminate"] as const;
  * workshop, the floor of a panel workshop), each opening with the image reveal. Along the foot, the
  * group's path: Handcraft → Plywood → Veneer → Laminate, then the adhesive in the showcase brass,
  * its station lit.
+ *
+ * Compact (phones, upright tablets; mobile.md 3, after Floema): the portrait runs full bleed across the
+ * top of the canvas with the head, headline and link over its foot on a scrim, the paragraph below;
+ * the workshop photo is a small inset at its corner that trails the page (the touch alternate for the
+ * pointer collage); the path is one line of five stops that fills with the scroll (story.module.css).
  */
 export function Story() {
   return (
     <Chapter id={sectionIds.story} chapter="umber" labelledBy="story-title">
-      <div className="grid-page items-center gap-y-12">
-        <div className="col-span-full md:col-span-4 lg:col-span-5">
-          <ChapterHead index="03" name="Story" />
-          <LineReveal
-            as="h2"
-            id="story-title"
-            className="mt-6 font-display text-[clamp(40px,5vw,92px)] leading-[0.98] font-light tracking-[-0.03em]"
-            lines={[
-              "The part",
-              <Fragment key="l2">
-                <em className="text-highlight">between</em> the parts.
-              </Fragment>,
-            ]}
-          />
-          <Reveal delay={0.2} className="mt-8 max-w-[44ch]">
+      <div className={`grid-page items-center gap-y-12 ${styles.grid}`}>
+        <div className={`col-span-full md:col-span-4 lg:col-span-5 ${styles.copy}`}>
+          <div className={styles.lead}>
+            <ChapterHead index="03" name="Story" />
+            <LineReveal
+              as="h2"
+              id="story-title"
+              className={`mt-6 font-display text-[clamp(40px,5vw,92px)] leading-[0.98] font-light tracking-[-0.03em] ${styles.title}`}
+              lines={[
+                "The part",
+                <Fragment key="l2">
+                  <em className="text-highlight">between</em> the parts.
+                </Fragment>,
+              ]}
+            />
+            {/* Compact: the link sits over the portrait's foot with the head and headline. */}
+            <Reveal delay={0.32} className={styles.leadLink}>
+              <TextLink href={`#${sectionIds.film}`} arrow>
+                Our story
+              </TextLink>
+            </Reveal>
+          </div>
+          <Reveal delay={0.2} className={`mt-8 max-w-[44ch] ${styles.body}`}>
             <p className="type-body text-ink-2">
               We started with handcraft. The work grew into plywood, veneer,
               laminate and decorative surfaces. One thing was still missing: the
@@ -46,7 +62,7 @@ export function Story() {
               meet.
             </p>
           </Reveal>
-          <Reveal delay={0.32} className="mt-8">
+          <Reveal delay={0.32} className={`mt-8 ${styles.bodyLink}`}>
             {/* The About page is not part of this build: the story continues in the plant film. */}
             <TextLink href={`#${sectionIds.film}`} arrow>
               Our story
@@ -54,20 +70,20 @@ export function Story() {
           </Reveal>
         </div>
 
-        <div className="relative col-span-full h-[min(62svh,620px)] md:col-span-4 lg:col-span-6 lg:col-start-7">
+        <div className={`relative col-span-full h-[min(62svh,620px)] md:col-span-4 lg:col-span-6 lg:col-start-7 ${styles.media}`}>
           {/* Collage depth on the pointer (docs/reference/interaction, 7: fancycomponents parallax-floating):
               the near photo drifts further than the far one, at most about 12 px. */}
           <Floating sensitivity={-0.45}>
             <FloatingElement
               id="story-far"
               depth={0.6}
-              className="top-0 right-0 h-full w-[62%]"
+              className={`top-0 right-0 h-full w-[62%] ${styles.far}`}
             >
-              <ImageReveal className="size-full rounded-media">
+              <ImageReveal className={`size-full rounded-media ${styles.farReveal}`}>
                 <StockImage
                   name="story-carpenter"
                   alt="A carpenter in his workshop, seated beside a door frame he is making"
-                  sizes="(min-width: 1100px) 30vw, 60vw"
+                  sizes="(min-width: 1100px) 30vw, (max-width: 767px) 100vw, (max-aspect-ratio: 1/1) 100vw, 60vw"
                   focus="40% 30%"
                   className="size-full"
                 />
@@ -76,27 +92,31 @@ export function Story() {
             <FloatingElement
               id="story-near"
               depth={1.6}
-              className="bottom-0 left-0 aspect-[4/3] w-[52%]"
+              className={`bottom-0 left-0 aspect-[4/3] w-[52%] ${styles.near}`}
             >
-              <ImageReveal
-                delay={0.18}
-                className="size-full rounded-media shadow-[var(--elev)]"
-              >
-                <StockImage
-                  name="story-workshop"
-                  alt="Workers in a workshop among stacked boards and panels"
-                  sizes="(min-width: 1100px) 26vw, 50vw"
-                  focus="50% 45%"
-                  className="size-full"
-                />
-              </ImageReveal>
+              {/* Compact: trails the page with the scroll instead of the pointer. */}
+              <ScrollDrift className="size-full">
+                <ImageReveal
+                  delay={0.18}
+                  className="size-full rounded-media shadow-[var(--elev)]"
+                >
+                  <StockImage
+                    name="story-workshop"
+                    alt="Workers in a workshop among stacked boards and panels"
+                    sizes="(min-width: 1100px) 26vw, 50vw"
+                    focus="50% 45%"
+                    className="size-full"
+                  />
+                </ImageReveal>
+              </ScrollDrift>
             </FloatingElement>
           </Floating>
+          <div aria-hidden="true" className={styles.scrim} />
         </div>
       </div>
 
       {/* The group's path; the last station (the adhesive) is lit. */}
-      <div className="relative mt-12 md:mt-16">
+      <div className={`relative mt-12 md:mt-16 ${styles.pathWide}`}>
         <RuleDraw className="w-full" />
         <ol
           className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-5 md:grid-cols-[repeat(4,minmax(0,1fr))_auto]"
@@ -132,6 +152,9 @@ export function Story() {
           </Reveal>
         </ol>
       </div>
+
+      {/* Compact: the path as one line of five stops that fills with the scroll. */}
+      <CraftLine steps={PATH} last={["Adhesive ·", "Greenline Bond"]} />
     </Chapter>
   );
 }

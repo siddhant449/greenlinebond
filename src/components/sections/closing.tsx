@@ -21,6 +21,13 @@ const whatsappHref = `${contact.whatsappHref}?text=${encodeURIComponent(whatsapp
  * in, the sentence, two magnetic buttons and the WhatsApp line on the left; the dealer enquiry form
  * (Server Action) on the right; the canvas's light leans toward a fine pointer (Chapter `lean`). It scrolls away over the footer (FooterUncover: green band, tagline and
  * four link columns, the legal row, and the wordmark cut by the bottom edge, lit gold under the pointer).
+ *
+ * Compact (phones, upright tablets; docs/design/mobile.md 11): the CTA as it is, in one column; the
+ * form folded behind its "Dealer enquiry" disclosure (enquiry-form.tsx). The footer's link groups
+ * become a two-by-two grid on a phone and four columns on an upright tablet (Products, Greenline
+ * Bond, For the trade, Follow: Follow steps out of Contact to make the fourth), the contact block
+ * full width under them, the wordmark across the foot; on touch its light sweeps once, scrubbed by
+ * the uncover (footer-uncover.tsx). The magnetic pull is fine-pointer only, so touch gets none.
  */
 export function Closing() {
   return (
@@ -28,7 +35,7 @@ export function Closing() {
       {/* The CTA canvas. Its wrapper carries the page ground, so it covers the footer while it
           scrolls away (FooterUncover). */}
       <div className="relative z-10 bg-ground pb-(--chapter-gap)">
-        <Chapter id="dealers" chapter="sienna" labelledBy="contact-title" lean>
+        <Chapter id="dealers" chapter="sienna" labelledBy="contact-title" lean className="compact:[--chapter-pad:clamp(56px,7svh,88px)]">
           <ChapterHead
             index="12"
             name="For dealers and distributors"
@@ -38,8 +45,8 @@ export function Closing() {
               </a>
             }
           />
-          <div className="mt-8 grid-page items-start gap-y-14">
-            <div className="col-span-full md:col-span-4 md:pr-4 lg:col-span-6 lg:pr-0">
+          <div className="mt-8 grid-page items-start gap-y-14 compact:gap-y-10">
+            <div className="col-span-full md:col-span-4 md:pr-4 lg:col-span-6 lg:pr-0 compact:col-span-full compact:pr-0">
               <Reveal y={16}>
                 <p lang="hi" className="type-deva text-accent-text" style={{ fontSize: "clamp(22px, 2.2vw, 36px)" }}>
                   चलो जोड़े मजबूती से
@@ -48,7 +55,7 @@ export function Closing() {
               {/* The close (Northeast Tomato's closing line, its halves meeting from opposite edges). */}
               <CloseHeadline
                 id="contact-title"
-                className="mt-3 flex flex-col font-display text-[clamp(44px,5.6vw,112px)] leading-[0.98] font-light tracking-[-0.035em]"
+                className="mt-3 flex flex-col font-display text-[clamp(44px,5.6vw,112px)] leading-[0.98] font-light tracking-[-0.035em] compact:w-fit compact:text-[clamp(44px,8.4vw,80px)]"
               />
               <Reveal delay={0.16}>
                 <p className="type-body mt-8 max-w-[46ch] text-ink-2">
@@ -81,7 +88,7 @@ export function Closing() {
               </Reveal>
             </div>
 
-            <Reveal delay={0.2} className="col-span-full md:col-span-4 lg:col-span-5 lg:col-start-8">
+            <Reveal delay={0.2} className="col-span-full md:col-span-4 lg:col-span-5 lg:col-start-8 compact:col-span-full">
               <EnquiryForm />
             </Reveal>
           </div>
@@ -89,8 +96,8 @@ export function Closing() {
       </div>
 
       <FooterUncover className="ground-band bg-grad-green">
-        <div className="container-page pt-16 md:pt-24">
-          <div className="grid-page gap-y-12 border-t border-hairline pt-8">
+        <div className="container-page pt-16 md:pt-24 compact:pt-12 compact:md:pt-16">
+          <div className="grid-page gap-y-12 border-t border-hairline pt-8 compact:gap-y-8">
             <div className="col-span-full lg:col-span-3">
               <p className="font-display text-[1.75rem] leading-[1.1] font-normal tracking-[-0.02em] text-ink">
                 {footerTagline.line}
@@ -98,7 +105,10 @@ export function Closing() {
               <Label className="mt-3 block">{footerTagline.gloss}</Label>
             </div>
 
-            <nav aria-label="Footer" className="col-span-full grid grid-cols-2 gap-x-(--gutter) gap-y-10 md:grid-cols-[1.15fr_0.8fr_0.85fr_1.4fr] lg:col-span-9">
+            <nav
+              aria-label="Footer"
+              className="col-span-full grid grid-cols-2 gap-x-(--gutter) gap-y-10 md:grid-cols-[1.15fr_0.8fr_0.85fr_1.4fr] lg:col-span-9 compact:gap-y-8 compact:md:grid-cols-4"
+            >
               {footerGroups.map((g) => (
                 <div key={g.title}>
                   <h2 className="type-label text-eyebrow">{g.title}</h2>
@@ -117,10 +127,30 @@ export function Closing() {
                 </div>
               ))}
 
-              <div className="col-span-2 md:col-span-1">
+              {/* Compact: Follow is its own group, the fourth cell of the grid (it sits under Contact below). */}
+              <div className="roomy:hidden">
+                <h2 className="type-label text-eyebrow">Follow</h2>
+                <ul className="type-small mt-4 space-y-2">
+                  {social.map((s) => (
+                    <li key={s.label}>
+                      <a
+                        href={s.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-ink-2 transition-colors duration-300 ease-ui hover:text-ink"
+                      >
+                        {s.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="col-span-2 md:col-span-1 compact:col-span-full compact:border-t compact:border-hairline compact:pt-8">
                 <h2 className="type-label text-eyebrow">Contact</h2>
-                <address className="type-small mt-4 space-y-2 text-ink-2 not-italic">
-                  <p>
+                {/* Upright tablets: the address beside the phone, mail and WhatsApp lines. */}
+                <address className="type-small mt-4 space-y-2 text-ink-2 not-italic compact:md:grid compact:md:grid-cols-2 compact:md:gap-x-(--gutter) compact:md:gap-y-2 compact:md:space-y-0">
+                  <p className="compact:md:row-span-3">
                     {address.name},
                     {address.lines.map((line) => (
                       <span key={line} className="block">
@@ -151,7 +181,7 @@ export function Closing() {
                     </a>
                   </p>
                 </address>
-                <ul className="type-small mt-6 flex gap-4" aria-label="Follow">
+                <ul className="type-small mt-6 flex gap-4 compact:hidden" aria-label="Follow">
                   {social.map((s) => (
                     <li key={s.label}>
                       <a
@@ -170,7 +200,7 @@ export function Closing() {
           </div>
 
           {/* Legal row. [CONFIRM: legal line, see src/data/closing.ts] [CONFIRM: privacy page, needed once the form goes live] */}
-          <div className="type-label mt-16 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 border-t border-hairline pt-4 text-ink-2">
+          <div className="type-label mt-16 flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 border-t border-hairline pt-4 text-ink-2 compact:mt-10">
             <p>{legalLine}</p>
           </div>
         </div>

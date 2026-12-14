@@ -1,12 +1,17 @@
 "use client";
 
-import { motion } from "motion/react";
-import { useActionState, useEffect, useId, useRef, type ReactNode } from "react";
+import { animate, motion } from "motion/react";
+import { useActionState, useEffect, useId, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { cn } from "@/lib/cn";
 import { duration, ease, reducedFade } from "@/lib/motion";
+import { useCompact } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 import { sendEnquiry } from "./actions";
+import styles from "./closing.module.css";
 import { HONEYPOT, initialEnquiryState, limits, roles, type EnquiryField } from "./enquiry-types";
+
+/** In-page links that lead to the dealer form; following one opens it (compact). */
+const FORM_LINKS = new Set(["#enquiry", "#dealers", "#contact"]);
 
 /**
  * Dealer enquiry form (direction 4.12, copy deck 15): underlined inputs on the green band, mono labels,
@@ -14,11 +19,21 @@ import { HONEYPOT, initialEnquiryState, limits, roles, type EnquiryField } from 
  * submits without JavaScript too. Errors come from the server, are tied to their fields with
  * aria-describedby, and focus moves to the first one. On success the button seats as a tick
  * (ease.seat, the one overshoot on this screen) and the success line is announced.
+ *
+ * Compact (phones, upright tablets; docs/design/mobile.md 11): the form waits behind a disclosure, a
+ * "Dealer enquiry" button (aria-expanded, aria-controls) that opens it in place, its height growing
+ * from 0 (0.45 s ease.settle; closing 0.3 s ease.exit; reduced motion: no height animation, a 0.2 s
+ * fade). Following a link to the form (#enquiry, #dealers, #contact) opens it, and so does any
+ * response from the server, so an error or the success line is never folded away. The closed state
+ * is CSS (closing.module.css), so the server HTML is already folded on a phone and open on a desktop;
+ * without JavaScript the form simply stays open.
  */
 export function EnquiryForm({ className }: { className?: string }) {
   const [state, action, pending] = useActionState(sendEnquiry, initialEnquiryState);
   const reduce = usePrefersReducedMotion();
+  const compact = useCompact();
   const formRef = useRef<HTMLFormElement>(null);
+  const bodyRef = useRef<HTMLDivElement>(null);
   const statusRef = useRef<HTMLParagraphElement>(null);
   const uid = useId();
   const id = (f: string) => `${uid}-${f}`;
@@ -28,6 +43,92 @@ export function EnquiryForm({ className }: { className?: string }) {
   const done = state.status === "success";
   // Re-key the fields per response so defaultValue / defaultChecked take the returned values.
   const at = state.status === "idle" ? 0 : state.at;
+
+  // The disclosure. `open` is what the button says; `folding` keeps the body shown while it closes.
+  const [open, setOpen] = useState(false);
+  const [folding, setFolding] = useState(false);
+  const run = useRef(0);
+  // Every server response opens the form (adjusting state while rendering, not in an effect, so the
+  // fields are already shown when the focus effect below moves to the first error).
+  const [seenAt, setSeenAt] = useState(0);
+  if (at !== seenAt) {
+    setSeenAt(at);
+    if (at) {
+      setOpen(true);
+      setFolding(false);
+    }
+  }
+
+  // Opening, on compact: grow from 0 to the body's height, then hand the height back to the layout.
+  useLayoutEffect(() => {
+    const el = bodyRef.current;
+    if (!el || !open || !compact) return;
+    const me = ++run.current;
+    if (reduce) {
+      const fade = animate(el, { opacity: [0, 1] }, reducedFade);
+      return () => fade.stop();
+    }
+    el.style.overflow = "clip";
+    el.style.height = "0px";
+    const grow = animate(el, { height: [0, el.scrollHeight] }, { duration: duration.m, ease: ease.settle });
+    grow.then(() => {
+      if (run.current !== me) return;
+      el.style.height = "";
+      el.style.overflow = "";
+    });
+    return () => {
+      grow.stop();
+      el.style.height = "";
+      el.style.overflow = "";
+    };
+  }, [open, compact, reduce]);
+
+  const toggle = () => {
+    if (!open) {
+      setFolding(false);
+      setOpen(true);
+      return;
+    }
+    setOpen(false);
+    const el = bodyRef.current;
+    if (!el || !compact || reduce) return;
+    // Closing: fold to 0 (0.3 s ease.exit), then hide (data-open off).
+    const me = ++run.current;
+    setFolding(true);
+    el.style.overflow = "clip";
+    animate(el, { height: [el.offsetHeight, 0] }, { duration: duration.s, ease: ease.exit }).then(() => {
+      if (run.current !== me) return;
+      el.style.height = "";
+      el.style.overflow = "";
+      setFolding(false);
+    });
+  };
+
+  // Links to the form open it: the CTA's "Become a dealer", the header's, the footer's, "Contact".
+  // Listening on the document catches them before or after Lenis takes over the anchor scroll.
+  useEffect(() => {
+    const show = () => {
+      run.current++;
+      setFolding(false);
+      setOpen(true);
+    };
+    const onClick = (e: MouseEvent) => {
+      const link = e.target instanceof Element ? e.target.closest("a[href^='#']") : null;
+      if (link && FORM_LINKS.has(link.getAttribute("href") ?? "")) show();
+    };
+    const onHash = () => {
+      if (FORM_LINKS.has(window.location.hash)) show();
+    };
+    // Arriving with the hash already in the address (a shared link): open once mounted.
+    const arrival = requestAnimationFrame(onHash);
+    document.addEventListener("click", onClick);
+    window.addEventListener("hashchange", onHash);
+    return () => {
+      cancelAnimationFrame(arrival);
+      document.removeEventListener("click", onClick);
+      window.removeEventListener("hashchange", onHash);
+    };
+  }, []);
 
   useEffect(() => {
     if (state.status === "error") {
@@ -49,12 +150,40 @@ export function EnquiryForm({ className }: { className?: string }) {
       aria-labelledby={id("title")}
       className={cn("relative scroll-mt-24", className)}
     >
-      <div className="flex items-baseline justify-between gap-6 border-t border-hairline pt-3">
+      {/* Wider screens: the label row. It names the form (aria-labelledby reads it even while compact
+          hides it), so the disclosure below needs no id of its own. */}
+      <div className="flex items-baseline justify-between gap-6 border-t border-hairline pt-3 compact:hidden">
         <h3 id={id("title")} className="type-label text-ink">
           Dealer enquiry
         </h3>
       </div>
 
+      {/* Compact: the disclosure. */}
+      <h3 className="roomy:hidden">
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls={id("body")}
+          onClick={toggle}
+          className={cn(
+            "group flex w-full items-center justify-between gap-6 border-y border-hairline py-4 text-left",
+            "transition-colors duration-300 ease-ui",
+          )}
+        >
+          <span className="font-display text-[clamp(26px,4.6vw,36px)] leading-[1.1] font-light tracking-[-0.015em] text-ink">
+            Dealer enquiry
+          </span>
+          <span
+            aria-hidden="true"
+            className="relative grid size-11 shrink-0 place-items-center rounded-full shadow-[inset_0_0_0_1px_var(--control)] transition-shadow duration-300 ease-ui group-aria-expanded:shadow-[inset_0_0_0_1px_var(--ink)]"
+          >
+            <span className="absolute h-px w-3.5 bg-ink" />
+            <span className="absolute h-3.5 w-px bg-ink transition-transform duration-450 ease-settle group-aria-expanded:rotate-90 motion-reduce:transition-none" />
+          </span>
+        </button>
+      </h3>
+
+      <div id={id("body")} ref={bodyRef} className={styles.enquiryBody} data-open={open || folding ? "" : undefined}>
       {/* Form-level summary: announced once per failed submission. */}
       <p role="alert" className="type-small mt-6 text-ink empty:hidden">
         {errorCount > 0 ? `Please check ${errorCount === 1 ? "the field" : `the ${errorCount} fields`} marked below.` : ""}
@@ -182,6 +311,7 @@ export function EnquiryForm({ className }: { className?: string }) {
         >
           {done ? "Received. We will be in touch." : ""}
         </motion.p>
+      </div>
       </div>
     </form>
   );

@@ -9,24 +9,13 @@ import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 import { useMounted } from "@/lib/use-mounted";
 import { useIntroOpen } from "../intro/intro-state";
 import styles from "./hero.module.css";
+import { CALLOUTS, RAIL, railStep } from "./steps";
 
 type Mode = "live" | "loop" | "still";
 
 /** "Now the bond." rises once when the joint has closed; the set state lights the G9 proof. */
 const BOND_AT = 0.62;
 const SET_AT = 0.88;
-
-/**
- * One callout per step of the storyboard (scene.ts): a world point on the boards (units: board width
- * 2, thickness 0.18, the joint at x = 0) and the progress window it shows in. Lines from the copy deck:
- * the G9 chips (section 7) and the how-to steps (section 11); never "set", "cure" or "dry".
- */
-const CALLOUTS = [
-  { step: "01", text: "Marine ply · veneer · laminate", at: [-0.55, 0.18, -0.75], from: 0, to: 0.06 },
-  { step: "02", text: "Spread evenly on both surfaces", at: [0, 0.2, 0.35], from: 0.06, to: 0.42 },
-  { step: "03", text: "Join 5 to 10 minutes after spreading", at: [0, 0.18, -0.55], from: 0.42, to: 0.86 },
-  { step: "04", text: "Waterproof, cross-linking", at: [0.75, 0.18, -0.35], from: 0.86, to: 1.01 },
-] as const;
 
 const PHONE_TIER = "(max-width: 767px), (pointer: coarse) and (max-width: 1099px)";
 
@@ -60,7 +49,8 @@ function fallbackMode(): Mode {
  * The copy is server HTML passed as children. The first paint is decided by html[data-seam] (boot
  * script) and CSS alone; this leaf can only downgrade "live" (phone frame rate, onError).
  * Thresholds are written as data attributes on the track, so the copy follows the stage without
- * React re-renders: data-bond (once), data-set and data-scrolled (both scrubbed), data-ready.
+ * React re-renders: data-bond (once), data-set, data-step, data-moving and data-scrolled (scrubbed),
+ * data-ready.
  * The WebGL ground and exposure follow the page theme (SeamStage `theme`; dark is the original stage).
  */
 export function HeroStage({ children }: { children: ReactNode }) {
@@ -142,12 +132,21 @@ export function HeroStage({ children }: { children: ReactNode }) {
     };
   }, [downgrade]);
 
+  // data-step (the rail step, 0 Board … 3 Bond) and data-moving (the scrub has reached Spread) drive
+  // the compact step caption: the CTAs give way to it, and its line swaps per step (hero.module.css).
+  const stepRef = useRef(-1);
   const apply = useCallback((v: number) => {
     const t = trackRef.current;
     if (!t) return;
     t.style.setProperty("--hp", v.toFixed(4));
     if (v >= BOND_AT) t.dataset.bond = "";
     t.toggleAttribute("data-set", v >= SET_AT);
+    const step = railStep(v);
+    if (step !== stepRef.current) {
+      stepRef.current = step;
+      t.dataset.step = String(step);
+      t.toggleAttribute("data-moving", v >= RAIL[1].a);
+    }
   }, []);
   useMotionValueEvent(progress, "change", apply);
   useEffect(() => apply(progress.get()), [apply, progress]);

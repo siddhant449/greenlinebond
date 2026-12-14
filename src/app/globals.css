@@ -3,6 +3,21 @@
 
 /* `dark:` follows the site theme (next-themes writes data-theme on <html>), not the OS setting. */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+/* Compact layouts (docs/design/mobile.md): phones, and tablets held upright, get their own designs.
+ * `roomy` is the exact inverse (desktop and landscape tablets). `touch`: no hover, coarse pointer.
+ * The same queries for JS: COMPACT_QUERY / TOUCH_QUERY in src/lib/use-media-query.ts. */
+/* Block form: the shorthand splits on the comma in a media query list and emits a broken selector. */
+@custom-variant compact {
+  @media (max-width: 767px), (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+    @slot;
+  }
+}
+@custom-variant roomy {
+  @media (min-width: 1100px), (min-width: 768px) and (min-aspect-ratio: 1001/1000) {
+    @slot;
+  }
+}
+@custom-variant touch (@media (hover: none) and (pointer: coarse));
 
 /*
  * Greenline Bond: global design system.
@@ -1153,6 +1168,12 @@ html:not(.js-ready) [data-reveal] {
     min-height: 0;
   }
 }
+/* Compact (phones and upright tablets): sections size to their own compact design, no stretched voids. */
+@media (min-width: 768px) and (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  .chapter-screen {
+    min-height: 0;
+  }
+}
 /* A station on a material path (story): a small ring; data-lit fills it. */
 .path-node {
   display: inline-block;
@@ -1278,7 +1299,7 @@ html:not(.js-ready) [data-reveal] {
   --d1: var(--gold-600); --d2: var(--gold-800); --d3: var(--gold-925);
   --p1: var(--gold-500); --p2: var(--gold-700); --p3: var(--gold-800); --p4: var(--gold-900);
 }
-/* Route camera (src/components/sections/market/route-camera.tsx). */
+/* Route map (src/components/sections/market/route-map.tsx). */
 .route-label {
   position: absolute;
   pointer-events: none;
@@ -1303,15 +1324,34 @@ html:not(.js-ready) [data-reveal] {
   0% { scale: 0.6; opacity: 0.7; }
   100% { scale: 1.6; opacity: 0; }
 }
-.route-caption {
-  animation: route-caption var(--dur-m, 0.45s) var(--ease-settle, ease) both;
+/* Dashes flowing out of Ahmedabad along each road: 8 on, 14 off, the offset running forward four
+ * periods per --dur-live (about 37 units a second). Linear, because a flow at constant speed is the
+ * point. Paused until the map is near the screen (data-flow). */
+.route-home {
+  translate: calc(-100% - 16px) -50%;
 }
-@keyframes route-caption {
-  from { opacity: 0; translate: 0 6px; }
+.route-state {
+  translate: 0 -50%;
+}
+.route-state[data-hang="left"] {
+  translate: -100% -50%;
+}
+.route-flow {
+  animation: route-flow var(--dur-live, 2.4s) linear infinite;
+  animation-play-state: paused;
+}
+[data-flow] .route-flow {
+  animation-play-state: running;
+}
+@keyframes route-flow {
+  to { stroke-dashoffset: -88; }
+}
+.route-legend-next {
+  background: repeating-linear-gradient(90deg, var(--ink-2) 0 3px, transparent 3px 8px);
 }
 @media (prefers-reduced-motion: reduce) {
   .route-pulse,
-  .route-caption {
+  .route-flow {
     animation: none;
   }
 }
@@ -1709,17 +1749,15 @@ select {
 }
 
 /* layout pass */
-/* Market map (sections/market/route-camera.tsx): on a narrow map (phones, tablets) Ahmedabad's
- * label covered Bhopal's marker and label. There it hangs left of its point, name only. */
+/* Market map (sections/market/route-map.tsx): on a narrow map (phones, tablets) the labels step down
+ * a size so the four state names and Ahmedabad keep clear of each other and of the roads. */
 .route-frame {
   container: route / inline-size;
 }
 @container route (max-width: 480px) {
-  .route-home {
-    translate: calc(-100% - 16px) -50%;
-  }
-  .route-coords {
-    display: none;
+  .route-label {
+    font-size: 10.5px;
+    padding: 3px 5px;
   }
 }
 /* Range (sections/range/range-showcase.tsx) on portrait tablets: three columns of 8 left the title

@@ -3,7 +3,10 @@ import { ChapterHead } from "@/components/ui/chapter-head";
 import { LineReveal } from "@/components/ui/line-reveal";
 import { Reveal } from "@/components/ui/reveal";
 import { sectionIds } from "@/data/site";
+import { cn } from "@/lib/cn";
 import { RangeShowcase } from "./range/range-showcase";
+import { RangeSwipe } from "./range/range-swipe";
+import styles from "./range/range.module.css";
 
 /**
  * 4. The range (copy deck 6 and 7) on the bone chapter, one pinned screen. The track around the
@@ -11,10 +14,14 @@ import { RangeShowcase } from "./range/range-showcase";
  * sticky inside it: scrolling steps G3 → G6 → G9 → G11, clicking a tab scrolls to its step
  * (range-showcase.tsx). Left: headline, the lid line and the four tabs. Right: each tub on a plinth
  * inside a disc of its own pigment (G3 clay, G6 indigo, G9 neutral, G11 ochre), with its spec card.
+ *
+ * Compact (phones, upright tablets; docs/design/mobile.md 4): no pin (range.module.css). The headline
+ * and lid line, then the four products as a swipe row of cards with the codes as its pager
+ * (range-swipe.tsx). Both are in the server HTML; CSS shows one.
  */
 export function Range() {
   return (
-    <div className="range-track" data-range-track>
+    <div className={cn("range-track", styles.track)} data-range-track>
       <Chapter id={sectionIds.range} chapter="bone" labelledBy="range-title" lit={false} className="range-sticky">
         <ChapterHead index="04" name="Products" context="G3, G6, G9 and G11 · full strength in 24 h" />
         <div className="mt-6 md:mt-8">
@@ -24,11 +31,11 @@ export function Range() {
                 <LineReveal
                   as="h2"
                   id="range-title"
-                  className="font-display text-[clamp(34px,3.7vw,68px)] leading-[1] font-light tracking-[-0.03em]"
+                  className="font-display text-[clamp(34px,3.7vw,68px)] leading-[1] font-light tracking-[-0.03em] md:compact:text-[56px]"
                   lines={["A range you can", "keep in your head."]}
                 />
                 <Reveal delay={0.15}>
-                  <p className="type-small mt-5 max-w-[40ch] text-ink-2">
+                  <p className="type-small mt-5 max-w-[40ch] text-ink-2 md:compact:max-w-[52ch] md:compact:text-[17px]">
                     Orange lid for furniture work. Blue for marine plywood. Black for marine plywood, veneer and
                     laminate. Gold for acrylic, PVC and charcoal panels.
                   </p>
@@ -36,6 +43,7 @@ export function Range() {
               </>
             }
           />
+          <RangeSwipe className="mt-6 roomy:hidden md:mt-10" />
         </div>
       </Chapter>
     </div>

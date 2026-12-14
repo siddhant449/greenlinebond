@@ -26,19 +26,27 @@ const film = {
  * 8. Film (copy deck 11) on the night chapter, one screen. Enerblock's framed film: the headline,
  * its second line landing on a rounded poster that opens from an inset frame as it scrolls in; the
  * PLAY disc follows the pointer; the film plays in a dialog (click-to-load facade).
+ * Compact: the poster across the canvas with the headline over its foot (film-player.tsx).
  */
 export function Film() {
   return (
-    <Chapter id={sectionIds.film} chapter="night" labelledBy="film-title" style={{ ["--film-overlap" as string]: "clamp(28px, 3.4vw, 60px)" }}>
-      <ChapterHead index="08" name="Film" context="Corporate film · 03:19" />
-      <div className="mt-6">
+    <Chapter
+      id={sectionIds.film}
+      chapter="night"
+      labelledBy="film-title"
+      className="compact:[--chapter-pad:clamp(48px,6svh,72px)]"
+      style={{ ["--film-overlap" as string]: "clamp(28px, 3.4vw, 60px)" }}
+    >
+      {/* Compact: the running time is on the poster's top edge, right under this row, so not here too. */}
+      <ChapterHead index="08" name="Film" context={<span className="compact:hidden">Corporate film · 03:19</span>} />
+      <div className="mt-6 compact:mt-0">
         <FilmPlayer
           {...film}
           framed
           heading={
             <LineReveal
               id="film-title"
-              className="font-display text-[clamp(44px,6.4vw,120px)] leading-[0.96] font-light tracking-[-0.035em]"
+              className="font-display text-[clamp(44px,6.4vw,120px)] leading-[0.96] font-light tracking-[-0.035em] compact:text-[clamp(44px,8vw,72px)]"
               lines={["51 tons a day", <em key="i" className="text-highlight">looks like this.</em>]}
             />
           }

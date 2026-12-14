@@ -144,12 +144,20 @@
   max-width: 44ch;
 }
 
-.ctas {
+/* The CTA row: a grid cell that holds the CTAs and, on compact screens, the step caption in the same place. */
+.ctaRow {
   grid-column: 1 / -1;
   margin-top: 32px;
+}
+
+.ctas {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
+}
+
+.steps {
+  display: none;
 }
 
 @media (max-width: 1099px) {
@@ -388,7 +396,7 @@
   }
 }
 
-.ledeAfter {
+.after {
   display: none;
 }
 
@@ -413,7 +421,7 @@
     margin-top: 16px;
   }
 
-  /* The sentence moves below the pinned stage (.ledeAfter); this copy stays for screen readers. */
+  /* The sentence moves below the pinned stage (.after); this copy stays for screen readers. */
   .lede {
     position: absolute;
     width: 1px;
@@ -424,8 +432,11 @@
     white-space: nowrap;
   }
 
-  .ctas {
+  .ctaRow {
     margin-top: 20px;
+  }
+
+  .ctas {
     gap: 8px;
   }
 
@@ -475,7 +486,7 @@
     display: none;
   }
 
-  .ledeAfter {
+  .after {
     display: block;
     padding-block: 48px 64px;
   }
@@ -642,7 +653,289 @@
   .lede {
     margin-top: 20px;
   }
-  .ctas {
+  .ctaRow {
     margin-top: 20px;
+  }
+}
+
+/* ---- compact: phones and upright tablets (docs/design/mobile.md 1, after Lightweight) ------------------
+ * The same query as the `compact:` variant. The pinned frame is one screen: lock-up and title at the
+ * top, clear of the header; the stage held in the lower 55 % (upright tablets 58 %). Once the scrub
+ * reaches Spread (data-moving) the CTAs fade and the step caption fades in in their place: the rail
+ * laid flat, four segments filling from --hp, over one line of the callout copy that swaps per step
+ * (data-step; the mask rise, 0.7 s ease.arrive, out through the top as the next rises). The floating
+ * callouts are off. After the pin (.after): the sentence, then the proofs as rows. */
+.rows {
+  display: none;
+}
+
+@media (max-width: 767px), (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  .track[data-scrub] {
+    height: 200svh;
+  }
+
+  .copy {
+    padding-top: calc(var(--header-h) + 28px);
+  }
+
+  .title {
+    margin-top: 20px;
+    font-size: clamp(3rem, 0.75rem + 9.75vw, 6rem);
+  }
+
+  .ctaRow {
+    display: grid;
+    margin-top: 28px;
+  }
+
+  .ctas,
+  .steps {
+    grid-area: 1 / 1;
+  }
+
+  .ctas {
+    align-self: start;
+    transition:
+      opacity var(--dur-s) var(--ease-ui),
+      visibility 0s linear 0s;
+  }
+
+  .steps {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity var(--dur-s) var(--ease-ui),
+      visibility 0s linear var(--dur-s);
+  }
+
+  .track[data-scrub][data-moving] .ctas {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity var(--dur-s) var(--ease-ui),
+      visibility 0s linear var(--dur-s);
+  }
+
+  .track[data-scrub][data-moving] .steps {
+    opacity: 1;
+    visibility: visible;
+    transition:
+      opacity var(--dur-s) var(--ease-ui),
+      visibility 0s linear 0s;
+  }
+
+  /* The proofs follow the pin as rows (.rows); the stage takes the rest of the screen. */
+  .proofsBox {
+    display: none;
+  }
+
+  .media {
+    flex: 0 1 55%;
+    margin-top: auto;
+  }
+
+  /* The stage's edges feather into the ground: the copy above it, the sentence after the pin. */
+  .scrim {
+    display: block;
+    background: linear-gradient(
+      to bottom,
+      var(--stage) 0%,
+      color-mix(in oklab, var(--stage) 0%, transparent) 26%,
+      color-mix(in oklab, var(--stage) 0%, transparent) 84%,
+      var(--stage) 100%
+    );
+  }
+
+  .callout {
+    display: none;
+  }
+
+  .after {
+    padding-block: 40px 64px;
+  }
+
+  .rows {
+    display: block;
+    margin: 40px 0 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  .copy {
+    padding-top: calc(var(--header-h) + 40px);
+  }
+
+  .title {
+    margin-top: 24px;
+  }
+
+  .ctaRow {
+    margin-top: 36px;
+  }
+
+  .media {
+    flex-basis: 58%;
+  }
+
+  .after {
+    padding-block: 56px 96px;
+  }
+
+  .ledeAfter {
+    max-width: 40ch;
+  }
+
+  .stepCaps {
+    margin-top: 20px;
+    font-size: 1.375rem;
+  }
+}
+
+/* The step caption: the rail laid flat. */
+.stepBar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stepSeg {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--ink-2);
+  transition: color var(--dur-s) var(--ease-ui);
+}
+
+.track[data-step="0"] .stepSeg:nth-child(1),
+.track[data-step="1"] .stepSeg:nth-child(2),
+.track[data-step="2"] .stepSeg:nth-child(3),
+.track[data-step="3"] .stepSeg:nth-child(4) {
+  color: var(--ink);
+}
+
+/* One line of callout copy per step, stacked in one cell: the current one in place, the ones before it
+   gone up through the top of their mask, the ones after it waiting below. */
+.stepCaps {
+  display: grid;
+  margin: 16px 0 0;
+  color: var(--ink);
+}
+
+.capMask {
+  grid-area: 1 / 1;
+  display: block;
+  overflow: clip;
+  padding-block: 0.08em;
+}
+
+.cap {
+  display: block;
+  opacity: 0;
+  translate: 0 110%;
+  transition:
+    translate var(--dur-l) var(--ease-arrive),
+    opacity var(--dur-s) var(--ease-ui);
+}
+
+.track[data-step="0"] .capMask:nth-child(1) .cap,
+.track[data-step="1"] .capMask:nth-child(2) .cap,
+.track[data-step="2"] .capMask:nth-child(3) .cap,
+.track[data-step="3"] .capMask:nth-child(4) .cap {
+  opacity: 1;
+  translate: 0 0;
+}
+
+.track[data-step="1"] .capMask:nth-child(-n + 1) .cap,
+.track[data-step="2"] .capMask:nth-child(-n + 2) .cap,
+.track[data-step="3"] .capMask:nth-child(-n + 3) .cap {
+  translate: 0 -110%;
+}
+
+/* The proofs after the pin: figure left, label right, a hairline between. The G9 row reads the set
+   state from the track before it (data-set), as the corner row does: a gold rule and the clock. */
+.row {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 24px;
+  padding-block: 18px 20px;
+  border-top: 1px solid var(--hairline);
+}
+
+.row:last-child {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.row dd {
+  margin: 0;
+}
+
+/* Display face below 36 px is set at 400 (direction 2.2). */
+.rowFigure {
+  font-family: var(--font-display);
+  font-size: clamp(2.125rem, 0.2rem + 5.4vw, 3.25rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--ink);
+}
+
+.rowLabel {
+  text-align: right;
+  justify-items: end;
+}
+
+/* Phones: "Bond forms" over "Full strength in 24 h", not a break inside the clock. */
+@media (max-width: 767px) {
+  .setLead {
+    display: block;
+  }
+  .setSep {
+    display: none;
+  }
+}
+
+.rowG9::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-image: var(--gold-light);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--dur-l) var(--ease-settle);
+}
+
+.track[data-set] ~ .after .rowG9::before,
+:global(html:not([data-seam="live"])) .rowG9::before {
+  transform: scaleX(1);
+}
+
+.track[data-set] ~ .after .labelIdle {
+  opacity: 0;
+}
+
+.track[data-set] ~ .after .labelSet {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cap,
+  .ctas,
+  .steps,
+  .stepSeg {
+    transition-duration: var(--dur-xs) !important;
+  }
+  .cap {
+    translate: 0 0 !important;
   }
 }

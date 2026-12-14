@@ -1,0 +1,80 @@
+/*
+ * News, compact (docs/design/mobile.md 10; Seasats' press rows, Floema's journal): the newest note as
+ * a feature (its picture 16:10, date and title under it), the other three as rows with a 72 px
+ * thumbnail between hairlines. Touch has no hover, so a row's press state is the fill the desktop
+ * row wipes in on hover: a surface fill dropping in from the top while the row is pressed (colour
+ * only; nothing in the row moves). Rendered only in the compact layout (news.tsx).
+ */
+.feature {
+  display: block;
+  -webkit-tap-highlight-color: transparent;
+}
+.featurePicture {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: clip;
+  border-radius: var(--radius-media);
+  background: var(--surface);
+}
+.featureTitle {
+  transition: color var(--dur-s, 0.3s) var(--ease-ui, ease);
+}
+.feature:active .featureTitle {
+  color: var(--ink-2);
+}
+
+.row {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  align-items: center;
+  column-gap: 16px;
+  padding-block: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+@media (min-width: 768px) {
+  .row {
+    grid-template-columns: 96px 1fr;
+    column-gap: 24px;
+    padding-block: 20px;
+  }
+}
+/* The fill sits exactly between the row's two rules, in its own clip box, so the focus ring on the
+ * link is never clipped. */
+.tile {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: clip;
+  pointer-events: none;
+}
+.fill {
+  position: absolute;
+  inset: 0;
+  background: var(--surface);
+  translate: 0 -101%;
+  transition: translate var(--dur-m, 0.45s) var(--ease-settle, ease);
+}
+.row:active .fill {
+  translate: 0 0;
+  transition-duration: var(--dur-s, 0.3s);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fill {
+    translate: 0 0;
+    opacity: 0;
+    transition: opacity var(--dur-xs, 0.2s) var(--ease-ui, ease);
+  }
+  .row:active .fill {
+    opacity: 1;
+  }
+}
+
+.thumb {
+  display: block;
+  aspect-ratio: 1;
+  overflow: clip;
+  border-radius: 10px;
+  background: var(--surface);
+}

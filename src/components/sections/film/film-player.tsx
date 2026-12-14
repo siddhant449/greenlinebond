@@ -7,7 +7,7 @@ import { type MouseEvent, type PointerEvent, type ReactNode, useCallback, useEff
 import { cn } from "@/lib/cn";
 import { duration, ease, followSpring, moves, reducedFade, scrubSpring } from "@/lib/motion";
 import { useMounted } from "@/lib/use-mounted";
-import { useMediaQuery } from "@/lib/use-media-query";
+import { useCompact, useMediaQuery } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 
 type FilmPlayerProps = {
@@ -36,6 +36,11 @@ type FilmPlayerProps = {
  * the centre and follows the pointer over the poster (followSpring, motion.ts). Coarse pointers get a pill.
  * Dialog: native <dialog> (top layer, focus trap, Esc). The frame grows from the poster's rectangle
  * (0.7 s ease.join); closing fades out (0.45 s ease.exit). Reduced motion: 0.2 s opacity fades only.
+ *
+ * Compact (phones, upright tablets; docs/design/mobile.md 8): the poster runs across the whole canvas
+ * (4:5 on a phone, 16:10 on an upright tablet), the headline sits over its foot instead of above it,
+ * the running time moves to its top edge, and the disc rests at the centre (it follows only a fine
+ * pointer). The whole poster is the play control, so a tap anywhere plays.
  */
 export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, heading, lede, framed }: FilmPlayerProps) {
   const reduce = usePrefersReducedMotion();
@@ -44,7 +49,7 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
 
   const mounted = useMounted();
   const scrub = mounted && !reduce;
-  const isPhone = useMediaQuery("(max-width: 767px)");
+  const compact = useCompact();
   const stageRef = useRef<HTMLDivElement>(null);
   const posterRef = useRef<HTMLAnchorElement>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -55,9 +60,10 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
   // Scrubbed (the object is scrubbed): as the poster's top travels from the bottom of the screen to
   // the top, the frame opens from an inset rectangle to full bleed (move 5, image reveal, tied to
   // scroll) and the picture inside settles from 1.08 to 1. Server HTML, no JS and reduced motion: full bleed.
-  const { scrollYProgress } = useScroll({ target: stageRef, offset: ["start end", "start 0.15"] });
+  // Compact: the poster is most of the screen, so it is fully open by the time its top reaches 40%.
+  const { scrollYProgress } = useScroll({ target: stageRef, offset: ["start end", compact ? "start 0.4" : "start 0.15"] });
   const p = useSpring(scrollYProgress, scrubSpring);
-  const side = isPhone ? 4 : 7;
+  const side = compact ? 4 : 7;
   const clipValue = useTransform(p, (v) => {
     const k = 1 - Math.min(1, Math.max(0, v));
     return `inset(${(14 * k).toFixed(2)}% ${(side * k).toFixed(2)}% ${(4 * k).toFixed(2)}% ${(side * k).toFixed(2)}%)`;
@@ -153,15 +159,27 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
 
   return (
     <>
-      <div className="relative mt-6 md:mt-10">
+      {/* Compact: one grid cell holds the poster and, over its foot, the headline. */}
+      <div className="relative mt-6 md:mt-10 compact:mt-6 compact:grid compact:grid-cols-1">
         {/* The headline sits above the picture; the poster is pulled up under its second line. */}
-        <div className={cn("pointer-events-none relative z-20 [&_em]:pr-[0.04em]", !framed && "container-page")}>
+        <div
+          className={cn(
+            "pointer-events-none relative z-20 [&_em]:pr-[0.04em]",
+            "compact:col-start-1 compact:row-start-1 compact:self-end compact:pb-6 compact:md:pb-9",
+            !framed && "container-page",
+          )}
+        >
           {heading}
         </div>
 
         <motion.div
           ref={stageRef}
-          className={cn("relative z-10", framed ? "-mt-[var(--film-overlap)] overflow-hidden rounded-media" : "-mt-[calc(var(--text-display-xl)*0.96)]")}
+          className={cn(
+            "relative z-10",
+            framed ? "-mt-[var(--film-overlap)] overflow-hidden rounded-media" : "-mt-[calc(var(--text-display-xl)*0.96)]",
+            // Compact: across the canvas, edge to edge (out through the canvas padding), square.
+            "compact:col-start-1 compact:row-start-1 compact:mx-[calc(var(--margin)*-1)] compact:mt-0 compact:rounded-none",
+          )}
           style={clip ? { clipPath: clip } : undefined}
         >
           <a
@@ -179,6 +197,7 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
               framed
                 ? "aspect-[4/5] md:aspect-auto md:h-[min(50svh,40vw)] md:min-h-[22rem]"
                 : "aspect-[4/5] md:aspect-auto md:h-[min(100svh,56.25vw)] md:min-h-[32rem]",
+              "compact:rounded-none compact:md:aspect-[16/10] compact:md:h-auto compact:md:min-h-0",
               finePointer && "cursor-none",
             )}
           >
@@ -198,13 +217,14 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
               className="absolute inset-0 bg-[linear-gradient(180deg,color-mix(in_oklab,var(--film)_72%,transparent)_0%,transparent_34%,transparent_58%,color-mix(in_oklab,var(--film)_82%,transparent)_100%)]"
             />
 
-            {/* Fine pointers: the PLAY disc (Vendredi). Coarse pointers and no-JS: the pill. */}
-            {finePointer ? (
+            {/* Fine pointers: the PLAY disc (Vendredi), following. Compact: the disc, resting at the
+                centre. Coarse pointers on wider screens and no-JS: the pill. */}
+            {finePointer || compact ? (
               <motion.span
                 aria-hidden
                 className="film-play pointer-events-none absolute left-1/2 top-1/2 -ml-11 -mt-11 flex size-22 items-center justify-center rounded-full bg-elevated text-[var(--card-ink)]"
-                style={{ x: springX, y: springY }}
-                animate={{ scale: hovering ? 1 : 0.86 }}
+                style={finePointer ? { x: springX, y: springY } : undefined}
+                animate={{ scale: hovering || !finePointer ? 1 : 0.86 }}
                 transition={{ duration: duration.m, ease: ease.settle }}
               >
                 <span className="type-label">Play</span>
@@ -220,15 +240,17 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
               </span>
             )}
 
-            {/* Caption row on the picture: the line under the headline, the running time. */}
+            {/* Caption row on the picture: the line under the headline, the running time. Compact: the
+                running time along the top edge (the headline has the foot), the line under the picture. */}
             <span
               className={cn(
                 "absolute inset-x-0 bottom-0 flex items-end justify-between gap-6 pb-5 md:pb-8",
                 framed ? "px-5 md:px-8" : "container-page",
+                "compact:top-0 compact:bottom-auto compact:px-(--margin) compact:pt-5 compact:pb-0 compact:md:pt-7",
               )}
             >
-              <span aria-hidden className="type-lede hidden max-w-[30ch] text-ink md:block">{lede}</span>
-              <span className="type-label flex flex-col gap-1 text-ink-2 md:items-end md:text-right">
+              <span aria-hidden className="type-lede hidden max-w-[30ch] text-ink md:block compact:hidden">{lede}</span>
+              <span className="type-label flex flex-col gap-1 text-ink-2 md:items-end md:text-right compact:w-full compact:flex-row compact:items-baseline compact:justify-between compact:text-left">
                 <span className="whitespace-nowrap text-ink">
                   <span className="hidden sm:inline">Corporate </span>film <span aria-hidden>·</span>{" "}
                   <span className="tabular-nums">{length}</span>
@@ -240,8 +262,8 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
         </motion.div>
 
         {/* Phones: the line sits under the picture (on wider screens it is on the picture, and this stays for screen readers). */}
-        <div className={cn("mt-6 md:sr-only", !framed && "container-page")}>
-          <p className="type-lede max-w-[34ch] text-ink-2">{lede}</p>
+        <div className={cn("mt-6 md:sr-only compact:not-sr-only", !framed && "container-page")}>
+          <p className="type-lede max-w-[34ch] text-ink-2 compact:md:max-w-none">{lede}</p>
         </div>
       </div>
 

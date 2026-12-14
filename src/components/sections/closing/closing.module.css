@@ -1,0 +1,25 @@
+/*
+ * Closing, compact (docs/design/mobile.md 11). The enquiry form folds behind its disclosure on phones
+ * and upright tablets: the body is hidden until the button (or a link to the form, or a server
+ * response) opens it; enquiry-form.tsx animates the height. Wider screens never fold it.
+ */
+@media (max-width: 767px), (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  .enquiryBody:not([data-open]) {
+    display: none;
+  }
+  /* Failsafes, as for [data-reveal] (globals.css): without JavaScript the button cannot open it, so
+   * it is never folded; and if hydration has not happened 2.5 s after load, it unfolds. */
+  html:not(:global(.js-ready)) .enquiryBody:not([data-open]) {
+    animation: enquiry-unfold 0s linear 2.5s forwards;
+  }
+}
+@media (scripting: none) {
+  .enquiryBody:not([data-open]) {
+    display: block !important;
+  }
+}
+@keyframes enquiry-unfold {
+  to {
+    display: block;
+  }
+}

@@ -1,0 +1,22 @@
+/*
+ * 2. Statement, compact (phones and upright tablets; docs/design/mobile.md 2, after CoMinVi).
+ * The same query as the `compact:` variant. One held screen: the chapter is about 80 svh with the
+ * sentence centred in it, set larger (about 40 px on a phone, 64 px upright), and the rows wrap as one
+ * paragraph, so the glue line still lies under the first line and the rest flows beneath it. The
+ * word-by-word ink-in is unchanged. Doubled selectors outrank the chapter's own rules in globals.css.
+ */
+@media (max-width: 767px), (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  .held.held {
+    min-height: 80svh;
+  }
+
+  .sentence.sentence {
+    font-size: clamp(40px, 7.8vw, 64px);
+    line-height: 1.06;
+    text-wrap: pretty;
+  }
+
+  .sentence.sentence :global(.ink-row) {
+    display: inline;
+  }
+}

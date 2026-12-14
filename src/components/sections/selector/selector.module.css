@@ -1,0 +1,70 @@
+/*
+ * The selector on compact screens (docs/design/mobile.md 5): the answer over the photograph's foot,
+ * and the materials as a row of words that snaps each word to the centre.
+ */
+
+/* A shorter chapter pad keeps the compact selector to one screen (media query = COMPACT_QUERY). */
+@media (max-width: 767px), (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  .chapter {
+    --chapter-pad: clamp(44px, 6svh, 80px);
+  }
+}
+
+/* The word row (word-row.tsx): full bleed to the canvas edge, half a row of room at each end so the
+ * first and last words can reach the centre, the far words fading out at the edges. Native
+ * horizontal snap; the vertical scroll is never touched. */
+.row {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 5vw, 40px);
+  margin-inline: calc(-1 * var(--margin));
+  padding: 10px 50%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent);
+}
+.row::-webkit-scrollbar {
+  display: none;
+}
+.word {
+  position: relative;
+  flex: none;
+  /* The long label ("Marine plywood, shortest bond time") wraps to two balanced lines. */
+  max-width: min(74vw, 560px);
+  padding-bottom: 10px;
+  text-align: center;
+  text-wrap: balance;
+  scroll-snap-align: center;
+}
+/* The tick under the chosen word: gold as light, drawn from the centre (0.3 s ease.ui). */
+.tick {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: min(56px, 60%);
+  height: 2px;
+  translate: -50% 0;
+  background: var(--gold-tick, var(--gold-light));
+  scale: 0 1;
+  transition: scale var(--dur-s, 0.3s) var(--ease-ui, ease);
+}
+.tick[data-on] {
+  scale: 1 1;
+}
+.word:focus-visible {
+  outline-offset: -2px;
+}
+
+/* The answer laid over the photograph's foot: a scrim from the bottom so the type reads on any picture. */
+.scrim {
+  background: linear-gradient(
+    0deg,
+    color-mix(in oklab, var(--neutral-975) 86%, transparent) 0%,
+    color-mix(in oklab, var(--neutral-975) 62%, transparent) 42%,
+    transparent 100%
+  );
+}

@@ -3,12 +3,11 @@
 import { motion, useMotionValue, useSpring } from "motion/react";
 import { useRef, useState, type PointerEvent } from "react";
 import { Arrow } from "@/components/ui/arrow";
-import { StockImage } from "@/components/ui/stock-image";
-import type { StockName } from "@/data/stock";
 import { cn } from "@/lib/cn";
 import { scrubSpring } from "@/lib/motion";
 import { useMediaQuery } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
+import { Picture, type NewsImage } from "./picture";
 
 export type NewsRow = {
   date: string;
@@ -16,16 +15,8 @@ export type NewsRow = {
   title: string;
   href: string;
   /** A stock photo name, or a path for the post's own photograph. */
-  image: { stock: StockName; focus?: string } | { src: string };
+  image: NewsImage;
 };
-
-function Picture({ image, sizes, className }: { image: NewsRow["image"]; sizes: string; className?: string }) {
-  if ("stock" in image) return <StockImage name={image.stock} focus={image.focus} sizes={sizes} className={className} />;
-  return (
-    // eslint-disable-next-line @next/next/no-img-element -- the live site's own photograph, served as is
-    <img src={image.src} alt="" loading="lazy" decoding="async" className={className} style={{ objectFit: "cover" }} />
-  );
-}
 
 type Edge = "top" | "bottom" | "fade";
 

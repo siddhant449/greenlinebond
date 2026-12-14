@@ -1,10 +1,10 @@
 "use client";
 
-import { motion, useAnimate } from "motion/react";
+import { motion, useAnimate, useMotionValue, useMotionValueEvent, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
 import { useEffect, useRef } from "react";
 import { cn } from "@/lib/cn";
-import { duration, ease, inViewOnce, stagger, staggerStep } from "@/lib/motion";
-import { useMediaQuery } from "@/lib/use-media-query";
+import { duration, ease, inViewOnce, scrubSpring, stagger, staggerStep } from "@/lib/motion";
+import { useMediaQuery, useTouch } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 
 export type ArtName = "wet" | "clock" | "grain";
@@ -48,11 +48,21 @@ const ART: Record<ArtName, { d: string; accent?: boolean; w?: number }[]> = {
  * nearest [data-art-column]), the drawing redraws once from nothing (pathLength 0 → 1, 0.7 s
  * ease.settle, line stagger) and its strokes darken to --ink (0.3 s ease.ui, globals.css); leaving
  * the column lets them lighten again. Real pointer travel only, so a column sliding under a still
- * pointer while the page scrolls does not redraw. Reduced motion: the colour change only. Touch and
- * keyboard: none (the column holds nothing to focus, and the drawing is decorative).
+ * pointer while the page scrolls does not redraw. Reduced motion: the colour change only. Keyboard:
+ * none (the column holds nothing to focus, and the drawing is decorative).
+ *
+ * Touch (docs/design/mobile.md 6, the touch alternate): no played-once draw and no hover; the
+ * drawing draws scrubbed with the scroll instead (ScrubArt), from when its top enters at the foot of
+ * the screen to when it reaches the upper third, and stays drawn. Reduced motion: drawn, with a fade.
  */
 export function LineArt({ name, delay = 0, className }: { name: ArtName; delay?: number; className?: string }) {
   const reduce = usePrefersReducedMotion();
+  const touch = useTouch();
+  if (touch && !reduce) return <ScrubArt name={name} className={className} />;
+  return <OnceArt name={name} delay={delay} className={className} reduce={reduce} />;
+}
+
+function OnceArt({ name, delay, className, reduce }: { name: ArtName; delay: number; className?: string; reduce: boolean }) {
   const fine = useMediaQuery("(hover: hover) and (pointer: fine)");
   const [scope, animate] = useAnimate<SVGSVGElement>();
   const seen = useRef(false);
@@ -130,5 +140,63 @@ export function LineArt({ name, delay = 0, className }: { name: ArtName; delay?:
         />
       ))}
     </motion.svg>
+  );
+}
+
+/**
+ * The touch alternate: each path's length follows the scroll (scrubSpring), path after path within
+ * the window, and the drawing never undraws (the progress only grows). A path at length 0 is hidden,
+ * so its round caps do not leave a dot.
+ */
+function ScrubArt({ name, className }: { name: ArtName; className?: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const paths = ART[name];
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "start 0.33"] });
+  const sprung = useSpring(scrollYProgress, scrubSpring);
+  const drawn = useMotionValue(0);
+  useMotionValueEvent(sprung, "change", (v) => {
+    if (v > drawn.get()) drawn.set(Math.min(1, v));
+  });
+  const step = Math.min(stagger.line, 0.4 / Math.max(1, paths.length - 1));
+  const span = 1 - step * (paths.length - 1);
+  return (
+    <div ref={ref} className={cn("shrink-0", className)}>
+      <svg viewBox="0 0 160 160" fill="none" aria-hidden="true" className="line-art block size-full">
+        {paths.map((p, i) => (
+          <ScrubPath key={i} d={p.d} accent={p.accent} w={p.w} drawn={drawn} from={i * step} span={span} />
+        ))}
+      </svg>
+    </div>
+  );
+}
+
+function ScrubPath({
+  d,
+  accent,
+  w,
+  drawn,
+  from,
+  span,
+}: {
+  d: string;
+  accent?: boolean;
+  w?: number;
+  drawn: MotionValue<number>;
+  from: number;
+  span: number;
+}) {
+  const pathLength = useTransform(drawn, [from, from + span], [0, 1], { clamp: true });
+  const opacity = useTransform(pathLength, (v) => (v > 0.001 ? 1 : 0));
+  return (
+    <motion.path
+      d={d}
+      data-accent={accent ? "" : undefined}
+      stroke={accent ? "var(--showcase)" : "var(--ink-2)"}
+      strokeWidth={w ?? 1.3}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      vectorEffect="non-scaling-stroke"
+      style={{ pathLength, opacity }}
+    />
   );
 }

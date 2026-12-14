@@ -12,8 +12,8 @@ import { duration, ease, reducedFade, tr } from "@/lib/motion";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 
 /** Each product is lit by its own pigment ramp (palette COMPOSITION, "range"): the lid's colour, painted. */
-const RAMP: Record<ProductSlug, string> = { g3: "clay", g6: "indigo", g9: "neutral", g11: "gold" };
-const TUB: Record<ProductSlug, { w: number; h: number }> = {
+export const RAMP: Record<ProductSlug, string> = { g3: "clay", g6: "indigo", g9: "neutral", g11: "gold" };
+export const TUB: Record<ProductSlug, { w: number; h: number }> = {
   g3: { w: 680, h: 772 },
   g6: { w: 680, h: 772 },
   g9: { w: 310, h: 327 },
@@ -29,7 +29,9 @@ const TUB: Record<ProductSlug, { w: number; h: number }> = {
  * the screen and the chapter is sticky inside it (md+, motion allowed). Each quarter of the track is
  * one product, G3 to G11; the active tab's rule fills with the scroll through its quarter (gold light,
  * a progress tick). Clicking a tab, or the arrow keys, scrolls to that product's quarter, so clicking
- * and scrolling never disagree. Without the pin (phones, reduced motion) the tabs simply switch.
+ * and scrolling never disagree. Without the pin (short landscape screens, reduced motion) the tabs
+ * simply switch. On compact screens (phones, upright tablets) the tabs and the stage are hidden and
+ * the swipe row takes their place (range-swipe.tsx); only the intro shows from here.
  * Changing product crossfades the pigment (0.45 s ease.ui) and the tub closes in from below (the close
  * move, 0.7 s ease.join). ARIA tabs pattern (arrow keys, Home, End). Reduced motion: 0.2 s fades only.
  */
@@ -119,7 +121,7 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
         aria-label="The range"
         aria-orientation="vertical"
         onKeyDown={onKey}
-        className="range-tabs mt-8 grid grid-cols-4 gap-px overflow-hidden rounded-card bg-hairline md:mt-10 md:grid-cols-1"
+        className="range-tabs mt-8 grid grid-cols-4 gap-px overflow-hidden rounded-card bg-hairline compact:hidden md:mt-10 md:grid-cols-1"
       >
         {products.map((q, i) => {
           const on = i === active;
@@ -181,7 +183,7 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
         role="tabpanel"
         id="range-panel"
         aria-labelledby={`range-tab-${p.slug}`}
-        className="range-stage relative col-span-full md:col-span-5 lg:col-span-8"
+        className="range-stage relative col-span-full compact:hidden md:col-span-5 lg:col-span-8"
       >
         {/* The disc is capped by the stage's width too, so the plinth always stands clear of the spec
             card beside it: card 48 % of the stage on tablets, min(340 px, 40 %) from 1100 px, 24 to 32 px apart. */}

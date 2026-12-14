@@ -1,0 +1,80 @@
+/*
+ * The range on compact screens (docs/design/mobile.md, 4): phones and upright tablets. The media
+ * query below is COMPACT_QUERY (src/lib/use-media-query.ts), the same as Tailwind's `compact:`.
+ */
+
+/* No pin on compact. The pin itself lives in globals.css (.range-track / .range-sticky, md+); these
+ * selectors are one step more specific, so they win whatever order the two sheets load in. */
+@media (max-width: 767px), (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  /* A shorter chapter pad keeps the compact range to about one screen. */
+  .track[data-range-track] > :global(.range-sticky) {
+    --chapter-pad: clamp(48px, 6.5svh, 80px);
+  }
+  .track[data-range-track] {
+    height: auto;
+  }
+  .track[data-range-track] > :global(.range-sticky) {
+    position: relative;
+    top: auto;
+  }
+}
+
+/* The swipe row (range-swipe.tsx): full bleed to the page edge, the cards on the page margin, the
+ * next card peeking. Native horizontal snap; the vertical scroll is never touched. */
+.row {
+  --card: 84%;
+  --gap: 12px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap);
+  margin-inline: calc(-1 * var(--margin));
+  padding: 4px var(--margin) 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--margin);
+  scrollbar-width: none;
+}
+.row::-webkit-scrollbar {
+  display: none;
+}
+@media (min-width: 768px) {
+  .row {
+    --card: 46%;
+    --gap: 16px;
+  }
+}
+.card {
+  --d: 0;
+  flex: 0 0 var(--card);
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+/* The tile: the product's pigment (the existing ramps, [data-ramp] in globals.css) as a soft field,
+ * the disc inside it, the plinth and tub over the disc. */
+.tile {
+  background: color-mix(in oklab, var(--d2) 38%, var(--ground));
+}
+/* The plinth and tub float against the swipe: --d is how far the card stands outside the view, in
+ * cards, positive to the right (written from the sprung row scroll); 10 % of the card width per card,
+ * the other way. */
+.float {
+  translate: calc(var(--d) * -10%) 0;
+}
+
+/* The pager's rule under each tab fills as the swipe arrives at its card: --pos on the tablist is
+ * the row position in cards, --i the tab's index. Gold as light (the progress tick). */
+.tick {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 2px;
+  background: var(--gold-tick, var(--gold-light));
+  transform-origin: 0 50%;
+  scale: clamp(0, calc(var(--pos, 0) - var(--i) + 1), 1) 1;
+}
+.tick[data-past] {
+  opacity: 0.35;
+}
