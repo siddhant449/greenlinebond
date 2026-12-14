@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import { useCallback, useRef, useState, type KeyboardEvent } from "react";
+import { Arrow } from "@/components/ui/arrow";
 import { StockImage } from "@/components/ui/stock-image";
 import { TextLink } from "@/components/ui/text-link";
 import { bondTimeSentence, materials, productByCode } from "@/data/products";
@@ -27,22 +28,31 @@ const PHOTO: Record<string, { name: StockName; focus?: string; alt: string }> = 
 
 /**
  * The selector (copy deck 8) as a Hut 8-style typographic index: the materials in display type down
- * the left, one chosen at a time (hover, focus or click; arrow keys move). The answer stands at the
- * right: the material's photograph (crossfade, 0.45 s), "Laminate. Use G9." with the code in the
- * chapter's showcase colour, why, the bond time and the sizes. Radio-group semantics.
+ * the left, one chosen at a time (hover, focus or click; arrow keys move). The rows not chosen stand
+ * back at 45 % ink (4.3:1 on the Prussian ground, large text); the chosen row is in full ink, the
+ * house arrow slides in ahead of it (0.45 s ease.settle) and its code, shown on every row in mono at
+ * the right (so the two marine plywood rows read apart), becomes a chip that seats (ease.seat, the
+ * screen's one overshoot). The answer stands at the right: the material's photograph (crossfade,
+ * 0.45 s), "Laminate. Use G9." with the code in the chapter's showcase colour, why, the bond time and
+ * the sizes. Radio-group semantics.
  *
  * Compact (phones, upright tablets; docs/design/mobile.md 5): answer first. The photograph runs the
- * full width (46 svh) with the answer over its foot on a scrim; under it the materials are a row of
+ * full width (46 svh) with the answer over its foot on a scrim (selector.module.css), the italic in
+ * mint as on every dark ground; under it the materials are a row of
  * words that snaps to the centre (word-row.tsx), and the centred word is the choice. A change
  * crossfades the photo and the answer (0.45 s ease.ui) and the answer's line rises from its mask
  * (0.7 s ease.arrive). Both layouts are in the server HTML; CSS shows one.
  */
 export function MaterialIndex() {
-  // The selection and the direction of travel (+1 down the list, −1 up), for the photo wipe.
-  const [sel, setSel] = useState({ i: 4, dir: 1 });
+  // The selection, the direction of travel (+1 down the list, −1 up) for the photo wipe, and whether
+  // it has changed since the server render (the chip seats only on a change, never on first paint).
+  const [sel, setSel] = useState({ i: 4, dir: 1, moved: false });
   const active = sel.i;
   const dir = sel.dir;
-  const setActive = useCallback((i: number) => setSel((s) => (s.i === i ? s : { i, dir: i > s.i ? 1 : -1 })), []);
+  const setActive = useCallback(
+    (i: number) => setSel((s) => (s.i === i ? s : { i, dir: i > s.i ? 1 : -1, moved: true })),
+    [],
+  );
   const reduce = usePrefersReducedMotion();
   const compact = useCompact();
   const rows = useRef<(HTMLButtonElement | null)[]>([]);
@@ -94,24 +104,43 @@ export function MaterialIndex() {
                 if (e.pointerType === "mouse" && (e.movementX || e.movementY) && !on) setActive(i);
               }}
               onFocus={() => setActive(i)}
-              className="group flex items-baseline justify-between gap-6 border-b border-hairline py-[clamp(6px,0.9vh,12px)] text-left first:border-t md:py-[clamp(4px,0.6vh,12px)]"
+              className="group flex items-center justify-between gap-6 border-b border-hairline py-[clamp(6px,0.9vh,12px)] text-left first:border-t md:py-[clamp(4px,0.6vh,12px)]"
             >
-              <span
-                className={cn(
-                  // Bounded by the height too (layout pass): eight rows must fit one laptop screen.
-                  "font-display text-[clamp(24px,min(2.7vw,4.2vh),48px)] leading-[1.08] font-light tracking-[-0.02em] transition-[color,translate] duration-450 ease-settle",
-                  on ? "translate-x-3 text-ink" : "text-ink-2 group-hover:text-ink",
-                )}
-              >
-                {row.label}
+              <span className="relative flex min-w-0 items-center">
+                {/* The chosen row: the house arrow slides in ahead of the label, which steps aside for it. */}
+                <span aria-hidden="true" className={cn(styles.arrow, "absolute top-1/2 left-0 text-ink")} data-on={on ? "" : undefined}>
+                  <Arrow className="size-[clamp(18px,min(1.7vw,2.6vh),30px)]" />
+                </span>
+                <span
+                  className={cn(
+                    styles.label,
+                    // Bounded by the height too (layout pass): eight rows must fit one laptop screen.
+                    "font-display text-[clamp(24px,min(2.7vw,4.2vh),48px)] leading-[1.08] font-light tracking-[-0.02em]",
+                    on ? "text-ink" : "text-ink/45 group-hover:text-ink/70",
+                  )}
+                  data-on={on ? "" : undefined}
+                >
+                  {row.label}
+                </span>
               </span>
-              <span
-                className={cn(
-                  "type-label shrink-0 transition-opacity duration-300 ease-ui",
-                  on ? "text-highlight opacity-100" : "text-ink-2 opacity-0 group-hover:opacity-60",
+              {/* Every row names its adhesive on the right (so the two marine plywood rows read apart);
+                  the chosen row's code is a chip that seats (the screen's one ease.seat). */}
+              <span className="flex h-7 w-14 shrink-0 items-center justify-end">
+                {on ? (
+                  <motion.span
+                    key={row.id}
+                    className="inline-flex h-7 items-center rounded-full bg-ink px-3 font-mono text-[0.8125rem] leading-none text-ground tabular-nums"
+                    initial={sel.moved ? (reduce ? { opacity: 0 } : { opacity: 0, scale: 0.6 }) : false}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={reduce ? reducedFade : { duration: duration.m, ease: ease.seat }}
+                  >
+                    {row.use}
+                  </motion.span>
+                ) : (
+                  <span className="font-mono text-[0.8125rem] leading-none text-ink/45 tabular-nums transition-colors duration-300 ease-ui group-hover:text-ink/70">
+                    {row.use}
+                  </span>
                 )}
-              >
-                {row.use}
               </span>
             </button>
           );
@@ -155,7 +184,7 @@ export function MaterialIndex() {
             </motion.div>
           </AnimatePresence>
           {/* Compact: the answer over the photograph's foot. */}
-          <div aria-hidden="true" className={cn(styles.scrim, "pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-[68%] roomy:hidden")} />
+          <div aria-hidden="true" className={cn(styles.scrim, "pointer-events-none absolute inset-0 z-[2] roomy:hidden")} />
           <div className="absolute inset-x-0 bottom-0 z-[3] roomy:hidden">
             <AnimatePresence initial={false}>
               <motion.div
@@ -171,10 +200,10 @@ export function MaterialIndex() {
                     initial={reduce ? false : { y: moves.maskRise.from }}
                     animate={{ y: "0%", transition: moves.maskRise.transition }}
                   >
-                    {m.result} <em className="text-highlight">Use {m.use}.</em>
+                    {m.result} <em className="text-mint">Use {m.use}.</em>
                   </motion.span>
                 </p>
-                <p className="type-small mt-2 max-w-[46ch] text-ink/80 md:mt-3 md:text-[17px]">
+                <p className="type-small mt-2 max-w-[46ch] text-ink/90 md:mt-3 md:text-[17px]">
                   {m.why} Bond in {bondTimeSentence(p)}.
                 </p>
                 <div className="mt-3 md:mt-4">

@@ -1,24 +1,29 @@
 "use client";
 
 import { useLenis } from "lenis/react";
-import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
+import { motion, useMotionValue, useMotionValueEvent, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { Chip } from "@/components/ui/chip";
 import { TextLink } from "@/components/ui/text-link";
 import { products, type ProductSlug } from "@/data/products";
 import { dealerCta } from "@/data/site";
 import { cn } from "@/lib/cn";
-import { duration, ease, reducedFade, tr } from "@/lib/motion";
+import { duration, ease, moves, reducedFade, scrubSpring, stagger, tr } from "@/lib/motion";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
+import styles from "./range.module.css";
 
 /** Each product is lit by its own pigment ramp (palette COMPOSITION, "range"): the lid's colour, painted. */
 export const RAMP: Record<ProductSlug, string> = { g3: "clay", g6: "indigo", g9: "neutral", g11: "gold" };
+/** The cut-out WebPs' own pixel sizes: a tub is never drawn wider than this, so its label stays sharp. */
 export const TUB: Record<ProductSlug, { w: number; h: number }> = {
   g3: { w: 680, h: 772 },
   g6: { w: 680, h: 772 },
   g9: { w: 310, h: 327 },
   g11: { w: 317, h: 334 },
 };
+
+/** The giant code's scrubbed drift within its step, in px either side of rest. */
+const PARALLAX = 24;
 
 /**
  * The range (copy deck 6, 7) as one pinned screen: the headline and the four adhesives as tabs on the
@@ -32,8 +37,21 @@ export const TUB: Record<ProductSlug, { w: number; h: number }> = {
  * and scrolling never disagree. Without the pin (short landscape screens, reduced motion) the tabs
  * simply switch. On compact screens (phones, upright tablets) the tabs and the stage are hidden and
  * the swipe row takes their place (range-swipe.tsx); only the intro shows from here.
- * Changing product crossfades the pigment (0.45 s ease.ui) and the tub closes in from below (the close
- * move, 0.7 s ease.join). ARIA tabs pattern (arrow keys, Home, End). Reduced motion: 0.2 s fades only.
+ *
+ * The swap (Ironhill's product slide, Seasats' feature switcher): every part changes on the one
+ * threshold where the step changes, and every product's parts are always mounted (no late image).
+ * - The pigment (disc and plinth) crossfades, 0.3 s ease.ui: the new layer fades in over the old,
+ *   which holds until it is covered, so nothing goes see-through.
+ * - The tub sinks behind the plinth's top edge (0.3 s ease.exit, the well's mask in range.module.css),
+ *   and the next rises out of it (0.7 s ease.join) from 0.2 s, when the old one is all but gone; the
+ *   join's slow start keeps the two from ever standing together.
+ * - The giant code mask-rises (0.7 s ease.arrive): the new one from below when scrolling down, the old
+ *   one out of the top; the other way when scrolling up. Within its step it drifts ±24 px with the
+ *   scroll (scrubSpring).
+ * - The card holds still; its content slides in the scroll direction (32 px, 0.45 s ease.settle), the
+ *   old fading out first (0.2 s), the new in after an item step (0.3 s). All four contents share one
+ *   grid cell, so the card never changes height.
+ * ARIA tabs pattern (arrow keys, Home, End). Reduced motion: 0.2 s fades only, no drift.
  */
 export function RangeShowcase({ intro }: { intro?: ReactNode }) {
   const [active, setActive] = useState(0);
@@ -45,7 +63,9 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
   const { scrollY } = useScroll();
   const n = products.length;
   const p = products[active];
-  const ramp = RAMP[p.slug];
+  // The scroll position in products (0 at G3's start, n at the end of the track), sprung for the drift.
+  const pos = useMotionValue(0.5);
+  const drift = useSpring(pos, scrubSpring);
 
   /** The pinned track's geometry, or null when it is not pinned (one screen tall). */
   const measure = useCallback(() => {
@@ -70,8 +90,9 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
     }
     const i = Math.min(n - 1, Math.floor(m.p * n));
     list.current?.style.setProperty("--tp", String(Math.min(1, m.p * n - i)));
+    pos.set(m.p * n);
     setActive((a) => (a === i ? a : i));
-  }, [measure, n]);
+  }, [measure, n, pos]);
   useMotionValueEvent(scrollY, "change", follow);
   useEffect(() => {
     // Read the pin once after mount (a reload mid-section); the state update is the scroll position's.
@@ -86,7 +107,11 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
   const select = (i: number) => {
     setActive(i);
     const m = measure();
-    if (!m) return;
+    if (!m) {
+      // Unpinned: no scroll to follow, so each code rests at the middle of its drift.
+      pos.set(i + 0.5);
+      return;
+    }
     const y = m.top + ((i + 0.08) / n) * m.span;
     if (lenis) lenis.scrollTo(y, { duration: 0.9 });
     else window.scrollTo({ top: y, behavior: reduce ? "auto" : "smooth" });
@@ -121,7 +146,7 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
         aria-label="The range"
         aria-orientation="vertical"
         onKeyDown={onKey}
-        className="range-tabs mt-8 grid grid-cols-4 gap-px overflow-hidden rounded-card bg-hairline compact:hidden md:mt-10 md:grid-cols-1"
+        className={cn(styles.tabs, "range-tabs mt-8 grid grid-cols-4 gap-px overflow-hidden rounded-card bg-hairline compact:hidden md:mt-10 md:grid-cols-1")}
       >
         {products.map((q, i) => {
           const on = i === active;
@@ -167,7 +192,7 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
                 aria-hidden="true"
               />
               <span className="min-w-0">
-                <span className={cn("type-figure block text-[24px] leading-none md:text-[30px]", on ? "text-ink" : "text-ink-2")}>
+                <span className={cn(styles.tabCode, "type-figure block text-[24px] leading-none md:text-[30px]", on ? "text-ink" : "text-ink-2")}>
                   {q.code}
                 </span>
                 <span className="range-tab-desc type-label mt-1.5 hidden truncate text-ink-2 md:block">{q.descriptor}</span>
@@ -187,89 +212,154 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
       >
         {/* The disc is capped by the stage's width too, so the plinth always stands clear of the spec
             card beside it: card 48 % of the stage on tablets, min(340 px, 40 %) from 1100 px, 24 to 32 px apart. */}
-        <div className="relative mx-auto aspect-square w-full max-w-[min(46svh,420px)] md:ml-0 md:max-w-[min(70svh,640px,calc(71%-33px))] lg:ml-[4%] lg:max-w-[min(70svh,640px,calc(76.7%-44px))]">
-          {/* The pigment discs: one per product, crossfaded. */}
+        <div
+          className={cn(
+            styles.disc,
+            "relative mx-auto aspect-square w-full max-w-[min(46svh,420px)] md:ml-0 md:max-w-[min(70svh,640px,calc(71%-33px))] lg:ml-[4%] lg:max-w-[min(70svh,640px,calc(76.7%-44px))]",
+          )}
+        >
+          {/* The pigment, one layer per product (disc and plinth): the active layer fades in on top
+              while the one it replaces holds beneath until covered (range.module.css .pigment). */}
           {products.map((q, i) => (
-            <div
-              key={q.slug}
-              aria-hidden="true"
-              className="range-disc absolute inset-0 rounded-full transition-opacity duration-450 ease-ui"
-              style={{ ["--r" as string]: RAMP[q.slug], opacity: i === active ? 1 : 0 } as React.CSSProperties}
-              data-ramp={RAMP[q.slug]}
-            />
+            <div key={q.slug} aria-hidden="true" className={cn(styles.pigment, "absolute inset-0")} data-on={i === active ? "" : undefined} data-ramp={RAMP[q.slug]}>
+              <div className="range-disc absolute inset-0 rounded-full" />
+              <div className="range-plinth absolute bottom-[14%] left-1/2 w-[46%] -translate-x-1/2">
+                <span className="range-plinth-side" />
+                <span className="range-plinth-top" />
+              </div>
+            </div>
           ))}
-          {/* Plinth */}
-          <div aria-hidden="true" className="range-plinth absolute bottom-[14%] left-1/2 w-[46%] -translate-x-1/2" data-ramp={ramp}>
-            <span className="range-plinth-side" />
-            <span className="range-plinth-top" />
+          {/* The well: everything above the plinth's top face. A tub that sinks below it is hidden. */}
+          <div className={cn(styles.well, "absolute inset-0")}>
+            <div className="absolute inset-x-0 bottom-[25%]">
+              {products.map((q, i) => {
+                const on = i === active;
+                return (
+                  <motion.img
+                    key={q.slug}
+                    src={`/media/range/v3/${q.slug}.webp`}
+                    alt={on ? q.image.alt : ""}
+                    aria-hidden={on ? undefined : true}
+                    width={TUB[q.slug].w}
+                    height={TUB[q.slug].h}
+                    decoding="async"
+                    className="absolute inset-x-0 bottom-0 mx-auto h-auto w-[40%] drop-shadow-[0_24px_28px_color-mix(in_oklab,var(--shadow-tint)_35%,transparent)]"
+                    style={{ maxWidth: TUB[q.slug].w }}
+                    initial={false}
+                    animate={reduce ? { opacity: on ? 1 : 0, y: "0%" } : { opacity: 1, y: on ? "0%" : "110%" }}
+                    transition={
+                      reduce
+                        ? reducedFade
+                        : on
+                          ? { y: tr("l", "join", duration.xs) }
+                          : { y: { duration: duration.s, ease: ease.exit } }
+                    }
+                  />
+                );
+              })}
+            </div>
           </div>
-          {/* Tub */}
-          <div className="absolute inset-x-0 bottom-[25%] flex justify-center">
-            <AnimatePresence mode="popLayout" initial={false}>
-              <motion.img
-                key={p.slug}
-                src={`/media/range/v3/${p.slug}.webp`}
-                alt={p.image.alt}
-                width={TUB[p.slug].w}
-                height={TUB[p.slug].h}
-                className="h-auto w-[40%] drop-shadow-[0_24px_28px_color-mix(in_oklab,var(--shadow-tint)_35%,transparent)]"
-                initial={reduce ? { opacity: 0 } : { opacity: 0, y: 32 }}
-                animate={{ opacity: 1, y: 0, transition: reduce ? reducedFade : tr("l", "join") }}
-                exit={reduce ? { opacity: 0, transition: reducedFade } : { opacity: 0, y: -12, transition: { duration: duration.s, ease: ease.exit } }}
-              />
-            </AnimatePresence>
-          </div>
-          {/* Big code, quiet, behind the tub's shoulder */}
-          <span
-            aria-hidden="true"
-            className="type-figure pointer-events-none absolute top-[6%] left-[4%] text-[clamp(56px,7vw,120px)] leading-none text-ink/80 mix-blend-multiply dark:mix-blend-normal"
-          >
-            {p.code}
-          </span>
+          {/* The giant code, quiet, behind the tub's shoulder. */}
+          {products.map((q, i) => (
+            <StageCode key={q.slug} code={q.code} i={i} active={active} drift={drift} reduce={reduce} />
+          ))}
         </div>
 
         {/* Spec card */}
-        <div className="float-card mx-auto mt-6 w-full max-w-[420px] md:absolute md:top-1/2 md:right-0 md:mt-0 md:w-[48%] md:-translate-y-1/2 lg:w-[min(340px,40%)] xl:top-auto xl:bottom-[6%] xl:translate-y-0">
-          <AnimatePresence mode="wait" initial={false}>
-            <motion.div
-              key={p.slug}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1, transition: reduce ? reducedFade : tr("s", "ui") }}
-              exit={{ opacity: 0, transition: { duration: duration.xs, ease: ease.exit } }}
-            >
-              <p className="type-label text-ink-2">
-                {p.code} · {p.lid.name}
-              </p>
-              <h3 className="mt-2 font-display text-[26px] leading-[1.1] font-light tracking-[-0.01em] text-ink">{p.name}</h3>
-              <p className="type-small mt-3 text-ink-2">{p.reason}</p>
-              <dl className="mt-5 grid grid-cols-2 gap-3">
-                <div className="float-card-row px-3 py-2.5">
-                  <dt className="type-label text-ink-2">Bond forms</dt>
-                  <dd className="type-figure mt-1 text-[24px] text-ink">
-                    {p.bondHours.min}–{p.bondHours.max} h
-                  </dd>
-                </div>
-                <div className="float-card-row px-3 py-2.5">
-                  <dt className="type-label text-ink-2">Full strength</dt>
-                  <dd className="type-figure mt-1 text-[24px] text-ink">{p.fullStrengthHours} h</dd>
-                </div>
-              </dl>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {p.chips.slice(0, 2).map((c) => (
-                  <Chip key={c}>{c}</Chip>
-                ))}
-                <Chip>{p.sizeRange}</Chip>
-              </div>
-              <div className="mt-5 flex items-center gap-6">
-                <TextLink href={p.pageHref} arrow>
-                  View {p.code}
-                </TextLink>
-                <TextLink href={dealerCta.href}>Enquire</TextLink>
-              </div>
-            </motion.div>
-          </AnimatePresence>
+        <div
+          className={cn(
+            styles.card,
+            "float-card mx-auto mt-6 w-full max-w-[420px] md:absolute md:top-1/2 md:right-0 md:mt-0 md:w-[48%] md:-translate-y-1/2 lg:w-[min(340px,40%)] xl:top-auto xl:bottom-[6%] xl:translate-y-0",
+          )}
+        >
+          <div className={cn(styles.cardBody, "grid")}>
+            {products.map((q, i) => {
+              const on = i === active;
+              const away = i < active ? -moves.close.distance : moves.close.distance;
+              return (
+                <motion.div
+                  key={q.slug}
+                  inert={!on}
+                  aria-hidden={on ? undefined : true}
+                  className="col-start-1 row-start-1 flex flex-col"
+                  initial={false}
+                  animate={reduce ? { opacity: on ? 1 : 0, y: 0 } : { opacity: on ? 1 : 0, y: on ? 0 : away }}
+                  transition={
+                    reduce
+                      ? reducedFade
+                      : on
+                        ? { y: tr("m", "settle"), opacity: tr("s", "ui", stagger.item) }
+                        : { y: tr("m", "settle"), opacity: { duration: duration.xs, ease: ease.exit } }
+                  }
+                >
+                  <p className="type-label text-ink-2">
+                    {q.code} · {q.lid.name}
+                  </p>
+                  <h3 className="mt-2 font-display text-[26px] leading-[1.1] font-light tracking-[-0.01em] text-ink">{q.name}</h3>
+                  <p className={cn(styles.reason, "type-small mt-3 text-ink-2")}>{q.reason}</p>
+                  {/* The particulars sit on the card's foot, so they and the links stand still from product to product. */}
+                  <div className="mt-auto pt-5">
+                    <dl className={cn(styles.figures, "grid grid-cols-2 gap-3")}>
+                      <div className="float-card-row px-3 py-2.5">
+                        <dt className="type-label text-ink-2">Bond forms</dt>
+                        <dd className="type-figure mt-1 text-[24px] text-ink">
+                          {q.bondHours.min}–{q.bondHours.max} h
+                        </dd>
+                      </div>
+                      <div className="float-card-row px-3 py-2.5">
+                        <dt className="type-label text-ink-2">Full strength</dt>
+                        <dd className="type-figure mt-1 text-[24px] text-ink">{q.fullStrengthHours} h</dd>
+                      </div>
+                    </dl>
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      {q.chips.slice(0, 2).map((c) => (
+                        <Chip key={c}>{c}</Chip>
+                      ))}
+                      <Chip>{q.sizeRange}</Chip>
+                    </div>
+                    <div className={cn(styles.links, "mt-5 flex items-center gap-6")}>
+                      <TextLink href={q.pageHref} arrow>
+                        View {q.code}
+                      </TextLink>
+                      <TextLink href={dealerCta.href}>Enquire</TextLink>
+                    </div>
+                  </div>
+                </motion.div>
+              );
+            })}
+          </div>
         </div>
       </div>
     </div>
+  );
+}
+
+/**
+ * One product's giant code: an outer layer that drifts with the scroll through the code's own step
+ * (+24 px at its start to −24 px at its end, sprung), and inside its mask the code itself, which
+ * rises in from below when its step arrives (from above when scrolling back up) and out the other
+ * side when it leaves (LineReveal's mask rise, 0.7 s ease.arrive). The blend sits on the outer layer:
+ * a transformed element is its own group, so the multiply must be applied where it meets the disc.
+ */
+function StageCode({ code, i, active, drift, reduce }: { code: string; i: number; active: number; drift: MotionValue<number>; reduce: boolean }) {
+  const y = useTransform(drift, (v) => Math.max(-1, Math.min(1, (v - i - 0.5) * 2)) * -PARALLAX);
+  const on = i === active;
+  return (
+    <motion.span
+      aria-hidden="true"
+      className="pointer-events-none absolute top-[6%] left-[4%] block mix-blend-multiply dark:mix-blend-normal"
+      style={reduce ? undefined : { y }}
+    >
+      <span className="block overflow-clip py-[0.12em] pr-[0.08em] -my-[0.12em] -mr-[0.08em]">
+        <motion.span
+          className={cn(styles.code, "type-figure block text-[clamp(56px,7vw,120px)] leading-none text-ink/80")}
+          initial={false}
+          animate={reduce ? { opacity: on ? 1 : 0, y: "0%" } : { opacity: 1, y: on ? "0%" : i < active ? "-110%" : "110%" }}
+          transition={reduce ? reducedFade : moves.maskRise.transition}
+        >
+          {code}
+        </motion.span>
+      </span>
+    </motion.span>
   );
 }

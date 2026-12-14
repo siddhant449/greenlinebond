@@ -12,15 +12,17 @@ const lede =
  * 1. Hero + seam stage (direction 4.1 and 5, copy deck 3). Stage ground in both themes.
  *
  * Load: "First the board." rises from its mask (or is already in place when the intro's seam opens),
- * the stage's key light comes up on the first board, lock-up, sentence, CTAs and proofs fade up
- * 16 px at item stagger 0.12. Scroll (pinned 230 svh; 200 svh on compact screens): the bead is laid, the second
- * board closes, "Now the bond." rises in gold light at 62 %, the glint runs the seam, and at the
- * set state the G9 proof lights its rule and reads "bond forms · full strength in 24 h".
+ * "Now the bond." fades up beside it as an 18 % ghost of its gold fill, the stage's key light comes up
+ * on the first board, lock-up, sentence, CTAs and proofs fade up 16 px at item stagger 0.12. Scroll
+ * (pinned 230 svh; 200 svh on compact screens): the bead is laid, the second board closes, "Now the
+ * bond." inks to its full gold light at 62 % (the ink-in move, played once), the glint runs the seam,
+ * and at the set state the G9 proof lights its rule and reads "bond forms · full strength in 24 h".
  * All copy is server HTML and animates on CSS alone (no hydration wait; LCP is the headline);
  * the client leaf (HeroStage) owns the pin, the stage and the scroll thresholds.
  *
  * Compact (phones, upright tablets; docs/design/mobile.md 1, after Lightweight): the pinned frame is one
- * screen, lock-up and title at the top, the stage in the lower 55 % (58 % upright). When the scrub
+ * screen, lock-up and title at the top, the stage filling the rest from under the CTA row (about the
+ * lower 60 %; the camera frames the boards to the width, just above the stage's middle). When the scrub
  * reaches Spread the CTAs fade and the step caption takes their place: the rail laid flat (four
  * segments filling from --hp) over one line of the callout copy that swaps per step (mask rise). The
  * floating callouts are off. After the pin: the sentence, then the three proofs as rows.

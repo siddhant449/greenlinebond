@@ -290,6 +290,20 @@
     --header-h: 72px;
   }
 }
+/* Compact reading sizes (docs/design/mobile.md): body copy is set in type-small across the sections,
+ * and 14 px read as tiny on phones and on the upright tablet. Phones: small 15, body 16. Upright
+ * tablets: small 17, body 18 (the lede is about 19 there). Roomy screens keep 14 / 16. */
+@media (max-width: 767px) {
+  :root {
+    --text-small: 0.9375rem;
+  }
+}
+@media (min-width: 768px) and (max-width: 1099px) and (max-aspect-ratio: 1/1) {
+  :root {
+    --text-small: 1.0625rem;
+    --text-body: 1.125rem;
+  }
+}
 /* Radius v2: panels 28, cards 20, media inside cards 16 (phones 20 / 16 / 12). Buttons and chips pill. */
 @media (max-width: 767px) {
   :root {
@@ -866,6 +880,12 @@ html:not(.js-ready) [data-reveal] {
   padding-inline: 1.125rem;
   font-size: 0.875rem;
 }
+/* Touch screens: the small pill reaches the 44 px target (its pseudo-elements carry the wipe). */
+@media (pointer: coarse) {
+  .btn[data-size="sm"] {
+    height: 2.75rem;
+  }
+}
 .btn[data-size="lg"] {
   height: 3.5rem;
   padding-inline: 1.875rem;
@@ -1062,6 +1082,17 @@ html:not(.js-ready) [data-reveal] {
 .tlink[data-bare] {
   background-image: none;
 }
+/* An invisible hit area (::after draws the underline): at least 44 px tall and 4 px wider each side,
+ * centred on the link, so a 25–29 px text link is a full touch target without moving any layout. */
+.tlink::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  top: 50%;
+  height: max(100%, 44px);
+  translate: 0 -50%;
+}
 .tlink::after {
   content: "";
   position: absolute;
@@ -1136,11 +1167,64 @@ html:not(.js-ready) [data-reveal] {
   isolation: isolate;
 }
 .chapter-inset {
+  --canvas-radius: var(--radius-panel);
   margin: var(--chapter-gap) var(--canvas-inset);
-  border-radius: var(--radius-panel);
+  border-radius: var(--canvas-radius);
   overflow: clip;
   /* Content inside a canvas lines up with the content on the page. */
   --margin: max(16px, calc(var(--margin-page) - var(--canvas-inset)));
+}
+/* Dark theme: the canvases hang on a night wall of nearly their own value, so each carries a 1 px rim
+ * of its own light, brightest at the top right where the light falls and fading along the edges.
+ * A masked border box over the content (pointer-events: none), so full-bleed photos keep the edge. */
+[data-theme="dark"] .chapter-inset::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  pointer-events: none;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    215deg,
+    color-mix(in oklab, color-mix(in oklab, var(--glow) 40%, var(--ink)) 34%, transparent) 0%,
+    color-mix(in oklab, var(--ink) 12%, transparent) 38%,
+    color-mix(in oklab, var(--ink) 7%, transparent) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+}
+/* Arrival (the image-reveal move applied to the canvas): as a canvas comes up from the bottom of the
+ * screen its clip opens from a narrower, rounder shape to its resting one, scrubbed by the scroll on a
+ * CSS view timeline (no JS) and settled by the time its top edge reaches the upper third (62 vh of
+ * travel). Fill backwards only: once the range ends no clip-path applies at all, so at rest the canvas
+ * is exactly its overflow clip and radius, and sticky children (the how-to deck) are untouched.
+ * Without scroll timelines, or with reduced motion, the canvas simply rests. */
+@keyframes canvas-arrive {
+  from {
+    clip-path: inset(0 var(--arrive-x) 0 var(--arrive-x) round calc(var(--canvas-radius) * 2.5));
+  }
+  to {
+    clip-path: inset(0 0 0 0 round var(--canvas-radius));
+  }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .chapter-inset {
+      --arrive-x: clamp(16px, 4.5vw, 88px);
+      animation-name: canvas-arrive;
+      animation-fill-mode: backwards;
+      /* Linear: the clip follows the scroll position itself, as every scrubbed value does. */
+      animation-timing-function: linear;
+      animation-timeline: view();
+      animation-range: entry 0% cover 62vh;
+    }
+  }
 }
 .chapter-inner {
   position: relative;
@@ -1162,7 +1246,7 @@ html:not(.js-ready) [data-reveal] {
 @media (max-width: 767px) {
   .chapter-inset {
     --canvas-inset: 8px;
-    border-radius: var(--radius-card);
+    --canvas-radius: var(--radius-card);
   }
   .chapter-screen {
     min-height: 0;
@@ -1510,51 +1594,10 @@ html:not(.js-ready) [data-reveal] {
 .news-list li:has(.is-hot) {
   border-color: var(--ink);
 }
-.news-follow {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 2;
-  --fw: clamp(200px, 17vw, 280px);
-  width: var(--fw);
-  aspect-ratio: 4 / 3;
-  /* Up and to the right of the pointer, so the hovered title stays readable. */
-  margin: calc(var(--fw) * -0.75 - 20px) 0 0 28px;
-  pointer-events: none;
-  border-radius: var(--radius-media);
-  overflow: hidden;
-  opacity: 0;
-  scale: 0.92;
-  box-shadow: 0 24px 48px -16px color-mix(in oklab, var(--shadow-tint, #000) 40%, transparent);
-  transition: opacity var(--dur-s, 0.3s) var(--ease-ui, ease), scale var(--dur-m, 0.45s) var(--ease-settle, ease);
-}
-.news-follow.is-on {
-  opacity: 1;
-  scale: 1;
-}
-.news-follow-img {
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-  transition: opacity var(--dur-s, 0.3s) var(--ease-ui, ease);
-}
-.news-follow-img.is-on {
-  opacity: 1;
-}
-.news-thumb {
-  grid-row: span 2;
-  width: 72px;
-  aspect-ratio: 1;
-  border-radius: 10px;
-  overflow: hidden;
-}
 @media (max-width: 767px) {
   .news-arrow {
     display: none;
   }
-}
-.news-row:has(.news-thumb) {
-  grid-template-columns: 72px 1fr;
 }
 
 /* Enquiry form focus line (closing/enquiry-form.tsx). */
@@ -1737,10 +1780,11 @@ textarea,
 select {
   scroll-margin-top: 2.5rem;
 }
-/* Phones: the fixed bottom bar (56 px) must not cover a control that focus scrolls to. */
+/* Phones: the floating Call / WhatsApp pills (48 px, 12 px off the edge) must not cover a control
+ * that focus scrolls to. */
 @media (max-width: 767px) {
   html {
-    scroll-padding-bottom: calc(56px + env(safe-area-inset-bottom));
+    scroll-padding-bottom: calc(64px + env(safe-area-inset-bottom));
   }
 }
 /* A section the menu sheet moved focus to (tabindex -1): a starting point for Tab, not a control. */
@@ -1776,6 +1820,89 @@ select {
   .range-tab-desc {
     display: none;
   }
+}
+
+/* Compact chrome (site/header.tsx, site/bottom-bar.tsx), in the components layer so utilities such as
+ * md:hidden still win. The header slides up out of the way while the reader scrolls down
+ * (data-hidden) and comes back on the way up or when focus enters it. When shown it has no translate
+ * at all (none), so the menu sheet inside stays fixed to the viewport. */
+@layer components {
+.site-header {
+  transition: translate var(--dur-m) var(--ease-settle);
+}
+.site-header[data-hidden]:not(:focus-within) {
+  translate: 0 calc(-100% - 2px);
+}
+/* Call and WhatsApp as two floating pills, inset 12 px from the edges and above the safe area. */
+.bottom-bar {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 40;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 12px calc(12px + env(safe-area-inset-bottom));
+  pointer-events: none;
+  transition: translate var(--dur-m) var(--ease-settle);
+}
+.bottom-bar[data-hidden] {
+  translate: 0 calc(100% + 4px);
+  transition-timing-function: var(--ease-exit);
+}
+.bar-pill {
+  pointer-events: auto;
+  display: inline-flex;
+  min-width: 8.5rem;
+  align-items: center;
+  justify-content: center;
+  height: 3rem;
+  padding-inline: 1.5rem;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  line-height: 1;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow:
+    0 1px 2px color-mix(in oklab, var(--neutral-975) 8%, transparent),
+    0 12px 28px -12px color-mix(in oklab, var(--neutral-975) 34%, transparent);
+  transition: background-color var(--dur-s) var(--ease-ui);
+}
+.bar-pill-call {
+  background-color: color-mix(in oklab, var(--card-bg) 90%, transparent);
+  color: var(--card-ink);
+  box-shadow:
+    inset 0 0 0 1px var(--card-line),
+    0 1px 2px color-mix(in oklab, var(--neutral-975) 8%, transparent),
+    0 12px 28px -12px color-mix(in oklab, var(--neutral-975) 34%, transparent);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+.bar-pill-call:active {
+  background-color: var(--card-fill);
+}
+.bar-pill-wa {
+  background-color: var(--cta);
+  color: var(--cta-ink);
+}
+.bar-pill-wa:active {
+  background-color: var(--cta-hover);
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header {
+    transition: none;
+  }
+  .bottom-bar {
+    transition: opacity var(--dur-xs) var(--ease-ui);
+  }
+  .bottom-bar[data-hidden] {
+    translate: none;
+    opacity: 0;
+  }
+}
 }
 
 /* Skip link (page.tsx): off screen until it takes keyboard focus, then it slides in at the top left. */

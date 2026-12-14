@@ -23,3 +23,32 @@
     display: block;
   }
 }
+
+/*
+ * Short laptop screens (1366 × 657, 1280 × 720, 1536 × 730): the dealer canvas and the footer each fit
+ * one screen. The canvas keeps its top padding (it keeps the label row clear of the header) and
+ * tightens below; the form closes up its rows and the message box opens two lines tall (it grows as
+ * it is resized or typed into); the footer takes less air above and between its rows.
+ */
+@media (min-width: 1100px) and (max-height: 760px) {
+  .dealers > :global(.chapter-inner) {
+    padding-bottom: 40px;
+  }
+  .fields.fields {
+    margin-top: 16px;
+    row-gap: 16px;
+  }
+  .message {
+    height: 3.75rem;
+    min-height: 3.75rem;
+  }
+  .submitRow.submitRow {
+    margin-top: 20px;
+  }
+  .footerTop.footerTop {
+    padding-top: 40px;
+  }
+  .legal.legal {
+    margin-top: 32px;
+  }
+}

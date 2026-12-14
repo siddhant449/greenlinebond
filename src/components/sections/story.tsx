@@ -26,7 +26,8 @@ const PATH = ["Handcraft", "Plywood", "Veneer", "Laminate"] as const;
  * Compact (phones, upright tablets; mobile.md 3, after Floema): the portrait runs full bleed across the
  * top of the canvas with the head, headline and link over its foot on a scrim, the paragraph below;
  * the workshop photo is a small inset at its corner that trails the page (the touch alternate for the
- * pointer collage); the path is one line of five stops that fills with the scroll (story.module.css).
+ * pointer collage); the path is a line of five stops that draws with the scroll: horizontal on upright
+ * tablets, upright on phones with the labels to the right of the stops (CraftLine, story.module.css).
  */
 export function Story() {
   return (
@@ -153,7 +154,7 @@ export function Story() {
         </ol>
       </div>
 
-      {/* Compact: the path as one line of five stops that fills with the scroll. */}
+      {/* Compact: the path as a line of five stops that draws with the scroll (upright on phones). */}
       <CraftLine steps={PATH} last={["Adhesive ·", "Greenline Bond"]} />
     </Chapter>
   );

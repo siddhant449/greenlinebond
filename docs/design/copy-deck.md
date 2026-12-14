@@ -87,6 +87,8 @@ Button: **Become a dealer**
 
 Theme toggle: **Light** / **Dark**. Mobile menu: **Menu** / **Close**.
 
+Skip link (keyboard users, shown on focus): **Skip to content**
+
 Page title: `Greenline Bond | Banaye Har Jod Majboot`
 
 Meta description: `Greenline Bond is a range of furniture adhesives from Ruhi Resins and Adhesives, Ahmedabad: G3 for furniture, G6 and G9 for marine plywood, veneer and laminate, G11 for acrylic, PVC and charcoal panels.`

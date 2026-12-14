@@ -189,7 +189,7 @@ export function EnquiryForm({ className }: { className?: string }) {
         {errorCount > 0 ? `Please check ${errorCount === 1 ? "the field" : `the ${errorCount} fields`} marked below.` : ""}
       </p>
 
-      <div key={at} className="mt-6 grid gap-x-(--gutter) gap-y-8 sm:grid-cols-2 md:[@media(max-height:820px)]:gap-y-6">
+      <div key={at} className={cn("mt-6 grid gap-x-(--gutter) gap-y-8 sm:grid-cols-2 md:[@media(max-height:820px)]:gap-y-6", styles.fields)}>
         <Field id={id("name")} name="name" label="Name" error={errors.name} defaultValue={values.name} autoComplete="name" maxLength={limits.name} />
         <Field
           id={id("business")}
@@ -241,7 +241,7 @@ export function EnquiryForm({ className }: { className?: string }) {
                 <label
                   htmlFor={id(`role-${r.value}`)}
                   className={cn(
-                    "relative inline-flex h-10 cursor-pointer items-center rounded-full px-4 text-[0.9375rem] font-medium",
+                    "relative inline-flex h-10 cursor-pointer items-center rounded-full px-4 text-[0.9375rem] font-medium compact:h-12",
                     "text-ink shadow-[inset_0_0_0_1px_var(--control)] transition-[background-color,color,box-shadow] duration-300 ease-ui",
                     "hover:shadow-[inset_0_0_0_1px_var(--ink)]",
                     "peer-checked:bg-ink peer-checked:text-band peer-checked:shadow-[inset_0_0_0_1px_var(--ink)]",
@@ -275,7 +275,7 @@ export function EnquiryForm({ className }: { className?: string }) {
         <input id={id(HONEYPOT)} type="text" name={HONEYPOT} tabIndex={-1} autoComplete="off" defaultValue="" />
       </div>
 
-      <div className="mt-8 flex min-h-14 flex-wrap items-center gap-x-6 gap-y-4">
+      <div className={cn("mt-8 flex min-h-14 flex-wrap items-center gap-x-6 gap-y-4", styles.submitRow)}>
         {done ? (
           <motion.span
             aria-hidden
@@ -342,7 +342,8 @@ function Field({ id, name, label, error, defaultValue, multiline, optional, clas
     "aria-invalid": error ? true : undefined,
     "aria-describedby": error ? errorId : undefined,
     className: cn(
-      "mt-2 block w-full rounded-[2px] border-0 border-b bg-transparent px-0 pt-1 pb-2.5 text-[1.0625rem] text-ink",
+      // Compact: at least 48 px to press (the field, not only its line).
+      "mt-2 block w-full rounded-[2px] border-0 border-b bg-transparent px-0 pt-1 pb-2.5 text-[1.0625rem] text-ink compact:min-h-12",
       "transition-[border-color] duration-300 ease-ui hover:border-ink focus:border-ink",
       error ? "border-ink border-b-2" : "border-control",
     ),
@@ -356,7 +357,7 @@ function Field({ id, name, label, error, defaultValue, multiline, optional, clas
           draws from the left over the hairline while the field has focus. */}
       <span className="field-wrap relative block">
         {multiline ? (
-          <textarea {...shared} rows={3} maxLength={input.maxLength} className={cn(shared.className, "resize-y")} />
+          <textarea {...shared} rows={3} maxLength={input.maxLength} className={cn(shared.className, "resize-y", styles.message)} />
         ) : (
           <input {...shared} {...input} type={input.type ?? "text"} />
         )}

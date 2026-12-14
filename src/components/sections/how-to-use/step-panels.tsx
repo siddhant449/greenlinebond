@@ -17,7 +17,16 @@ export type PanelStep = { verb: string; sentence: string; fact: string; photo: S
  * Every sentence stays in the DOM, so screen readers get all five steps in order.
  * Reduced motion: the global rule drops the transitions to instant changes.
  */
-export function StepPanels({ steps, titleId }: { steps: readonly PanelStep[]; titleId: string }) {
+export function StepPanels({
+  steps,
+  titleId,
+  listClassName,
+}: {
+  steps: readonly PanelStep[];
+  titleId: string;
+  /** Extra classes on the panel row (how-to-use.module.css: it fills the height the chapter leaves). */
+  listClassName?: string;
+}) {
   const [active, setActive] = useState(0);
   const hover = useMediaQuery("(hover: hover) and (pointer: fine)");
   // Only real pointer travel opens a panel: with smooth scroll, panels slide under a still pointer
@@ -58,7 +67,7 @@ export function StepPanels({ steps, titleId }: { steps: readonly PanelStep[]; ti
         ))}
       </h2>
 
-      <ol className="how-panels mt-8 md:mt-10" aria-label="Five steps">
+      <ol className={cn("how-panels mt-8 md:mt-10", listClassName)} aria-label="Five steps">
         {steps.map((s, i) => {
           const on = i === active;
           return (

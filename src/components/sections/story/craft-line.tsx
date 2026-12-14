@@ -8,13 +8,13 @@ import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 import styles from "./story.module.css";
 
 /**
- * The group's path on compact screens (docs/design/mobile.md 3): one horizontal line of five stops,
- * Handcraft to the adhesive, that fills as it scrolls up the screen (the rule draw, scrubbed: linear
- * progress from when its top passes 92 % of the screen to 45 %, then scrubSpring). Each stop lights as
- * the fill reaches it; the last, the adhesive, fills with the gold light. One CSS variable (--p) is
- * written per frame and the stops' data-on only when it changes. Labels sit under the stops (on phones
- * the second and fourth above the line, so no two collide). Reduced motion and no JS: the line is drawn,
- * every stop lit.
+ * The group's path on compact screens (docs/design/mobile.md 3): five stops, Handcraft to the adhesive,
+ * on a line that draws as it scrolls up the screen (the rule draw, scrubbed: linear progress from when
+ * its top passes 90 % of the screen until its foot passes 55 %, then scrubSpring). Upright tablets: one
+ * horizontal line, labels under the stops. Phones (< 768): the line runs down the left, labels to the
+ * right of each stop at 13 px, so nothing wraps or collides. Each stop lights as the fill reaches it;
+ * the last, the adhesive, fills with the gold light. One CSS variable (--p) is written per frame and the
+ * stops' data-on only when it changes. Reduced motion and no JS: the line is drawn, every stop lit.
  */
 export function CraftLine({
   steps,
@@ -28,7 +28,7 @@ export function CraftLine({
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const reduced = usePrefersReducedMotion();
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.92", "start 0.45"] });
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.9", "end 0.55"] });
   const p = useSpring(scrollYProgress, scrubSpring);
   const span = steps.length;
   const reachedRef = useRef(-1);

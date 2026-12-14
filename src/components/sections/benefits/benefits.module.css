@@ -9,3 +9,39 @@
     --chapter-pad: clamp(44px, 6svh, 80px);
   }
 }
+
+/* Hover dim (direction.md 6): while one column is hot, the other two drop to 60 % (0.3 s ease.ui).
+ * Hot = a fine pointer travelling in it (line-art.tsx sets data-hot on the column, never on a column
+ * that merely slid under a still pointer), or keyboard focus on one of its product links. */
+.list > li {
+  transition: opacity var(--dur-s, 0.3s) var(--ease-ui, ease);
+}
+.list:has(> li[data-hot]) > li:not([data-hot]),
+.list:has(> li :focus-visible) > li:not(:has(:focus-visible)) {
+  opacity: 0.6;
+}
+/* Keyboard focus in a column darkens its strokes, as the pointer does (globals.css .line-art[data-hot]). */
+.list > li:has(:focus-visible) :global(.line-art) path:not([data-accent]) {
+  stroke: var(--ink);
+}
+
+/* Short laptop screens (1366 × 657, 1280 × 720, 1536 × 730 …): one screen. A shorter chapter pad; the
+ * drawings and headline already size with the height (benefits.tsx). 761 px tall and up untouched. */
+@media (min-width: 1100px) and (max-height: 760px) {
+  .chapter {
+    --chapter-pad: clamp(28px, 5vh, 48px);
+  }
+}
+
+/* The product chips are links: 32 px tall, so on touch screens an invisible hit area takes the tap
+ * target to 44 px (vertical only; the chips sit 8 px apart). Nothing visible changes. */
+.chip {
+  position: relative;
+}
+@media (hover: none) and (pointer: coarse) {
+  .chip::before {
+    content: "";
+    position: absolute;
+    inset: -6px 0;
+  }
+}

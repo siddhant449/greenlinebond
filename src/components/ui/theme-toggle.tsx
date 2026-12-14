@@ -100,11 +100,12 @@ export function ThemeToggle({ className }: { className?: string }) {
         switchTo(next, { x: r.left + r.width / 2, y: r.top + r.height / 2 });
       }}
       className={cn(
-        "group relative grid size-10 shrink-0 cursor-pointer place-items-center rounded-full",
+        "group relative grid size-11 shrink-0 cursor-pointer place-items-center rounded-full lg:size-10",
         className,
       )}
     >
-      {/* 40 px disc on phones and tablets (beside the Menu chip), 32 px in the desktop header. */}
+      {/* A 40 px disc in a 44 px target on phones and tablets (beside the Menu chip); 32 px in the
+          desktop header. */}
       <span aria-hidden className="relative block size-10 lg:size-8">
         <span className="absolute inset-y-0 left-0 w-1/2 rounded-l-full bg-ink transition-transform duration-450 ease-settle [@media(hover:hover)]:group-hover:-translate-x-[1.5px]" />
         <span className="absolute inset-y-0 right-0 w-1/2 rounded-r-full bg-ground shadow-[inset_0_0_0_1px_var(--ink)] transition-transform duration-450 ease-settle [@media(hover:hover)]:group-hover:translate-x-[1.5px]" />
@@ -120,7 +121,7 @@ export function ThemeToggle({ className }: { className?: string }) {
   );
 }
 
-/** The menu sheet's last line: "Light / Dark" in mono, the active theme in --ink. */
+/** The menu sheet's last line: "Light / Dark" in mono, the active theme in --ink. Each a 48 px target. */
 export function ThemeLine({ className }: { className?: string }) {
   const { theme, switchTo } = useThemeSwitch();
   const item = (name: ThemeName, text: string) => (
@@ -132,7 +133,7 @@ export function ThemeLine({ className }: { className?: string }) {
         switchTo(name, { x: r.left + r.width / 2, y: r.top + r.height / 2 });
       }}
       className={cn(
-        "cursor-pointer py-2 transition-colors duration-300 ease-ui",
+        "inline-flex min-h-12 min-w-12 cursor-pointer items-center justify-center px-1 transition-colors duration-300 ease-ui",
         theme === name ? "text-ink" : "text-ink-2 opacity-60 hover:opacity-100",
       )}
     >

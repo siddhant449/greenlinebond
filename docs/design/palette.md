@@ -106,13 +106,13 @@ Every chapter sets: **ground** (local colour, 60 %), **surface** (half-tone, 30 
 | light · ochre | showcase | ground | #3b4b79 on #fef6e4 | 7.91  | 3 (focal / large type) |  |
 | light · ochre | cta-ink | cta | #fef6e4 on #2d1b00 | 15.39  | 4.5 (button label) |  |
 | light · ochre | cta | ground | #2d1b00 on #fef6e4 | 15.39  | 3 (button shape) |  |
-| dark · ochre | ink | ground | #fef6e4 on #170d03 | 17.82  | 7 (body) |  |
-| dark · ochre | ink-2 | ground | #ecd198 on #170d03 | 12.91  | 4.5 (body) |  |
-| dark · ochre | ink | surface | #fef6e4 on #221401 | 16.70  | 4.5 (body on surface) |  |
-| dark · ochre | accent-text | ground | #d7b265 on #170d03 | 9.54  | 4.5 (label) |  |
-| dark · ochre | showcase | ground | #9fb9df on #170d03 | 9.57  | 3 (focal / large type) |  |
+| dark · ochre | ink | ground | #fef6e4 on #271700 | 16.15  | 7 (body) |  |
+| dark · ochre | ink-2 | ground | #ecd198 on #271700 | 11.70  | 4.5 (body) |  |
+| dark · ochre | ink | surface | #fef6e4 on #321e00 | 14.77  | 4.5 (body on surface) |  |
+| dark · ochre | accent-text | ground | #d7b265 on #271700 | 8.64  | 4.5 (label) |  |
+| dark · ochre | showcase | ground | #9fb9df on #271700 | 8.67  | 3 (focal / large type) |  |
 | dark · ochre | cta-ink | cta | #170d03 on #ecd198 | 12.91  | 4.5 (button label) |  |
-| dark · ochre | cta | ground | #ecd198 on #170d03 | 12.91  | 3 (button shape) |  |
+| dark · ochre | cta | ground | #ecd198 on #271700 | 11.70  | 3 (button shape) |  |
 | light · sage | ink | ground | #050a07 on #effbee | 18.71  | 7 (body) |  |
 | light · sage | ink-2 | ground | #004123 on #effbee | 11.07  | 4.5 (body) |  |
 | light · sage | ink | surface | #050a07 on #e1f3e0 | 17.19  | 4.5 (body on surface) |  |
@@ -162,13 +162,13 @@ Every chapter sets: **ground** (local colour, 60 %), **surface** (half-tone, 30 
 | light · prussian | showcase | ground | #e8a686 on #181d36 | 8.07  | 3 (focal / large type) |  |
 | light · prussian | cta-ink | cta | #181d36 on #f9fcff | 16.09  | 4.5 (button label) |  |
 | light · prussian | cta | ground | #f9fcff on #181d36 | 16.09  | 3 (button shape) |  |
-| dark · prussian | ink | ground | #f9fcff on #121528 | 17.53  | 7 (body) |  |
-| dark · prussian | ink-2 | ground | #c1d6f1 on #121528 | 12.17  | 4.5 (body) |  |
-| dark · prussian | ink | surface | #f9fcff on #181d36 | 16.09  | 4.5 (body on surface) |  |
-| dark · prussian | accent-text | ground | #d7b265 on #121528 | 8.98  | 4.5 (label) |  |
-| dark · prussian | showcase | ground | #e8a686 on #121528 | 8.79  | 3 (focal / large type) |  |
+| dark · prussian | ink | ground | #f9fcff on #1a1f3a | 15.68  | 7 (body) |  |
+| dark · prussian | ink-2 | ground | #c1d6f1 on #1a1f3a | 10.88  | 4.5 (body) |  |
+| dark · prussian | ink | surface | #f9fcff on #212747 | 14.11  | 4.5 (body on surface) |  |
+| dark · prussian | accent-text | ground | #d7b265 on #1a1f3a | 8.03  | 4.5 (label) |  |
+| dark · prussian | showcase | ground | #e8a686 on #1a1f3a | 7.86  | 3 (focal / large type) |  |
 | dark · prussian | cta-ink | cta | #121528 on #c1d6f1 | 12.17  | 4.5 (button label) |  |
-| dark · prussian | cta | ground | #c1d6f1 on #121528 | 12.17  | 3 (button shape) |  |
+| dark · prussian | cta | ground | #c1d6f1 on #1a1f3a | 10.88  | 3 (button shape) |  |
 | light · umber | ink | ground | #fffbf6 on #2d1a0c | 16.12  | 7 (body) |  |
 | light · umber | ink-2 | ground | #e3d1bb on #2d1a0c | 11.15  | 4.5 (body) |  |
 | light · umber | ink | surface | #fffbf6 on #492e19 | 12.07  | 4.5 (body on surface) |  |
@@ -176,13 +176,13 @@ Every chapter sets: **ground** (local colour, 60 %), **surface** (half-tone, 30 
 | light · umber | showcase | ground | #ecd198 on #2d1a0c | 11.18  | 3 (focal / large type) |  |
 | light · umber | cta-ink | cta | #2d1a0c on #fffbf6 | 16.12  | 4.5 (button label) |  |
 | light · umber | cta | ground | #fffbf6 on #2d1a0c | 16.12  | 3 (button shape) |  |
-| dark · umber | ink | ground | #fffbf6 on #231308 | 17.45  | 7 (body) |  |
-| dark · umber | ink-2 | ground | #e3d1bb on #231308 | 12.07  | 4.5 (body) |  |
-| dark · umber | ink | surface | #fffbf6 on #2d1a0c | 16.12  | 4.5 (body on surface) |  |
-| dark · umber | accent-text | ground | #d7b265 on #231308 | 8.94  | 4.5 (label) |  |
-| dark · umber | showcase | ground | #ecd198 on #231308 | 12.11  | 3 (focal / large type) |  |
+| dark · umber | ink | ground | #fffbf6 on #301c0d | 15.71  | 7 (body) |  |
+| dark · umber | ink-2 | ground | #e3d1bb on #301c0d | 10.87  | 4.5 (body) |  |
+| dark · umber | ink | surface | #fffbf6 on #3b2412 | 14.08  | 4.5 (body on surface) |  |
+| dark · umber | accent-text | ground | #d7b265 on #301c0d | 8.05  | 4.5 (label) |  |
+| dark · umber | showcase | ground | #ecd198 on #301c0d | 10.90  | 3 (focal / large type) |  |
 | dark · umber | cta-ink | cta | #231308 on #e3d1bb | 12.07  | 4.5 (button label) |  |
-| dark · umber | cta | ground | #e3d1bb on #231308 | 12.07  | 3 (button shape) |  |
+| dark · umber | cta | ground | #e3d1bb on #301c0d | 10.87  | 3 (button shape) |  |
 | light · night | ink | ground | #faf6ee on #030b06 | 18.48  | 7 (body) |  |
 | light · night | ink-2 | ground | #bab8ac on #030b06 | 10.00  | 4.5 (body) |  |
 | light · night | ink | surface | #faf6ee on #07120c | 17.70  | 4.5 (body on surface) |  |

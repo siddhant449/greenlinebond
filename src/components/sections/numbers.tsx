@@ -7,6 +7,8 @@ import { Reveal } from "@/components/ui/reveal";
 import { TextLink } from "@/components/ui/text-link";
 import { dealerCta, sectionIds } from "@/data/site";
 import { cn } from "@/lib/cn";
+import { AfterFigures } from "./market/after-figures";
+import styles from "./market/numbers.module.css";
 import { RouteMap } from "./market/route-map";
 
 const figures = [
@@ -42,7 +44,7 @@ export function Numbers() {
       chapter="viridian"
       labelledBy="numbers-title"
       lean
-      className="compact:[--chapter-pad:clamp(48px,7svh,80px)]"
+      className={cn(styles.chapter, "compact:[--chapter-pad:clamp(48px,7svh,80px)]")}
     >
       <span id={sectionIds.market} className="absolute top-0" aria-hidden="true" />
       <ChapterHead index="07" name="Numbers and market" context="Rakhial, Ahmedabad" />
@@ -67,22 +69,25 @@ export function Numbers() {
               What we can show you: a plant, its capacity, and a clock on every bond.
             </p>
           </Reveal>
-          <dl className="mt-8 grid grid-cols-2 gap-x-[var(--gutter)] gap-y-8 border-t border-hairline pt-8 compact:order-4 compact:gap-0 compact:pt-0">
+          {/* The figures share row tracks (each cell a two-row subgrid: figure, then label), so the four
+              figures stand on two common baselines whatever their labels' lengths; each figure is one
+              fixed 1em line box. */}
+          <dl data-figures className="mt-8 grid grid-cols-2 gap-x-[var(--gutter)] gap-y-8 border-t border-hairline pt-8 compact:order-4 compact:gap-0 compact:pt-0">
             {figures.map((f, i) => (
               <div
                 key={f.label}
                 className={cn(
-                  "flex flex-col-reverse gap-2",
+                  "row-span-2 grid grid-rows-subgrid gap-y-3",
                   // Compact: four cells between hairlines, a rule down the middle (CoMinVi's figures).
-                  "compact:justify-end compact:py-4",
+                  "compact:gap-y-2 compact:py-4",
                   i % 2 === 0 ? "compact:border-r compact:border-hairline compact:pr-4" : "compact:pl-4",
                   i > 1 && "compact:border-t compact:border-hairline",
                 )}
               >
-                <dt className="type-small text-ink-2">{f.label}</dt>
+                <dt className="row-start-2 type-small text-ink-2">{f.label}</dt>
                 <dd
                   className={cn(
-                    "type-figure text-[clamp(40px,4.4vw,80px)] leading-none font-light compact:text-[clamp(36px,6.4vw,56px)]",
+                    "row-start-1 h-[1em] self-end type-figure text-[clamp(40px,min(4.4vw,8vh),80px)] leading-none font-light whitespace-nowrap compact:text-[clamp(36px,6.4vw,56px)]",
                     f.lit && "text-highlight",
                   )}
                 >
@@ -91,15 +96,15 @@ export function Numbers() {
               </div>
             ))}
           </dl>
-          <Reveal
-            delay={0.2}
+          <AfterFigures
+            watch={`#${sectionIds.numbers} [data-figures]`}
             className="mt-8 flex flex-wrap items-baseline justify-between gap-4 border-t border-hairline pt-6 compact:order-5 compact:mt-0 compact:pt-5"
           >
             <p className="type-small max-w-[40ch] text-ink">Your town is not on the map yet. Stock Greenline Bond and put it there.</p>
             <TextLink href={dealerCta.href} arrow>
               {dealerCta.label}
             </TextLink>
-          </Reveal>
+          </AfterFigures>
         </div>
       </div>
     </Chapter>

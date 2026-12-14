@@ -34,10 +34,31 @@ export type SeamTheme = "light" | "dark";
  * under the boards (the key's colour on green) cools to a prussian blue-green in the falloff: warm
  * light, cool shadow, the palette's rule (scripts/palette/build.mjs).
  */
-const THEMES: Record<SeamTheme, { far: string; ground: string; hemiGround: string; exposure: number; fogNear: number; fogFar: number; env: number; near: [number, number, number]; farTint: [number, number, number]; grid: number }> = {
-  // Dark: exactly the v3 stage (the values this scene was built with).
-  dark: { far: "#07151a", ground: "#0e2a1a", hemiGround: "#0f2a1a", exposure: 0.82, fogNear: 14, fogFar: 27, env: 0.45, near: [1.55, 1.3, 0.82], farTint: [0.62, 0.8, 1.35], grid: 0.55 },
-  light: { far: "#1b5a4a", ground: "#2a7047", hemiGround: "#2a6a44", exposure: 0.9, fogNear: 12, fogFar: 26, env: 0.55, near: [1.32, 1.16, 0.84], farTint: [0.7, 0.86, 1.22], grid: 0.42 },
+/*
+ * contact: the soft contact shadow painted round each board's footprint (a multiplier on the ground's
+ * light, 0 = none). edge: a low grazing light from camera right that only rakes the vertical faces
+ * (the joint edge and its plies), so the board keeps its form on the dark stage.
+ */
+type StageTheme = {
+  far: string;
+  ground: string;
+  hemiGround: string;
+  exposure: number;
+  fogNear: number;
+  fogFar: number;
+  env: number;
+  near: [number, number, number];
+  farTint: [number, number, number];
+  grid: number;
+  contact: number;
+  edge: number;
+};
+const THEMES: Record<SeamTheme, StageTheme> = {
+  // Dark: the v3 stage, the floor lifted a step (it read as black on phones) and the board's edges raked.
+  dark: { far: "#081a1d", ground: "#123420", hemiGround: "#123020", exposure: 0.86, fogNear: 14, fogFar: 28, env: 0.5, near: [1.6, 1.34, 0.86], farTint: [0.66, 0.84, 1.32], grid: 0.26, contact: 0.5, edge: 1.1 },
+  // Light: a quieter, greyer green (it read as a lit kelly-green table), the grid down to a trace, a
+  // contact shadow so the boards sit on the floor.
+  light: { far: "#21493f", ground: "#3a614c", hemiGround: "#33583f", exposure: 0.86, fogNear: 12, fogFar: 26, env: 0.5, near: [1.16, 1.07, 0.9], farTint: [0.74, 0.86, 1.1], grid: 0.045, contact: 0.62, edge: 0.55 },
 };
 
 export type SeamSceneOptions = {
@@ -60,7 +81,7 @@ export type SeamScene = {
   render(p: number, light: number, tilt?: { x: number; y: number }): void;
   /** Ground, fog and exposure for the page theme. Takes effect on the next render. */
   setTheme(theme: SeamTheme): void;
-  info(): { calls: number; triangles: number; dpr: number };
+  info(): { calls: number; triangles: number; dpr: number; software: boolean };
   dispose(): void;
 };
 
@@ -75,17 +96,28 @@ const KEY_TARGET = new THREE.Vector3(0.1, 0, 0.3);
 
 export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   const { canvas, quality } = opts;
-  const high = quality === "high";
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: "high-performance" });
+  // A software rasteriser (SwiftShader, llvmpipe: headless browsers, blocklisted GPUs) spends 0.3-1 s
+  // of the main thread presenting each frame of the high tier. It gets the low tier (no shadow map,
+  // smaller bakes), no MSAA and a smaller pixel budget; the canvas leaf also paces its frames by cost.
+  const software = probeSoftware();
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: !software, alpha: false, powerPreference: "high-performance" });
+  const high = quality === "high" && !software;
+  // A canvas has one GL context: a scene made again on the same canvas (React's development double
+  // mount, a quality change) shares it with the one just disposed. Start from GL's defaults, and stop
+  // the disposed scene's asynchronous setup (bakes into render targets, compile) before it touches the
+  // context again, or it leaves its framebuffer bound under the new scene, which then draws off screen.
+  renderer.resetState();
+  let alive = true;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   // Khronos PBR Neutral keeps material colour true, like a product photograph.
   renderer.toneMapping = THREE.NeutralToneMapping;
   renderer.toneMappingExposure = 0.8;
   renderer.shadowMap.enabled = high;
+  renderer.shadowMap.autoUpdate = false;
   renderer.shadowMap.type = THREE.PCFShadowMap;
   const aniso = Math.min(high ? 16 : 8, renderer.capabilities.getMaxAnisotropy());
   const maxDpr = opts.maxDpr ?? 1.5;
-  const budget = opts.pixelBudget ?? (high ? 2.6e6 : 1.4e6);
+  const budget = software ? Math.min(opts.pixelBudget ?? 1e6, 1e6) : (opts.pixelBudget ?? (high ? 2.6e6 : 1.4e6));
   let dpr = 1;
 
   const scene = new THREE.Scene();
@@ -137,6 +169,14 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   const rim = new THREE.DirectionalLight(new THREE.Color("#f2dcae"), 0);
   rim.position.set(1.5, 2.0, -6);
   scene.add(rim);
+  // Edge light: low and from camera right, so it rakes the vertical faces (the joint edge where the
+  // bead is laid, the front plies) and barely touches the tops and the floor (N.L about 0.15 there).
+  // A soft-edged spot on the boards, no shadow; its strength follows the theme.
+  const edge = new THREE.SpotLight(new THREE.Color("#e8eef2"), 0, 0, 0.62, 1, 0);
+  edge.position.set(7.5, 1.4, 2.6);
+  edge.target.position.set(0.2, 0.09, 0);
+  scene.add(edge, edge.target);
+  let edgeIntensity = THEMES.dark.edge;
   // The glint lives in the glue's shader (glue.ts, GlintUniforms).
   const glintU: GlintUniforms = { uGlintAt: { value: new THREE.Vector3() }, uGlintLight: { value: new THREE.Vector3() }, uGlintI: { value: 0 } };
   const glintWorld = new THREE.Vector3();
@@ -154,6 +194,10 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     uFarTint: { value: new THREE.Vector3(...THEMES.dark.farTint) },
     uPool: { value: new THREE.Vector2(KEY_TARGET.x + 0.4, KEY_TARGET.z) },
     uGrid: { value: THEMES.dark.grid },
+    // Contact shadow: each board's footprint (centre x, z; half extents x, z) and the theme's strength.
+    uBoxA: { value: new THREE.Vector4(A_X, 0, W / 2, L / 2) },
+    uBoxB: { value: new THREE.Vector4(B_X, 0, W / 2, L / 2) },
+    uContact: { value: THEMES.dark.contact },
   };
   const groundMat = keep(new THREE.MeshStandardMaterial({ color: new THREE.Color("#0e2a1a"), roughness: 1, metalness: 0 }));
   groundMat.onBeforeCompile = (shader) => {
@@ -172,6 +216,20 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
          uniform vec3 uNear, uFarTint;
          uniform vec2 uPool;
          uniform float uGrid;
+         uniform vec4 uBoxA, uBoxB;
+         uniform float uContact;
+         float sdRect(vec2 p, vec4 b) {
+           vec2 d = abs(p - b.xy) - b.zw;
+           return length(max(d, 0.0)) + min(max(d.x, d.y), 0.0);
+         }
+         // Soft contact shadow: dark right at the board's foot, gone about 60 mm out, with a wider,
+         // fainter occlusion under it, so the boards sit on the floor in both themes.
+         float contactAt(vec4 b) {
+           float d = max(sdRect(vGroundXZ, b), 0.0);
+           float tight = 1.0 - smoothstep(0.0, 0.6, d);
+           float wide = 1.0 - smoothstep(0.0, 1.0, d);
+           return 0.72 * tight * tight + 0.28 * wide * wide;
+         }
          vec2 shadowAt(sampler2D t, vec4 r) {
            vec2 uv = (vGroundXZ - r.xy) / r.zw;
            if (any(lessThan(uv, vec2(0.0))) || any(greaterThan(uv, vec2(1.0)))) return vec2(1.0);
@@ -214,6 +272,14 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
            reflectedLight.indirectDiffuse *= sa.g * sb.g;
          }
          #include <aomap_fragment>`,
+      )
+      .replace(
+        "#include <opaque_fragment>",
+        `{
+           float c = max(contactAt(uBoxA), uShowB * contactAt(uBoxB));
+           outgoingLight *= 1.0 - uContact * c;
+         }
+         #include <opaque_fragment>`,
       );
   };
   const ground = new THREE.Mesh(keep(new THREE.PlaneGeometry(60, 60)), groundMat);
@@ -295,6 +361,30 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   ];
   const camPath = new THREE.CatmullRomCurve3(looks.map((l, i) => l.clone().add(offsets[i])));
   const lookPath = new THREE.CatmullRomCurve3(looks);
+  // Stacked (phones, upright tablets: the stage under the copy, taller than wide or nearly). Its own
+  // path, framed to the width: board A about 74 % of the stage at Board, about 88 % at Spread (lower,
+  // from the right, on the joint edge so the bead reads), the pair about 88 % once joined, then a
+  // gentle push-in to the set state (about 92 %), never a pull-back at the climax. A higher camera
+  // than the desktop's, so the boards fill more of a tall frame.
+  const looksC = [
+    new THREE.Vector3(-0.95, 0.09, 0.1),
+    new THREE.Vector3(-0.55, 0.09, 0.25),
+    new THREE.Vector3(0.2, 0.09, 0.1),
+    new THREE.Vector3(-0.02, 0.09, 0.05),
+    new THREE.Vector3(0.0, 0.09, 0.1),
+  ];
+  // Distances 6.9, 5.7, 9.5, 9.3, 8.9: from Join on the camera only moves in.
+  const offsetsC = [
+    new THREE.Vector3(3.1, 3.85, 4.75),
+    new THREE.Vector3(4.1, 2.3, 3.2),
+    new THREE.Vector3(4.6, 4.6, 6.95),
+    new THREE.Vector3(4.55, 4.45, 6.75),
+    new THREE.Vector3(4.4, 4.2, 6.5),
+  ];
+  const camPathC = new THREE.CatmullRomCurve3(looksC.map((l, i) => l.clone().add(offsetsC[i])));
+  const lookPathC = new THREE.CatmullRomCurve3(looksC);
+  /** Stacked lens, as a horizontal angle so the framing holds from a 0.7 phone stage to a 1.2 tablet one. */
+  const HFOV_C = 34;
   const tmpPos = new THREE.Vector3();
   const tmpLook = new THREE.Vector3();
 
@@ -303,6 +393,10 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   // ---- asynchronous part: textures, bakes, shader compile, warm-up ----------
   const ready = (async () => {
     const [birch, walnut] = await Promise.all([loadVeneer(opts.textureBase, "birch", aniso), loadVeneer(opts.textureBase, "walnut", aniso)]);
+    if (!alive) {
+      for (const t of [...Object.values(birch), ...Object.values(walnut)]) t.dispose();
+      return;
+    }
     for (const t of [...Object.values(birch), ...Object.values(walnut)]) keep(t);
 
     // Ply edges: irregular plies, per-ply tone, cross plies in end grain, an
@@ -379,8 +473,11 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
 
     // Compile everything with everything visible, then one warm-up frame.
     for (const t of [birch.map, birch.normal, birch.rough, walnut.map, walnut.normal, walnut.rough]) renderer.initTexture(t);
+    renderer.setRenderTarget(null);
     render(0.75, 1);
     await renderer.compileAsync(scene, camera);
+    if (!alive) return;
+    renderer.setRenderTarget(null);
     render(0.75, 1);
     render(0, 0);
   })();
@@ -392,16 +489,27 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   let stacked = false;
   const TIGHT_ZOOM = 0.55;
   const TIGHT_SHIFT = 0.1;
+  // Glue at small stage sizes: an 18 mm edge is about 12 px tall on a phone, and the 5 mm bead about
+  // 4 px, so the spread did not read. Stacked stages scale the bead's section (1.9 at a 390 px stage,
+  // easing to 1.3 at 900 px; the section still fits inside the edge) and make it glossier and a little
+  // milky-clear, and widen the wet film beside it. Desktop: 1.
+  let boost = 1;
 
   function resize(w: number, h: number) {
     if (w <= 0 || h <= 0) return;
-    dpr = Math.max(1, Math.min(window.devicePixelRatio, maxDpr, Math.sqrt(budget / (w * h))));
+    dpr = Math.max(software ? 0.75 : 1, Math.min(window.devicePixelRatio, maxDpr, Math.sqrt(budget / (w * h))));
     renderer.setPixelRatio(dpr);
     renderer.setSize(w, h, false);
     vw = w;
     vh = h;
     camera.aspect = w / h;
     stacked = window.matchMedia("(max-width: 767px), (max-aspect-ratio: 1/1)").matches;
+    boost = stacked ? lerp(1.9, 1.3, clamp01((w - 390) / 510)) : 1;
+    const g = clamp01((boost - 1) / 0.9);
+    beadMat.roughness = lerp(0.38, 0.2, g);
+    beadMat.specularIntensity = lerp(0.7, 1, g);
+    beadMat.sheen = lerp(0.3, 0.45, g);
+    wetEdge.scale.set(lerp(1, 1.6, g), 1, 1);
     framedAt = -1;
     frame(0);
   }
@@ -424,13 +532,19 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
       camera.fov = 17 * (1 + TIGHT_ZOOM * tight) * (1 + widen * k);
       camera.setViewOffset(vw, vh, -vw * (0.2 + TIGHT_SHIFT * tight + extra * k), -vh * (0.03 - 0.02 * k), vw, vh);
     } else {
-      camera.fov = 30;
-      camera.setViewOffset(vw, vh, -vw * 0.1, -vh * 0.02, vw, vh);
+      // Stacked: the lens is set by its horizontal angle, so the pair fills the same share of the width
+      // on a 0.7 phone stage and a 1.2 upright tablet one (this replaces the 30° → 26° step by aspect:
+      // about 38° at 0.9 and 29° at 1.2). The frame is lifted a little (the view window moves down by
+      // 15 % of the height), so the boards sit above the stage's middle, close under the caption.
+      const v = 2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(HFOV_C / 2)) / a);
+      camera.fov = Math.min(50, Math.max(20, THREE.MathUtils.radToDeg(v)));
+      camera.setViewOffset(vw, vh, 0, vh * 0.15, vw, vh);
     }
     camera.updateProjectionMatrix();
   }
 
   const n1 = valueNoise1D(3);
+  let shadowKey = "";
 
   function render(p: number, lightUp: number, tilt = { x: 0, y: 0 }) {
     // Storyboard and timing unchanged from v2.
@@ -444,6 +558,7 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     key.intensity = 250 * lightUp;
     fill.intensity = 0.06 * lightUp;
     rim.intensity = 0.9 * lightUp;
+    edge.intensity = edgeIntensity * lightUp;
     scene.environmentIntensity = envIntensity * lightUp;
 
     // Board B is pushed along the ground into the joint.
@@ -452,6 +567,7 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     boardB.visible = close > 0.001;
     groundUniforms.uShowB.value = boardB.visible ? 1 : 0;
     groundUniforms.uRectB.value.set(rectB0.x + (bx - B_X), rectB0.y, rectB0.z, rectB0.w);
+    groundUniforms.uBoxB.value.x = bx;
 
     // Bead: the head moves back to front at a steady hand's pace; a slight
     // pulse in pace (n1) so it does not look machine-laid.
@@ -460,21 +576,22 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     bead.visible = wetEdge.visible = laid > 0.002 && close < 0.999;
     // As B closes, the bead is pressed flat and spreads across the edge.
     const press = range(close, 0.82, 1);
-    bead.scale.set(lerp(1, 0.12, press), lerp(1, 1.5, press), 1);
-    beadMat.opacity = 1;
+    bead.scale.set(lerp(1, 0.12, press) * boost, lerp(1, 1.5, press) * Math.min(boost, 1.9 / lerp(1, 1.5, press)), 1);
+    beadMat.opacity = lerp(1, 0.9, clamp01((boost - 1) / 0.9));
 
     // Squeeze-out: wet and glossy when it appears, then it dries satin and
     // slightly clearer.
     sqTop.visible = sqFront.visible = wetTop.visible = squeezeT > 0.001;
-    sqTop.scale.set(squeezeT, 0.6 + 0.4 * squeezeT, 1);
-    sqFront.scale.set(squeezeT, 0.6 + 0.4 * squeezeT, 1);
+    const sqBoost = 1 + (boost - 1) * 0.7;
+    sqTop.scale.set(squeezeT * sqBoost, (0.6 + 0.4 * squeezeT) * sqBoost, 1);
+    sqFront.scale.set(squeezeT * sqBoost, (0.6 + 0.4 * squeezeT) * sqBoost, 1);
     sqMat.roughness = lerp(0.16, 0.46, set);
     sqMat.opacity = lerp(1, 0.86, set);
     (wetTopMat.uniforms.uOpacity as THREE.IUniform).value = squeezeT * lerp(1, 0.75, set);
 
     frame(easeSettle(range(p, 0.42, 0.95)));
-    camPath.getPoint(clamp01(p), tmpPos);
-    lookPath.getPoint(clamp01(p), tmpLook);
+    (stacked ? camPathC : camPath).getPoint(clamp01(p), tmpPos);
+    (stacked ? lookPathC : lookPath).getPoint(clamp01(p), tmpLook);
     // Pointer parallax (docs/reference/interaction, 4: Codrops' cursor-lerped camera group, MengTo's
     // look-at carry): a small offset on top of the scroll pose; the key light travels further, so the
     // highlight slides along the boards. No new light.
@@ -509,6 +626,16 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
       glintWorld.copy(glintU.uGlintAt.value).addScaledVector(l, 1.2);
       glintU.uGlintLight.value.copy(glintWorld).applyMatrix4(camera.matrixWorldInverse);
     }
+    // The key's shadow map holds only the bead (the boards' ground shadows are baked), so it is
+    // redrawn only when the bead or the key moves, not every frame.
+    if (high) {
+      const sk = bead.visible ? `${zHead.toFixed(4)}|${bead.scale.x.toFixed(4)}|${bead.scale.y.toFixed(4)}` : "-";
+      const kk = `${sk}|${key.position.x.toFixed(4)}|${key.position.z.toFixed(4)}`;
+      if (kk !== shadowKey) {
+        shadowKey = kk;
+        renderer.shadowMap.needsUpdate = true;
+      }
+    }
     renderer.render(scene, camera);
   }
 
@@ -522,6 +649,8 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     groundUniforms.uNear.value.set(...t.near);
     groundUniforms.uFarTint.value.set(...t.farTint);
     groundUniforms.uGrid.value = t.grid;
+    groundUniforms.uContact.value = t.contact;
+    edgeIntensity = t.edge;
     fill.groundColor.set(t.hemiGround);
     renderer.toneMappingExposure = t.exposure;
     envIntensity = t.env;
@@ -539,8 +668,9 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     render,
     project,
     setTheme,
-    info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, dpr: Math.round(dpr * 100) / 100 }),
+    info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, dpr: Math.round(dpr * 100) / 100, software }),
     dispose() {
+      alive = false;
       for (const d of disposables) d.dispose();
       renderer.dispose();
     },
@@ -567,6 +697,20 @@ async function loadVeneer(base: string, name: "birch" | "walnut", aniso: number)
   };
   const [map, normal, rough] = await Promise.all([load("albedo", true), load("normal", false), load("rough", false)]);
   return { map, normal, rough };
+}
+
+/** Whether WebGL runs on a software rasteriser, asked of a throwaway context before the real one. */
+function probeSoftware() {
+  try {
+    const gl = document.createElement("canvas").getContext("webgl2");
+    if (!gl) return false;
+    const ext = gl.getExtension("WEBGL_debug_renderer_info");
+    const name = String(gl.getParameter(ext ? ext.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
+    gl.getExtension("WEBGL_lose_context")?.loseContext();
+    return /swiftshader|llvmpipe|softpipe|software/i.test(name);
+  } catch {
+    return false;
+  }
 }
 
 function mulberry(seed: number) {

@@ -9,6 +9,7 @@ import { duration, ease, followSpring, moves, reducedFade, scrubSpring } from "@
 import { useMounted } from "@/lib/use-mounted";
 import { useCompact, useMediaQuery } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
+import styles from "./film.module.css";
 
 type FilmPlayerProps = {
   youtubeId: string;
@@ -18,11 +19,11 @@ type FilmPlayerProps = {
   /** For screen readers: "3 minutes 19 seconds" */
   lengthSpoken: string;
   poster: { src: string; width: number; height: number; alt: string };
-  /** The section headline (display-xl); its second line overlaps the poster's top edge. */
+  /** The section headline (display-xl). Framed: set inside the frame along its top; otherwise its second line overlaps the poster's top edge. */
   heading: ReactNode;
   /** One line about the film, set on the picture's foot. */
   lede: string;
-  /** v3: the poster is a rounded frame inside a chapter canvas (no page container, shorter, one screen). */
+  /** v3: the poster is a rounded frame inside a chapter canvas (no page container; as tall as the screen leaves, one screen). */
   framed?: boolean;
 };
 
@@ -70,6 +71,24 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
   });
   const clip = scrub ? clipValue : null;
   const scale = useTransform(p, [0, 1], [moves.imageReveal.scaleFrom, 1], { clamp: true });
+
+  // Framed, wider screens: the headline is set inside the frame, so while the frame is still inset it
+  // rides the frame's top-left corner (offset by the same inset, in px of the stage), keeping its
+  // padding to the picture's edge the whole way: no edge ever crosses the type.
+  const stageSize = useRef({ w: 0, h: 0 });
+  useEffect(() => {
+    const el = stageRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => {
+      stageSize.current = { w: el.offsetWidth, h: el.offsetHeight };
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  const inset = (v: number) => 1 - Math.min(1, Math.max(0, v));
+  const headX = useTransform(p, (v) => (inset(v) * side * stageSize.current.w) / 100);
+  const headY = useTransform(p, (v) => (inset(v) * 14 * stageSize.current.h) / 100);
+  const ride = scrub && framed && !compact;
 
   // The PLAY disc: rests at the centre, follows the pointer while it is over the poster.
   const [hovering, setHovering] = useState(false);
@@ -159,24 +178,32 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
 
   return (
     <>
-      {/* Compact: one grid cell holds the poster and, over its foot, the headline. */}
-      <div className="relative mt-6 md:mt-10 compact:mt-6 compact:grid compact:grid-cols-1">
-        {/* The headline sits above the picture; the poster is pulled up under its second line. */}
-        <div
+      {/* One grid cell holds the poster and, over it, the headline: framed, along the picture's top
+          (inside the frame, on its falloff); compact, over its foot. */}
+      <div
+        className={cn(
+          "relative compact:mt-6 compact:grid compact:grid-cols-1",
+          framed ? "grid grid-cols-1" : "mt-6 md:mt-10",
+        )}
+      >
+        {/* Not framed: the headline sits above the picture and the poster is pulled up under its second line. */}
+        <motion.div
           className={cn(
             "pointer-events-none relative z-20 [&_em]:pr-[0.04em]",
-            "compact:col-start-1 compact:row-start-1 compact:self-end compact:pb-6 compact:md:pb-9",
+            framed && "col-start-1 row-start-1 self-start px-5 pt-5 md:px-8 md:pt-7",
+            "compact:col-start-1 compact:row-start-1 compact:self-end compact:px-0 compact:pt-0 compact:pb-6 compact:md:pb-9",
             !framed && "container-page",
           )}
+          style={ride ? { x: headX, y: headY } : undefined}
         >
           {heading}
-        </div>
+        </motion.div>
 
         <motion.div
           ref={stageRef}
           className={cn(
             "relative z-10",
-            framed ? "-mt-[var(--film-overlap)] overflow-hidden rounded-media" : "-mt-[calc(var(--text-display-xl)*0.96)]",
+            framed ? "col-start-1 row-start-1 overflow-hidden rounded-media" : "-mt-[calc(var(--text-display-xl)*0.96)]",
             // Compact: across the canvas, edge to edge (out through the canvas padding), square.
             "compact:col-start-1 compact:row-start-1 compact:mx-[calc(var(--margin)*-1)] compact:mt-0 compact:rounded-none",
           )}
@@ -195,12 +222,14 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
               "focus-on-media group relative block w-full overflow-hidden bg-surface",
               framed && "rounded-media",
               framed
-                ? "aspect-[4/5] md:aspect-auto md:h-[min(50svh,40vw)] md:min-h-[22rem]"
+                ? cn("aspect-[4/5] md:aspect-auto", styles.poster)
                 : "aspect-[4/5] md:aspect-auto md:h-[min(100svh,56.25vw)] md:min-h-[32rem]",
               "compact:rounded-none compact:md:aspect-[16/10] compact:md:h-auto compact:md:min-h-0",
               finePointer && "cursor-none",
             )}
           >
+            {/* The picture settles 1.08 → 1 as the frame opens (scrubbed; the frame itself never scales).
+                Served as encoded (unoptimized): the frame is small, and a second lossy pass only softens it. */}
             <motion.div className="absolute inset-0" style={scrub ? { scale } : undefined}>
               <Image
                 src={poster.src}
@@ -208,7 +237,8 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
                 width={poster.width}
                 height={poster.height}
                 sizes="100vw"
-                className="h-full w-full object-cover object-center"
+                unoptimized
+                className={cn("h-full w-full object-cover object-center", framed && styles.picture)}
               />
             </motion.div>
             {/* Low-key falloff: film colour at the top (under the headline) and the foot (the caption row). */}
@@ -216,6 +246,9 @@ export function FilmPlayer({ youtubeId, title, length, lengthSpoken, poster, hea
               aria-hidden
               className="absolute inset-0 bg-[linear-gradient(180deg,color-mix(in_oklab,var(--film)_72%,transparent)_0%,transparent_34%,transparent_58%,color-mix(in_oklab,var(--film)_82%,transparent)_100%)]"
             />
+            {/* Framed, wider screens: the headline is set on the picture's top left, so the light falls off
+                there too (compact sets it over the foot instead, on the falloff above). */}
+            {framed ? <span aria-hidden className={styles.scrim} /> : null}
 
             {/* Fine pointers: the PLAY disc (Vendredi), following. Compact: the disc, resting at the
                 centre. Coarse pointers on wider screens and no-JS: the pill. */}

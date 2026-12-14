@@ -1,11 +1,12 @@
 import { Chapter } from "@/components/ui/chapter";
 import { ChapterHead } from "@/components/ui/chapter-head";
-import { Reveal } from "@/components/ui/reveal";
 import { bondTimes, howSteps, pressingNote } from "@/data/how-to-use";
 import { sectionIds } from "@/data/site";
 import { cn } from "@/lib/cn";
 import { StepDeck } from "./how-to-use/step-deck";
 import { StepPanels, type PanelStep } from "./how-to-use/step-panels";
+import { TimesReveal } from "./how-to-use/times-reveal";
+import styles from "./how-to-use/how-to-use.module.css";
 
 /** One photograph per step, none used anywhere else on the page (Unsplash, public/media/stock/CREDITS.md). */
 const photos: Pick<PanelStep, "photo" | "focus">[] = [
@@ -19,7 +20,9 @@ const photos: Pick<PanelStep, "photo" | "focus">[] = [
 /**
  * 9. How to use (copy deck 12) on the sage chapter, one screen. The headline is the five verbs and
  * each verb opens its own photo panel (step-panels.tsx: the expanding-panel gallery); beneath, the bond
- * times for the four adhesives (G9 the shortest, lit) and the pressing note.
+ * times for the four adhesives (G9 the shortest, lit) and the pressing note. The panels take whatever
+ * height the screen leaves (so the chapter is one screen with no void under it), and below 1440 px
+ * the five figures run as one five-column row with the note under it, so the row never wraps.
  *
  * Compact (phones, upright tablets; docs/design/mobile.md 9): no panels to hover. The headline as
  * plain words, then the steps as photo cards that stick and stack (step-deck.tsx, pure CSS), then
@@ -31,8 +34,8 @@ export function HowToUse() {
   return (
     <Chapter id={sectionIds.howToUse} chapter="sage" labelledBy="how-title" className="compact:[--chapter-pad:clamp(48px,6svh,72px)]">
       <ChapterHead index="09" name="How to use" context="Five steps" />
-      <div className="mt-6 compact:hidden">
-        <StepPanels steps={steps} titleId="how-title" />
+      <div className={cn("mt-6 compact:hidden", styles.fill)}>
+        <StepPanels steps={steps} titleId="how-title" listClassName={styles.panels} />
       </div>
       {/* The same headline as plain words. Only one of the two h2s is ever displayed; the section's
           name comes from the panels' one by id, which aria-labelledby reads even while it is hidden. */}
@@ -44,10 +47,11 @@ export function HowToUse() {
           <StepDeck steps={steps} />
         </div>
       </div>
-      <Reveal className="mt-6 grid-page items-end gap-y-4 compact:mt-10 compact:block">
+      <TimesReveal className={cn("mt-6 grid-page items-end gap-y-4 compact:mt-10 compact:block", styles.times)}>
         <dl
           className={cn(
             "col-span-full flex flex-wrap gap-x-8 gap-y-3 md:col-span-5 lg:col-span-8",
+            styles.figures,
             "compact:grid compact:grid-cols-2 compact:gap-0 compact:border-t compact:border-hairline",
           )}
         >
@@ -76,8 +80,10 @@ export function HowToUse() {
             <dd className="type-figure text-[24px] leading-[1.15] text-ink compact:text-[clamp(32px,6vw,48px)] compact:leading-none">24 h</dd>
           </div>
         </dl>
-        <p className="type-small col-span-full text-ink-2 md:col-span-3 lg:col-span-4 compact:mt-5 compact:max-w-[52ch]">{pressingNote}</p>
-      </Reveal>
+        <p className={cn("type-small col-span-full text-ink-2 md:col-span-3 lg:col-span-4 compact:mt-5 compact:max-w-[52ch]", styles.note)}>
+          {pressingNote}
+        </p>
+      </TimesReveal>
     </Chapter>
   );
 }

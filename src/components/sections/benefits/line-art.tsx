@@ -48,8 +48,9 @@ const ART: Record<ArtName, { d: string; accent?: boolean; w?: number }[]> = {
  * nearest [data-art-column]), the drawing redraws once from nothing (pathLength 0 → 1, 0.7 s
  * ease.settle, line stagger) and its strokes darken to --ink (0.3 s ease.ui, globals.css); leaving
  * the column lets them lighten again. Real pointer travel only, so a column sliding under a still
- * pointer while the page scrolls does not redraw. Reduced motion: the colour change only. Keyboard:
- * none (the column holds nothing to focus, and the drawing is decorative).
+ * pointer while the page scrolls does not redraw. The column itself is marked data-hot too, for the
+ * hover dim (benefits.module.css). Reduced motion: the colour change only. Keyboard: focus arriving
+ * on one of the column's product links redraws it the same way.
  *
  * Touch (docs/design/mobile.md 6, the touch alternate): no played-once draw and no hover; the
  * drawing draws scrubbed with the scroll instead (ScrubArt), from when its top enters at the foot of
@@ -72,12 +73,9 @@ function OnceArt({ name, delay, className, reduce }: { name: ArtName; delay: num
   useEffect(() => {
     const svg = scope.current;
     const column = svg?.closest<HTMLElement>("[data-art-column]");
-    if (!svg || !column || !fine) return;
+    if (!svg || !column) return;
     let hot = false;
-    const onMove = (e: PointerEvent) => {
-      if (e.pointerType !== "mouse" || !(e.movementX || e.movementY) || hot) return;
-      hot = true;
-      svg.dataset.hot = "";
+    const redraw = () => {
       if (reduce || !seen.current) return;
       const els = svg.querySelectorAll("path");
       const redrawStep = staggerStep(els.length, stagger.line);
@@ -85,16 +83,37 @@ function OnceArt({ name, delay, className, reduce }: { name: ArtName; delay: num
         animate(el, { pathLength: [0, 1] }, { duration: duration.l, ease: ease.settle, delay: i * redrawStep }),
       );
     };
+    // The column is hot (its strokes darken, the other columns dim: benefits.module.css) while a fine
+    // pointer travels in it.
+    const onMove = (e: PointerEvent) => {
+      if (e.pointerType !== "mouse" || !(e.movementX || e.movementY) || hot) return;
+      hot = true;
+      svg.dataset.hot = "";
+      column.dataset.hot = "";
+      redraw();
+    };
     const onLeave = () => {
       hot = false;
       delete svg.dataset.hot;
+      delete column.dataset.hot;
     };
-    column.addEventListener("pointermove", onMove);
-    column.addEventListener("pointerleave", onLeave);
+    // Keyboard (interaction 11): focus arriving on the column's link redraws it, as the pointer does.
+    const onFocus = (e: FocusEvent) => {
+      const from = e.relatedTarget as Node | null;
+      if (from && column.contains(from)) return;
+      if ((e.target as HTMLElement).matches(":focus-visible")) redraw();
+    };
+    if (fine) {
+      column.addEventListener("pointermove", onMove);
+      column.addEventListener("pointerleave", onLeave);
+    }
+    column.addEventListener("focusin", onFocus);
     return () => {
       column.removeEventListener("pointermove", onMove);
       column.removeEventListener("pointerleave", onLeave);
+      column.removeEventListener("focusin", onFocus);
       delete svg.dataset.hot;
+      delete column.dataset.hot;
     };
   }, [fine, reduce, animate, scope]);
 

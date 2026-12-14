@@ -1,0 +1,36 @@
+/*
+ * Film, framed (film.tsx, film-player.tsx). On wider screens (roomy: desktop and landscape tablets)
+ * the poster is as tall as the screen leaves under the label row, so the chapter is one screen at
+ * every laptop size, capped near 16:9 of its width; the headline sits inside the frame along its top.
+ */
+.chapter {
+  /* The label row (one line of type-label) and the 24 px under it. */
+  --film-chrome: 42px;
+}
+
+.scrim {
+  display: none;
+}
+
+@media (min-width: 1100px), (min-width: 768px) and (min-aspect-ratio: 1001/1000) {
+  .poster {
+    height: clamp(20rem, calc(100svh - 2 * var(--chapter-gap) - 2 * var(--chapter-pad) - var(--film-chrome)), 50vw);
+  }
+  /* The light falls off toward the top left, where the headline is set: the picture reads low-key
+   * there and bright toward the mixer at the centre. */
+  .scrim {
+    display: block;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(
+      78% 82% at 0% 0%,
+      color-mix(in oklab, var(--film) 88%, transparent) 0%,
+      color-mix(in oklab, var(--film) 66%, transparent) 46%,
+      transparent 100%
+    );
+  }
+  .picture {
+    filter: brightness(0.9) contrast(1.06);
+  }
+}

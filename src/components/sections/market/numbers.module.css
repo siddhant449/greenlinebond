@@ -1,0 +1,11 @@
+/*
+ * Numbers and market (sections/numbers.tsx).
+ *
+ * Short laptop screens (1366 × 657, 1280 × 720, 1536 × 730 …): one screen. A shorter chapter pad; the
+ * figures and the map already size with the height. 761 px tall and up untouched.
+ */
+@media (min-width: 1100px) and (max-height: 760px) {
+  .chapter {
+    --chapter-pad: clamp(28px, 5vh, 48px);
+  }
+}

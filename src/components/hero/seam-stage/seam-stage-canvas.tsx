@@ -21,6 +21,12 @@ type Debug = {
  * The WebGL leaf. Owns time (progress smoothing and the light-up); the scene
  * itself is a pure function of (p, light). Renders on demand: the loop runs
  * only while something is moving, and never off screen or in a hidden tab.
+ * A frame is drawn only when what it shows changed (progress, the light, the
+ * pointer tilt, the size or the theme); the light-up alone draws at most 30
+ * frames a second. Where a drawn frame takes longer than 50 ms to reach the
+ * screen (a software rasteriser presents the canvas on the main thread),
+ * frames are spaced by twice that, so scrolling and input keep running
+ * between them; a held frame leaves a trailing kick, so the last one lands.
  */
 export default function SeamStageCanvas({
   progress = 0,
@@ -45,6 +51,8 @@ export default function SeamStageCanvas({
   const kickRef = useRef<() => void>(() => {});
   const sceneRef = useRef<SeamScene | null>(null);
   const themeRef = useRef(theme);
+  // Set when the size or the theme changed: the next frame draws even if nothing else moved.
+  const dirtyRef = useRef(true);
   useEffect(() => {
     live.current = { progress, smoothing, lit, onReady, onPhase, onFrame, onError, reducedMotion };
     kickRef.current();
@@ -54,6 +62,7 @@ export default function SeamStageCanvas({
   useEffect(() => {
     themeRef.current = theme;
     sceneRef.current?.setTheme(theme);
+    dirtyRef.current = true;
     kickRef.current();
   }, [theme]);
 
@@ -81,6 +90,15 @@ export default function SeamStageCanvas({
     let litAt = -1;
     let last = performance.now();
     let phase: SeamPhase | "" = "";
+    // What the last drawn frame showed, and when it was drawn.
+    const shown = { p: -1, light: -1, tx: 0, ty: 0, at: 0 };
+    // How long a drawn frame takes to reach the screen (ms): the rAF after a render, minus the render's
+    // own frame start. The least of the last three, so one hitch (a GC pause, a tab switch) never paces
+    // the stage; only a steady slowness does. And the pending trailing kick of a held frame.
+    const costs: number[] = [];
+    let cost = 0;
+    let trail = 0;
+    let probe = 0;
     const dbg: Debug = { fps: [], frames: 0, p: 0, calls: 0, tris: 0, dpr: 1, readyMs: 0 };
     let secStart = last, secFrames = 0;
 
@@ -102,6 +120,7 @@ export default function SeamStageCanvas({
 
     const resize = () => {
       scene.resize(box.clientWidth, box.clientHeight);
+      dirtyRef.current = true;
       kick();
     };
     resize();
@@ -141,7 +160,7 @@ export default function SeamStageCanvas({
 
     function frame(now: number) {
       raf = 0;
-      if (disposed || !ready) return;
+      if (disposed || !ready || !onScreen || document.hidden) return;
       const L = live.current;
       if (L.progress !== lastSrc) {
         lastSrc = L.progress;
@@ -169,8 +188,38 @@ export default function SeamStageCanvas({
         tilt.x = aim.x;
         tilt.y = aim.y;
       }
-      scene.render(p, light, tilt);
-      L.onFrame?.(p, scene.project);
+      const lightOnly = p === shown.p && tilt.x === shown.tx && tilt.y === shown.ty && !dirtyRef.current;
+      const changed = !lightOnly || Math.abs(light - shown.light) > 1e-3;
+      // The light-up on its own is capped at 30 frames a second (it ends at full light exactly); costly
+      // frames are spaced by twice their cost. A held frame leaves a trailing kick, so the last lands.
+      const gap = Math.max(lightOnly && light < 1 ? 33 : 0, cost > 50 ? Math.min(600, 2 * cost) : 0);
+      const wait = gap - (now - shown.at);
+      if (changed && wait > 0) {
+        if (!trail) {
+          trail = window.setTimeout(() => {
+            trail = 0;
+            kick();
+          }, wait);
+        }
+      } else if (changed) {
+        scene.render(p, light, tilt);
+        if (!probe) {
+          probe = requestAnimationFrame((next) => {
+            probe = 0;
+            if (document.hidden) return;
+            costs.push(next - now);
+            if (costs.length > 3) costs.shift();
+            cost = costs.length === 3 ? Math.min(...costs) : 0;
+          });
+        }
+        dirtyRef.current = false;
+        shown.p = p;
+        shown.light = light;
+        shown.tx = tilt.x;
+        shown.ty = tilt.y;
+        shown.at = now;
+        L.onFrame?.(p, scene.project);
+      }
 
       const next = phaseOf(p);
       if (next !== phase) {
@@ -225,6 +274,8 @@ export default function SeamStageCanvas({
       disposed = true;
       kickRef.current = () => {};
       cancelAnimationFrame(raf);
+      cancelAnimationFrame(probe);
+      clearTimeout(trail);
       unsub?.();
       ro.disconnect();
       io.disconnect();

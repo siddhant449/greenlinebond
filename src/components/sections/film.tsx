@@ -3,6 +3,7 @@ import { ChapterHead } from "@/components/ui/chapter-head";
 import { LineReveal } from "@/components/ui/line-reveal";
 import { sectionIds } from "@/data/site";
 import { FilmPlayer } from "./film/film-player";
+import styles from "./film/film.module.css";
 
 /**
  * The corporate film on YouTube ("GREEN BOND Corporate Video", 199 s, published by the brand's agency).
@@ -23,9 +24,10 @@ const film = {
 } as const;
 
 /**
- * 8. Film (copy deck 11) on the night chapter, one screen. Enerblock's framed film: the headline,
- * its second line landing on a rounded poster that opens from an inset frame as it scrolls in; the
- * PLAY disc follows the pointer; the film plays in a dialog (click-to-load facade).
+ * 8. Film (copy deck 11) on the night chapter, one screen. Enerblock's framed film: a rounded poster
+ * as tall as the screen leaves, opening from an inset frame as it scrolls in, with the headline set
+ * inside the frame along its top (on the picture's falloff, never across its edge); the PLAY disc
+ * follows the pointer; the film plays in a dialog (click-to-load facade).
  * Compact: the poster across the canvas with the headline over its foot (film-player.tsx).
  */
 export function Film() {
@@ -34,8 +36,7 @@ export function Film() {
       id={sectionIds.film}
       chapter="night"
       labelledBy="film-title"
-      className="compact:[--chapter-pad:clamp(48px,6svh,72px)]"
-      style={{ ["--film-overlap" as string]: "clamp(28px, 3.4vw, 60px)" }}
+      className={`compact:[--chapter-pad:clamp(48px,6svh,72px)] ${styles.chapter}`}
     >
       {/* Compact: the running time is on the poster's top edge, right under this row, so not here too. */}
       <ChapterHead index="08" name="Film" context={<span className="compact:hidden">Corporate film · 03:19</span>} />
@@ -46,7 +47,7 @@ export function Film() {
           heading={
             <LineReveal
               id="film-title"
-              className="font-display text-[clamp(44px,6.4vw,120px)] leading-[0.96] font-light tracking-[-0.035em] compact:text-[clamp(44px,8vw,72px)]"
+              className="font-display text-[clamp(44px,min(6.4vw,12svh),120px)] leading-[0.96] font-light tracking-[-0.035em] compact:text-[clamp(44px,8vw,72px)]"
               lines={["51 tons a day", <em key="i" className="text-highlight">looks like this.</em>]}
             />
           }

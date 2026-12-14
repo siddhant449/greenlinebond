@@ -1,13 +1,12 @@
 "use client";
 
-import { motion, useMotionValue, useSpring } from "motion/react";
 import { useRef, useState, type PointerEvent } from "react";
 import { Arrow } from "@/components/ui/arrow";
 import { cn } from "@/lib/cn";
-import { scrubSpring } from "@/lib/motion";
 import { useMediaQuery } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
-import { Picture, type NewsImage } from "./picture";
+import { useNewsHot } from "./news-hot";
+import type { NewsImage } from "./picture";
 
 export type NewsRow = {
   date: string;
@@ -30,11 +29,10 @@ function entryEdge(e: PointerEvent<HTMLElement>): Edge {
 }
 
 /**
- * The news as a dated list with a picture that follows the pointer (the hover-image-follow list of
- * agency index pages). Pointer devices: moving over the list carries a 4:3 picture with the cursor
- * (scrubSpring), the hovered row's picture shown, the others cross-faded out (0.3 s ease.ui); the
- * hovered title slides 12 px (0.45 s ease.settle) and its rule darkens. Touch: a small picture sits
- * at the start of each row instead, and so does reduced motion (no following picture).
+ * The news as a dated list (wider screens). The picture is not in the list: it has a fixed slot in
+ * the title's column (news-slot.tsx), and hovering or focusing a row shows that row's note there, so
+ * no picture ever lies over the titles being read. The hovered title slides 12 px (0.45 s
+ * ease.settle) and its rule darkens.
  *
  * Direction-aware row fill (docs/reference/interaction 5, after Osmo's Directional List Hover): fine
  * pointers get a surface fill behind the hot row that slides in from the edge the pointer entered by
@@ -42,30 +40,11 @@ function entryEdge(e: PointerEvent<HTMLElement>): Edge {
  * it in place instead (0.3 s ease.ui; 0.2 s under reduced motion). Touch: no fill.
  */
 export function NewsList({ rows }: { rows: readonly NewsRow[] }) {
-  const list = useRef<HTMLOListElement>(null);
   const rowEls = useRef<(HTMLAnchorElement | null)[]>([]);
   const [hot, setHot] = useState<number | null>(null);
   const fine = useMediaQuery("(hover: hover) and (pointer: fine)");
   const reduce = usePrefersReducedMotion();
-  const x = useMotionValue(0);
-  const y = useMotionValue(0);
-  const follow = fine && !reduce;
-  const sx = useSpring(x, scrubSpring);
-  const sy = useSpring(y, scrubSpring);
-
-  const move = (e: PointerEvent<HTMLOListElement>) => {
-    if (!follow) return;
-    const r = list.current?.getBoundingClientRect();
-    if (!r) return;
-    const nx = e.clientX - r.left;
-    const ny = e.clientY - r.top;
-    if (hot === null) {
-      sx.jump(nx);
-      sy.jump(ny);
-    }
-    x.set(nx);
-    y.set(ny);
-  };
+  const { show } = useNewsHot();
 
   // Makes a row hot. The row it leaves sends its fill out through `leave`; the new row's fill is put
   // at `enter` with its transition off, then the reflow fixes that start, so it slides in from there
@@ -84,27 +63,18 @@ export function NewsList({ rows }: { rows: readonly NewsRow[] }) {
       fill.style.transition = "";
     }
     setHot(next);
+    // The slot keeps the last note shown when the pointer leaves the list.
+    if (next !== null) show(next);
   };
 
   return (
     <ol
-      ref={list}
-      onPointerMove={move}
       onPointerLeave={(e) => {
         const r = hot === null ? null : rowEls.current[hot]?.getBoundingClientRect();
         select(null, "fade", r && e.clientY > r.top + r.height / 2 ? "bottom" : "top");
       }}
       className="news-list relative border-t border-hairline"
     >
-      {follow ? (
-        <motion.div aria-hidden="true" className={cn("news-follow", hot !== null && "is-on")} style={{ x: sx, y: sy }}>
-          {rows.map((r, i) => (
-            <span key={r.href} className={cn("news-follow-img", hot === i && "is-on")}>
-              <Picture image={r.image} sizes="320px" className="size-full" />
-            </span>
-          ))}
-        </motion.div>
-      ) : null}
       {rows.map((r, i) => (
         <li key={r.href} className="border-b border-hairline">
           <a
@@ -124,11 +94,6 @@ export function NewsList({ rows }: { rows: readonly NewsRow[] }) {
             {fine ? (
               <span className="news-tile" aria-hidden="true">
                 <span className="news-tile-fill" />
-              </span>
-            ) : null}
-            {!follow ? (
-              <span className="news-thumb" aria-hidden="true">
-                <Picture image={r.image} sizes="96px" className="size-full" />
               </span>
             ) : null}
             <time dateTime={r.date} className="type-label text-ink-2">

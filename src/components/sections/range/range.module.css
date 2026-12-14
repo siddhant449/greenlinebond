@@ -26,7 +26,8 @@
   --gap: 12px;
   position: relative;
   display: flex;
-  align-items: flex-start;
+  /* Every card as tall as the tallest, so the links line up along the row (styles.card). */
+  align-items: stretch;
   gap: var(--gap);
   margin-inline: calc(-1 * var(--margin));
   padding: 4px var(--margin) 6px;
@@ -46,11 +47,23 @@
     --gap: 16px;
   }
 }
+/* Tile, heading, particulars, links: the particulars take the slack, so the links sit on each card's
+ * foot whatever the name's length. The row's 6 px foot plus the pager's 18 px make the 24 px gap. */
 .card {
   --d: 0;
   flex: 0 0 var(--card);
   min-width: 0;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
   scroll-snap-align: start;
+}
+/* The use chips on one line: the row is one chip high and a chip that wraps falls out of it. */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  height: 32px;
+  overflow: hidden;
 }
 
 /* The tile: the product's pigment (the existing ramps, [data-ramp] in globals.css) as a soft field,
@@ -77,4 +90,96 @@
 }
 .tick[data-past] {
   opacity: 0.35;
+}
+
+/* ------------------------------------------------------------------ */
+/* The desktop stage (range-showcase.tsx)                             */
+/* ------------------------------------------------------------------ */
+
+/* The pigment, one layer per product (disc and plinth). The active layer sits on top and fades in
+ * (0.3 s ease.ui); the layer it replaces holds at full strength beneath it and only drops once it is
+ * covered, so the crossfade never shows the chapter through a half-faded disc. */
+.pigment {
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0s linear var(--dur-s, 0.3s);
+}
+.pigment[data-on] {
+  z-index: 1;
+  opacity: 1;
+  transition: opacity var(--dur-s, 0.3s) var(--ease-ui, ease);
+}
+
+/* The well the tubs sink into: everything above the plinth's top face. The plinth (range-plinth in
+ * globals.css) stands 14 % off the disc's foot, 46 % wide, 100:34, its top face an ellipse 52.9 % of
+ * its height; so the face is centred 74.5 % down the disc, 23 % by 4.14 % in radius. The mask keeps
+ * the disc above that centre line plus the face itself: a tub moved below rest disappears behind the
+ * face's front rim, as if into the plinth. */
+.well {
+  z-index: 2;
+  /* A sunk tub hangs below the disc; clip it so it adds no scrollable overflow. */
+  overflow: clip;
+  -webkit-mask-image:
+    linear-gradient(#000 74.5%, transparent 74.5%),
+    radial-gradient(23% 4.14% at 50% 74.5%, #000 94%, transparent 100%);
+  mask-image:
+    linear-gradient(#000 74.5%, transparent 74.5%),
+    radial-gradient(23% 4.14% at 50% 74.5%, #000 94%, transparent 100%);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+.disc {
+  /* The layers' z-indexes stay inside the disc, under the spec card that overlaps it. */
+  isolation: isolate;
+}
+.disc > span {
+  z-index: 3;
+}
+
+/* The card's contents share one grid cell and slide within the card: clipped at the card's own edge
+ * (its padding, globals.css .float-card), so focus rings on the links still show. */
+.cardBody {
+  overflow: clip;
+  overflow-clip-margin: clamp(16px, 1.2vw, 22px);
+}
+
+/* ------------------------------------------------------------------ */
+/* Short laptop screens (1366 × 657, 1280 × 720, 1536 × 730 …)         */
+/* ------------------------------------------------------------------ */
+/* The pinned frame must fit one screen. The intro column is the tall side: a shorter chapter pad,
+ * tighter gaps round the intro, slimmer tabs (the descriptors kept) and a smaller disc. Screens 761 px
+ * tall and up (1440 × 900, 1840 × 1000) are untouched. Selectors one class deeper than the utilities
+ * they replace, and unlayered, so they win. */
+@media (min-width: 1100px) and (max-height: 760px) {
+  .track[data-range-track] > :global(.range-sticky) {
+    --chapter-pad: clamp(28px, 5vh, 48px);
+  }
+  .track .body {
+    margin-top: 20px;
+  }
+  .track .intro {
+    margin-top: 12px;
+  }
+  .track .tabs {
+    margin-top: 20px;
+  }
+  .track .tabs > button {
+    padding-block: 10px;
+  }
+  .track .tabCode {
+    font-size: 26px;
+  }
+  .track .disc {
+    max-width: min(64svh, 640px, calc(76.7% - 44px));
+  }
+  /* The card (as tall as its longest product) centred on the stage, so it overhangs the disc equally
+   * above and below, inside the frame, never under the header. */
+  .track .card {
+    top: 50%;
+    bottom: auto;
+    translate: 0 -50%;
+  }
+  .track .card h3 {
+    font-size: 23px;
+  }
 }

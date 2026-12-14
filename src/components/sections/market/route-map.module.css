@@ -1,0 +1,14 @@
+/*
+ * The market map's labels on a narrow map (phones, upright tablets). globals.css steps them down to
+ * 10.5 px under a 480 px map (.route-frame container); the house minimum for read text is 12 px, so
+ * here they hold 12 px and win the room back from tracking and padding instead. One class more
+ * specific than the global rule, so it wins whatever order the sheets load in.
+ */
+@container route (max-width: 480px) {
+  .frame .label {
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    line-height: 1.25;
+    padding: 2px 4px;
+  }
+}

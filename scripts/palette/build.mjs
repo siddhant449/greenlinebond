@@ -144,6 +144,14 @@ const ch = (ground, surface, ink, ink2, hairline, accentText, showcase, cta, cta
     glowA, shadeA,
   };
 };
+/* Dark theme only: umber and Prussian (L 0.205) and ochre (0.17) hung on a night wall of L 0.17 and fell to
+ * near-identical browns and navies. `lift` raises their ground, surface and hairline together by that much
+ * OKLab L, on their own ramp's hue and chroma (so the pigment shows), leaving ink, accents and buttons on
+ * the ramp steps. Sage stays: lifted, it would meet viridian's value two canvases earlier. Every pair is
+ * still checked below. */
+const lift = (def, by) => ({ ...def, lift: by });
+const LIFTED = ["ground", "surface", "hairline"];
+
 //            ground          surface        ink            ink-2         hairline       accent-text  showcase      cta           cta-ink        glow          shade          shadow        glow% shade%
 const CHAPTERS = {
   bone: {
@@ -152,7 +160,7 @@ const CHAPTERS = {
   },
   ochre: {
     light: ch("gold-50",     "gold-100",    "gold-975",    "gold-800",    "gold-200",    "clay-700",  "indigo-700", "gold-900",   "gold-50",     "clay-100",   "green-100",   "umber-900",   70, 50),
-    dark:  ch("gold-950",    "gold-925",    "gold-50",     "gold-200",    "gold-800",    "gold-300",  "indigo-300", "gold-200",   "gold-950",    "clay-900",   "green-975",   "umber-975",   55, 60),
+    dark:  lift(ch("gold-950",    "gold-925",    "gold-50",     "gold-200",    "gold-800",    "gold-300",  "indigo-300", "gold-200",   "gold-950",    "clay-900",   "green-975",   "umber-975",   55, 60), 0.05),
   },
   sage: {
     light: ch("green-50",    "green-100",   "green-975",   "green-800",   "green-200",   "green-700", "clay-600",   "green-800",  "green-50",    "gold-100",   "indigo-100",  "green-975",   70, 55),
@@ -168,11 +176,11 @@ const CHAPTERS = {
   },
   prussian: {
     light: ch("indigo-900",  "indigo-800",  "indigo-25",   "indigo-200",  "indigo-700",  "gold-300",  "clay-300",   "indigo-25",  "indigo-900",  "indigo-500", "indigo-975",  "indigo-975",  45, 60),
-    dark:  ch("indigo-925",  "indigo-900",  "indigo-25",   "indigo-200",  "indigo-800",  "gold-300",  "clay-300",   "indigo-200", "indigo-925",  "indigo-600", "neutral-975", "indigo-975",  40, 65),
+    dark:  lift(ch("indigo-925",  "indigo-900",  "indigo-25",   "indigo-200",  "indigo-800",  "gold-300",  "clay-300",   "indigo-200", "indigo-925",  "indigo-600", "neutral-975", "indigo-975",  40, 65), 0.045),
   },
   umber: {
     light: ch("umber-900",   "umber-800",   "umber-25",    "umber-200",   "umber-700",   "gold-300",  "gold-200",   "umber-25",   "umber-900",   "gold-600",   "green-950",   "umber-975",   40, 60),
-    dark:  ch("umber-925",   "umber-900",   "umber-25",    "umber-200",   "umber-800",   "gold-300",  "gold-200",   "umber-200",  "umber-925",   "gold-700",   "green-975",   "umber-975",   35, 65),
+    dark:  lift(ch("umber-925",   "umber-900",   "umber-25",    "umber-200",   "umber-800",   "gold-300",  "gold-200",   "umber-200",  "umber-925",   "gold-700",   "green-975",   "umber-975",   35, 65), 0.045),
   },
   night: {
     light: ch("neutral-975", "neutral-950", "neutral-50",  "neutral-300", "neutral-800", "gold-300",  "gold-300",   "green-300",  "neutral-975", "green-700",  "indigo-950",  "neutral-975", 40, 60),
@@ -217,6 +225,22 @@ for (const [name, def] of Object.entries(RAMPS)) {
 /* ---------- semantic roles, both themes ---------- */
 const v = (r, s) => `var(--${r}-${s})`;
 const H = (r, s) => ramp[r][s].hex;
+/** A ramp step raised by `by` OKLab L, with the ramp's own hue and chroma at the new value. */
+function lifted(r, s, by) {
+  const L = ramp[r][s].L + by;
+  const h = RAMPS[r].hue(L);
+  const C = fit(L, RAMPS[r].chroma(L), h);
+  return { L, C, h, hex: hex(L, C, h) };
+}
+/** A chapter role's colour (hex), honouring the chapter's dark lift. */
+const roleHex = (T, role) => (T.lift && LIFTED.includes(role) ? lifted(...T.roles[role], T.lift).hex : H(...T.roles[role]));
+/** A chapter role's CSS value: the ramp variable, or the lifted colour written out. */
+const roleCss = (T, role) => {
+  const [r, s] = T.roles[role];
+  if (!(T.lift && LIFTED.includes(role))) return v(r, s);
+  const c = lifted(r, s, T.lift);
+  return `${c.hex}; /* ${r}-${s} lifted ${T.lift}: oklch(${c.L.toFixed(3)} ${c.C.toFixed(3)} ${c.h.toFixed(1)}) */`;
+};
 
 const THEMES = {
   light: {
@@ -306,14 +330,14 @@ for (const [theme, roles] of Object.entries(THEMES)) {
 }
 
 for (const [chapter, themes] of Object.entries(CHAPTERS)) {
-  for (const [theme, { roles }] of Object.entries(themes)) {
+  for (const [theme, T] of Object.entries(themes)) {
     for (const [fg, bg, min, kind] of CHAPTER_PAIRS) {
-      const [rf, sf] = roles[fg];
-      const [rb, sb] = roles[bg];
-      const ratio = contrast(H(rf, sf), H(rb, sb));
+      const fgHex = roleHex(T, fg);
+      const bgHex = roleHex(T, bg);
+      const ratio = contrast(fgHex, bgHex);
       const ok = ratio >= min;
       if (!ok) failed++;
-      report.push({ theme: `${theme} · ${chapter}`, fg, bg, fgHex: H(rf, sf), bgHex: H(rb, sb), ratio, min, kind, ok, steps: "" });
+      report.push({ theme: `${theme} · ${chapter}`, fg, bg, fgHex, bgHex, ratio, min, kind, ok, steps: "" });
     }
   }
 }
@@ -346,10 +370,14 @@ css.push("");
 css.push("/* Chapters: one pigment ground per section (class chapter-<name>). They re-map the roles, so every");
 css.push(" * primitive inside reads correctly; neighbouring sections alternate warm / cool and light / dark. */");
 for (const [chapter, themes] of Object.entries(CHAPTERS)) {
-  for (const [theme, { roles, glowA, shadeA }] of Object.entries(themes)) {
+  for (const [theme, T] of Object.entries(themes)) {
+    const { roles, glowA, shadeA } = T;
     const sel = theme === "light" ? `.chapter-${chapter},\n[data-theme="light"] .chapter-${chapter}` : `[data-theme="dark"] .chapter-${chapter}`;
     css.push(`${sel} {`);
-    for (const [role, [r, s]] of Object.entries(roles)) css.push(`  --${role}: ${v(r, s)};`);
+    for (const role of Object.keys(roles)) {
+      const val = roleCss(T, role);
+      css.push(`  --${role}: ${val}${val.endsWith("*/") ? "" : ";"}`);
+    }
     css.push(`  --glow-a: ${glowA}%;`);
     css.push(`  --shade-a: ${shadeA}%;`);
     css.push("}");
@@ -459,12 +487,13 @@ if (failed) process.exit(1);
     </section>`;
   };
   const mixA = (hx, a) => hx + Math.round((a / 100) * 255).toString(16).padStart(2, "0");
-  const paintBg = ({ roles, glowA, shadeA }) => {
-    const c = (k) => H(...roles[k]);
+  const paintBg = (T) => {
+    const { glowA, shadeA } = T;
+    const c = (k) => roleHex(T, k);
     return `radial-gradient(70% 90% at 100% 0%, ${mixA(c("glow"), glowA)}, transparent 68%), radial-gradient(80% 90% at 0% 100%, ${mixA(c("shade"), shadeA)}, transparent 72%), ${c("ground")}`;
   };
   const tile = (n, T) => {
-    const c = (k) => H(...T.roles[k]);
+    const c = (k) => roleHex(T, k);
     const sh = c("shadow-tint");
     return `<div class="ch" style="background:${paintBg(T)};color:${c("ink")}"><span class="lab" style="color:${c("accent-text")}">${n}</span><h3>Make every joint <em style="color:${c("showcase")}">strong.</em></h3><p style="color:${c("ink-2")}">Body copy, five value steps away.</p><span class="btn" style="background:${c("cta")};color:${c("cta-ink")}">Become a dealer</span><div class="sf" style="background:${c("surface")};box-shadow:0 1px 2px ${sh}1a,0 18px 40px -22px ${sh}61,0 48px 90px -40px ${sh}73">half-tone + shadow tint</div><div class="keys">${["glow", "shade", "shadow-tint", "showcase"].map((k) => `<span title="${k}" style="background:${c(k)}"></span>`).join("")}</div></div>`;
   };
@@ -480,7 +509,7 @@ if (failed) process.exit(1);
 <h1>Chapters: one pigment ground per section (light theme row, dark theme row)</h1>
 ${["light", "dark"].map((th) => `<div class="chapters">${Object.entries(CHAPTERS).map(([n, T]) => tile(n, T[th])).join("")}</div>`).join("")}
 <h1>Colour script: the page in order (light theme, then dark)</h1>
-${["light", "dark"].map((th) => `<div class="script">${COMPOSITION.map(([sec, chn, note]) => { const r = CHAPTERS[chn][th].roles; const c = (k) => H(...r[k]); return `<div class="beat" style="background:${paintBg(CHAPTERS[chn][th])};color:${c("ink")}"><span class="lab" style="color:${c("accent-text")}">${sec}</span><b style="color:${c("showcase")}">${chn}</b><i style="color:${c("ink-2")}">${note}</i></div>`; }).join("")}</div>`).join("")}`;
+${["light", "dark"].map((th) => `<div class="script">${COMPOSITION.map(([sec, chn, note]) => { const c = (k) => roleHex(CHAPTERS[chn][th], k); return `<div class="beat" style="background:${paintBg(CHAPTERS[chn][th])};color:${c("ink")}"><span class="lab" style="color:${c("accent-text")}">${sec}</span><b style="color:${c("showcase")}">${chn}</b><i style="color:${c("ink-2")}">${note}</i></div>`; }).join("")}</div>`).join("")}`;
   const out = resolve(root, "public/research/palette/index.html");
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, html);

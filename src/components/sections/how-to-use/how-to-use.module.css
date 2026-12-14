@@ -1,8 +1,11 @@
 /*
  * How to use, compact (docs/design/mobile.md 9; Floema's stacked category panels): the five steps as
- * cards that stick and stack. Each card sticks just under the fixed header, 12 px further down than
- * the card before, so the deck shows its edges as the next card slides over it. Pure position: sticky
- * (no pin script, nothing scales). Only rendered in the compact layout (how-to-use.tsx).
+ * dark cards that stick and stack. Each card sticks just under the fixed header, 12 px further down
+ * than the card before, so the deck shows its edges as the next card slides over it. The number and
+ * verb run along each card's top and the photo is inset 12 px inside it, so a covered card leaves a
+ * clean 12 px band of itself, and the verb is the last thing the next card covers. Pure position:
+ * sticky (no pin script, nothing scales); step-deck.tsx only writes --dim (0..1) as a card is covered.
+ * The sticky top follows the compact header, which slides away on the way down (see .card).
  */
 .deck {
   display: flex;
@@ -18,77 +21,163 @@
 }
 
 .card {
-  position: sticky;
+  /* The card itself: night green on the pale sage, a step above the ground on the dark one. */
+  --deck-card: var(--neutral-950);
   /* The header is 56 px once past the hero (--header-h-compact); 12 px of air, then 12 px a card. */
-  top: calc(var(--header-h-compact) + 12px + var(--i, 0) * 12px);
+  --deck-top: calc(var(--header-h-compact) + 12px);
+  position: sticky;
+  top: calc(var(--deck-top) + var(--i, 0) * 12px);
+  /* In step with the header's slide (globals.css .site-header: translate, 0.45 s ease.settle). */
+  transition: top var(--dur-m, 0.45s) var(--ease-settle, ease);
+  display: flex;
+  flex-direction: column;
   height: 58svh;
-  min-height: 320px;
+  min-height: 340px;
+  padding: 12px;
   overflow: clip;
-  border-radius: var(--radius-media);
-  background: var(--surface);
+  border-radius: var(--radius-card);
+  background: var(--deck-card);
   color: var(--neutral-25);
-  /* The edge of the card above reads as a separate sheet. */
-  box-shadow: 0 -10px 24px -14px color-mix(in oklab, var(--neutral-975) 55%, transparent);
+  /* A hairline of light along the top edge, so the stacked bands read as separate sheets. */
+  box-shadow:
+    inset 0 1px 0 color-mix(in oklab, var(--neutral-25) 12%, transparent),
+    0 -10px 24px -14px color-mix(in oklab, var(--neutral-975) 45%, transparent);
+}
+:global([data-theme="dark"]) .card {
+  --deck-card: var(--neutral-925);
+}
+/* While the compact header is slid away (data-hidden, and no focus inside it), the deck rises into
+ * the space it left, 12 px from the top; when the header comes back the deck comes down with it, on
+ * the same duration and easing, so the header never covers a card's number and verb. */
+:global(html:has(.site-header[data-hidden]:not(:focus-within))) .card {
+  --deck-top: 12px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
 }
 @media (min-width: 768px) {
   .card {
     height: 52svh;
-    border-radius: var(--radius-card);
+    padding: 12px;
   }
 }
 
+/* Number and verb along the top of the card, on the card itself (never on the photo). */
+.head {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 8px 16px;
+}
+@media (min-width: 768px) {
+  .head {
+    padding: 12px 12px 20px;
+  }
+}
+.verb {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(36px, 6.6vw, 60px);
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+.num {
+  color: color-mix(in oklab, var(--neutral-25) 72%, transparent);
+}
+
+/* The photo, inset 12 px: its corners follow the card's (radius minus the inset). */
+.frame {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: clip;
+  border-radius: max(4px, calc(var(--radius-card) - 12px));
+  background: var(--neutral-900);
+}
 .photo {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
 }
-
-/* The foot carries the words: dark from about the middle down, a touch of shade at the top edge so
- * the 12 px strips of the stacked cards stay distinct. */
+/* The foot carries the sentence: dark from about the middle down. */
 .shade {
   position: absolute;
   inset: 0;
   pointer-events: none;
   background: linear-gradient(
     180deg,
-    color-mix(in oklab, var(--neutral-975) 30%, transparent) 0%,
-    transparent 18%,
-    transparent 42%,
-    color-mix(in oklab, var(--neutral-975) 86%, transparent) 100%
+    transparent 0%,
+    transparent 44%,
+    color-mix(in oklab, var(--neutral-975) 84%, transparent) 100%
   );
 }
-
-.foot {
+.line {
   position: absolute;
   inset-inline: 0;
   bottom: 0;
-  padding: 20px 20px 22px;
-}
-@media (min-width: 768px) {
-  .foot {
-    padding: 32px 32px 34px;
-  }
-}
-
-.verb {
-  margin-top: 10px;
-  font-family: var(--font-display);
-  font-weight: 300;
-  font-size: clamp(40px, 7.4vw, 64px);
-  line-height: 1;
-  letter-spacing: -0.025em;
-}
-
-.foot .line {
-  margin-top: 12px;
   max-width: 40ch;
-  color: color-mix(in oklab, var(--neutral-25) 86%, transparent);
+  padding: 16px 16px 18px;
+  color: color-mix(in oklab, var(--neutral-25) 90%, transparent);
 }
 /* Upright tablets: the sentence a step larger (the type-small token stays the phone size). */
 @media (min-width: 768px) {
-  .foot .line {
+  .line {
     max-width: 46ch;
+    padding: 24px 24px 26px;
     font-size: 1.0625rem;
+  }
+}
+
+/* The covered card's dim: a night overlay over the whole card, scrubbed by --dim (colour only). */
+.dim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: var(--neutral-975);
+  opacity: calc(var(--dim, 0) * 0.62);
+}
+
+/*
+ * Roomy (desktop and landscape tablets; the inverse of compact). The chapter is one screen: the panel
+ * row takes the height the headline and the bond times leave, between a floor and a ceiling, so the
+ * canvas has no void under the figures at any laptop size.
+ */
+@media (min-width: 1100px), (min-width: 768px) and (min-aspect-ratio: 1001/1000) {
+  .fill {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .panels.panels {
+    flex: 1 1 auto;
+    height: auto;
+    min-height: 220px;
+    max-height: 64svh;
+  }
+}
+/* Below 1440 px the five figures do not fit beside the note: one five-column row, the note under it. */
+@media (min-width: 1100px) and (max-width: 1439px), (min-width: 768px) and (max-width: 1099px) and (min-aspect-ratio: 1001/1000) {
+  .times .figures {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(5, max-content);
+    column-gap: clamp(20px, 2.6vw, 40px);
+  }
+  .times .note {
+    grid-column: 1 / -1;
+  }
+}
+/* Short laptop screens (1366 × 657 and the like): a tighter gap under the headline, so the panels
+ * keep their height. (The canvas padding stays: the top one keeps the label row clear of the header.) */
+@media (min-width: 1100px) and (max-height: 760px) {
+  .panels.panels {
+    margin-top: 24px;
   }
 }

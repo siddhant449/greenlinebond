@@ -12,6 +12,7 @@ import { useInView } from "motion/react";
 import { useRef } from "react";
 import { marketMap } from "@/data/market-map";
 import { cn } from "@/lib/cn";
+import styles from "./route-map.module.css";
 
 const { width: W, height: H, ahmedabad: AHD, paths } = marketMap;
 const DOT = 4.4;
@@ -98,7 +99,7 @@ export function RouteMap({ className }: { className?: string }) {
         ref={frame}
         aria-hidden="true"
         data-flow={inView ? "" : undefined}
-        className="route-frame relative aspect-[583.9/648] w-full overflow-hidden rounded-media bg-surface/40"
+        className={cn(styles.frame, "route-frame relative aspect-[583.9/648] w-full overflow-hidden rounded-media bg-surface/40")}
       >
         <svg viewBox={`0 0 ${W} ${H}`} className="absolute inset-0 size-full" aria-hidden="true" focusable="false">
           {/* Every dot inside India, quiet. */}
@@ -165,13 +166,13 @@ export function RouteMap({ className }: { className?: string }) {
           </g>
         </svg>
 
-        {/* Labels in HTML, so they stay 12 px mono at any size. */}
+        {/* Labels in HTML, so they stay 12 px mono at any size (route-map.module.css holds 12 px on a narrow map). */}
         {/* Hung to the left of its point, over Kutch, clear of the three roads that leave it eastward. */}
-        <span className="route-label route-home" style={pct(AHD)}>
+        <span className={cn(styles.label, "route-label route-home")} style={pct(AHD)}>
           <span className="text-highlight">Ahmedabad</span>
         </span>
         {STATE_LABELS.map((s) => (
-          <span key={s.name} className="route-label route-state" data-hang={s.hang} style={pct(s.at)}>
+          <span key={s.name} className={cn(styles.label, "route-label route-state")} data-hang={s.hang} style={pct(s.at)}>
             <span className={s.status === "onSale" ? "text-ink" : "text-ink-2"}>{s.name}</span>
             <span className="block text-ink-2">{statusText(s.status)}</span>
           </span>

@@ -8,24 +8,38 @@ import { Button } from "@/components/ui/button";
 import { TextLink } from "@/components/ui/text-link";
 import { ThemeToggle } from "@/components/ui/theme-toggle";
 import { cn } from "@/lib/cn";
+import { useCompact } from "@/lib/use-media-query";
+import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 import { dealerCta, nav } from "@/data/site";
-import { chipInset, MenuSheet } from "./menu-sheet";
-import { usePastHero } from "./use-past-hero";
+import { MenuSheet } from "./menu-sheet";
+import { useHeroMoving, usePastHero, useScrollIntent } from "./use-past-hero";
 
 /**
- * Site header (direction 2.5). Fixed and never hidden. Over the hero stage it is transparent with
- * light ink (tokens-stage); after the hero it takes --ground at 92% with a 12 px blur and a bottom
- * hairline, and collapses once from 72 px (60 on phones) to 56 px, the logo scaling to 0.85
- * (0.45 s ease.join). Desktop (≥ 1100 px): links, theme toggle, dealer pill. Below that: theme disc
- * and a Menu chip that grows into the sheet; the dealer pill stays from 768 px up.
+ * Site header (direction 2.5). Over the hero stage it is transparent with light ink (tokens-stage),
+ * frosted in the stage colour once the pin releases and the hero's copy starts to move under it;
+ * after the hero it takes --ground at 92% with a 12 px blur and a bottom hairline, and collapses once
+ * from 72 px (60 on phones) to 56 px, the logo scaling to 0.85 (0.45 s ease.join). Desktop
+ * (≥ 1100 px): links, theme toggle, dealer pill. Below that: theme disc and a Menu chip that opens
+ * the sheet; the dealer pill stays from 768 px up.
+ *
+ * Compact (phones, upright tablets): it slides away while the reader scrolls down and returns as
+ * soon as they scroll up (translate, 0.45 s ease.settle; globals.css .site-header). It never hides
+ * at the top, while the hero pin runs, while the menu is open, or while focus is inside it. Roomy
+ * screens and reduced motion keep it fixed.
  */
 export function Header() {
   const past = usePastHero(72);
+  // Hero content moving under the header (the pin has released): frost it over the stage.
+  const heroMoving = useHeroMoving();
+  const frost = heroMoving && !past;
   const [open, setOpen] = useState(false);
-  const [sheetFrom, setSheetFrom] = useState("");
   const chipRef = useRef<HTMLButtonElement>(null);
   const lenis = useLenis();
   const solid = past || open;
+  const compact = useCompact();
+  const reduce = usePrefersReducedMotion();
+  const { dir, top } = useScrollIntent();
+  const hidden = compact && !reduce && !open && !top && heroMoving && dir === "down";
 
   const close = useCallback(() => setOpen(false), []);
 
@@ -66,7 +80,8 @@ export function Header() {
     <header
       data-solid={solid || undefined}
       data-compact={past || undefined}
-      className={cn("group/header fixed inset-x-0 top-0 z-50 text-ink", !solid && "tokens-stage")}
+      data-hidden={hidden || undefined}
+      className={cn("site-header group/header fixed inset-x-0 top-0 z-50 text-ink", !solid && "tokens-stage")}
     >
       {/* The paper layer: fades in after the hero. */}
       <div
@@ -75,7 +90,9 @@ export function Header() {
           "absolute inset-0 border-b transition-[opacity,border-color] duration-450 ease-ui",
           solid
             ? "border-hairline bg-ground/92 opacity-100 backdrop-blur-[12px]"
-            : "border-transparent opacity-0",
+            : frost
+              ? "border-hairline bg-stage/85 opacity-100 backdrop-blur-[12px]"
+              : "border-transparent opacity-0",
           open && "bg-ground",
         )}
       />
@@ -129,12 +146,9 @@ export function Header() {
             type="button"
             aria-expanded={open}
             aria-controls={open ? "menu-sheet" : undefined}
-            onClick={(e) => {
-              setSheetFrom(chipInset(e.currentTarget));
-              setOpen((o) => !o);
-            }}
+            onClick={() => setOpen((o) => !o)}
             className={cn(
-              "inline-flex h-10 min-w-[5.5rem] cursor-pointer items-center justify-center rounded-full px-4 text-[0.875rem] font-medium transition-colors duration-300 ease-ui lg:hidden",
+              "inline-flex h-11 min-w-[5.5rem] cursor-pointer items-center justify-center rounded-full px-4 text-[0.875rem] font-medium transition-colors duration-300 ease-ui lg:hidden",
               open ? "bg-ink text-ground" : "text-ink shadow-[inset_0_0_0_1px_var(--ink)]",
             )}
           >
@@ -143,7 +157,7 @@ export function Header() {
         </div>
       </div>
 
-      <AnimatePresence>{open && <MenuSheet key="menu" from={sheetFrom} onClose={close} />}</AnimatePresence>
+      <AnimatePresence>{open && <MenuSheet key="menu" onClose={close} />}</AnimatePresence>
     </header>
   );
 }

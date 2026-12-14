@@ -30,10 +30,10 @@ The phone captures in `docs/reference/awwwards/shots/*-mobile-sheet.jpg` and `do
 ## Sections
 
 ### 1 Hero (Lightweight)
-- The pinned frame is one screen: lockup and title at the top, the 3D stage in the lower 55 %. The title never slides under the header.
+- The pinned frame is one screen: lockup and title at the top, the 3D stage filling everything under the CTA row, with its own compact camera (a fixed horizontal angle, so the board spans most of the width on phones and upright tablets; from Join on it only pushes in). The title never slides under the header, and the header frosts in the stage colour once the pin releases.
 - First frame: title, then the two CTAs. Once the scrub starts (the `Spread` window), the CTAs fade out and in their place a **step caption** fades in: a four-segment bar (the rail, laid flat: Board · Spread · Join · Bond, each segment filling from `--hp`) above one caption line that swaps per step with the callout copy already in `hero-stage.tsx` (`CALLOUTS`). The floating 3D callouts are off on compact.
 - After the pin: the lede, then the three proofs as rows (figure left, label right, hairline between), not a cramped three-column strip.
-- Upright tablet: the same, title larger, stage 58 %.
+- Upright tablet: the same, title larger. The glue bead scales up on compact stages so the spread reads at 390 px.
 
 ### 2 Statement (CoMinVi)
 - Keep the word-by-word ink-in. Compact: larger display size (phone about 40 px, upright tablet about 64 px), the glue line under the first line kept, the section vertically centred in about 80 svh so it reads as one held screen.
@@ -41,7 +41,7 @@ The phone captures in `docs/reference/awwwards/shots/*-mobile-sheet.jpg` and `do
 ### 3 Story (Floema category screen)
 - The portrait photo goes full-bleed across the top of the umber canvas (about 62 svh), revealed with the image-reveal move on view; the chapter head, headline and the "Our story" link sit over its foot on a scrim, then the paragraph below.
 - The second photo is a small inset at the photo's corner that moves slower than the page (scroll-linked parallax, the touch alternate for the pointer `Floating` collage).
-- The craft path (Handcraft → … → Greenline Bond) becomes one horizontal line of five stops that fills as the section scrolls past (a scrubbed rule draw), labels under the stops.
+- The craft path (Handcraft → … → Greenline Bond): on phones a vertical line of five stops that draws downward with the scroll, labels to the right; on upright tablets one horizontal line that fills as the section scrolls past, labels under the stops.
 - Upright tablet: the same, photo 56 svh, paragraph two columns wide.
 
 ### 4 Range (Polpharma pillars, Bucks slider)

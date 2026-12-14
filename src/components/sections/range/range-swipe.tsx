@@ -169,7 +169,7 @@ export function RangeSwipe({ className }: { className?: string }) {
             role="tabpanel"
             aria-labelledby={`range-pager-${p.slug}`}
             data-reveal
-            className={cn(styles.card, "flex flex-col")}
+            className={styles.card}
             variants={
               reduce
                 ? { hidden: { opacity: 0 }, shown: { opacity: 1, transition: { ...reducedFade, delay: staggerDelay(i, n) } } }
@@ -207,8 +207,9 @@ export function RangeSwipe({ className }: { className?: string }) {
               </span>
             </div>
 
-            {/* Text */}
-            <div className="flex flex-col pt-3.5 md:pt-5">
+            {/* Text: the card is a grid of four rows (tile, heading, particulars, links; styles.card), the
+                particulars take the slack, so every card's links sit on the same line at its foot. */}
+            <div className="pt-3.5 md:pt-5">
               <p className="type-label flex items-center gap-2 text-ink-2">
                 <span
                   aria-hidden="true"
@@ -220,6 +221,8 @@ export function RangeSwipe({ className }: { className?: string }) {
               <h3 className="mt-2 font-display text-[22px] leading-[1.12] font-light tracking-[-0.01em] text-balance text-ink md:text-[26px]">
                 {p.name}
               </h3>
+            </div>
+            <div>
               <dl className="mt-3 grid grid-cols-2 gap-2 md:mt-4">
                 <div className="float-card-row px-3 py-2">
                   <dt className="type-label text-ink-2">Bond forms</dt>
@@ -232,17 +235,18 @@ export function RangeSwipe({ className }: { className?: string }) {
                   <dd className="type-figure mt-0.5 text-[20px] text-ink">{p.fullStrengthHours} h</dd>
                 </div>
               </dl>
-              <div className="mt-2.5 flex flex-wrap gap-2 md:mt-3">
+              {/* One line of chips: a chip that would wrap to a second line is left out (styles.chips). */}
+              <div className={cn(styles.chips, "mt-2.5 md:mt-3")}>
                 {p.chips.slice(0, 2).map((c) => (
                   <Chip key={c}>{c}</Chip>
                 ))}
               </div>
-              <div className="mt-4 flex items-center gap-6 md:mt-5">
-                <TextLink href={p.pageHref} arrow>
-                  View {p.code}
-                </TextLink>
-                <TextLink href={dealerCta.href}>Enquire</TextLink>
-              </div>
+            </div>
+            <div className="mt-4 flex items-center gap-6 md:mt-5">
+              <TextLink href={p.pageHref} arrow>
+                View {p.code}
+              </TextLink>
+              <TextLink href={dealerCta.href}>Enquire</TextLink>
             </div>
           </motion.article>
         ))}
@@ -256,7 +260,7 @@ export function RangeSwipe({ className }: { className?: string }) {
         aria-orientation="horizontal"
         data-range-pager
         onKeyDown={onKey}
-        className="mt-5 grid grid-cols-4 gap-px overflow-hidden rounded-card bg-hairline md:mt-6"
+        className="mt-[18px] grid grid-cols-4 gap-px overflow-hidden rounded-card bg-hairline"
       >
         {products.map((q, i) => {
           const on = i === active;

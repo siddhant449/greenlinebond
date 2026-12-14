@@ -78,3 +78,28 @@
   border-radius: 10px;
   background: var(--surface);
 }
+
+/*
+ * News, wider screens: the picture slot under the title (news-slot.tsx). It fills the title's column
+ * down to the list's last rule; every note's picture is stacked inside, the shown one on top.
+ */
+.slot {
+  position: relative;
+  isolation: isolate;
+  flex: 1 1 auto;
+  min-height: 180px;
+  overflow: clip;
+  border-radius: var(--radius-media);
+  background: var(--surface);
+}
+.layer {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: clip;
+}
+.layerPicture {
+  position: absolute;
+  inset: 0;
+  display: block;
+}

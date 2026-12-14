@@ -58,13 +58,67 @@
 .word:focus-visible {
   outline-offset: -2px;
 }
+/* A one-line word is about 41 px tall: an invisible hit area brings the tap target to 44 px or more.
+ * Vertical only, so it never reaches the neighbouring words. */
+.word::before {
+  content: "";
+  position: absolute;
+  inset: -6px 0;
+}
 
-/* The answer laid over the photograph's foot: a scrim from the bottom so the type reads on any picture. */
+/* The answer laid over the photograph's foot. The scrim starts 40 % down the photo and darkens fast,
+ * so wherever the answer begins (about 50 % down for the two-line "Shortest bond time.") a white photo
+ * under it is already over 60 % covered: measured on all eight photos at 390 × 844, the mint italic
+ * reads at 5.3:1 or better and the ink at 7:1 or better (99 % of pixels), then 85 % at the foot. */
 .scrim {
   background: linear-gradient(
-    0deg,
-    color-mix(in oklab, var(--neutral-975) 86%, transparent) 0%,
-    color-mix(in oklab, var(--neutral-975) 62%, transparent) 42%,
-    transparent 100%
+    180deg,
+    transparent 40%,
+    color-mix(in oklab, var(--neutral-975) 50%, transparent) 46%,
+    color-mix(in oklab, var(--neutral-975) 72%, transparent) 53%,
+    color-mix(in oklab, var(--neutral-975) 80%, transparent) 66%,
+    color-mix(in oklab, var(--neutral-975) 85%, transparent) 100%
   );
+}
+
+/* ------------------------------------------------------------------ */
+/* The desktop index (material-index.tsx)                             */
+/* ------------------------------------------------------------------ */
+
+/* The chosen row: its label steps aside (0.45 s ease.settle) for the arrow, which slides in from the
+ * left; the colour changes take 0.3 s ease.ui. */
+.label {
+  display: block;
+  transition:
+    color var(--dur-s, 0.3s) var(--ease-ui, ease),
+    translate var(--dur-m, 0.45s) var(--ease-settle, ease);
+}
+.label[data-on] {
+  translate: clamp(30px, min(2.7vw, 4vh), 48px) 0;
+}
+.arrow {
+  display: flex;
+  opacity: 0;
+  translate: -12px -50%;
+  transition:
+    opacity var(--dur-s, 0.3s) var(--ease-ui, ease),
+    translate var(--dur-m, 0.45s) var(--ease-settle, ease);
+}
+.arrow[data-on] {
+  opacity: 1;
+  translate: 0 -50%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .label,
+  .arrow {
+    transition: color var(--dur-xs, 0.2s) var(--ease-ui, ease), opacity var(--dur-xs, 0.2s) var(--ease-ui, ease);
+  }
+}
+
+/* Short laptop screens (1366 × 657, 1280 × 720, 1536 × 730 …): one screen. A shorter chapter pad;
+ * the index rows already size with the height (material-index.tsx). 761 px tall and up untouched. */
+@media (min-width: 1100px) and (max-height: 760px) {
+  .chapter {
+    --chapter-pad: clamp(28px, 5vh, 48px);
+  }
 }

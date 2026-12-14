@@ -219,25 +219,58 @@
   display: block;
 }
 
-/* Phones: five labels in a single row collide below 430 px, so the stations alternate: Plywood and
-   Laminate are labelled above the line, the others below it (the adhesive on two lines). */
+/* Phones: five labels in one row of a 350 px line were cramped and wrapped, so the path turns upright:
+   the line runs down the left from the first stop to the last and draws downwards with the scroll;
+   each stop's label sits to its right on one line, 13 px, the adhesive in the highlight. */
 @media (max-width: 767px) {
   .craft {
-    --line-y: 26px;
+    --row: 20px;
+    --step: 52px;
+  }
+
+  .craftRail {
+    left: 4px;
+    right: auto;
+    top: calc(var(--row) / 2);
+    bottom: calc(var(--row) / 2);
+    width: 1px;
+    height: auto;
+  }
+
+  .craftFill {
+    transform-origin: 50% 0;
+    scale: 1 var(--p);
   }
 
   .craftStops {
-    height: 82px;
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--step) - var(--row));
+    height: auto;
   }
 
-  .craftStop:nth-child(even) {
-    flex-direction: column-reverse;
-    translate: -50% calc(-100% + 9px);
+  .craftStop,
+  .craftStop:first-child,
+  .craftLast {
+    position: relative;
+    top: auto;
+    left: auto;
+    height: var(--row);
+    flex-direction: row;
+    align-items: center;
+    gap: 18px;
+    text-align: left;
+    translate: none;
   }
 
-  .craftStop:nth-child(even) .craftLabel {
+  .craftLabel {
     margin-top: 0;
-    margin-bottom: 10px;
+    font-size: 0.8125rem;
+    letter-spacing: 0.06em;
+  }
+
+  .craftLabelLine {
+    display: inline;
   }
 }
 

@@ -7,7 +7,9 @@ import { TextLink } from "@/components/ui/text-link";
 import { allNotesHref, newsPosts } from "@/data/news";
 import { sectionIds } from "@/data/site";
 import { NewsCompact } from "./news/news-compact";
+import { NewsHotProvider } from "./news/news-hot";
 import { NewsList, type NewsRow } from "./news/news-list";
+import { NewsSlot } from "./news/news-slot";
 
 /**
  * One picture per post, none used anywhere else on the page: three Unsplash photos (CREDITS.md) and
@@ -21,8 +23,10 @@ const pictures: Record<string, NewsRow["image"]> = {
 };
 
 /**
- * 11. News (copy deck 14) on the bone chapter, one screen. The title on the left; the four notes as a
- * dated list on the right whose pictures follow the pointer (news-list.tsx). "All notes" on the label row.
+ * 11. News (copy deck 14) on the bone chapter, one screen. The title on the left with a picture slot
+ * under it; the four notes as a dated list on the right (news-list.tsx). Hovering or focusing a row
+ * shows its note's picture in the slot with the image reveal (news-slot.tsx), so the picture never
+ * covers a row. "All notes" on the label row.
  *
  * Compact (phones, upright tablets; docs/design/mobile.md 10): the title, then the newest note as a
  * feature with its picture full width and the other three as thumbnail rows (news-compact.tsx). Both
@@ -41,19 +45,28 @@ export function News() {
           </TextLink>
         }
       />
-      <div className="mt-6 grid-page items-start gap-y-10 compact:gap-y-8">
-        <LineReveal
-          id="news-title"
-          className="col-span-full font-display text-[clamp(40px,5.4vw,104px)] leading-[0.98] font-light tracking-[-0.03em] md:col-span-3 lg:col-span-4 compact:col-span-full compact:text-[clamp(44px,8vw,72px)] compact:md:[&>span]:mr-[0.2em] compact:md:[&>span]:inline-block"
-          lines={[<Fragment key="l1">Workshop</Fragment>, <Fragment key="l2"><em>notes.</em></Fragment>]}
-        />
-        <Reveal className="col-span-full md:col-span-5 lg:col-span-7 lg:col-start-6 compact:hidden">
-          <NewsList rows={rows} />
-        </Reveal>
-        <Reveal className="col-span-full roomy:hidden">
-          <NewsCompact rows={rows} allHref={allNotesHref} />
-        </Reveal>
-      </div>
+      <NewsHotProvider>
+        <div className="mt-6 grid-page items-start gap-y-10 compact:gap-y-8">
+          {/* Wider screens: the title, and under it the picture slot, filling the column down to the
+              list's last rule (news-slot.tsx). */}
+          <div className="col-span-full md:col-span-3 lg:col-span-4 compact:col-span-full roomy:flex roomy:flex-col roomy:self-stretch">
+            <LineReveal
+              id="news-title"
+              className="font-display text-[clamp(40px,5.4vw,104px)] leading-[0.98] font-light tracking-[-0.03em] compact:text-[clamp(44px,8vw,72px)] compact:md:[&>span]:mr-[0.2em] compact:md:[&>span]:inline-block"
+              lines={[<Fragment key="l1">Workshop</Fragment>, <Fragment key="l2"><em>notes.</em></Fragment>]}
+            />
+            <Reveal className="mt-8 flex min-h-0 flex-1 flex-col compact:hidden" delay={0.12}>
+              <NewsSlot rows={rows} />
+            </Reveal>
+          </div>
+          <Reveal className="col-span-full md:col-span-5 lg:col-span-7 lg:col-start-6 compact:hidden">
+            <NewsList rows={rows} />
+          </Reveal>
+          <Reveal className="col-span-full roomy:hidden">
+            <NewsCompact rows={rows} allHref={allNotesHref} />
+          </Reveal>
+        </div>
+      </NewsHotProvider>
     </Chapter>
   );
 }

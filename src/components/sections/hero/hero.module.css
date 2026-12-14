@@ -191,30 +191,51 @@
   animation: none;
 }
 
-/* Line 2: gold light, played once when the joint closes (data-bond, 62 %). The highlight crosses once. */
-.title .l2 {
+/* Line 2, the ink-in move played once: with the live stage it is on screen from load as an 18 % ghost
+   of its gold-light fill (fading up with the lock-up, so the title never shows a hole), and inks to
+   100 % when the joint closes (data-bond, 62 %), the highlight crossing it once. */
+.track .title .l2 {
   display: block;
-  opacity: 0;
-  transform: translateY(110%);
+  opacity: 0.18;
   background-position: 100% 50%;
+  animation: ghost-in var(--dur-l) var(--ease-settle) calc(var(--hero-base) + 0.25s) backwards;
   transition:
-    transform var(--dur-l) var(--ease-arrive),
-    opacity var(--dur-s) var(--ease-ui),
+    opacity var(--dur-l) var(--ease-settle),
     background-position var(--dur-xl) var(--ease-join) 0.15s;
+}
+
+/* The hydration failsafe (globals.css) for this line: shown in full if hydration has not happened by 2.5 s. */
+:global(html[data-seam="live"]:not(.js-ready)) .track .title .l2 {
+  animation:
+    ghost-in var(--dur-l) var(--ease-settle) calc(var(--hero-base) + 0.25s) backwards,
+    fail-show var(--dur-xs) linear 2.5s forwards;
 }
 
 .track[data-bond] .title .l2 {
   opacity: 1;
-  transform: none;
   background-position: 45% 50%;
 }
 
-/* No live stage (still, loop, no JS): the set state is on screen, so line 2 plays at load. */
+/* No live stage (still, loop, no JS; reduced motion): the set state is on screen, so line 2 rises in
+   full at load. */
 :global(html:not([data-seam="live"])) .title .l2 {
+  opacity: 1;
   background-position: 45% 50%;
   animation:
     rise var(--dur-l) var(--ease-arrive) calc(var(--hero-base) + 0.08s) both,
     fade-in var(--dur-s) var(--ease-ui) calc(var(--hero-base) + 0.08s) both;
+}
+
+@keyframes ghost-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fail-show {
+  to {
+    opacity: 1;
+  }
 }
 
 /* Supporting copy, CTAs, proofs: fade up 16 px at item stagger 0.12. */
@@ -660,7 +681,7 @@
 
 /* ---- compact: phones and upright tablets (docs/design/mobile.md 1, after Lightweight) ------------------
  * The same query as the `compact:` variant. The pinned frame is one screen: lock-up and title at the
- * top, clear of the header; the stage held in the lower 55 % (upright tablets 58 %). Once the scrub
+ * top, clear of the header; the stage fills the rest from under the CTA row (about the lower 60 %). Once the scrub
  * reaches Spread (data-moving) the CTAs fade and the step caption fades in in their place: the rail
  * laid flat, four segments filling from --hp, over one line of the callout copy that swaps per step
  * (data-step; the mask rise, 0.7 s ease.arrive, out through the top as the next rises). The floating
@@ -730,9 +751,12 @@
     display: none;
   }
 
+  /* The stage fills the screen from just under the CTA row / step caption (about the lower 60 %), and
+     the camera holds the boards just above its middle (scene.ts, the stacked path), so there is no
+     empty band between the caption and the boards. */
   .media {
-    flex: 0 1 55%;
-    margin-top: auto;
+    flex: 1 1 0;
+    margin-top: 0;
   }
 
   /* The stage's edges feather into the ground: the copy above it, the sentence after the pin. */
@@ -741,8 +765,8 @@
     background: linear-gradient(
       to bottom,
       var(--stage) 0%,
-      color-mix(in oklab, var(--stage) 0%, transparent) 26%,
-      color-mix(in oklab, var(--stage) 0%, transparent) 84%,
+      color-mix(in oklab, var(--stage) 0%, transparent) 14%,
+      color-mix(in oklab, var(--stage) 0%, transparent) 86%,
       var(--stage) 100%
     );
   }
@@ -772,10 +796,6 @@
 
   .ctaRow {
     margin-top: 36px;
-  }
-
-  .media {
-    flex-basis: 58%;
   }
 
   .after {

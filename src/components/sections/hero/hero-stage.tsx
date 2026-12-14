@@ -185,7 +185,7 @@ export function HeroStage({ children }: { children: ReactNode }) {
   }, []);
 
   return (
-    <div ref={trackRef} className={styles.track} data-scrub={scrubbed ? "" : undefined}>
+    <div ref={trackRef} className={styles.track} data-hero-track="" data-scrub={scrubbed ? "" : undefined}>
       <div className={styles.sticky}>
         <div className={styles.media} aria-hidden="true">
           <div className={styles.poster} />
