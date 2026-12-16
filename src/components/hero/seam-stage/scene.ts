@@ -131,12 +131,12 @@ const FLOOR: Record<PackKey, Place> = {
 };
 /** Stacked stages are tall and narrow: the six stand in a shallow arc in front of the board's near corner. */
 const FLOOR_C: Record<PackKey, Place> = {
-  g3: seen(-2.2, 1.12, 0.66),
-  g9: seen(-1.56, 1.5, 0.62),
-  nailfree: seen(-1.13, 1.82, 0.6),
-  g15: seen(-0.74, 1.78, 0.58),
-  g6: seen(-0.12, 1.5, 0.54),
-  g11: seen(0.52, 1.12, 0.5),
+  g3: seen(-1.95, 1.0, 0.66),
+  g9: seen(-1.4, 1.5, 0.62),
+  nailfree: seen(-1.0, 1.95, 0.6),
+  g15: seen(-0.7, 1.82, 0.58),
+  g6: seen(-0.16, 1.5, 0.54),
+  g11: seen(0.38, 1.0, 0.5),
 };
 const DECK: Record<PackKey, Place> = {
   // Three across the back, three in their gaps at the front, so every label reads.
@@ -423,11 +423,11 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   const camPathC = new THREE.CatmullRomCurve3(looksC.map((l, i) => l.clone().add(offsetsC[i])));
   const lookPathC = new THREE.CatmullRomCurve3(looksC);
   /** Stacked lens, as a horizontal angle so the framing holds from a 0.7 phone stage to a 1.2 tablet one. */
-  const HFOV_C = 24;
+  const HFOV_C = 21;
   /** The distance the stacked framing is worked out at. */
   const DIST_C = 10.35;
-  /** The least height a stacked stage shows at the look point's distance, in units. */
-  const STAGE_C = 4.9;
+  /** The scene's height on a stacked stage, his head to the foot of the front packs, in units. */
+  const SCENE_C = 3.72;
   const tmpPos = new THREE.Vector3();
   const tmpLook = new THREE.Vector3();
 
@@ -553,6 +553,8 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   // The hero's copy sits above the stage on phones and portrait screens (hero.module.css), beside
   // it otherwise. A portrait tablet's stage can still be wider than tall, so ask the layout.
   let stacked = false;
+  /** Stacked: the room the scene has on the canvas, in px: from under the title to over the campaign mark. */
+  let roomTop = 0, roomFoot = 1;
   const TIGHT_ZOOM = 0.55;
   const TIGHT_SHIFT = 0.1;
   // The squeeze-out is a few millimetres: a little fuller on a phone's stage, so it reads. Desktop: 1.
@@ -567,6 +569,20 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     vh = h;
     camera.aspect = w / h;
     stacked = window.matchMedia("(max-aspect-ratio: 1/1), (max-width: 767px) and (min-height: 501px)").matches;
+    // The poster's room is the page's to say: from the title's foot to the mark's head. Without a page
+    // round it (the fallback renders, 2:3) it is a share that suits tall and short phones, narrow enough
+    // that a tall phone crops only the empty sides.
+    [roomTop, roomFoot] = [0.28 * h, 0.68 * h];
+    const hero = canvas.closest("[data-hero-track]");
+    if (stacked && hero) {
+      const c = canvas.getBoundingClientRect();
+      const title = hero.querySelector("h1")?.getBoundingClientRect();
+      const mark = hero.querySelector("[data-campaign]")?.getBoundingClientRect();
+      const inside = (y?: number): y is number => y !== undefined && y > c.top && y < c.bottom;
+      // He rises a little into the title's second line; the packs keep clear of the mark.
+      roomTop = inside(title?.bottom) ? title!.bottom - c.top - 0.035 * h : 0.06 * h;
+      roomFoot = inside(mark?.top) && mark!.top - c.top > h / 2 ? mark!.top - c.top - Math.min(56, Math.max(22, 0.045 * h)) : 0.92 * h;
+    }
     boost = stacked ? lerp(1.9, 1.3, clamp01((w - 390) / 510)) : 1;
     // Stacked: the packs stand in front of the board, so the key is aimed between the two and opens a little.
     key.target.position.copy(KEY_TARGET);
@@ -596,14 +612,15 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
       camera.fov = 17 * (1 + TIGHT_ZOOM * tight) * (1 + widen * k);
       camera.setViewOffset(vw, vh, -vw * (0.2 + TIGHT_SHIFT * tight + extra * k), -vh * (0.03 - 0.02 * k), vw, vh);
     } else {
-      // Stacked: the lens is set by its horizontal angle, so the scene fills the same share of the width
-      // on a 0.7 phone stage and a 1.2 upright tablet one. The look point keeps the same room above it
-      // (2.3 units: his head) on both, so a tall phone stage leaves its spare height below.
-      // A squat stage (upright tablets, short phones) is set by its height instead: him, the board and
-      // the packs need STAGE_C units of it.
-      const tall = Math.max(STAGE_C, (2 * DIST_C * Math.tan(THREE.MathUtils.degToRad(HFOV_C / 2))) / a);
-      camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(tall / 2 / DIST_C));
-      camera.setViewOffset(vw, vh, 0, vh * (0.5 - 2.3 / tall), vw, vh);
+      // Stacked: the scene (him, the board, the packs: SCENE_C units tall) fills the width, or the room
+      // between the title and the mark if that is the tighter of the two. His head starts at the top of
+      // the room; a little of any height left over goes above him.
+      const byWidth = (2 * DIST_C * Math.tan(THREE.MathUtils.degToRad(HFOV_C / 2))) / a;
+      const t = Math.max(byWidth, (vh * SCENE_C) / Math.max(1, roomFoot - roomTop));
+      const spare = roomFoot - roomTop - (SCENE_C * vh) / t;
+      const above = 2.0 + (t * (roomTop + 0.35 * spare)) / vh;
+      camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(t / 2 / DIST_C));
+      camera.setViewOffset(vw, vh, 0, vh * (0.5 - above / t), vw, vh);
     }
     camera.updateProjectionMatrix();
   }

@@ -105,7 +105,7 @@ Headline:
 | **Bold (recommended)** | **First the board. Now the bond.** |
 | Joint | The joint is the furniture. |
 
-Storyboard labels (hero rail and callouts): **Spread** "Spread it evenly" · **Join** "Join 5 to 10 minutes after spreading" · **Press** "Press firmly" · **Bond** "G9: waterproof, cross-linking" (it points at the G9 pack). Campaign mark, top right, as artwork: "चलो जोड़े मजबूती से".
+Storyboard labels (hero rail and callouts): **Spread** "Spread it evenly" · **Join** "Join 5 to 10 minutes after spreading" · **Press** "Press firmly" · **Bond** "G9: waterproof, cross-linking" (it points at the G9 pack). Campaign mark, as artwork (top right; on phones and upright tablets centred under the scene): "चलो जोड़े मजबूती से".
 
 Recommended because it says in six words the one thing no rival can say, that this adhesive comes from people who worked in plywood, veneer and laminate first, and it leaves strength, the category's shared promise, to the lock-up.
 

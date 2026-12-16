@@ -10,7 +10,7 @@
  *
  * Writes public/media/seam/:
  *   seam-set-1600.avif, seam-set-800.avif   set state, 16:10 desktop framing (boards right)
- *   seam-set-portrait-800.avif               set state, 2:3 phone framing (800 x 1200)
+ *   seam-set-portrait-800.avif               set state, 2:3 phone poster framing (800 x 1200)
  *   seam-close.mp4, seam-close.webm          9 s muted loop of the whole storyboard (640 x 960; only
  *                                            phones that cannot hold the live stage play it)
  *   seam-close-poster.jpg                    the loop's first frame

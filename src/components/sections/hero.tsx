@@ -24,11 +24,13 @@ const lede =
  * All copy is server HTML and animates on CSS alone (no hydration wait; LCP is the headline);
  * the client leaf (HeroStage) owns the pin, the stage and the scroll thresholds.
  *
- * Compact (phones, upright tablets; docs/design/mobile.md 1, after Lightweight): the pinned frame is one
- * screen, lock-up and title at the top, the stage filling the rest from under the CTA row (about the
- * lower 60 %), the packs in an arc in front of the board. When the scrub starts the CTAs fade and the step caption takes their place: the rail laid flat (four
- * segments filling from --hp) over one line of the callout copy that swaps per step (mask rise). The
- * floating callouts are off. After the pin: the sentence, then the three proofs as rows.
+ * Compact (phones, upright tablets; docs/design/mobile.md 1, after Royal Beverage): a centred poster, one
+ * screen, the stage filling all of it. Lock-up and title at the top, him rising into the title, the packs
+ * in an arc in front of the board, the campaign mark under them, the two buttons on the foot. The scene
+ * sizes itself to the room between the title and the mark (scene.ts). When the scrub starts the CTAs
+ * fade and the step caption takes their place: the rail laid flat (four segments filling from --hp)
+ * over one line of the callout copy that swaps per step (mask rise). The floating callouts are off.
+ * After the pin: the sentence, then the three proofs as rows.
  */
 export function Hero() {
   return (
@@ -95,7 +97,7 @@ export function Hero() {
 
         {/* The campaign's lock-up, top right as on the brand's own banners. It stands with him in the opening
             frame, leaves with him, and signs the closed joint: its gold strip slides home at Bond. */}
-        <div className={styles.campaign}>
+        <div className={styles.campaign} data-campaign="">
           <div className={styles.item} style={{ ["--i" as string]: 3 }}>
             <CampaignMark className={styles.mark} />
           </div>
