@@ -18,7 +18,7 @@ const themeColor: Record<ThemeName, string> = { light: "#F8F7F2", dark: "#0A1510
  * - Reduced motion: instant (html.theme-instant).
  */
 export function useThemeSwitch() {
-  const { resolvedTheme, setTheme } = useTheme();
+  const { resolvedTheme, systemTheme, setTheme } = useTheme();
   const mounted = useMounted();
   const reduce = usePrefersReducedMotion();
   const theme = mounted ? (resolvedTheme as ThemeName | undefined) : undefined;
@@ -28,10 +28,11 @@ export function useThemeSwitch() {
       const root = document.documentElement;
       if (root.getAttribute("data-theme") === next) return;
       const apply = () => {
-        // Set the attribute now (the snapshot needs it); next-themes stores the choice.
+        // Set the attribute now (the snapshot needs it); next-themes stores the choice. Switching back
+        // to the theme the system already uses stores "system", so the page follows the OS again.
         root.setAttribute("data-theme", next);
         root.style.colorScheme = next;
-        setTheme(next);
+        setTheme(next === systemTheme ? "system" : next);
       };
 
       if (reduce) {
@@ -65,7 +66,7 @@ export function useThemeSwitch() {
         .catch(() => {});
       transition.finished.finally(() => root.classList.remove("theme-instant"));
     },
-    [reduce, setTheme],
+    [reduce, setTheme, systemTheme],
   );
 
   return { theme, switchTo };

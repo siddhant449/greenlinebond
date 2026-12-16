@@ -105,6 +105,8 @@ Headline:
 | **Bold (recommended)** | **First the board. Now the bond.** |
 | Joint | The joint is the furniture. |
 
+Storyboard labels (hero rail and callouts): **Spread** "Spread it evenly" · **Join** "Join 5 to 10 minutes after spreading" · **Press** "Press firmly" · **Bond** "G9: waterproof, cross-linking" (it points at the G9 pack). Campaign mark, top right, as artwork: "चलो जोड़े मजबूती से".
+
 Recommended because it says in six words the one thing no rival can say, that this adhesive comes from people who worked in plywood, veneer and laminate first, and it leaves strength, the category's shared promise, to the lock-up.
 
 How the three earlier options were re-weighed against the competitor research:
@@ -500,7 +502,8 @@ Facts that would make the page stronger if the business has them:
 20. **"Fast bonding strength" on G3 and G11.** These two carry the claim on the live site but have the longest bond time in the range (6 to 8 hours). The deck ties every speed claim to a number and gives the shortest time to G9. If G3 and G11 are fast in another sense (early grab, for instance), the business should say how.
 21. **Certifications, warranty, shelf life, test reports.** None appear on the site.
 22. **Safety claims in the posts.** "Non-toxic, low odor, eco-friendly", "free from harmful chemicals". Not used in this deck.
-23. **The ambassador.** Not named or used in this deck; rights to his photographs and name are unconfirmed.
+23. **The ambassador.** His photograph opens the hero (the client asked for it, December 2026). No person is named anywhere on the site, in captions, labels or alt text (client rule). Still to confirm: that the rights to the photograph cover this site, and a high-resolution original.
+    - **G15 and Nail Free Glue.** Shown as packs in the hero, from the brand's 2026 banners. Their sizes, bond times and sale status are unconfirmed, so no copy makes a claim about them.
 24. **Reply time for enquiries.** "We will be in touch" becomes stronger as "within one working day" if the business can keep to it.
 25. **How deep the surfaces business goes.** The audit says the group "grew into plywood, veneer, laminate and decorative solutions". Does it make them, trade them, or both, under what name, and is it still active. The deck says only that the group worked in these materials first. If the group manufactures them, the hero can say outright that the people who make the surfaces make the bond.
 26. **A stated grade.** Rivals print "D3 grade" and "Certified D3 Adhesive" on their packs and pages. Greenline Bond states none.

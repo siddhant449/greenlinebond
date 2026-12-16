@@ -74,7 +74,7 @@ const WHITE = "#FBFBF8";
 let logoCache = null;
 
 /** Parses the logo SVG into Path2D groups (GREENLINE, BOND shadow, BOND fill, TM). */
-async function loadLogo(url) {
+export async function loadLogo(url) {
   if (logoCache) return logoCache;
   const text = await (await fetch(url)).text();
   const doc = new DOMParser().parseFromString(text, "image/svg+xml");
@@ -108,7 +108,7 @@ function pts4(el) {
 }
 
 /** Elongated hexagon code badge with gently bowed top and bottom, as on the pack. */
-function badgePath(ctx, cx, cy, w, h) {
+export function badgePath(ctx, cx, cy, w, h) {
   const hw = w / 2, hh = h / 2, k = hw * 0.5;
   ctx.beginPath();
   ctx.moveTo(cx - hw, cy);

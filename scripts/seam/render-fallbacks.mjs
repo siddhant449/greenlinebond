@@ -10,8 +10,9 @@
  *
  * Writes public/media/seam/:
  *   seam-set-1600.avif, seam-set-800.avif   set state, 16:10 desktop framing (boards right)
- *   seam-set-portrait-800.avif               set state, 4:5 phone framing (800 x 1000)
- *   seam-close.mp4, seam-close.webm          5 s muted loop of the joint closing (1280 x 800)
+ *   seam-set-portrait-800.avif               set state, 2:3 phone framing (800 x 1200)
+ *   seam-close.mp4, seam-close.webm          9 s muted loop of the whole storyboard (640 x 960; only
+ *                                            phones that cannot hold the live stage play it)
  *   seam-close-poster.jpg                    the loop's first frame
  * Frames are rendered at 2x and downsampled. No film grain is baked in: the page
  * lays its CSS grain over the image or video as it does over the canvas.
@@ -80,7 +81,7 @@ const kb = (f) => (fs.statSync(f).size / 1024).toFixed(1) + " KB";
   await page.close();
 }
 {
-  const page = await openStage(800, 1000, 2);
+  const page = await openStage(800, 1200, 2);
   const png = await grab(page, 1);
   const f = path.join(OUT, "seam-set-portrait-800.avif");
   await sharp(png).resize(800).avif({ quality: 66, effort: 8, chromaSubsampling: "4:4:4", bitdepth: 10 }).toFile(f);
@@ -88,21 +89,20 @@ const kb = (f) => (fs.statSync(f).size / 1024).toFixed(1) + " KB";
   await page.close();
 }
 
-// ---- loop: the joint closing -------------------------------------------------
-// 141 frames at 30 fps through p 0.34 -> 0.92 (bead laid, board closes, glint,
-// set), the set frame held 0.3 s, then a dip to the ground colour (fade out
-// 0.4 s, fade in 0.35 s) so the 5 s loop restarts without a cut. A cross-fade
-// was tried first and double-exposed the moving camera.
+// ---- loop: the storyboard ------------------------------------------------------
+// 216 frames at 30 fps through p 0 -> 1 (he spreads, the second board comes down, the range lands and
+// presses it), eased at both ends, the set frame held, then a dip to the ground colour (fade out 0.4 s,
+// fade in 0.35 s) so the loop restarts without a cut.
 {
-  const FPS = 30, N = 141, LOOP = 5;
-  const page = await openStage(1280, 800, 2);
+  const FPS = 30, N = 216, LOOP = 9;
+  const page = await openStage(640, 960, 2);
   const dir = path.join(tmp, "frames");
   fs.mkdirSync(dir);
   for (let i = 0; i < N; i++) {
     const t = i / (N - 1);
-    const p = 0.34 + (0.92 - 0.34) * t;
+    const p = 0.5 - 0.5 * Math.cos(Math.PI * t) * (1 - 0.35 * Math.sin(Math.PI * t) ** 2);
     const jpg = await grab(page, p, "image/jpeg");
-    await sharp(jpg).resize(1280, 800).jpeg({ quality: 95 }).toFile(path.join(dir, `f${String(i).padStart(4, "0")}.jpg`));
+    await sharp(jpg).resize(640, 960).jpeg({ quality: 95 }).toFile(path.join(dir, `f${String(i).padStart(4, "0")}.jpg`));
   }
   await page.close();
   const ground = "0x0a1a10";

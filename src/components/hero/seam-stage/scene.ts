@@ -1,13 +1,18 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 import { bakeGroundShadow, bakePlyEdge, disposeBakeQuad, type Ply, type PlyKind } from "./bake";
+import { createCoat, type Coat } from "./coat";
+import { FIGURE_ORDER, loadFigure, type Figure } from "./figure";
 import { clamp01, easeJoin, easeSettle, lerp, range } from "./easing";
-import { beadGeometry, glueDepthMaterial, glueMaterial, valueNoise1D, wetMaterial, type GlintUniforms, type GlueUniforms } from "./glue";
+import { beadGeometry, glueMaterial, type GlintUniforms, type GlueUniforms } from "./glue";
+import { loadPacks, PACK_SCALE, type PackKey, type Packs } from "./packs";
 
 /* ------------------------------------------------------------------------ *
- * The seam, v3. An 18 mm birch-ply offcut, a PVA bead laid along its edge, a
- * walnut-veneered board closed into the joint, a fine squeeze-out line and one
- * warm glint along it as the joint closes.
+ * The seam, v4. One adhesive, one spread, and it is his: the man at the bench
+ * draws the scraper across the first board, the second board comes down on that
+ * adhesive, and the range lands on top, one pack after another, and presses it.
+ * A fine squeeze-out line grows with each landing, and one warm glint runs along
+ * it when the last is down.
  *
  * Lit like a studio product photograph: one large soft key upper left, a faint
  * cool fill, one thin warm rim, a ground that falls off to dark green. PBR
@@ -90,9 +95,64 @@ export function phaseOf(p: number): SeamPhase {
 }
 
 const W = 2.0, T = 0.18, L = 2.6;
-const A_X = -W / 2, B_X = W / 2, B_FROM = W / 2 + 3.4;
+const A_X = -W / 2;
+/** The second board's height when it is down, and where it comes from (out of the frame). */
+const SEAT_Y = T * 1.5, HIGH_Y = 3.4;
+/** Where the scraper meets the first board (world), and the photo's scale (world units per pixel). */
+const FIG = { at: [-0.82, T, 0.02] as const, unit: 0.00292 };
+const FIG_C = { at: [-1.0, T, 0.1] as const, unit: 0.0034 };
+
+/**
+ * The storyboard, in progress. He draws the scraper across (SPREAD) and the light leaves him (LEAVE); the
+ * second board comes down (JOIN); the packs cross over and land, one after another (PRESS: the first
+ * start, the step between two, and how long one is in the air).
+ */
+const SPREAD = [0, 0.2] as const;
+const LEAVE = [0.1, 0.24] as const;
+const JOIN = [0.22, 0.5] as const;
+const PRESS = { from: 0.5, step: 0.038, air: 0.15 };
+const LANDED = PRESS.from + PRESS.step * 5 + PRESS.air;
+
+/**
+ * Each pack's place: on the floor beside him (two pairs stacked on their rings, as a dealer stands them),
+ * then on the second board. x, z; y: what it stands on; turn in radians.
+ */
+type Place = { x: number; z: number; y?: number; turn: number };
+/** A floor place from the opening camera's point of view: `s` to the right, `d` towards the lens. */
+const seen = (s: number, d: number, turn: number, y = 0): Place => ({ x: s * 0.818 + d * 0.575, z: -s * 0.575 + d * 0.818, y, turn });
+const ON_LID = 327 * PACK_SCALE;
+const FLOOR: Record<PackKey, Place> = {
+  g6: seen(0.62, -0.2, 0.56),
+  g9: seen(0.62, -0.2, 0.7, ON_LID),
+  g11: seen(1.25, -0.3, 0.48),
+  g3: seen(1.25, -0.3, 0.64, ON_LID),
+  g15: seen(0.86, 0.62, 0.6),
+  nailfree: seen(0.42, 0.72, 0.64),
+};
+/** Stacked stages are tall and narrow: the six stand in a shallow arc in front of the board's near corner. */
+const FLOOR_C: Record<PackKey, Place> = {
+  g3: seen(-2.2, 1.12, 0.66),
+  g9: seen(-1.56, 1.5, 0.62),
+  nailfree: seen(-1.13, 1.82, 0.6),
+  g15: seen(-0.74, 1.78, 0.58),
+  g6: seen(-0.12, 1.5, 0.54),
+  g11: seen(0.52, 1.12, 0.5),
+};
+const DECK: Record<PackKey, Place> = {
+  // Three across the back, three in their gaps at the front, so every label reads.
+  g3: seen(-1.36, -1.0, 0.62),
+  g9: seen(-0.53, -1.0, 0.6),
+  g6: seen(0.3, -1.0, 0.56),
+  nailfree: seen(-1.46, 0.02, 0.64),
+  g11: seen(-0.95, 0.0, 0.64),
+  g15: seen(-0.32, 0.02, 0.6),
+};
+/** The top ones of the stacks first, and the back row first, so no pack passes through another. */
+const ORDER: readonly PackKey[] = ["g3", "g9", "g6", "g11", "g15", "nailfree"];
+
 const KEY_POS = new THREE.Vector3(-4.2, 7.5, 3.6);
 const KEY_TARGET = new THREE.Vector3(0.1, 0, 0.3);
+const KEY_AIM_C = new THREE.Vector3(-0.35, 0, 0.75);
 
 export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   const { canvas, quality } = opts;
@@ -169,8 +229,8 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   const rim = new THREE.DirectionalLight(new THREE.Color("#f2dcae"), 0);
   rim.position.set(1.5, 2.0, -6);
   scene.add(rim);
-  // Edge light: low and from camera right, so it rakes the vertical faces (the joint edge where the
-  // bead is laid, the front plies) and barely touches the tops and the floor (N.L about 0.15 there).
+  // Edge light: low and from camera right, so it rakes the vertical faces (the glue line
+  // and the front plies) and barely touches the tops and the floor (N.L about 0.15 there).
   // A soft-edged spot on the boards, no shadow; its strength follows the theme.
   const edge = new THREE.SpotLight(new THREE.Color("#e8eef2"), 0, 0, 0.62, 1, 0);
   edge.position.set(7.5, 1.4, 2.6);
@@ -196,7 +256,6 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     uGrid: { value: THEMES.dark.grid },
     // Contact shadow: each board's footprint (centre x, z; half extents x, z) and the theme's strength.
     uBoxA: { value: new THREE.Vector4(A_X, 0, W / 2, L / 2) },
-    uBoxB: { value: new THREE.Vector4(B_X, 0, W / 2, L / 2) },
     uContact: { value: THEMES.dark.contact },
   };
   const groundMat = keep(new THREE.MeshStandardMaterial({ color: new THREE.Color("#0e2a1a"), roughness: 1, metalness: 0 }));
@@ -216,7 +275,7 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
          uniform vec3 uNear, uFarTint;
          uniform vec2 uPool;
          uniform float uGrid;
-         uniform vec4 uBoxA, uBoxB;
+         uniform vec4 uBoxA;
          uniform float uContact;
          float sdRect(vec2 p, vec4 b) {
            vec2 d = abs(p - b.xy) - b.zw;
@@ -267,16 +326,18 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
         "#include <aomap_fragment>",
         `{
            vec2 sa = shadowAt(uShA, uRectA);
-           vec2 sb = mix(vec2(1.0), shadowAt(uShB, uRectB), uShowB);
-           reflectedLight.directDiffuse *= sa.r * sb.r;
-           reflectedLight.indirectDiffuse *= sa.g * sb.g;
+           // B is the shadow of both boards together: it takes over from the first board's as the second
+           // comes down on it.
+           sa = mix(sa, shadowAt(uShB, uRectB), uShowB);
+           reflectedLight.directDiffuse *= sa.r;
+           reflectedLight.indirectDiffuse *= sa.g;
          }
          #include <aomap_fragment>`,
       )
       .replace(
         "#include <opaque_fragment>",
         `{
-           float c = max(contactAt(uBoxA), uShowB * contactAt(uBoxB));
+           float c = contactAt(uBoxA);
            outgoingLight *= 1.0 - uContact * c;
          }
          #include <opaque_fragment>`,
@@ -284,120 +345,126 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   };
   const ground = new THREE.Mesh(keep(new THREE.PlaneGeometry(60, 60)), groundMat);
   ground.rotation.x = -Math.PI / 2;
+  ground.receiveShadow = high; // the packs'
   scene.add(ground);
 
   // ---- boards ---------------------------------------------------------------
   const boardGeo = keep(new RoundedBoxGeometry(W, T, L, 2, 0.003));
   const boardA = new THREE.Mesh(boardGeo);
   const boardB = new THREE.Mesh(boardGeo);
-  // The boards only receive (the bead's shadow on the edge). Their ground
+  // The boards only receive (the packs' shadows). Their ground
   // shadow is baked, and three r187 binds the board's map into the shared
   // depth material, which fails its shadow-pass draw (GL_INVALID_OPERATION,
   // sampler mismatch), so they do not cast.
-  for (const b of [boardA, boardB]) b.receiveShadow = high;
+  for (const b of [boardA, boardB]) {
+    b.receiveShadow = high;
+    b.renderOrder = FIGURE_ORDER.boards;
+  }
   boardA.position.set(A_X, T / 2, 0);
-  boardB.position.set(B_X, T / 2, 0);
+  boardB.position.set(A_X, SEAT_Y, 0);
   scene.add(boardA, boardB);
 
-  // ---- glue -----------------------------------------------------------------
-  const beadU: GlueUniforms = { uHead: { value: -10 }, uCap: { value: 0.04 } };
-  const beadLen = L - 0.1;
-  const beadGeo = keep(
-    beadGeometry({ length: beadLen, out: 0.024, half: 0.025, sag: 0.011, footTop: 0.006, footBottom: 0.014, wobble: 1, blobs: 0.6, wander: 0.004, segs: high ? 320 : 180, radial: high ? 28 : 16, seed: 5 }),
-  );
-  const beadMat = keep(glueMaterial(beadU));
-  const bead = new THREE.Mesh(beadGeo, beadMat);
-  bead.customDepthMaterial = keep(glueDepthMaterial(beadU));
-  bead.castShadow = high;
-  bead.position.set(0, T / 2, 0);
-  bead.frustumCulled = false;
-  scene.add(bead);
-  // Wet band on the ply edge beside the bead.
-  const wetEdge = new THREE.Mesh(keep(new THREE.PlaneGeometry(0.1, beadLen)), keep(wetMaterial(beadU, 0.3)));
-  wetEdge.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(1, 0, 0)));
-  wetEdge.position.set(0.0003, T / 2 - 0.008, 0);
-  scene.add(wetEdge);
-
-  // Squeeze-out along the top of the closed seam and down the front.
+  // ---- squeeze-out: a fine line where the two boards meet, along the front and down the right side ----
   const sqU: GlueUniforms = { uHead: { value: 10 }, uCap: { value: 0.01 } };
   const sqMat = keep(glueMaterial(sqU, glintU));
-  const sqTop = new THREE.Mesh(
-    keep(beadGeometry({ length: L - 0.008, out: 0.009, half: 0.012, sag: 0, footTop: 0.006, footBottom: 0.006, wobble: 2.2, blobs: 1, wander: 0.0025, segs: high ? 360 : 200, radial: high ? 16 : 10, seed: 9 })),
-    sqMat,
-  );
-  sqTop.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(0, 1, 0), new THREE.Vector3(-1, 0, 0), new THREE.Vector3(0, 0, 1)));
-  sqTop.position.set(0, T, 0);
-  sqTop.frustumCulled = false;
-  scene.add(sqTop);
-  const sqFront = new THREE.Mesh(
-    keep(beadGeometry({ length: T - 0.004, out: 0.006, half: 0.009, sag: 0, footTop: 0.004, footBottom: 0.004, wobble: 0.8, blobs: 0.3, wander: 0.002, segs: 40, radial: 10, seed: 13 })),
-    sqMat,
-  );
-  sqFront.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(0, 0, 1), new THREE.Vector3(1, 0, 0), new THREE.Vector3(0, 1, 0)));
-  sqFront.position.set(0, T / 2, L / 2);
-  sqFront.frustumCulled = false;
-  scene.add(sqFront);
-  const wetTopMat = keep(wetMaterial(sqU, 0.26));
-  const wetTop = new THREE.Mesh(keep(new THREE.PlaneGeometry(0.075, L - 0.004)), wetTopMat);
-  wetTop.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(-1, 0, 0), new THREE.Vector3(0, 0, 1), new THREE.Vector3(0, 1, 0)));
-  wetTop.position.set(0, T + 0.0003, 0);
-  scene.add(wetTop);
+  const squeeze = (length: number, seed: number) => {
+    const m = new THREE.Mesh(
+      keep(beadGeometry({ length, out: 0.016, half: 0.013, sag: 0.005, footTop: 0.004, footBottom: 0.008, wobble: 2.2, blobs: 1, wander: 0.0025, segs: high ? 360 : 200, radial: high ? 16 : 10, seed })),
+      sqMat,
+    );
+    m.frustumCulled = false;
+    scene.add(m);
+    return m;
+  };
+  const sqSide = squeeze(L - 0.008, 9);
+  sqSide.position.set(A_X + W / 2, T, 0);
+  const sqFront = squeeze(W - 0.008, 13);
+  sqFront.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(new THREE.Vector3(0, 0, 1), new THREE.Vector3(0, 1, 0), new THREE.Vector3(-1, 0, 0)));
+  sqFront.position.set(A_X, T, L / 2);
 
   // ---- camera (about 85-100 mm equivalent) ----------------------------------
   const camera = new THREE.PerspectiveCamera(17, 1, 0.1, 60);
   const looks = [
-    new THREE.Vector3(-1.0, 0.09, 0.0),
-    new THREE.Vector3(-0.2, 0.09, 0.15),
-    new THREE.Vector3(0.25, 0.09, 0.0),
-    new THREE.Vector3(0.6, 0.09, 0.35),
-    new THREE.Vector3(0.7, 0.09, 0.25),
+    new THREE.Vector3(-0.6, 0.48, -0.27),
+    new THREE.Vector3(-0.85, 0.24, 0.0),
+    new THREE.Vector3(-0.7, 0.42, 0.0),
+    new THREE.Vector3(-0.6, 0.5, 0.0),
+    new THREE.Vector3(-0.72, 0.5, -0.1),
   ];
   const offsets = [
-    new THREE.Vector3(6.6, 4.6, 9.4),
-    new THREE.Vector3(5.0, 1.7, 4.0),
-    new THREE.Vector3(6.0, 4.3, 9.4),
-    new THREE.Vector3(6.6, 3.6, 10.2),
-    new THREE.Vector3(7.0, 3.9, 10.8),
+    new THREE.Vector3(8.2, 5.6, 11.6),
+    new THREE.Vector3(6.2, 4.2, 8.6),
+    new THREE.Vector3(6.4, 3.8, 9.2),
+    new THREE.Vector3(6.6, 3.7, 9.8),
+    new THREE.Vector3(6.6, 3.5, 10.2),
   ];
   const camPath = new THREE.CatmullRomCurve3(looks.map((l, i) => l.clone().add(offsets[i])));
   const lookPath = new THREE.CatmullRomCurve3(looks);
   // Stacked (phones, upright tablets: the stage under the copy, taller than wide or nearly). Its own
-  // path, framed to the width: board A about 74 % of the stage at Board, about 88 % at Spread (lower,
-  // from the right, on the joint edge so the bead reads), the pair about 88 % once joined, then a
-  // gentle push-in to the set state (about 92 %), never a pull-back at the climax. A higher camera
-  // than the desktop's, so the boards fill more of a tall frame.
+  // path, framed to the width, from a higher camera so the scene fills more of a tall frame: him, the
+  // board and the packs in front of it; in a little on the spread; back out for the landings; then one
+  // slow push-in to the finished stack.
   const looksC = [
-    new THREE.Vector3(-0.95, 0.09, 0.1),
-    new THREE.Vector3(-0.55, 0.09, 0.25),
-    new THREE.Vector3(0.2, 0.09, 0.1),
-    new THREE.Vector3(-0.02, 0.09, 0.05),
-    new THREE.Vector3(0.0, 0.09, 0.1),
+    new THREE.Vector3(-0.76, 0.35, 0.38),
+    new THREE.Vector3(-0.8, 0.3, 0.32),
+    new THREE.Vector3(-0.76, 0.35, 0.38),
+    new THREE.Vector3(-0.8, 0.35, 0.3),
+    new THREE.Vector3(-0.94, 0.4, 0.1),
   ];
-  // Distances 6.9, 5.7, 9.5, 9.3, 8.9: from Join on the camera only moves in.
+  // A long lens from further back (distances about 10.5, 9.8, 10.4, 10.3, 9): the packs at the front stand
+  // straight, as in a product photograph; a wide lens leaned them outwards.
   const offsetsC = [
-    new THREE.Vector3(3.1, 3.85, 4.75),
-    new THREE.Vector3(4.1, 2.3, 3.2),
-    new THREE.Vector3(4.6, 4.6, 6.95),
-    new THREE.Vector3(4.55, 4.45, 6.75),
-    new THREE.Vector3(4.4, 4.2, 6.5),
+    new THREE.Vector3(4.72, 5.85, 7.22),
+    new THREE.Vector3(4.40, 5.47, 6.73),
+    new THREE.Vector3(4.72, 5.75, 7.26),
+    new THREE.Vector3(4.69, 5.55, 7.19),
+    new THREE.Vector3(4.26, 4.46, 6.62),
   ];
   const camPathC = new THREE.CatmullRomCurve3(looksC.map((l, i) => l.clone().add(offsetsC[i])));
   const lookPathC = new THREE.CatmullRomCurve3(looksC);
   /** Stacked lens, as a horizontal angle so the framing holds from a 0.7 phone stage to a 1.2 tablet one. */
-  const HFOV_C = 34;
+  const HFOV_C = 24;
+  /** The distance the stacked framing is worked out at. */
+  const DIST_C = 10.35;
+  /** The least height a stacked stage shows at the look point's distance, in units. */
+  const STAGE_C = 4.9;
   const tmpPos = new THREE.Vector3();
   const tmpLook = new THREE.Vector3();
 
-  const rectB0 = new THREE.Vector4();
+  // The man at the bench (figure.ts): the opening frame. He stands where the opening camera of the
+  // current layout sees the first board, and the light leaves him as the lens goes in to the glue.
+  let figure: Figure | null = null;
+  let coat: Coat | null = null;
+  let packs: Packs | null = null;
+  function placeFigure() {
+    if (!figure || !coat) return;
+    const f = stacked ? FIG_C : FIG;
+    coat.place(figure.place((stacked ? camPathC : camPath).points[0], (stacked ? lookPathC : lookPath).points[0], new THREE.Vector3(...f.at), f.unit));
+  }
 
   // ---- asynchronous part: textures, bakes, shader compile, warm-up ----------
   const ready = (async () => {
-    const [birch, walnut] = await Promise.all([loadVeneer(opts.textureBase, "birch", aniso), loadVeneer(opts.textureBase, "walnut", aniso)]);
+    const [birch, walnut, man, range6] = await Promise.all([
+      loadVeneer(opts.textureBase, "birch", aniso),
+      loadVeneer(opts.textureBase, "walnut", aniso),
+      loadFigure(opts.textureBase.replace(/\/tex$/, "/figure")),
+      loadPacks(opts.textureBase.replace(/\/tex$/, "/packs"), high, aniso),
+    ]);
     if (!alive) {
+      man.dispose();
+      range6.dispose();
       for (const t of [...Object.values(birch), ...Object.values(walnut)]) t.dispose();
       return;
     }
     for (const t of [...Object.values(birch), ...Object.values(walnut)]) keep(t);
+
+    figure = keep(man);
+    for (const o of man.objects) scene.add(o);
+    coat = keep(createCoat(man.film, { x0: A_X - W / 2, x1: A_X + W / 2, z0: -L / 2, z1: L / 2, y: T }));
+    scene.add(coat.mesh);
+    packs = keep(range6);
+    for (const k of packs.list) scene.add(k.root, k.shadow);
+    placeFigure();
 
     // Ply edges: irregular plies, per-ply tone, cross plies in end grain, an
     // occasional void. Two bakes per board: the long sides (260 mm) and the
@@ -451,8 +518,8 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
       keep(new THREE.MeshStandardMaterial({ map: t.map, normalMap: t.normal, normalScale: new THREE.Vector2(normal, normal), roughnessMap: t.rough, roughness: 1, color: new THREE.Color(tint) }));
     const underMat = (t: Veneer) => keep(new THREE.MeshStandardMaterial({ map: t.map, roughness: 0.9, color: new THREE.Color("#777") }));
     // Groups: +x, -x, +y, -y, +z, -z.
-    boardA.material = [edgeMat(edgeAx), edgeMat(edgeAx), faceMat(birch, "#e2dcd4", 0.8), underMat(birch), edgeMat(edgeAz), edgeMat(edgeAz)];
-    boardB.material = [edgeMat(edgeBx), edgeMat(edgeBx), faceMat(walnut, "#8e8884", 0.8), underMat(walnut), edgeMat(edgeBz), edgeMat(edgeBz)];
+    boardA.material = [edgeMat(edgeAx), edgeMat(edgeAx), faceMat(walnut, "#8e8884", 0.8), underMat(walnut), edgeMat(edgeAz), edgeMat(edgeAz)];
+    boardB.material = [edgeMat(edgeBx), edgeMat(edgeBx), faceMat(birch, "#e2dcd4", 0.8), underMat(birch), edgeMat(edgeBz), edgeMat(edgeBz)];
 
     // Ground shadows: the softbox (about 500 x 400 mm at 0.9 m) as an area.
     const dir = KEY_TARGET.clone().sub(KEY_POS).normalize();
@@ -461,7 +528,7 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     const light = { c: KEY_POS, u, v };
     const sz = high ? 512 : 256;
     const shA = bakeGroundShadow(renderer, { boxMin: new THREE.Vector3(A_X - W / 2, 0, -L / 2), boxMax: new THREE.Vector3(A_X + W / 2, T, L / 2), margin: 0.7, light, size: sz });
-    const shB = bakeGroundShadow(renderer, { boxMin: new THREE.Vector3(B_X - W / 2, 0, -L / 2), boxMax: new THREE.Vector3(B_X + W / 2, T, L / 2), margin: 0.7, light, size: sz });
+    const shB = bakeGroundShadow(renderer, { boxMin: new THREE.Vector3(A_X - W / 2, 0, -L / 2), boxMax: new THREE.Vector3(A_X + W / 2, T * 2, L / 2), margin: 0.7, light, size: sz });
     keep(shA.target);
     keep(shB.target);
     disposeBakeQuad();
@@ -469,10 +536,9 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     groundUniforms.uShB.value = shB.texture;
     groundUniforms.uRectA.value.copy(shA.rect);
     groundUniforms.uRectB.value.copy(shB.rect);
-    rectB0.copy(shB.rect);
 
     // Compile everything with everything visible, then one warm-up frame.
-    for (const t of [birch.map, birch.normal, birch.rough, walnut.map, walnut.normal, walnut.rough]) renderer.initTexture(t);
+    for (const t of [birch.map, birch.normal, birch.rough, walnut.map, walnut.normal, walnut.rough, ...man.textures, ...range6.textures]) renderer.initTexture(t);
     renderer.setRenderTarget(null);
     render(0.75, 1);
     await renderer.compileAsync(scene, camera);
@@ -489,10 +555,7 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   let stacked = false;
   const TIGHT_ZOOM = 0.55;
   const TIGHT_SHIFT = 0.1;
-  // Glue at small stage sizes: an 18 mm edge is about 12 px tall on a phone, and the 5 mm bead about
-  // 4 px, so the spread did not read. Stacked stages scale the bead's section (1.9 at a 390 px stage,
-  // easing to 1.3 at 900 px; the section still fits inside the edge) and make it glossier and a little
-  // milky-clear, and widen the wet film beside it. Desktop: 1.
+  // The squeeze-out is a few millimetres: a little fuller on a phone's stage, so it reads. Desktop: 1.
   let boost = 1;
 
   function resize(w: number, h: number) {
@@ -503,15 +566,16 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     vw = w;
     vh = h;
     camera.aspect = w / h;
-    stacked = window.matchMedia("(max-width: 767px), (max-aspect-ratio: 1/1)").matches;
+    stacked = window.matchMedia("(max-aspect-ratio: 1/1), (max-width: 767px) and (min-height: 501px)").matches;
     boost = stacked ? lerp(1.9, 1.3, clamp01((w - 390) / 510)) : 1;
-    const g = clamp01((boost - 1) / 0.9);
-    beadMat.roughness = lerp(0.38, 0.2, g);
-    beadMat.specularIntensity = lerp(0.7, 1, g);
-    beadMat.sheen = lerp(0.3, 0.45, g);
-    wetEdge.scale.set(lerp(1, 1.6, g), 1, 1);
+    // Stacked: the packs stand in front of the board, so the key is aimed between the two and opens a little.
+    key.target.position.copy(KEY_TARGET);
+    if (stacked) key.target.position.add(KEY_AIM_C);
+    key.angle = stacked ? 0.6 : 0.5;
+    key.target.updateMatrixWorld();
     framedAt = -1;
     frame(0);
+    placeFigure();
   }
 
   // Wide: boards right of the headline. As the second board closes, the lens
@@ -525,35 +589,64 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     const a = vw / vh;
     if (!stacked && a > 1) {
       const extra = Math.min(0.1, Math.max(0.05, 0.06 + 0.08 * (1.84 - a)));
-      const widen = Math.min(0.38, Math.max(0.24, 0.24 + 0.35 * (1.84 - a)));
+      const widen = Math.min(0.16, Math.max(0.04, 0.04 + 0.3 * (1.84 - a)));
       // Below 1.6 (tablets in landscape) the copy column takes more of the width than the caps
       // above allow for: the lens backs off and the pair moves further right (layout pass).
       const tight = Math.min(1, Math.max(0, (1.6 - a) / 0.4));
       camera.fov = 17 * (1 + TIGHT_ZOOM * tight) * (1 + widen * k);
       camera.setViewOffset(vw, vh, -vw * (0.2 + TIGHT_SHIFT * tight + extra * k), -vh * (0.03 - 0.02 * k), vw, vh);
     } else {
-      // Stacked: the lens is set by its horizontal angle, so the pair fills the same share of the width
-      // on a 0.7 phone stage and a 1.2 upright tablet one (this replaces the 30° → 26° step by aspect:
-      // about 38° at 0.9 and 29° at 1.2). The frame is lifted a little (the view window moves down by
-      // 15 % of the height), so the boards sit above the stage's middle, close under the caption.
-      const v = 2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(HFOV_C / 2)) / a);
-      camera.fov = Math.min(50, Math.max(20, THREE.MathUtils.radToDeg(v)));
-      camera.setViewOffset(vw, vh, 0, vh * 0.15, vw, vh);
+      // Stacked: the lens is set by its horizontal angle, so the scene fills the same share of the width
+      // on a 0.7 phone stage and a 1.2 upright tablet one. The look point keeps the same room above it
+      // (2.3 units: his head) on both, so a tall phone stage leaves its spare height below.
+      // A squat stage (upright tablets, short phones) is set by its height instead: him, the board and
+      // the packs need STAGE_C units of it.
+      const tall = Math.max(STAGE_C, (2 * DIST_C * Math.tan(THREE.MathUtils.degToRad(HFOV_C / 2))) / a);
+      camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(tall / 2 / DIST_C));
+      camera.setViewOffset(vw, vh, 0, vh * (0.5 - 2.3 / tall), vw, vh);
     }
     camera.updateProjectionMatrix();
   }
 
-  const n1 = valueNoise1D(3);
   let shadowKey = "";
+  const pivot = new THREE.Vector3();
+  const Z_AXIS = new THREE.Vector3(0, 0, 1);
+
+  /** Where a pack is: on the floor beside him, in the air, or down on the second board. */
+  function movePacks(p: number, lightUp: number, turn: number) {
+    if (!packs) return 0;
+    const top = SEAT_Y + T / 2;
+    let down = 0;
+    for (const k of packs.list) {
+      const i = ORDER.indexOf(k.key);
+      const a = (stacked ? FLOOR_C : FLOOR)[k.key], b = DECK[k.key];
+      const t0 = PRESS.from + PRESS.step * i;
+      const t = range(p, t0, t0 + PRESS.air);
+      // Up first, then across, then straight down the last stretch: it is set down, not thrown.
+      const across = easeJoin(range(t, 0.12, 0.8));
+      const up = easeJoin(range(t, 0, 0.45));
+      const fall = easeJoin(range(t, 0.5, 1));
+      const foot = a.y ?? 0;
+      const apex = top + 0.62 + foot * 0.5;
+      const y = fall > 0 ? lerp(apex, top, fall) : lerp(foot, apex, up);
+      // At the opening they are set down as the light comes up: the floor ones first, then the two on top.
+      const turnIn = foot > 0 ? 4 + i : i - 2;
+      const arrive = 1 - easeSettle(range(lightUp, 0.2 + turnIn * 0.07, 0.6 + turnIn * 0.07));
+      k.root.position.set(lerp(a.x, b.x, across), y + arrive * 0.5, lerp(a.z, b.z, across));
+      k.root.rotation.y = lerp(a.turn, b.turn, across) + arrive * 0.7 + turn;
+      const under = across > 0.5 ? top : foot;
+      packs.setContact(k, under, y + arrive * 0.5 - under);
+      down += range(fall, 0.94, 1);
+    }
+    return down / packs.list.length;
+  }
 
   function render(p: number, lightUp: number, tilt = { x: 0, y: 0 }) {
-    // Storyboard and timing unchanged from v2.
-    const laid = 0.5 - 0.5 * Math.cos(Math.PI * range(p, 0.06, 0.4));
-    const close = easeJoin(range(p, 0.4, 0.62));
-    const squeezeT = easeSettle(range(p, 0.56, 0.7));
-    const glintTop = range(p, 0.6, 0.8);
-    const glintFront = range(p, 0.79, 0.88);
-    const set = easeSettle(range(p, 0.86, 1));
+    const stroke = 0.5 - 0.5 * Math.cos(Math.PI * range(p, SPREAD[0], SPREAD[1]));
+    const close = easeJoin(range(p, JOIN[0], JOIN[1]));
+    const glintFront = range(p, LANDED - 0.02, LANDED + 0.08);
+    const glintSide = range(p, LANDED + 0.07, LANDED + 0.15);
+    const set = easeSettle(range(p, LANDED, 1));
 
     key.intensity = 250 * lightUp;
     fill.intensity = 0.06 * lightUp;
@@ -561,33 +654,27 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     edge.intensity = edgeIntensity * lightUp;
     scene.environmentIntensity = envIntensity * lightUp;
 
-    // Board B is pushed along the ground into the joint.
-    const bx = lerp(B_FROM, B_X, close);
-    boardB.position.x = bx;
+    figure?.set(lightUp, 1 - easeSettle(range(p, LEAVE[0], LEAVE[1])), stroke);
+
+    // The second board comes down on his adhesive: the far-left edge first, then flat.
+    const lean = 0.2 * (1 - easeSettle(range(p, lerp(JOIN[0], JOIN[1], 0.55), JOIN[1])));
     boardB.visible = close > 0.001;
-    groundUniforms.uShowB.value = boardB.visible ? 1 : 0;
-    groundUniforms.uRectB.value.set(rectB0.x + (bx - B_X), rectB0.y, rectB0.z, rectB0.w);
-    groundUniforms.uBoxB.value.x = bx;
+    boardB.rotation.z = lean;
+    pivot.set(-W / 2, 0, 0).applyAxisAngle(Z_AXIS, lean);
+    boardB.position.set(A_X - W / 2 - pivot.x, lerp(HIGH_Y, SEAT_Y, close) - pivot.y, 0);
+    coat?.set(stroke, close);
+    if (coat) coat.mesh.visible = close < 0.9995;
+    groundUniforms.uShowB.value = range(close, 0.7, 1);
 
-    // Bead: the head moves back to front at a steady hand's pace; a slight
-    // pulse in pace (n1) so it does not look machine-laid.
-    const zHead = -beadLen / 2 + laid * beadLen + 0.004 * n1(laid * 20);
-    beadU.uHead.value = laid > 0 ? zHead : -10;
-    bead.visible = wetEdge.visible = laid > 0.002 && close < 0.999;
-    // As B closes, the bead is pressed flat and spreads across the edge.
-    const press = range(close, 0.82, 1);
-    bead.scale.set(lerp(1, 0.12, press) * boost, lerp(1, 1.5, press) * Math.min(boost, 1.9 / lerp(1, 1.5, press)), 1);
-    beadMat.opacity = lerp(1, 0.9, clamp01((boost - 1) / 0.9));
+    const pressed = movePacks(p, lightUp, tilt.x * 0.16);
 
-    // Squeeze-out: wet and glossy when it appears, then it dries satin and
-    // slightly clearer.
-    sqTop.visible = sqFront.visible = wetTop.visible = squeezeT > 0.001;
-    const sqBoost = 1 + (boost - 1) * 0.7;
-    sqTop.scale.set(squeezeT * sqBoost, (0.6 + 0.4 * squeezeT) * sqBoost, 1);
-    sqFront.scale.set(squeezeT * sqBoost, (0.6 + 0.4 * squeezeT) * sqBoost, 1);
+    // Squeeze-out: a hairline when the board is down, fuller with every pack that lands; wet when it
+    // appears, then satin and slightly clearer.
+    const squeezeT = easeSettle(range(p, JOIN[1] - 0.02, JOIN[1] + 0.05)) * lerp(0.4, 1, pressed);
+    sqSide.visible = sqFront.visible = squeezeT > 0.001;
+    for (const m of [sqSide, sqFront]) m.scale.set(squeezeT * boost, (0.6 + 0.4 * squeezeT) * boost, 1);
     sqMat.roughness = lerp(0.16, 0.46, set);
-    sqMat.opacity = lerp(1, 0.86, set);
-    (wetTopMat.uniforms.uOpacity as THREE.IUniform).value = squeezeT * lerp(1, 0.75, set);
+    sqMat.opacity = lerp(1, 0.9, set);
 
     frame(easeSettle(range(p, 0.42, 0.95)));
     (stacked ? camPathC : camPath).getPoint(clamp01(p), tmpPos);
@@ -606,18 +693,17 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     camera.position.copy(tmpPos);
     camera.lookAt(tmpLook);
     camera.updateMatrixWorld();
-    // The glint: once, as the joint closes, along the top seam back to front,
-    // then down the front edge. The source is placed where the glue at that
-    // point mirrors it into the lens (a small warm card behind the seam).
+    // The glint: once, when the last pack is down, along the front seam and up the right side. The source is
+    // placed where the glue at that point mirrors it into the lens (a small warm card behind the camera).
     let gi = 0;
-    if (glintTop > 0 && glintTop < 1) {
-      glintU.uGlintAt.value.set(0, T + 0.006, lerp(-L * 0.55, L * 0.5, glintTop));
-      glintN.set(0.12, 1, 0).normalize();
-      gi = 6 * Math.sin(Math.PI * glintTop);
-    } else if (glintFront > 0 && glintFront < 1) {
-      glintU.uGlintAt.value.set(0.004, lerp(T, 0.02, glintFront), L / 2);
-      glintN.set(0.15, 0.1, 1).normalize();
-      gi = 4 * Math.sin(Math.PI * glintFront);
+    if (glintFront > 0 && glintFront < 1) {
+      glintU.uGlintAt.value.set(lerp(A_X - W / 2, A_X + W / 2, glintFront), T, L / 2 + 0.012);
+      glintN.set(0, 0.3, 1).normalize();
+      gi = 6 * Math.sin(Math.PI * glintFront);
+    } else if (glintSide > 0 && glintSide < 1) {
+      glintU.uGlintAt.value.set(A_X + W / 2 + 0.012, T, lerp(L / 2, -L / 2, glintSide));
+      glintN.set(1, 0.3, 0).normalize();
+      gi = 5 * Math.sin(Math.PI * glintSide);
     }
     glintU.uGlintI.value = gi * lightUp;
     if (gi > 0) {
@@ -626,11 +712,11 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
       glintWorld.copy(glintU.uGlintAt.value).addScaledVector(l, 1.2);
       glintU.uGlintLight.value.copy(glintWorld).applyMatrix4(camera.matrixWorldInverse);
     }
-    // The key's shadow map holds only the bead (the boards' ground shadows are baked), so it is
-    // redrawn only when the bead or the key moves, not every frame.
-    if (high) {
-      const sk = bead.visible ? `${zHead.toFixed(4)}|${bead.scale.x.toFixed(4)}|${bead.scale.y.toFixed(4)}` : "-";
-      const kk = `${sk}|${key.position.x.toFixed(4)}|${key.position.z.toFixed(4)}`;
+    // The key's shadow map holds only the packs (the boards' ground shadows are baked), so it is redrawn
+    // only when a pack or the key moves, not every frame.
+    if (high && packs) {
+      const sk = packs.list.map((k) => `${k.root.position.x.toFixed(3)},${k.root.position.y.toFixed(3)}`).join("|");
+      const kk = `${sk}|${key.position.x.toFixed(3)}|${key.position.z.toFixed(3)}`;
       if (kk !== shadowKey) {
         shadowKey = kk;
         renderer.shadowMap.needsUpdate = true;

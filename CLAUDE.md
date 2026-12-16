@@ -23,7 +23,7 @@ Do not touch `src/app/lab/webgl/` (the WebGL agent's) or `src/app/progress/` (th
 
 ## System v2 (lead's second review; reference https://prefdigihub-v2.vercel.app/, docs/reference/prefdigihub/)
 
-Read `docs/design/ELEVATION.md` "System v2", with the lead's correction: **prefdigihub is a source of background gradients only.** Do not clone its look (no pill-capsule nav, no copied hero card, no copied layout or type sizes). What v2 gives you: vivid colour in both themes (contrast in `docs/reference/colour/README.md` section 12), gradient grounds (`bg-grad-*`, `dot-grid`, `grad-drift`), the `--highlight` mint for phrases on green and dark, and two **opt-in** tools: inset rounded panels (`panel`) and floating cards (`FloatCard`). Rounded corners are allowed now. The hero (3D seam stage) stays as built; its WebGL ground follows the theme. Before building a primitive (text effect, button, card, background), check `docs/reference/components-v2/` (catalogue from fancycomponents.dev and threeui.com) and prefer its pieces where they fit inside these rules.
+Read `docs/design/ELEVATION.md` "System v2", with the lead's correction: **prefdigihub is a source of background gradients only.** Do not clone its look (no pill-capsule nav, no copied hero card, no copied layout or type sizes). What v2 gives you: vivid colour in both themes (contrast in `docs/reference/colour/README.md` section 12), gradient grounds (`bg-grad-*`, `dot-grid`, `grad-drift`), the `--highlight` mint for phrases on green and dark, and two **opt-in** tools: inset rounded panels (`panel`) and floating cards (`FloatCard`). Rounded corners are allowed now. The hero (3D seam stage) stays; its WebGL ground follows the theme. Its story is one joint with one spread (the man spreads, the second board comes down on it, the six packs press it): never add a second application of adhesive. No person's name appears anywhere on the site or in the code. Before building a primitive (text effect, button, card, background), check `docs/reference/components-v2/` (catalogue from fancycomponents.dev and threeui.com) and prefer its pieces where they fit inside these rules.
 
 ## Tokens
 
@@ -60,7 +60,7 @@ Layout: `container-page` (full width; the page margin is 20 px on phones and `cl
 - Hover: colour 0.3 s `ease.ui`; movement 0.45 s `ease.settle`. Cards never lift or scale; the image inside scales 1 → 1.03.
 - Cards arrive with the close move (`FloatCard` does it). Live-looking states (LiveDot ping, ProgressTick running, `grad-drift`) are CSS idle loops (`idle` in motion.ts: drift 48 s, live 2.4 s, tick 6 s) and stop under reduced motion.
 - Lenis is the single root instance (`src/components/providers/smooth-scroll.tsx`), stepped from Motion's frame loop; `useScroll` just works. Use `useLenis()` for programmatic scroll. Never mount another Lenis or wrap the page in one.
-- Continuous idle loops (the hero scroll cue, the drift, live dots, running ticks) are CSS animations, not Motion.
+- Continuous idle loops (the drift, live dots, running ticks) are CSS animations, not Motion.
 
 ## Quality bar
 

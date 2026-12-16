@@ -9,13 +9,15 @@ import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 import { useMounted } from "@/lib/use-mounted";
 import { useIntroOpen } from "../intro/intro-state";
 import styles from "./hero.module.css";
-import { CALLOUTS, RAIL, railStep } from "./steps";
+import { CALLOUTS, MOVING_AT, railStep } from "./steps";
 
 type Mode = "live" | "loop" | "still";
 
-/** "Now the bond." rises once when the joint has closed; the set state lights the G9 proof. */
-const BOND_AT = 0.62;
-const SET_AT = 0.88;
+/** "Now the bond." inks once when the last pack is down on the joint; the set state lights the G9 proof. */
+const BOND_AT = 0.84;
+const SET_AT = 0.9;
+/** The man at the bench has the opening (scene.ts: the light leaves him over 0.1–0.24); the campaign mark goes with him. */
+const BENCH_TO = 0.12;
 
 const PHONE_TIER = "(max-width: 767px), (pointer: coarse) and (max-width: 1099px)";
 
@@ -49,7 +51,7 @@ function fallbackMode(): Mode {
  * The copy is server HTML passed as children. The first paint is decided by html[data-seam] (boot
  * script) and CSS alone; this leaf can only downgrade "live" (phone frame rate, onError).
  * Thresholds are written as data attributes on the track, so the copy follows the stage without
- * React re-renders: data-bond (once), data-set, data-step, data-moving and data-scrolled (scrubbed),
+ * React re-renders: data-bond (once), data-set, data-step and data-moving (scrubbed),
  * data-ready.
  * The WebGL ground and exposure follow the page theme (SeamStage `theme`; dark is the original stage).
  */
@@ -62,9 +64,9 @@ export function HeroStage({ children }: { children: ReactNode }) {
   const mounted = useMounted();
   const theme = mounted && resolvedTheme === "light" ? "light" : "dark";
 
-  // Pinned again (the user asked for the glue on scroll): the track is taller than the screen and
-  // the stage stays one screen (sticky). Scroll through the track lays the bead, closes the second
-  // board, raises "Now the bond." and runs the glint, scrubbed through scrubSpring. Reduced motion
+  // Pinned: the track is taller than the screen and the stage stays one screen (sticky). Scroll draws
+  // his scraper across, brings the second board down on that adhesive, lands the range on top, inks
+  // "Now the bond." and runs the glint, scrubbed through scrubSpring. Reduced motion
   // and the still / loop modes take the set state at once and the track drops to one screen (CSS).
   const progress = useMotionValue(0);
   const reduced = usePrefersReducedMotion();
@@ -96,10 +98,7 @@ export function HeroStage({ children }: { children: ReactNode }) {
   useMotionValueEvent(scrub, "change", (v) => {
     if (scrubbed) progress.set(v);
   });
-  useMotionValueEvent(scrollY, "change", (y) => {
-    trackRef.current?.toggleAttribute("data-scrolled", y > 24);
-    measure();
-  });
+  useMotionValueEvent(scrollY, "change", measure);
 
   const downgrade = useCallback(() => {
     const next = fallbackMode();
@@ -132,7 +131,7 @@ export function HeroStage({ children }: { children: ReactNode }) {
     };
   }, [downgrade]);
 
-  // data-step (the rail step, 0 Board … 3 Bond) and data-moving (the scrub has reached Spread) drive
+  // data-step (the rail step, 0 Spread … 3 Bond) and data-moving (the scrub has started) drive
   // the compact step caption: the CTAs give way to it, and its line swaps per step (hero.module.css).
   const stepRef = useRef(-1);
   const apply = useCallback((v: number) => {
@@ -141,11 +140,13 @@ export function HeroStage({ children }: { children: ReactNode }) {
     t.style.setProperty("--hp", v.toFixed(4));
     if (v >= BOND_AT) t.dataset.bond = "";
     t.toggleAttribute("data-set", v >= SET_AT);
+    t.toggleAttribute("data-bench", v < BENCH_TO);
+    t.toggleAttribute("data-closed", v >= BOND_AT);
+    t.toggleAttribute("data-moving", v >= MOVING_AT);
     const step = railStep(v);
     if (step !== stepRef.current) {
       stepRef.current = step;
       t.dataset.step = String(step);
-      t.toggleAttribute("data-moving", v >= RAIL[1].a);
     }
   }, []);
   useMotionValueEvent(progress, "change", apply);
@@ -190,7 +191,10 @@ export function HeroStage({ children }: { children: ReactNode }) {
         <div className={styles.media} aria-hidden="true">
           <div className={styles.poster} />
           <picture className={styles.still}>
-            <source media="(max-width: 767px)" srcSet="/media/seam/seam-set-portrait-800.avif" type="image/avif" />
+            <source
+              media="(max-width: 767px), (max-aspect-ratio: 1/1)"
+              srcSet="/media/seam/seam-set-portrait-800.avif"
+              type="image/avif" />
             {/* Pre-encoded AVIF with art direction; next/image would re-encode it. */}
             <img
               src="/media/seam/seam-set-1600.avif"
@@ -241,6 +245,7 @@ export function HeroStage({ children }: { children: ReactNode }) {
               }}
               aria-hidden="true"
               className={styles.callout}
+              data-below={c.below ? "" : undefined}
             >
               <span className={styles.calloutText}>
                 <span className="text-band-label">{c.step}</span> {c.text}

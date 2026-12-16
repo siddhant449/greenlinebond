@@ -30,10 +30,11 @@ The phone captures in `docs/reference/awwwards/shots/*-mobile-sheet.jpg` and `do
 ## Sections
 
 ### 1 Hero (Lightweight)
-- The pinned frame is one screen: lockup and title at the top, the 3D stage filling everything under the CTA row, with its own compact camera (a fixed horizontal angle, so the board spans most of the width on phones and upright tablets; from Join on it only pushes in). The title never slides under the header, and the header frosts in the stage colour once the pin releases.
-- First frame: title, then the two CTAs. Once the scrub starts (the `Spread` window), the CTAs fade out and in their place a **step caption** fades in: a four-segment bar (the rail, laid flat: Board · Spread · Join · Bond, each segment filling from `--hp`) above one caption line that swaps per step with the callout copy already in `hero-stage.tsx` (`CALLOUTS`). The floating 3D callouts are off on compact.
+- The pinned frame is one screen: lockup and title at the top, the 3D stage filling everything under the CTA row, with its own compact camera (a fixed horizontal angle, so the board spans most of the width on phones and upright tablets; the last move is one slow push-in). The title never slides under the header, and the header frosts in the stage colour once the pin releases.
+- First frame: title, then the two CTAs. Once the scrub starts, the CTAs fade out and in their place a **step caption** fades in: a four-segment bar (the rail, laid flat: Spread · Join · Press · Bond, each segment filling from `--hp`) above one caption line that swaps per step with the callout copy already in `hero-stage.tsx` (`CALLOUTS`). The floating 3D callouts are off on compact.
 - After the pin: the lede, then the three proofs as rows (figure left, label right, hairline between), not a cramped three-column strip.
-- Upright tablet: the same, title larger. The glue bead scales up on compact stages so the spread reads at 390 px.
+- The stage (Dec 2026): the man at the bench leans over the board, the six packs stand in a shallow arc in front of it, and all six land on the joint at Press. Phones: the campaign mark signs the foot of the stage, bottom left (hidden under 740 px tall, where the packs need the floor). Upright tablets: the mark is top right, as on desktop. Squat stages are framed by height (`STAGE_C` in `scene.ts`).
+- Upright tablet: the same, title larger.
 
 ### 2 Statement (CoMinVi)
 - Keep the word-by-word ink-in. Compact: larger display size (phone about 40 px, upright tablet about 64 px), the glue line under the first line kept, the section vertically centred in about 80 svh so it reads as one held screen.

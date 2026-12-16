@@ -164,7 +164,7 @@ What the live site has (`docs/live-audit/assets/`):
 - Logo SVG (six classes, recolourable). Usable.
 - Product renders 1500 × 1000 (`2024_08_Geenline-bond-G*-Product.jpg`) and cut-outs at about 420 px (`2024_09_G*-product.png`). All four are the same tub render recoloured; the cut-outs are too small for a hero-size product. Usable as placeholders at card size only.
 - Size-range PNGs (about 2040 × 1000). Usable inside product detail, not on the home page.
-- Banners 1920 × 800 with text baked in and the ambassador's likeness. Not usable (baked text; rights unknown).
+- Banners 1920 × 800 with text baked in. Not usable whole; the man, the campaign mark and the two newer packs (G15, Nail Free Glue) were taken from them for the hero in December 2026 at the client's request.
 - Six launch-event photos. Usable small, for the news card "The Greenline Bond launch, in photographs".
 - Feature photos (small stock) and the dotted world map. Replace.
 - Corporate film on YouTube (https://youtu.be/xnmbUKcU4qk). Usable via the film dialog; a poster frame must be pulled.
@@ -228,11 +228,12 @@ See section 3. Component: Originkit Masthead Reveal as the model (`npx originkit
 ### 1. Hero + seam stage
 - **Purpose**: say the one thing no rival can say (materials first), show the joint, and give the two routes (range, dealer) within the first screen.
 - **Copy** (deck 3): lock-up "Banaye Har Jod Majboot" with gloss "Make every joint strong." (label size, `--band-label`); headline "First the board. *Now the bond.*" (second sentence italic, and in `--gold-light` as text fill, the only gold text on the page); supporting sentence; CTAs **See the range** (primary) and **Become a dealer** (secondary); proofs: 51 tons a day / Bond in 2 to 3 hours with G9 / 800 g to 60 kg.
-- **Layout**: full-bleed stage, 100 svh, pinned for 250 vh. Headline top-left at columns 1–7, starting at 18% of height. Supporting sentence and CTAs under it, columns 1–4. The WebGL boards occupy columns 5–12, centre-right, camera at a three-quarter view, boards cropped by the right edge (Arclin's crop of the product off the frame). Proofs as a bottom row: three cells divided by hairlines (`--band-ink` at 20%), figure in display 300 at 32 px, label in mono, the Hubtown/Q Industrial corner HUD. Scroll cue: mono "SCROLL" bottom right with a 24 px line that draws repeatedly (2 s period, the only loop on the page).
+- **Layout**: full-bleed stage, 100 svh, pinned for 250 vh. Headline top-left at columns 1–7, starting at 18% of height. Supporting sentence and CTAs under it, columns 1–4. The WebGL boards occupy columns 5–12, centre-right, camera at a three-quarter view, boards cropped by the right edge (Arclin's crop of the product off the frame). Proofs as a bottom row: three cells divided by hairlines (`--band-ink` at 20%), figure in display 300 at 32 px, label in mono, the Hubtown/Q Industrial corner HUD. No scroll cue (removed at the lead's request, December 2026).
 - **Motion**:
   - Load (after intro): headline line 1 "First the board." mask-rises (0.7 s `ease.arrive`); the first board settles into the key light (scene camera dolly 4%, 1.2 s `ease.settle`); supporting copy and CTAs fade up 16 px at item stagger 0.12.
   - Scroll (scrubbed, pinned 250 vh): 0–30% a bead is laid along the ply edge (bead grows along the edge, the key light rakes it); 30–65% the second board slides in and the joint closes on `ease.join` mapped to progress; at closing, "Now the bond." mask-rises in gold (played, triggered at 62%); 65–85% a thin gold line of light runs along the seam from left to right (the only bloom on the page, threshold high, intensity low); 85–100% set state: the proofs row's G9 cell highlights, "2–3 h bond forms · 24 h full strength", then the pin releases.
   - Hover: CTAs per 2.8. The canvas does not react to the pointer (no toy parallax).
+- **Current storyboard (December 2026, replaces the scroll line above)**: one joint, one spread. The man from the brand's campaign spreads the adhesive on the first board with the six packs beside him (0–24 %, Spread); the second board comes down on that adhesive (24–50 %, Join); the six packs land on it one after another and the squeeze-out line fills with each (50–84 %, Press); "Now the bond." inks, the campaign mark's gold strip slides home and the glint runs the seam (84–100 %, Bond). Nothing lays a second bead. The pointer turns the packs a few degrees.
 - **Dark mode**: identical (the stage is dark in both themes); only the header and the page after the hero change.
 - **Phones**: Lightweight keeps its scrubbed disassembly and reassembly on a phone (the wheel pinned in the lower half while the copy swaps above it, `motion/shots/awwwards-lightweight-m-scroll-02.jpg`), and all three Awwwards mobile recordings keep their signature coming-together move. So capable phones keep the stage: WebGL2, no `saveData`, `deviceMemory` ≥ 4 and a fine frame rate on the warm-up frames get the canvas in the lower 55% of the screen, DPR capped at 1.5, pin shortened to 160 vh, headline above it. Everything else gets the 4:5 AVIF still of the set state, or a 5 s silent loop (WebM/MP4, ≤ 600 KB) on a 4G connection. Proofs become a horizontal three-cell row under the CTAs. The phone bottom bar appears after the hero.
 - **References**:
@@ -411,7 +412,7 @@ Facts (from the copy deck's 26-item list, in priority order):
 7. Enquiry routing (who receives the form), reply time, buyer-to-dealer routing, a privacy page.
 8. Legal name and trademark owner for the footer; keep info@greenlinedecor.com or a greenlinebond address.
 9. Hindi how-to text; approval of the Devanagari tagline spelling "चलो जोड़े मजबूती से".
-10. Ambassador image rights (the banners are not used until confirmed).
+10. Ambassador image rights for this site (his photograph is in the hero; confirm before launch).
 11. A fresh news post for launch.
 
 Assets:

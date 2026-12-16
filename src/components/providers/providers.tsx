@@ -15,7 +15,13 @@ import { SmoothScroll } from "./smooth-scroll";
  */
 export function Providers({ children }: { children: ReactNode }) {
   return (
-    <ThemeProvider attribute="data-theme" defaultTheme="system" enableSystem themes={["light", "dark"]}>
+    <ThemeProvider
+      attribute="data-theme"
+      defaultTheme="system"
+      enableSystem
+      storageKey="greenline-theme"
+      themes={["light", "dark"]}
+    >
       <MotionConfig reducedMotion="user">
         <SmoothScroll />
         <ThemeMetaSync />
