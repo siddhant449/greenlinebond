@@ -243,7 +243,7 @@ export function RangeSwipe({ className }: { className?: string }) {
               </div>
             </div>
             <div className="mt-4 flex items-center gap-6 md:mt-5">
-              <TextLink href={p.pageHref} arrow>
+              <TextLink href={p.pageHref}>
                 View {p.code}
               </TextLink>
               <TextLink href={dealerCta.href}>Enquire</TextLink>

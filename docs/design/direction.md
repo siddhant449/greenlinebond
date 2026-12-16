@@ -42,7 +42,7 @@ The research thread this comes from: "things coming together and holding" (BRIEF
 | label | Geist Mono 500 uppercase | 12 | +0.08em |
 | deva | Noto Serif Devanagari 300 | `clamp(2.3rem, 0.9rem + 5.15vw, 5.75rem)` | 0 / 1.25 |
 
-Rules: italic is the second voice, at most one italic phrase per headline ("First the board. *Now the bond.*"). The display face is never set below 24 px; below 36 px it is set at 400. In dark mode, statement size and smaller go one weight step heavier. Figures use `font-variant-numeric: lining-nums tabular-nums`. Arrows are an SVG (1.5 px stroke), never the `→` glyph. Measure 60–70 characters for body.
+Rules: italic is the second voice, at most one italic phrase per headline ("First the board. *Now the bond.*"). The display face is never set below 24 px; below 36 px it is set at 400. In dark mode, statement size and smaller go one weight step heavier. Figures use `font-variant-numeric: lining-nums tabular-nums`. No arrows anywhere, icon or glyph (the lead, 16 Dec 2026). Measure 60–70 characters for body.
 
 Font files: `docs/reference/type/build/NewsreaderDisplay-wght.woff2`, `NewsreaderDisplay-Italic-wght.woff2`; Geist, Geist Mono and Noto Serif Devanagari from `docs/reference/type/specimens/fonts/` (move into `src/app/fonts/` and load with `next/font/local`).
 
@@ -154,8 +154,8 @@ One spec, merged from `motion/heroes-materials.md` and `motion/trends-footers.md
 - Native cursor everywhere (12 of 12 sites in the trends motion study; custom cursors cost usability points). No cursor follower.
 - One labelled disc, 88 px, `--elevated` with `--ink` mono label, appears only on fine pointers and only over: the film poster ("PLAY"), product cards ("VIEW"), news cards ("READ"). Motion Primitives Cursor with `attachToParent`, spring stiffness 300 damping 30.
 - Text links: underline draws left to right on hover (`scaleX`, 0.3 s `ease.settle`), leaves to the right.
-- Buttons: pill. Primary fill `--cta`; on hover a fill wipe rises from the bottom in `--cta-hover` (0.45 s `ease.settle`) and the SVG arrow moves 4 px right. Magnetic pull (Motion Primitives Magnetic, intensity 0.2, range 80 px) on the two closing CTA buttons only, fine pointers only. Secondary: 1 px `--ink` outline, fill wipe to `--ink` with label to `--ground`.
-- Cards: no lift, no scale on the card. The image inside scales 1.00 → 1.03 over 0.7 s `ease.settle`; the hairline above the card turns `--ink`; the arrow moves 4 px.
+- Buttons: pill. Primary fill `--cta`; on hover a fill wipe rises from the bottom in `--cta-hover` (0.45 s `ease.settle`). Magnetic pull (Motion Primitives Magnetic, intensity 0.2, range 80 px) on the two closing CTA buttons only, fine pointers only. Secondary: 1 px `--ink` outline, fill wipe to `--ink` with label to `--ground`.
+- Cards: no lift, no scale on the card. The image inside scales 1.00 → 1.03 over 0.7 s `ease.settle`; the hairline above the card turns `--ink`.
 - Chips: no hover unless they are filters; filter chips fill with `--ink` on select (0.3 s `ease.ui`).
 
 ### 2.9 Imagery
@@ -283,7 +283,7 @@ See section 3. Component: Originkit Masthead Reveal as the model (`npx originkit
 ### 5. Selector: which adhesive for which job
 - **Purpose**: answer the trade's real question in one tap.
 - **Copy** (deck 8): "Name the material. We'll name the adhesive."; the eight materials; result line "Laminate. Use G9." + why + bond time + sizes; line "G3, G6, G9 and G11 all reach full strength in 24 hours."; fallback WhatsApp line [CONFIRM number].
-- **Layout**: paper. Left (columns 1–5): headline, then the material list as large tappable rows (Geist 500 22 px, hairline between rows, mono index), the selected row in `--ink` with an arrow, the rest in `--ink-2`. Right (columns 7–12): a sticky result card on `--elevated`: the tub of the answer on its lid tint, the result line in h2 ("Laminate. *Use G9.*"), why, bond time as a figure, sizes as chips, **View G9**. On phones the list becomes horizontal scrolling chips and the card sits under them.
+- **Layout**: paper. Left (columns 1–5): headline, then the material list as large tappable rows (Geist 500 22 px, hairline between rows, mono index), the selected row in `--ink`, 12 px in, the rest in `--ink-2`. Right (columns 7–12): a sticky result card on `--elevated`: the tub of the answer on its lid tint, the result line in h2 ("Laminate. *Use G9.*"), why, bond time as a figure, sizes as chips, **View G9**. On phones the list becomes horizontal scrolling chips and the card sits under them.
 - **Motion**: selecting a row: the card's content swaps with a direction-aware slide (Cult UI Direction Aware Tabs; 0.45 s `ease.settle`); the product chip seats with `ease.seat` (its one use on this screen). The tub cross-fades (0.3 s). No auto-cycling.
 - **Dark mode**: card `--elevated` dark; tints per product.
 - **Phones**: chips row (scroll-snap is allowed here, inside the row only), card below.

@@ -85,8 +85,8 @@
 /* The desktop index (material-index.tsx)                             */
 /* ------------------------------------------------------------------ */
 
-/* The chosen row: its label steps aside (0.45 s ease.settle) for the arrow, which slides in from the
- * left; the colour changes take 0.3 s ease.ui. */
+/* The chosen row: its label steps 12 px in (0.45 s ease.settle), as the news rows do; the colour
+ * changes take 0.3 s ease.ui. */
 .label {
   display: block;
   transition:
@@ -94,23 +94,10 @@
     translate var(--dur-m, 0.45s) var(--ease-settle, ease);
 }
 .label[data-on] {
-  translate: clamp(30px, min(2.7vw, 4vh), 48px) 0;
-}
-.arrow {
-  display: flex;
-  opacity: 0;
-  translate: -12px -50%;
-  transition:
-    opacity var(--dur-s, 0.3s) var(--ease-ui, ease),
-    translate var(--dur-m, 0.45s) var(--ease-settle, ease);
-}
-.arrow[data-on] {
-  opacity: 1;
-  translate: 0 -50%;
+  translate: 12px 0;
 }
 @media (prefers-reduced-motion: reduce) {
-  .label,
-  .arrow {
+  .label {
     transition: color var(--dur-xs, 0.2s) var(--ease-ui, ease), opacity var(--dur-xs, 0.2s) var(--ease-ui, ease);
   }
 }

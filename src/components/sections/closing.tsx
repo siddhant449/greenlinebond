@@ -84,7 +84,7 @@ export function Closing() {
               <CtaReveal className="roomy:mt-auto roomy:pt-8">
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap roomy:mt-0">
                   <Magnetic className="w-full sm:w-auto">
-                    <Button href="#enquiry" arrow size="lg" className="w-full sm:w-auto">
+                    <Button href="#enquiry" size="lg" className="w-full sm:w-auto">
                       Become a dealer
                     </Button>
                   </Magnetic>
@@ -97,7 +97,7 @@ export function Closing() {
                 {/* [CONFIRM: WhatsApp number] Copy deck 15's prompt; the link uses the placeholder number. */}
                 <p className="type-small mt-6 text-ink-2">
                   Or{" "}
-                  <TextLink href={whatsappHref} target="_blank" rel="noopener noreferrer" arrow>
+                  <TextLink href={whatsappHref} target="_blank" rel="noopener noreferrer">
                     message us on WhatsApp
                   </TextLink>
                 </p>

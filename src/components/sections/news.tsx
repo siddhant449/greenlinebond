@@ -40,7 +40,7 @@ export function News() {
         index="11"
         name="News"
         context={
-          <TextLink href={allNotesHref} bare arrow className="tracking-[0.08em]">
+          <TextLink href={allNotesHref} className="tracking-[0.08em]">
             All notes
           </TextLink>
         }

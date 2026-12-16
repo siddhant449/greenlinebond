@@ -1,14 +1,11 @@
 import Link from "next/link";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import { cn } from "@/lib/cn";
-import { Arrow } from "./arrow";
 
 type Common = {
   /** primary: --cta fill (green in light, moss in dark, paper on the band). secondary: 1 px --ink outline. */
   variant?: "primary" | "secondary";
   size?: "sm" | "md" | "lg";
-  /** Show the house arrow, which moves 4 px right on hover. */
-  arrow?: boolean;
   children: ReactNode;
   className?: string;
 };
@@ -23,14 +20,9 @@ type AsButton = Common & { href?: undefined } & Omit<ComponentPropsWithoutRef<"b
  * so it works in Server Components. Gold is never the fill.
  */
 export function Button(props: AsLink | AsButton) {
-  const { variant = "primary", size = "md", arrow, children, className, ...rest } = props;
+  const { variant = "primary", size = "md", children, className, ...rest } = props;
   const cls = cn("btn", variant === "primary" ? "btn-primary" : "btn-secondary", className);
-  const inner = (
-    <>
-      <span>{children}</span>
-      {arrow && <Arrow className="btn-arrow" />}
-    </>
-  );
+  const inner = <span>{children}</span>;
 
   if (rest.href !== undefined) {
     const { href, ...a } = rest as AsLink;

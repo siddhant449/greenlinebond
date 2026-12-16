@@ -86,9 +86,9 @@ function ThemePanel({ theme }: { theme: "light" | "dark" }) {
         </li>
       </ul>
       <div className="mt-8 flex flex-wrap items-center gap-3">
-        <Button arrow>See the range</Button>
+        <Button>See the range</Button>
         <Button variant="secondary">Become a dealer</Button>
-        <TextLink href="#" arrow>
+        <TextLink href="#">
           Our story
         </TextLink>
       </div>
@@ -113,7 +113,7 @@ function GroundSample({ ground, note }: { ground: Ground; note: string }) {
       </p>
       <p className="mt-3 text-ink-2">{note}</p>
       <div className="mt-6 flex flex-wrap gap-3">
-        <Button size="sm" arrow>
+        <Button size="sm">
           Primary
         </Button>
         <Button size="sm" variant="secondary">
@@ -192,21 +192,21 @@ export default function FoundationLab() {
 
           <Block title="Buttons, links, chips, labels">
             <div className="flex flex-wrap items-center gap-3">
-              <Button size="lg" arrow>
+              <Button size="lg">
                 Become a dealer
               </Button>
-              <Button arrow>View G9</Button>
+              <Button>View G9</Button>
               <Button size="sm">Enquire</Button>
               <Button variant="secondary" size="lg">
                 Call +91 95125 33333
               </Button>
-              <Button variant="secondary" arrow>
+              <Button variant="secondary">
                 Play film
               </Button>
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-8">
               <TextLink href="#">Products</TextLink>
-              <TextLink href="#" arrow>
+              <TextLink href="#">
                 Our story
               </TextLink>
               <TextLink href="#" bare>

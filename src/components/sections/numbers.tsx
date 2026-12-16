@@ -101,7 +101,7 @@ export function Numbers() {
             className="mt-8 flex flex-wrap items-baseline justify-between gap-4 border-t border-hairline pt-6 compact:order-5 compact:mt-0 compact:pt-5"
           >
             <p className="type-small max-w-[40ch] text-ink">Your town is not on the map yet. Stock Greenline Bond and put it there.</p>
-            <TextLink href={dealerCta.href} arrow>
+            <TextLink href={dealerCta.href}>
               {dealerCta.label}
             </TextLink>
           </AfterFigures>

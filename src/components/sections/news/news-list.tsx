@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef, useState, type PointerEvent } from "react";
-import { Arrow } from "@/components/ui/arrow";
 import { cn } from "@/lib/cn";
 import { useMediaQuery } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
@@ -101,9 +100,6 @@ export function NewsList({ rows }: { rows: readonly NewsRow[] }) {
             </time>
             <span className="news-title font-display text-[clamp(24px,2.3vw,40px)] leading-[1.08] font-light tracking-[-0.015em] text-ink">
               {r.title}
-            </span>
-            <span className="news-arrow text-ink-2" aria-hidden="true">
-              <Arrow />
             </span>
           </a>
         </li>

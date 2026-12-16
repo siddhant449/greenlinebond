@@ -132,7 +132,7 @@ export function MenuSheet({ onClose }: Props) {
               : { duration: duration.l, ease: ease.settle, delay: staggerDelay(count - 1, count, stagger.line, 0.12) }
           }
         >
-          <Button href={dealerCta.href} onClick={go(dealerCta.href)} arrow className="w-full md:hidden">
+          <Button href={dealerCta.href} onClick={go(dealerCta.href)} className="w-full md:hidden">
             {dealerCta.label}
           </Button>
           <ThemeLine />

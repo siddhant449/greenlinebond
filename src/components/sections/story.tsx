@@ -49,7 +49,7 @@ export function Story() {
             />
             {/* Compact: the link sits over the portrait's foot with the head and headline. */}
             <Reveal delay={0.32} className={styles.leadLink}>
-              <TextLink href={`#${sectionIds.film}`} arrow>
+              <TextLink href={`#${sectionIds.film}`}>
                 Our story
               </TextLink>
             </Reveal>
@@ -65,7 +65,7 @@ export function Story() {
           </Reveal>
           <Reveal delay={0.32} className={`mt-8 ${styles.bodyLink}`}>
             {/* The About page is not part of this build: the story continues in the plant film. */}
-            <TextLink href={`#${sectionIds.film}`} arrow>
+            <TextLink href={`#${sectionIds.film}`}>
               Our story
             </TextLink>
           </Reveal>

@@ -64,7 +64,7 @@ export function Hero() {
 
             <div className={`${styles.item} ${styles.ctaRow}`} style={{ ["--i" as string]: 2 }}>
               <div className={styles.ctas}>
-                <Button href={`#${sectionIds.range}`} arrow>
+                <Button href={`#${sectionIds.range}`}>
                   See the range
                 </Button>
                 <Button href={dealerCta.href} variant="secondary">

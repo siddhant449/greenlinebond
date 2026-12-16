@@ -936,9 +936,6 @@ html:not(.js-ready) [data-reveal] {
   color: var(--ink);
   box-shadow: inset 0 0 0 1px var(--ink);
 }
-.btn .btn-arrow {
-  transition: transform var(--dur-m) var(--ease-settle);
-}
 @media (hover: hover) {
   .btn:hover::before {
     transform: translateY(0);
@@ -948,9 +945,6 @@ html:not(.js-ready) [data-reveal] {
   }
   .btn-secondary:hover {
     color: var(--ground);
-  }
-  .btn:hover .btn-arrow {
-    transform: translateX(4px);
   }
 }
 .btn:focus-visible::before {
@@ -1118,16 +1112,10 @@ html:not(.js-ready) [data-reveal] {
   transform-origin: right center;
   transition: transform var(--dur-s) var(--ease-settle);
 }
-.tlink .tlink-arrow {
-  transition: transform var(--dur-m) var(--ease-settle);
-}
 @media (hover: hover) {
   .tlink:hover::after {
     transform: scaleX(1);
     transform-origin: left center;
-  }
-  .tlink:hover .tlink-arrow {
-    transform: translateX(4px);
   }
 }
 .tlink:focus-visible::after {
@@ -1147,14 +1135,6 @@ html:not(.js-ready) [data-reveal] {
   }
   .btn-primary:hover::after {
     animation: none;
-  }
-  .btn .btn-arrow,
-  .tlink .tlink-arrow {
-    transition: none;
-  }
-  .btn:hover .btn-arrow,
-  .tlink:hover .tlink-arrow {
-    transform: none;
   }
 }
 }
@@ -1588,29 +1568,19 @@ html:not(.js-ready) [data-reveal] {
 
 /* News list (src/components/sections/news/news-list.tsx). */
 .news-row {
-  grid-template-columns: 7.5rem 1fr auto;
+  grid-template-columns: 7.5rem 1fr;
 }
-.news-title,
-.news-arrow {
+.news-title {
   transition: translate var(--dur-m, 0.45s) var(--ease-settle, ease), color var(--dur-s, 0.3s) var(--ease-ui, ease);
 }
 .news-row.is-hot .news-title {
   translate: 12px 0;
-}
-.news-row.is-hot .news-arrow {
-  translate: 6px 0;
-  color: var(--ink);
 }
 .news-list li {
   transition: border-color var(--dur-s, 0.3s) var(--ease-ui, ease);
 }
 .news-list li:has(.is-hot) {
   border-color: var(--ink);
-}
-@media (max-width: 767px) {
-  .news-arrow {
-    display: none;
-  }
 }
 
 /* Enquiry form focus line (closing/enquiry-form.tsx). */
@@ -1667,7 +1637,7 @@ html:not(.js-ready) [data-reveal] {
 /* ------------------------------------------------------------------ */
 
 /* 5. Direction-aware row fill (news/news-list.tsx). A surface fill behind the hot row, exactly between
- * its two rules, in its own clip box (so the row keeps its arrow nudge and focus ring unclipped). It
+ * its two rules, in its own clip box (so the row keeps its title nudge and focus ring unclipped). It
  * slides in from the edge the pointer entered by and out through the edge it left by (0.45 s
  * ease.settle); data-enter is set with the transition off, so the start is placed, not travelled to.
  * Focus fades it in place. */

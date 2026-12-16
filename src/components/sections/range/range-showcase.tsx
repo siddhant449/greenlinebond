@@ -368,7 +368,7 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
                       <Chip>{q.sizeRange}</Chip>
                     </div>
                     <div className={cn(styles.links, "mt-5 flex items-center gap-6")}>
-                      <TextLink href={q.pageHref} arrow>
+                      <TextLink href={q.pageHref}>
                         View {q.code}
                       </TextLink>
                       <TextLink href={dealerCta.href}>Enquire</TextLink>

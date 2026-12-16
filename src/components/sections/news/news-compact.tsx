@@ -51,7 +51,7 @@ export function NewsCompact({ rows, allHref }: { rows: readonly NewsRow[]; allHr
       </ol>
 
       {/* On a phone the label row's "All notes" is hidden (ChapterHead shows its context from sm up). */}
-      <TextLink href={allHref} arrow className="mt-6 sm:hidden">
+      <TextLink href={allHref} className="mt-6 sm:hidden">
         All notes
       </TextLink>
     </div>
