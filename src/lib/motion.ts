@@ -80,8 +80,9 @@ export function staggerDelay(index: number, count: number, step: number = stagge
 export const scrubSpring = { stiffness: 100, damping: 30, restDelta: 0.0005 } as const;
 
 /**
- * The hero's stage follows the scroll closer (about 0.13 s behind; scrubSpring is about 0.3): on a touch
- * screen nothing else smooths the scroll, and more than that reads as a slow page. Critically damped.
+ * The hero's stage and the statement's ink follow the scroll closer (about 0.13 s behind; scrubSpring
+ * is about 0.3): on a touch screen nothing else smooths the scroll, and more than that reads as a slow
+ * page. Critically damped.
  */
 export const stageSpring = { stiffness: 260, damping: 34, restDelta: 0.0005 } as const;
 

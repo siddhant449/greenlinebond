@@ -2,7 +2,7 @@
 
 import { useMotionValueEvent, useScroll, useSpring } from "motion/react";
 import { useEffect, useRef } from "react";
-import { scrubSpring } from "@/lib/motion";
+import { stageSpring } from "@/lib/motion";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 
 export type InkToken = { word: string } | { em: string };
@@ -20,8 +20,10 @@ export type InkLineRow = { tokens: InkToken[]; rule?: boolean };
 export function InkLine({ rows, id, className }: { rows: InkLineRow[]; id?: string; className?: string }) {
   const ref = useRef<HTMLParagraphElement>(null);
   const reduced = usePrefersReducedMotion();
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.85", "end 0.5"] });
-  const p = useSpring(scrollYProgress, scrubSpring);
+  // Done while the whole sentence is still low on the screen, so it reads complete as the section
+  // settles and stays complete while it is there (the lead: it was still inking on the way out).
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.95", "end 0.88"] });
+  const p = useSpring(scrollYProgress, stageSpring);
 
   useEffect(() => {
     const el = ref.current;

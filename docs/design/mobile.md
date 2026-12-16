@@ -39,7 +39,7 @@ The phone captures in `docs/reference/awwwards/shots/*-mobile-sheet.jpg` and `do
 - No "scroll" cue anywhere in the hero (the lead).
 
 ### 2 Statement (CoMinVi)
-- Keep the word-by-word ink-in. Compact: larger display size (phone about 40 px, upright tablet about 64 px), the glue line under the first line kept, the section vertically centred in about 80 svh so it reads as one held screen.
+- Keep the word-by-word ink-in, complete as the section settles on screen (the lead, 16 Dec 2026). Compact: larger display size (phone about 40 px, upright tablet about 64 px), the glue line under the first line kept, the section vertically centred in about 80 svh so it reads as one held screen.
 
 ### 3 Story (Floema category screen)
 - The portrait photo goes full-bleed across the top of the umber canvas (about 62 svh), revealed with the image-reveal move on view; the chapter head, headline and the "Our story" link sit over its foot on a scrim, then the paragraph below.
