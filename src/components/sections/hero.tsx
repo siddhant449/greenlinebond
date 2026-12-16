@@ -36,6 +36,9 @@ const lede =
 export function Hero() {
   return (
     <section id={sectionIds.hero} aria-labelledby="hero-title" data-ground="stage" className="ground-stage relative">
+      {/* Hold the first paint until the hero's markup is in (React puts this in <head>), so the page
+          never shows its bare ground for a frame first. Browsers without rel="expect" ignore it. */}
+      <link rel="expect" href={`#${sectionIds.hero}`} blocking="render" />
       <FirstFramePreload />
       <HeroStage>
         <div className={styles.copy}>

@@ -31,9 +31,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     // next-themes writes data-theme and color-scheme on <html> before hydration.
     <html lang="en-IN" className={fontVariables} suppressHydrationWarning>
-      <body>
-        {/* Intro and hero-stage decisions before first paint (html.intro, html[data-seam]); see boot-script.ts. */}
+      <head>
+        {/* Theme, intro and hero-stage decisions before first paint (html[data-theme], html.intro,
+            html[data-seam]); see boot-script.ts. */}
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
+      </head>
+      <body>
         <noscript>
           {/* Without JavaScript, nothing waits for a reveal. */}
           <style>{`[data-reveal]{opacity:1!important;transform:none!important;clip-path:none!important}`}</style>
