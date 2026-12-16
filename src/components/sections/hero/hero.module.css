@@ -5,7 +5,7 @@
  * poster under the canvas; "still" / "loop" (and no attribute, i.e. no JS) show the AVIF still of the
  * set state, no pin, with "Now the bond." and the G9 set label shown.
  * html.intro: "First the board." is already in place under the intro (it is the LCP), and the rest
- * fades up as the seam opens (--hero-base 1.2 s instead of 0.1 s).
+ * fades up as the seam opens (--hero-base 0.75 s instead of 0.1 s).
  * The track's data attributes (HeroStage): data-bond (once), data-set, data-ready.
  */
 
@@ -15,7 +15,7 @@
 }
 
 :global(html.intro) .track {
-  --hero-base: 1.2s;
+  --hero-base: 0.75s;
 }
 
 /* Pin: while the stage is live and motion is allowed, the track is 300 svh (260 on compact) and the
@@ -56,6 +56,58 @@
     color-mix(in oklab, var(--stage-key) 16%, var(--stage)) 45%,
     var(--stage) 100%
   );
+}
+
+/* The first frame as a picture, in the canvas's own place (--ff-*, first-frame.tsx). Its light comes up
+   once; it goes when the canvas has faded in over it. Its edges feather into the ground where a squat
+   or very wide window shows past them. */
+.first {
+  --ff-w: 2600px;
+  --ff-h: 1300px;
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--ff-w);
+  height: var(--ff-h);
+  transform: translate(var(--ff-x, 0), var(--ff-y, 0)) scale(var(--ff-k, 1));
+  transform-origin: 0 0;
+  background: url("/media/seam/first-wide-dark.avif") 0 0 / 100% 100% no-repeat;
+  mask-image:
+    linear-gradient(to right, transparent, #000 4%, #000 96%, transparent),
+    linear-gradient(to bottom, transparent, #000 4%, #000 96%, transparent);
+  mask-composite: intersect;
+  animation: first-light var(--dur-l) var(--ease-arrive) both;
+}
+
+:global([data-theme="light"]) .first {
+  background-image: url("/media/seam/first-wide-light.avif");
+}
+
+@media (max-aspect-ratio: 1/1), (max-width: 767px) and (min-height: 501px) {
+  .first {
+    --ff-w: 1300px;
+    --ff-h: 1950px;
+    background-image: url("/media/seam/first-tall-dark.avif");
+  }
+  :global([data-theme="light"]) .first {
+    background-image: url("/media/seam/first-tall-light.avif");
+  }
+}
+
+:global(html[data-seam="live"]) .first {
+  display: block;
+}
+
+.track[data-ready] .first {
+  visibility: hidden;
+  transition: visibility 0s linear 0.6s;
+}
+
+@keyframes first-light {
+  from {
+    opacity: 0;
+  }
 }
 
 .still {
@@ -111,8 +163,8 @@
   position: absolute;
   inset: 0;
   pointer-events: none;
-  opacity: 0.06;
-  mix-blend-mode: overlay;
+  /* Laid on plainly: a blend mode here made the browser recompose the whole canvas on every frame. */
+  opacity: 0.022;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 }
 
@@ -189,6 +241,17 @@
 
 :global(html.intro) .l1 {
   animation: none;
+}
+
+/* Phones have no intro and wait longest for the page: the headline is simply there, and the rest
+   follows at once. */
+@media (max-width: 767px) {
+  .track {
+    --hero-base: -0.15s;
+  }
+  .l1 {
+    animation: none;
+  }
 }
 
 /* Line 2, the ink-in move played once: with the live stage it is on screen from load as an 18 % ghost
@@ -523,6 +586,11 @@
   .proofs {
     grid-template-columns: 11.75rem 11.75rem minmax(0, 14rem);
   }
+  /* One line each: "51 tons a day", "800 g to 60 kg". */
+  .figure {
+    font-size: 1.75rem;
+    white-space: nowrap;
+  }
   .rail {
     width: min(25.5rem, calc(100% - 2 * var(--margin) - 39.5rem));
     gap: 8px;
@@ -626,9 +694,7 @@
   color: var(--ink);
   padding: 6px 9px;
   border-radius: 6px;
-  background: color-mix(in oklab, var(--stage) 62%, transparent);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
+  background: color-mix(in oklab, var(--stage) 76%, transparent);
   translate: 0 6px;
   transition: translate var(--dur-m) var(--ease-settle);
 }
@@ -803,7 +869,8 @@
     display: none;
   }
 
-  .callout {
+  .callout,
+  .grain {
     display: none;
   }
 

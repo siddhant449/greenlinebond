@@ -799,6 +799,19 @@
   }
 }
 
+/* Touch screens run without Lenis (smooth-scroll.tsx): anchors glide natively. */
+@media (hover: none) and (pointer: coarse) and (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+/* The page stays put behind an open film there (elsewhere Lenis is stopped). */
+@media (hover: none) and (pointer: coarse) {
+  html:has(dialog:modal) {
+    overflow: hidden;
+  }
+}
+
 /* Lenis (from lenis/dist/lenis.css) */
 html.lenis,
 html.lenis body {
@@ -1847,7 +1860,7 @@ select {
   pointer-events: none;
   transition: translate var(--dur-m) var(--ease-settle);
 }
-/* A short fade of the ground behind the pills (lightly blurred), solid under them and gone 40 px
+/* A short fade of the ground behind the pills, solid under them and gone 40 px
  * above them, inside the canvas inset: the pills never sit directly on a line of text. */
 .bottom-bar::before {
   content: "";
@@ -1856,9 +1869,7 @@ select {
   inset-inline: var(--canvas-inset, 8px);
   bottom: 0;
   height: calc(100% + 40px);
-  background-color: color-mix(in oklab, var(--bar-ground, var(--ground)) 94%, transparent);
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
+  background-color: color-mix(in oklab, var(--bar-ground, var(--ground)) 96%, transparent);
   -webkit-mask-image: linear-gradient(to top, #000 calc(36px + env(safe-area-inset-bottom)), transparent);
   mask-image: linear-gradient(to top, #000 calc(36px + env(safe-area-inset-bottom)), transparent);
   pointer-events: none;
@@ -1896,10 +1907,8 @@ select {
     color var(--dur-s) var(--ease-ui);
 }
 .bar-pill-call {
-  background-color: color-mix(in oklab, var(--card-bg) 92%, transparent);
+  background-color: color-mix(in oklab, var(--card-bg) 97%, transparent);
   color: var(--card-ink);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
 }
 .bar-pill-call:active {
   background-color: var(--card-fill);

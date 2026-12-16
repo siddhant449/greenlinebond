@@ -200,6 +200,8 @@ Every section is compared side by side with its named references before it is ac
 
 **Decision: a short intro, first visit only, that becomes the hero. 1.6 s in total, never blocking.**
 
+> Update, 16 Dec 2026 (the lead: the site must feel faster): the same sequence runs in 1.1 s (the paper splits at 0.7 s), and phones have no intro at all. The stage's opening frame is there from the first paint as a picture; the live stage takes over from it unseen. Timings in `intro.module.css`.
+
 The evidence is split:
 - For a loader: 17 of 21 Awwwards winners in our set have a designed preloader (awwwards README). The components research picked Originkit Masthead Reveal. The copy deck already has the line ("Bonding" → "Bonded.").
 - Against: 9 of 15 sites in the heroes and materials motion study and 7 of 12 in the trends motion study have none; the long ones cost 3–8 s before anything can be read (motion studies). The hero-nav ranking put Yucca and Afterwork, which assemble the hero with no separate loader screen, at the top.

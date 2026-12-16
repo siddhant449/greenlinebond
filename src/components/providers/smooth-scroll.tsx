@@ -4,6 +4,7 @@ import { ReactLenis, useLenis } from "lenis/react";
 import { cancelFrame, frame } from "motion/react";
 import { useEffect } from "react";
 import { lenisOptions } from "@/lib/motion";
+import { useTouch } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 
 /**
@@ -16,17 +17,20 @@ import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
  * own RAF is off (`autoRaf: false`); it is stepped from Motion's frame loop so scroll and
  * every scroll-linked Motion value update in the same frame.
  *
- * Reduced motion: no Lenis at all (native scroll).
+ * Reduced motion: no Lenis at all (native scroll). Touch screens: none either. It only smooths the
+ * wheel, which they do not have, and it read the scroll position on every frame all the same; anchors
+ * glide there with CSS (globals.css, scroll-behavior).
  */
 export function SmoothScroll() {
   const reduceMotion = usePrefersReducedMotion();
+  const touch = useTouch();
 
   // Hydrated: switch off the CSS reveal failsafe (globals.css) so it never fights Motion.
   useEffect(() => {
     document.documentElement.classList.add("js-ready");
   }, []);
 
-  if (reduceMotion) return null;
+  if (reduceMotion || touch) return null;
   return (
     <>
       <ReactLenis root options={lenisOptions} />

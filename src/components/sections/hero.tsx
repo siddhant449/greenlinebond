@@ -2,6 +2,7 @@ import { CampaignMark } from "@/components/brand/campaign-mark";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
 import { dealerCta, sectionIds } from "@/data/site";
+import { FirstFramePreload, FirstFrameScript } from "./hero/first-frame";
 import { HeroStage } from "./hero/hero-stage";
 import styles from "./hero/hero.module.css";
 import { CALLOUTS, RAIL } from "./hero/steps";
@@ -13,9 +14,9 @@ const lede =
  * 1. Hero + seam stage (direction 4.1 and 5, copy deck 3). Stage ground in both themes.
  *
  * Load: "First the board." rises from its mask (or is already in place when the intro's seam opens),
- * "Now the bond." fades up beside it as an 18 % ghost of its gold fill, the stage's key light comes up
- * on the brand's man at the bench, spreading the adhesive on the first board, and the six packs are set
- * down beside him; lock-up, sentence, CTAs and proofs fade up 16 px at item stagger 0.12. Scroll (pinned
+ * "Now the bond." fades up beside it as an 18 % ghost of its gold fill, and the stage's first frame is
+ * there as a picture (first-frame.tsx) until the live one takes over unseen: the brand's man at the
+ * bench, spreading the adhesive on the first board, the six packs beside him; lock-up, sentence, CTAs and proofs fade up 16 px at item stagger 0.12. Scroll (pinned
  * 300 svh; 260 svh on compact screens) tells one joint with one spread, his: the scraper draws across,
  * the second board comes down on that adhesive, the range lands on top pack by pack and presses it, and
  * at 84 % "Now the bond." inks to its full gold light (the ink-in move, played once) and the campaign
@@ -35,6 +36,7 @@ const lede =
 export function Hero() {
   return (
     <section id={sectionIds.hero} aria-labelledby="hero-title" data-ground="stage" className="ground-stage relative">
+      <FirstFramePreload />
       <HeroStage>
         <div className={styles.copy}>
           <div className={`container-page grid-page ${styles.copyGrid}`}>
@@ -73,7 +75,7 @@ export function Hero() {
               {/* Compact only: the step caption, in the CTAs' place once the scrub starts. The rail
                   laid flat (each segment fills from --hp) over one line of the callout copy per step. */}
               <div className={styles.steps} aria-hidden="true">
-                <ol className={styles.stepBar}>
+                <ol className={styles.stepBar} data-hp="">
                   {RAIL.map((s, i) => (
                     <li key={s.name} className={styles.stepSeg} style={{ ["--a" as string]: s.a, ["--b" as string]: s.b }}>
                       <span className="type-label">
@@ -106,7 +108,7 @@ export function Hero() {
         <div className={styles.proofsBox}>
           {/* The seam, step by step: each bar fills with the scroll through its part of the pin (--hp,
               written by HeroStage). It continues the proofs' rule to the right margin. */}
-          <ol aria-hidden="true" className={`${styles.item} ${styles.rail}`} style={{ ["--i" as string]: 3 }}>
+          <ol aria-hidden="true" data-hp="" className={`${styles.item} ${styles.rail}`} style={{ ["--i" as string]: 3 }}>
             {RAIL.map((s, i) => (
               <li key={s.name} className={styles.railItem} style={{ ["--a" as string]: s.a, ["--b" as string]: s.b }}>
                 <span className={styles.railBar} />
@@ -141,6 +143,7 @@ export function Hero() {
           </dl>
         </div>
       </HeroStage>
+      <FirstFrameScript />
 
       {/* Portrait screens: the sentence follows the pinned stage, so the stage keeps the lower part.
           Compact: then the three proofs as rows (figure left, label right, hairline between); the G9

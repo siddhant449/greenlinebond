@@ -4,8 +4,8 @@ import { useEffect } from "react";
 import { endIntro, openIntro } from "./intro-state";
 
 /** When the paper starts to split, and when the intro is over (ms from its first frame). */
-const SPLIT_MS = 1100;
-const END_MS = 1600;
+const SPLIT_MS = 700;
+const END_MS = 1100;
 
 /**
  * The intro itself is pure CSS and runs from the first paint (intro.module.css), so it never waits

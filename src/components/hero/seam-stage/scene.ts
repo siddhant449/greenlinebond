@@ -1,5 +1,6 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
+import { assetBases } from "./assets";
 import { bakeGroundShadow, bakePlyEdge, disposeBakeQuad, type Ply, type PlyKind } from "./bake";
 import { createCoat, type Coat } from "./coat";
 import { FIGURE_ORDER, loadFigure, type Figure } from "./figure";
@@ -86,6 +87,10 @@ export type SeamScene = {
   render(p: number, light: number, tilt?: { x: number; y: number }): void;
   /** Ground, fog and exposure for the page theme. Takes effect on the next render. */
   setTheme(theme: SeamTheme): void;
+  /** Captures only: shows `o` times as much round the same middle (render-first-frame.mjs). */
+  setOverscan(o: number): void;
+  /** Multiplies the resolution by `k` (under 1). False when it is already as low as it goes. */
+  setScale(k: number): boolean;
   info(): { calls: number; triangles: number; dpr: number; software: boolean };
   dispose(): void;
 };
@@ -189,26 +194,6 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   const fog = new THREE.Fog(FAR, THEMES.dark.fogNear, THEMES.dark.fogFar);
   scene.fog = fog;
   let envIntensity = THEMES.dark.env;
-
-  // Studio environment built in code: a dark green room, one large neutral
-  // softbox high camera-left (the key's reflection), a thin warm strip behind
-  // (the rim), a faint cool card to the right.
-  {
-    const env = new THREE.Scene();
-    env.add(new THREE.Mesh(keep(new THREE.SphereGeometry(10, 32, 16)), keep(new THREE.MeshBasicMaterial({ color: new THREE.Color(0.02, 0.045, 0.03), side: THREE.BackSide }))));
-    const card = (w: number, h: number, rgb: [number, number, number], pos: [number, number, number]) => {
-      const m = new THREE.Mesh(keep(new THREE.PlaneGeometry(w, h)), keep(new THREE.MeshBasicMaterial({ color: new THREE.Color(...rgb), side: THREE.DoubleSide })));
-      m.position.set(...pos);
-      m.lookAt(0, 0, 0);
-      env.add(m);
-    };
-    card(7, 5, [2.6, 2.4, 2.1], [-5, 6.5, 3]);
-    card(9, 0.35, [1.6, 1.3, 0.85], [1.5, 2.2, -7]);
-    card(4, 4, [0.12, 0.15, 0.19], [7, 1.5, 3]);
-    const pmrem = new THREE.PMREMGenerator(renderer);
-    scene.environment = keep(pmrem.fromScene(env, 0.02).texture);
-    pmrem.dispose();
-  }
 
   // Key: one large soft source, upper left, ~4500 K. A spot so the ground gets
   // a pool that falls off to dark; its shadow map only shades the boards and
@@ -442,14 +427,40 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     coat.place(figure.place((stacked ? camPathC : camPath).points[0], (stacked ? lookPathC : lookPath).points[0], new THREE.Vector3(...f.at), f.unit));
   }
 
+  // Studio environment built in code: a dark green room, one large neutral
+  // softbox high camera-left (the key's reflection), a thin warm strip behind
+  // (the rim), a faint cool card to the right.
+  function buildStudio() {
+    const env = new THREE.Scene();
+    env.add(new THREE.Mesh(keep(new THREE.SphereGeometry(10, 32, 16)), keep(new THREE.MeshBasicMaterial({ color: new THREE.Color(0.02, 0.045, 0.03), side: THREE.BackSide }))));
+    const card = (w: number, h: number, rgb: [number, number, number], pos: [number, number, number]) => {
+      const m = new THREE.Mesh(keep(new THREE.PlaneGeometry(w, h)), keep(new THREE.MeshBasicMaterial({ color: new THREE.Color(...rgb), side: THREE.DoubleSide })));
+      m.position.set(...pos);
+      m.lookAt(0, 0, 0);
+      env.add(m);
+    };
+    card(7, 5, [2.6, 2.4, 2.1], [-5, 6.5, 3]);
+    card(9, 0.35, [1.6, 1.3, 0.85], [1.5, 2.2, -7]);
+    card(4, 4, [0.12, 0.15, 0.19], [7, 1.5, 3]);
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = keep(pmrem.fromScene(env, 0.02).texture);
+    pmrem.dispose();
+  }
+
   // ---- asynchronous part: textures, bakes, shader compile, warm-up ----------
+  // In short steps with a breath between them, so a phone's scroll and taps are answered while the
+  // stage gets ready behind its first-frame picture.
   const ready = (async () => {
-    const [birch, walnut, man, range6] = await Promise.all([
-      loadVeneer(opts.textureBase, "birch", aniso),
-      loadVeneer(opts.textureBase, "walnut", aniso),
-      loadFigure(opts.textureBase.replace(/\/tex$/, "/figure")),
-      loadPacks(opts.textureBase.replace(/\/tex$/, "/packs"), high, aniso),
+    const base = assetBases(opts.textureBase, !high);
+    const loading = Promise.all([
+      loadVeneer(base.tex, "birch", aniso),
+      loadVeneer(base.tex, "walnut", aniso),
+      loadFigure(base.figure),
+      loadPacks(base.packs, high, aniso),
     ]);
+    await breathe();
+    if (alive) buildStudio();
+    const [birch, walnut, man, range6] = await loading;
     if (!alive) {
       man.dispose();
       range6.dispose();
@@ -499,10 +510,16 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
       b.targets.forEach(keep);
       return b;
     };
+    await breathe();
+    if (!alive) return;
     const edgeAx = bake(stackA, false, 260, 1, [[171, 5, 9, 0.6], [62, 8, 4, 0.45]]);
     const edgeAz = bake(stackA, true, 200, 2, [[120, 7, 6, 0.5]]);
+    await breathe();
+    if (!alive) return;
     const edgeBx = bake(stackB, false, 260, 3, [[96, 6, 7, 0.55]]);
     const edgeBz = bake(stackB, true, 200, 4, []);
+    await breathe();
+    if (!alive) return;
 
     const edgeMat = (e: ReturnType<typeof bake>) => {
       const m = keep(new THREE.MeshStandardMaterial({ map: e.map, normalMap: e.normalRough, normalScale: new THREE.Vector2(1, 1), roughness: 1 }));
@@ -537,19 +554,64 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     groundUniforms.uRectA.value.copy(shA.rect);
     groundUniforms.uRectB.value.copy(shB.rect);
 
-    // Compile everything with everything visible, then one warm-up frame.
-    for (const t of [birch.map, birch.normal, birch.rough, walnut.map, walnut.normal, walnut.rough, ...man.textures, ...range6.textures]) renderer.initTexture(t);
+    // Upload the textures a few at a time, then compile off the main thread (a draw before this would
+    // make the browser wait for every shader at once), then draw.
+    const textures = [birch.map, birch.normal, birch.rough, walnut.map, walnut.normal, walnut.rough, ...man.textures, ...range6.textures];
+    for (let i = 0; i < textures.length; i += 3) {
+      await breathe();
+      if (!alive) return;
+      for (const t of textures.slice(i, i + 3)) renderer.initTexture(t);
+    }
     renderer.setRenderTarget(null);
-    render(0.75, 1);
+    pose(0.75, 1, { x: 0, y: 0 });
     await renderer.compileAsync(scene, camera);
     if (!alive) return;
     renderer.setRenderTarget(null);
     render(0.75, 1);
-    render(0, 0);
+    await breathe();
+    if (!alive) return;
+    await fitToGpu();
+    if (!alive) return;
+    render(0, 1);
   })();
 
+  /**
+   * Times a few real frames before anyone sees the stage and, where the GPU needs more than about 14 ms
+   * for one, lowers the resolution by what it is over (never under three quarters here; setScale goes on
+   * from there if the scroll itself runs slow).
+   */
+  async function fitToGpu() {
+    if (software) return;
+    const gl = renderer.getContext() as WebGL2RenderingContext;
+    // Draws n frames, then waits for a fence by asking now and then, so the page is not held up.
+    const time = async (n: number) => {
+      const t = performance.now();
+      for (let i = 0; i < n; i++) render(0.75 - i * 0.05, 1);
+      const fence = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
+      gl.flush();
+      if (!fence) return 0;
+      while (alive && performance.now() - t < 600 && gl.clientWaitSync(fence, 0, 0) === gl.TIMEOUT_EXPIRED) await breathe();
+      gl.deleteSync(fence);
+      return (performance.now() - t) / n;
+    };
+    await time(1); // the first one still carries set-up work
+    const ms = await time(4);
+    if (alive && ms > 14) setScale(Math.max(0.75, Math.sqrt(14 / ms)));
+  }
+
+  /** Lowers the resolution to `k` of the tier's own. False when it is already at its floor. */
+  function setScale(k: number) {
+    const was = dpr;
+    scale = k;
+    if (cw > 0) setSize(cw, ch);
+    return dpr < was - 0.01;
+  }
+
   let vw = 1, vh = 1;
+  /** The canvas's CSS size, and the share of the tier's resolution in use (setScale). */
+  let cw = 0, ch = 0, scale = 1;
   let framedAt = -1;
+  let overscan = 1;
   // The hero's copy sits above the stage on phones and portrait screens (hero.module.css), beside
   // it otherwise. A portrait tablet's stage can still be wider than tall, so ask the layout.
   let stacked = false;
@@ -560,11 +622,20 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   // The squeeze-out is a few millimetres: a little fuller on a phone's stage, so it reads. Desktop: 1.
   let boost = 1;
 
-  function resize(w: number, h: number) {
-    if (w <= 0 || h <= 0) return;
-    dpr = Math.max(software ? 0.75 : 1, Math.min(window.devicePixelRatio, maxDpr, Math.sqrt(budget / (w * h))));
+  function setSize(w: number, h: number) {
+    // Never under one device pixel per CSS pixel, except on very large windows (over 4.2 MP) and where a
+    // slow GPU asks for it on a 1x screen.
+    const floor = software ? 0.75 : Math.min(scale < 1 && window.devicePixelRatio < 1.25 ? 0.8 : 1, Math.sqrt(4.2e6 / (w * h)));
+    dpr = Math.max(floor, Math.min(window.devicePixelRatio, maxDpr, Math.sqrt(budget / (w * h))) * scale);
     renderer.setPixelRatio(dpr);
     renderer.setSize(w, h, false);
+  }
+
+  function resize(w: number, h: number) {
+    if (w <= 0 || h <= 0) return;
+    cw = w;
+    ch = h;
+    setSize(w, h);
     vw = w;
     vh = h;
     camera.aspect = w / h;
@@ -622,6 +693,10 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
       camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(t / 2 / DIST_C));
       camera.setViewOffset(vw, vh, 0, vh * (0.5 - above / t), vw, vh);
     }
+    if (overscan !== 1 && camera.view) {
+      camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * overscan));
+      camera.setViewOffset(vw, vh, camera.view.offsetX / overscan, camera.view.offsetY / overscan, vw, vh);
+    }
     camera.updateProjectionMatrix();
   }
 
@@ -659,6 +734,12 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
   }
 
   function render(p: number, lightUp: number, tilt = { x: 0, y: 0 }) {
+    pose(p, lightUp, tilt);
+    renderer.render(scene, camera);
+  }
+
+  /** Puts everything where progress p has it, without drawing. */
+  function pose(p: number, lightUp: number, tilt: { x: number; y: number }) {
     const stroke = 0.5 - 0.5 * Math.cos(Math.PI * range(p, SPREAD[0], SPREAD[1]));
     const close = easeJoin(range(p, JOIN[0], JOIN[1]));
     const glintFront = range(p, LANDED - 0.02, LANDED + 0.08);
@@ -739,7 +820,6 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
         renderer.shadowMap.needsUpdate = true;
       }
     }
-    renderer.render(scene, camera);
   }
 
   function setTheme(theme: SeamTheme) {
@@ -771,6 +851,11 @@ export function createSeamScene(opts: SeamSceneOptions): SeamScene {
     render,
     project,
     setTheme,
+    setOverscan(o) {
+      overscan = o;
+      framedAt = -1;
+    },
+    setScale: (k) => setScale(scale * k),
     info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, dpr: Math.round(dpr * 100) / 100, software }),
     dispose() {
       alive = false;
@@ -815,6 +900,9 @@ function probeSoftware() {
     return false;
   }
 }
+
+/** Lets the browser answer input and paint between two steps of the set-up. */
+const breathe = () => new Promise<void>((done) => setTimeout(done, 0));
 
 function mulberry(seed: number) {
   let a = seed >>> 0;

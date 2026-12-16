@@ -4,28 +4,23 @@ import { useEffect, useState } from "react";
 
 /**
  * Whether the hero (#hero, including its pin track) has scrolled up past `offset` px from the top.
- * Pages without a hero count as past it. False on the server and during hydration.
+ * Pages without a hero count as past it. False on the server and during hydration. Both hooks here watch
+ * an edge with an IntersectionObserver: measuring on every scroll forced a layout per frame.
  */
 export function usePastHero(offset = 72) {
   const [past, setPast] = useState(false);
   useEffect(() => {
-    let raf = 0;
-    const update = () => {
-      raf = 0;
-      const hero = document.getElementById("hero");
-      setPast(hero ? hero.getBoundingClientRect().bottom <= offset : true);
-    };
-    const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(update);
-    };
-    update();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-      if (raf) cancelAnimationFrame(raf);
-    };
+    const hero = document.getElementById("hero");
+    if (!hero) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- read once from the page after hydration
+      setPast(true);
+      return;
+    }
+    const io = new IntersectionObserver(([e]) => setPast(!e.isIntersecting && e.boundingClientRect.bottom <= offset + 1), {
+      rootMargin: `-${offset}px 0px 0px 0px`,
+    });
+    io.observe(hero);
+    return () => io.disconnect();
   }, [offset]);
   return past;
 }
@@ -38,23 +33,12 @@ export function usePastHero(offset = 72) {
 export function useHeroMoving() {
   const [moving, setMoving] = useState(false);
   useEffect(() => {
-    let raf = 0;
-    const update = () => {
-      raf = 0;
-      const track = document.querySelector<HTMLElement>("[data-hero-track]");
-      setMoving(track ? track.getBoundingClientRect().bottom < window.innerHeight - 1 : false);
-    };
-    const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(update);
-    };
-    update();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-      if (raf) cancelAnimationFrame(raf);
-    };
+    const track = document.querySelector<HTMLElement>("[data-hero-track]");
+    if (!track) return;
+    // A strip along the foot of the viewport: the track leaves it when the pin releases.
+    const io = new IntersectionObserver(([e]) => setMoving(!e.isIntersecting), { rootMargin: "-99.8% 0px 0px 0px" });
+    io.observe(track);
+    return () => io.disconnect();
   }, []);
   return moving;
 }

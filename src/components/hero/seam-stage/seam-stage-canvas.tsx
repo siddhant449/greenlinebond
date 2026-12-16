@@ -15,6 +15,8 @@ type Debug = {
   dpr: number;
   readyMs: number;
   render?: (p: number, light?: number) => void;
+  setTheme?: (theme: "light" | "dark") => void;
+  setOverscan?: (o: number) => void;
 };
 
 /**
@@ -27,6 +29,7 @@ type Debug = {
  * screen (a software rasteriser presents the canvas on the main thread),
  * frames are spaced by twice that, so scrolling and input keep running
  * between them; a held frame leaves a trailing kick, so the last one lands.
+ * Where the scroll runs under about 45 frames a second, the resolution steps down until it does not.
  */
 export default function SeamStageCanvas({
   progress = 0,
@@ -35,6 +38,7 @@ export default function SeamStageCanvas({
   theme = "dark",
   reducedMotion = false,
   lit = true,
+  lightUp = true,
   onReady,
   onPhase,
   onFrame,
@@ -47,14 +51,14 @@ export default function SeamStageCanvas({
 }: SeamStageProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   // Live values the frame loop reads without re-running the effect.
-  const live = useRef({ progress, smoothing, lit, onReady, onPhase, onFrame, onError, reducedMotion });
+  const live = useRef({ progress, smoothing, lit, lightUp, onReady, onPhase, onFrame, onError, reducedMotion });
   const kickRef = useRef<() => void>(() => {});
   const sceneRef = useRef<SeamScene | null>(null);
   const themeRef = useRef(theme);
   // Set when the size or the theme changed: the next frame draws even if nothing else moved.
   const dirtyRef = useRef(true);
   useEffect(() => {
-    live.current = { progress, smoothing, lit, onReady, onPhase, onFrame, onError, reducedMotion };
+    live.current = { progress, smoothing, lit, lightUp, onReady, onPhase, onFrame, onError, reducedMotion };
     kickRef.current();
   });
 
@@ -99,6 +103,17 @@ export default function SeamStageCanvas({
     let cost = 0;
     let trail = 0;
     let probe = 0;
+    // The pace of the last drawn frames in a row (ms), for the resolution.
+    const pace: number[] = [];
+    let drew = false;
+    const keepPace = (gap: number) => {
+      if (gap > 100) return;
+      pace.push(gap);
+      if (pace.length < 24) return;
+      pace.sort((a, b) => a - b);
+      if (pace[12] > 22 && scene.setScale(0.84)) dirtyRef.current = true;
+      pace.length = 0;
+    };
     const dbg: Debug = { fps: [], frames: 0, p: 0, calls: 0, tris: 0, dpr: 1, readyMs: 0 };
     let secStart = last, secFrames = 0;
 
@@ -178,7 +193,7 @@ export default function SeamStageCanvas({
 
       // Light-up: 1.6 s ease.arrive, from the moment `lit` turns true.
       if (L.lit && litAt < 0) litAt = now;
-      const light = L.reducedMotion ? 1 : litAt < 0 ? 0 : easeArrive(clamp01((now - litAt - 150) / 1600));
+      const light = L.reducedMotion || !L.lightUp ? 1 : litAt < 0 ? 0 : easeArrive(clamp01((now - litAt - 150) / 1600));
 
       const kt = 1 - Math.exp(-dt / 0.45);
       tilt.x += (aim.x - tilt.x) * kt;
@@ -202,6 +217,7 @@ export default function SeamStageCanvas({
           }, wait);
         }
       } else if (changed) {
+        if (drew) keepPace(now - shown.at);
         scene.render(p, light, tilt);
         if (!probe) {
           probe = requestAnimationFrame((next) => {
@@ -220,6 +236,8 @@ export default function SeamStageCanvas({
         shown.at = now;
         L.onFrame?.(p, scene.project);
       }
+
+      drew = changed && wait <= 0;
 
       const next = phaseOf(p);
       if (next !== phase) {
@@ -242,7 +260,7 @@ export default function SeamStageCanvas({
         dbg.dpr = info.dpr;
       }
 
-      const moving = p !== target || (L.lit && light < 1) || tilting;
+      const moving = p !== target || (L.lit && light < 1) || tilting || dirtyRef.current;
       // In debug the loop keeps running so fps can be sampled.
       if (moving || debug) kick();
     }
@@ -260,6 +278,8 @@ export default function SeamStageCanvas({
         dbg.readyMs = Math.round(performance.now());
         if (debug) {
           dbg.render = (rp: number, light = 1) => scene.render(clamp01(rp), light);
+          dbg.setTheme = scene.setTheme;
+          dbg.setOverscan = scene.setOverscan;
           (window as unknown as { __seam: Debug }).__seam = dbg;
         }
         kick();

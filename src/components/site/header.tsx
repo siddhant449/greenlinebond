@@ -89,9 +89,9 @@ export function Header() {
         className={cn(
           "absolute inset-0 border-b transition-[opacity,border-color] duration-450 ease-ui",
           solid
-            ? "border-hairline bg-ground/92 opacity-100 backdrop-blur-[12px]"
+            ? "border-hairline bg-ground/92 opacity-100 backdrop-blur-[12px] compact:bg-ground/97 compact:backdrop-blur-none"
             : frost
-              ? "border-hairline bg-stage/85 opacity-100 backdrop-blur-[12px]"
+              ? "border-hairline bg-stage/85 opacity-100 backdrop-blur-[12px] compact:bg-stage/95 compact:backdrop-blur-none"
               : "border-transparent opacity-0",
           open && "bg-ground",
         )}

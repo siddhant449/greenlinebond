@@ -5,11 +5,11 @@ import { Geist, Geist_Mono, Noto_Serif_Devanagari } from "next/font/google";
 // family names only; globals.css maps them to the role tokens --font-display, --font-sans,
 // --font-mono and --font-deva, so the role names never reference themselves.
 
-/** Newsreader, display cut: optical size pinned at 72, weight axis 200–800, roman + italic. */
+/** Newsreader, display cut: optical size pinned at 72, weight axis 300–450 (all the type system uses; the full axis was a third heavier), roman + italic. */
 export const fontDisplay = localFont({
   src: [
-    { path: "./fonts/NewsreaderDisplay-wght.woff2", weight: "200 800", style: "normal" },
-    { path: "./fonts/NewsreaderDisplay-Italic-wght.woff2", weight: "200 800", style: "italic" },
+    { path: "./fonts/NewsreaderDisplay-wght.woff2", weight: "300 450", style: "normal" },
+    { path: "./fonts/NewsreaderDisplay-Italic-wght.woff2", weight: "300 450", style: "italic" },
   ],
   variable: "--font-newsreader",
   display: "swap",

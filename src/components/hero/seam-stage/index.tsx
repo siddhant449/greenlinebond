@@ -1,7 +1,8 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import type { SeamStageProps } from "./types";
+import { preloadStageAssets } from "./assets";
+import type { SeamQuality, SeamStageProps } from "./types";
 
 export type { ProgressSource, SeamPhase, SeamQuality, SeamStageProps, SeamTheme } from "./types";
 
@@ -20,7 +21,8 @@ const SeamStage = dynamic<SeamStageProps>(() => import("./seam-stage-canvas"), {
 export default SeamStage;
 export { SeamStage };
 
-/** Start fetching the stage chunk early (e.g. on requestIdleCallback during the intro). */
-export function preloadSeamStage() {
+/** Start fetching the stage early: its code and, beside it, its textures. */
+export function preloadSeamStage(quality: SeamQuality) {
+  preloadStageAssets(quality);
   return import("./seam-stage-canvas");
 }

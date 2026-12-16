@@ -103,13 +103,28 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
     pos.set(m.p * n);
     setActive(i);
   }, [measure, n, pos, setActive]);
-  useMotionValueEvent(scrollY, "change", follow);
+  // Only within a screen of the viewport: measuring here on every frame of the whole page forced a
+  // layout each time. Crossing the edge either way reads it once more, so a jump past it lands right.
+  const near = useRef(false);
+  useMotionValueEvent(scrollY, "change", () => {
+    if (near.current) follow();
+  });
   useEffect(() => {
     // Read the pin once after mount (a reload mid-section); the state update is the scroll position's.
     const id = requestAnimationFrame(follow);
+    const el = list.current?.closest<HTMLElement>("[data-range-track]");
+    const io = new IntersectionObserver(
+      ([e]) => {
+        near.current = e.isIntersecting;
+        follow();
+      },
+      { rootMargin: "100% 0px" },
+    );
+    if (el) io.observe(el);
     window.addEventListener("resize", follow);
     return () => {
       cancelAnimationFrame(id);
+      io.disconnect();
       window.removeEventListener("resize", follow);
     };
   }, [follow]);
@@ -267,6 +282,8 @@ export function RangeShowcase({ intro }: { intro?: ReactNode }) {
                     aria-hidden={on ? undefined : true}
                     width={TUB[q.slug].w}
                     height={TUB[q.slug].h}
+                    // Four screens down: it must not compete with the hero (ImageWarmup fetches it early).
+                    loading="lazy"
                     decoding="async"
                     className="absolute inset-x-0 bottom-0 mx-auto h-auto w-[40%] drop-shadow-[0_24px_28px_color-mix(in_oklab,var(--shadow-tint)_35%,transparent)]"
                     style={{ maxWidth: TUB[q.slug].w }}

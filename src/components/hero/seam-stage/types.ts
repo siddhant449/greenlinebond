@@ -25,6 +25,11 @@ export type SeamStageProps = {
   theme?: SeamTheme;
   /** Render the set state once: no light-up, no scrub, no loop. */
   reducedMotion?: boolean;
+  /**
+   * False where the page shows the stage's first frame as a picture under the canvas (the hero): the
+   * stage starts fully lit and takes over from the picture unseen. Default true: the key light comes up.
+   */
+  lightUp?: boolean;
   /** When this turns true the key light comes up (1.6 s, ease.arrive). Default true. */
   lit?: boolean;
   /** Called once textures are decoded, shaders compiled and a warm-up frame drawn. */

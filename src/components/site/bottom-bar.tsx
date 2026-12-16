@@ -13,7 +13,7 @@ import { useInViewById, usePastHero, useScrollIntent } from "./use-past-hero";
  * (translate, 0.45 s ease.settle in, ease.exit out; globals.css .bottom-bar; reduced motion: a
  * 0.2 s fade). They stay hidden over the closing section and the footer, which carry their own Call
  * and WhatsApp links. Behind them a short fade of the ground they float over (--bar-ground, read
- * from the chapter under the bar) with a light blur, so they never sit directly on text; each pill
+ * from the chapter under the bar), so they never sit directly on text; each pill
  * has a hairline ring and a soft shadow, and WhatsApp takes the chapter's own primary colour, so
  * both hold on green and night grounds alike.
  */
@@ -29,16 +29,15 @@ export function BottomBar() {
 
   // The chapter (or page) under the pills: its --ground for the fade behind them, its --cta and
   // --cta-ink for the WhatsApp pill (its own primary colour, so the pill never melts into a green
-  // canvas) and its --ink for the hairline ring. Read on scroll (rAF-batched), written on change.
+  // canvas) and its --ink for the hairline ring. Only while the pills are shown, five times a second at
+  // most: asking what is under a point makes the browser lay the page out there and then.
   useEffect(() => {
     const bar = ref.current;
-    if (!bar) return;
-    let raf = 0;
+    if (!bar || !shown || !window.matchMedia("(max-width: 767px)").matches) return;
+    let timer = 0;
     let last = "";
-    const phone = window.matchMedia("(max-width: 767px)");
     const read = () => {
-      raf = 0;
-      if (!phone.matches) return;
+      timer = 0;
       const y = window.innerHeight - 36;
       const hit = document
         .elementsFromPoint(window.innerWidth / 2, y)
@@ -53,7 +52,7 @@ export function BottomBar() {
       }
     };
     const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(read);
+      if (!timer) timer = window.setTimeout(read, 200);
     };
     read();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -61,9 +60,9 @@ export function BottomBar() {
     return () => {
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
-      if (raf) cancelAnimationFrame(raf);
+      window.clearTimeout(timer);
     };
-  }, []);
+  }, [shown]);
 
   return (
     <div

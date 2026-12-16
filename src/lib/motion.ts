@@ -80,6 +80,12 @@ export function staggerDelay(index: number, count: number, step: number = stagge
 export const scrubSpring = { stiffness: 100, damping: 30, restDelta: 0.0005 } as const;
 
 /**
+ * The hero's stage follows the scroll closer (about 0.13 s behind; scrubSpring is about 0.3): on a touch
+ * screen nothing else smooths the scroll, and more than that reads as a slow page. Critically damped.
+ */
+export const stageSpring = { stiffness: 260, damping: 34, restDelta: 0.0005 } as const;
+
+/**
  * Something that stands in for the pointer (the film's PLAY disc, shown with the cursor hidden):
  * close behind it, about 0.35 s of lag, and never past it. Critically damped or more
  * (damping ≥ 2√stiffness, here 36 ≥ 34.6), so it cannot overshoot. Pictures that only travel with

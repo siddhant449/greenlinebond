@@ -4,7 +4,8 @@ import { useMotionValue, useMotionValueEvent, useScroll, useSpring } from "motio
 import { useTheme } from "next-themes";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import SeamStage, { preloadSeamStage, type SeamQuality } from "@/components/hero/seam-stage";
-import { scrubSpring } from "@/lib/motion";
+import { stageSpring } from "@/lib/motion";
+import { useCompact } from "@/lib/use-media-query";
 import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 import { useMounted } from "@/lib/use-mounted";
 import { useIntroOpen } from "../intro/intro-state";
@@ -66,23 +67,33 @@ export function HeroStage({ children }: { children: ReactNode }) {
 
   // Pinned: the track is taller than the screen and the stage stays one screen (sticky). Scroll draws
   // his scraper across, brings the second board down on that adhesive, lands the range on top, inks
-  // "Now the bond." and runs the glint, scrubbed through scrubSpring. Reduced motion
+  // "Now the bond." and runs the glint, scrubbed through stageSpring. Reduced motion
   // and the still / loop modes take the set state at once and the track drops to one screen (CSS).
   const progress = useMotionValue(0);
   const reduced = usePrefersReducedMotion();
   const { scrollY } = useScroll();
-  // Measured from the track itself on every scroll: a one-screen track (before the pin) reads 0, so
-  // the spring never sweeps down from 1 through the bond threshold.
+  // The track's place and length are read when the layout changes, not on every scroll (a read there
+  // forces a layout per frame). A one-screen track (before the pin) reads 0, so the spring never sweeps
+  // down from 1 through the bond threshold.
   const raw = useMotionValue(0);
-  const scrub = useSpring(raw, scrubSpring);
+  const scrub = useSpring(raw, stageSpring);
+  const pin = useRef({ top: 0, span: 0 });
   const scrubbed = mode === "live" && !reduced;
+  const follow = useCallback(
+    (y: number) => {
+      const { top, span } = pin.current;
+      raw.set(span > 1 ? Math.min(1, Math.max(0, (y - top) / span)) : 0);
+    },
+    [raw],
+  );
   const measure = useCallback(() => {
     const el = trackRef.current;
     if (!el) return;
     const r = el.getBoundingClientRect();
-    const span = r.height - window.innerHeight;
-    raw.set(span > 1 ? Math.min(1, Math.max(0, -r.top / span)) : 0);
-  }, [raw]);
+    const y = window.scrollY;
+    pin.current = { top: r.top + y, span: r.height - window.innerHeight };
+    follow(y);
+  }, [follow]);
   useEffect(() => {
     if (mode === null) return;
     if (!scrubbed) {
@@ -93,17 +104,23 @@ export function HeroStage({ children }: { children: ReactNode }) {
     scrub.jump(raw.get());
     progress.set(raw.get());
     window.addEventListener("resize", measure);
-    return () => window.removeEventListener("resize", measure);
+    const ro = new ResizeObserver(measure);
+    if (trackRef.current) ro.observe(trackRef.current);
+    return () => {
+      window.removeEventListener("resize", measure);
+      ro.disconnect();
+    };
   }, [mode, scrubbed, measure, scrub, raw, progress]);
   useMotionValueEvent(scrub, "change", (v) => {
     if (scrubbed) progress.set(v);
   });
-  useMotionValueEvent(scrollY, "change", measure);
+  useMotionValueEvent(scrollY, "change", follow);
 
   const downgrade = useCallback(() => {
     const next = fallbackMode();
     document.documentElement.dataset.seam = next;
     setMode(next);
+    window.dispatchEvent(new Event("glb-stage"));
   }, []);
 
   useEffect(() => {
@@ -113,8 +130,8 @@ export function HeroStage({ children }: { children: ReactNode }) {
       setMode(initial);
       return;
     }
-    preloadSeamStage();
     const phone = window.matchMedia(PHONE_TIER).matches;
+    preloadSeamStage(phone ? "low" : "high");
     setQuality(phone ? "low" : "high");
     if (!phone) {
       setMode("live");
@@ -133,12 +150,17 @@ export function HeroStage({ children }: { children: ReactNode }) {
 
   // data-step (the rail step, 0 Spread … 3 Bond) and data-moving (the scrub has started) drive
   // the compact step caption: the CTAs give way to it, and its line swaps per step (hero.module.css).
+  // --hp goes on the two rails that fill from it, not on the track, so a scrolled frame restyles eight
+  // bars and not the whole hero.
   const stepRef = useRef(-1);
+  const railsRef = useRef<HTMLElement[] | null>(null);
   const apply = useCallback((v: number) => {
     const t = trackRef.current;
     if (!t) return;
-    t.style.setProperty("--hp", v.toFixed(4));
-    if (v >= BOND_AT) t.dataset.bond = "";
+    railsRef.current ??= [...t.querySelectorAll<HTMLElement>("[data-hp]")];
+    const hp = v.toFixed(3);
+    for (const el of railsRef.current) el.style.setProperty("--hp", hp);
+    if (v >= BOND_AT && t.dataset.bond === undefined) t.dataset.bond = "";
     t.toggleAttribute("data-set", v >= SET_AT);
     t.toggleAttribute("data-bench", v < BENCH_TO);
     t.toggleAttribute("data-closed", v >= BOND_AT);
@@ -154,42 +176,70 @@ export function HeroStage({ children }: { children: ReactNode }) {
 
   // Callouts (the three.js css2d_label pattern): HTML labels pinned to points on the boards, placed
   // from the stage's projection after every frame; one shows per step of the storyboard.
+  // Compact screens have the step caption instead: no callouts, and nothing to place per frame.
+  const compact = useCompact();
   const calloutRefs = useRef<(HTMLDivElement | null)[]>([]);
+  // The canvas's box and the labels' widths, read once per layout.
+  const boxRef = useRef<{ w: number; h: number; ox: number; oy: number; room: number; widths: number[] } | null>(null);
+  useEffect(() => {
+    const media = trackRef.current?.querySelector("[data-media]");
+    if (!media || compact) return;
+    const forget = () => {
+      boxRef.current = null;
+    };
+    const ro = new ResizeObserver(forget);
+    ro.observe(media);
+    void document.fonts?.ready.then(forget);
+    return () => ro.disconnect();
+  }, [compact]);
   const onFrame = useCallback((p: number, project: (x: number, y: number, z: number) => { x: number; y: number }) => {
     // The projection is in the canvas's box (.media): the whole sticky screen on wide screens, the
-    // lower part of it where the copy stacks above (portrait tablets), so place from its offset.
-    const media = trackRef.current?.firstElementChild?.firstElementChild as HTMLElement | null;
-    if (!media) return;
-    const w = media.clientWidth;
-    const h = media.clientHeight;
-    const ox = media.offsetLeft;
-    const oy = media.offsetTop;
-    const room = (media.parentElement?.clientWidth ?? w) - 12;
-    // Read every label's width before any write, so the loop does not force a layout per callout.
-    const widths = calloutRefs.current.map((el) => (el?.firstElementChild as HTMLElement | null)?.offsetWidth ?? 0);
+    // lower part of it where the copy stacks above (portrait windows), so place from its offset.
+    let box = boxRef.current;
+    if (!box) {
+      const media = trackRef.current?.querySelector<HTMLElement>("[data-media]");
+      if (!media) return;
+      const w = media.clientWidth;
+      box = boxRef.current = {
+        w,
+        h: media.clientHeight,
+        ox: media.offsetLeft,
+        oy: media.offsetTop,
+        room: (media.parentElement?.clientWidth ?? w) - 12,
+        widths: calloutRefs.current.map((el) => (el?.firstElementChild as HTMLElement | null)?.offsetWidth ?? 0),
+      };
+    }
+    const { w, h, ox, oy, room, widths } = box;
     CALLOUTS.forEach((c, i) => {
       const el = calloutRefs.current[i];
       if (!el) return;
+      const on = p >= c.from && p < c.to;
+      const was = el.hasAttribute("data-on");
+      if (on !== was) el.toggleAttribute("data-on", on);
+      // Placed while it shows, and on the frame it goes (it fades where it stood).
+      if (!on && !was) return;
       const s = project(c.at[0], c.at[1], c.at[2]);
       const x = ox + s.x * w;
       el.style.setProperty("--x", `${x.toFixed(1)}px`);
       el.style.setProperty("--y", `${(oy + s.y * h).toFixed(1)}px`);
-      el.toggleAttribute("data-on", p >= c.from && p < c.to);
       // Hang the label left of its leader near the right edge, or wherever it would run off the screen.
-      el.toggleAttribute("data-flip", s.x > 0.66 || x + 10 + widths[i] > room);
+      el.toggleAttribute("data-flip", s.x > 0.66 || x + 10 + (widths[i] ?? 0) > room);
     });
   }, []);
 
   const onReady = useCallback(() => {
     trackRef.current?.setAttribute("data-ready", "");
     performance.mark("seam-ready");
+    window.dispatchEvent(new Event("glb-stage"));
   }, []);
 
   return (
     <div ref={trackRef} className={styles.track} data-hero-track="" data-scrub={scrubbed ? "" : undefined}>
       <div className={styles.sticky}>
-        <div className={styles.media} aria-hidden="true">
+        <div className={styles.media} data-media="" aria-hidden="true">
           <div className={styles.poster} />
+          {/* The stage's first frame as a picture, placed by first-frame.tsx; the canvas fades in over it. */}
+          <div className={styles.first} />
           <picture className={styles.still}>
             <source
               media="(max-width: 767px), (max-aspect-ratio: 1/1)"
@@ -203,6 +253,8 @@ export function HeroStage({ children }: { children: ReactNode }) {
               alt=""
               width={1600}
               height={1000}
+              // Hidden while the stage is live, and a hidden lazy picture is never fetched.
+              loading="lazy"
               decoding="async"
             />
           </picture>
@@ -227,7 +279,8 @@ export function HeroStage({ children }: { children: ReactNode }) {
               quality={quality}
               theme={theme}
               lit={introOpen}
-              onFrame={onFrame}
+              lightUp={false}
+              onFrame={compact ? undefined : onFrame}
               onReady={onReady}
               onError={downgrade}
             />
@@ -237,6 +290,7 @@ export function HeroStage({ children }: { children: ReactNode }) {
           <div className={styles.grain} />
         </div>
         {mode === "live" &&
+          !compact &&
           CALLOUTS.map((c, i) => (
             <div
               key={c.step}

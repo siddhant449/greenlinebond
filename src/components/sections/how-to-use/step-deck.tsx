@@ -37,6 +37,10 @@ export function StepDeck({ steps }: { steps: readonly PanelStep[] }) {
   // sections above can change height after mount.)
   const geo = useRef({ h: 1, pitch: 1, stick: [] as number[], head: 0 });
 
+  // Whether the deck is within a screen of the viewport. Away from it the scroll costs nothing: its
+  // reads forced a layout on every frame of the whole page.
+  const near = useRef(false);
+
   const { scrollY } = useScroll();
   const y = useSpring(scrollY, scrubSpring);
 
@@ -108,9 +112,20 @@ export function StepDeck({ steps }: { steps: readonly PanelStep[] }) {
     measure();
     const ro = new ResizeObserver(measure);
     ro.observe(ol);
+    // Crossing the edge either way settles the cards once, so a jump past the deck leaves them right.
+    const io = new IntersectionObserver(
+      ([e]) => {
+        near.current = e.isIntersecting;
+        if (on) paint(y.get());
+        fadeHeads();
+      },
+      { rootMargin: "100% 0px" },
+    );
+    io.observe(ol);
     window.addEventListener("resize", measure);
     return () => {
       ro.disconnect();
+      io.disconnect();
       window.removeEventListener("resize", measure);
     };
     // paint and fadeHeads read refs only; y is stable.
@@ -118,10 +133,10 @@ export function StepDeck({ steps }: { steps: readonly PanelStep[] }) {
   }, [on, compact]);
 
   useMotionValueEvent(y, "change", (v) => {
-    if (on) paint(v);
+    if (on && near.current) paint(v);
   });
   useMotionValueEvent(scrollY, "change", () => {
-    if (compact) fadeHeads();
+    if (compact && near.current) fadeHeads();
   });
 
   const count = String(steps.length).padStart(2, "0");

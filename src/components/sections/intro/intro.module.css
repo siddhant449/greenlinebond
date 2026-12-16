@@ -1,12 +1,13 @@
 /*
- * 0. Intro: 1.6 s, pure CSS from the first paint (direction section 3).
- *   0    – 1.0 s  hairline draws at 58% (ease.settle); the count runs 000 → 100 at its right end
- *   0.1  – 0.85 s "Bonding" rises letter by letter from the mask (char stagger 0.05, ease.arrive)
- *   0.85 – 1.28 s "ing" drops out of the mask (ease.exit), then "ed." rises in italic (ease.arrive)
- *   1.1  – 1.6 s  the paper splits along the line: top lifts, bottom drops (0.5 s ease.join);
- *                 the line turns to gold light for 0.2 s and fades
+ * 0. Intro: 1.1 s, pure CSS from the first paint (direction section 3; shortened from 1.6 s, and off on
+ * phones, when the page was made faster).
+ *   0    – 0.65 s hairline draws at 58% (ease.settle); the count runs 000 → 100 at its right end
+ *   0.04 – 0.55 s "Bonding" rises letter by letter from the mask (char stagger 0.03, ease.arrive)
+ *   0.5  – 0.8 s  "ing" drops out of the mask (ease.exit), then "ed." rises in italic (ease.arrive)
+ *   0.7  – 1.1 s  the paper splits along the line: top lifts, bottom drops (0.4 s ease.join);
+ *                 the line turns to gold light for 0.15 s and fades
  * Shown only under html.intro (boot script). html.intro-skip (any input) fades it out in 0.3 s;
- * html.intro-done (IntroController, 1.6 s) removes it.
+ * html.intro-done (IntroController, 1.1 s) removes it.
  * The overlay's own animation is the clock IntroController reads: keep it first.
  */
 
@@ -19,7 +20,7 @@
   position: fixed;
   inset: 0;
   z-index: 60;
-  animation: intro-end 1ms linear 1.6s forwards;
+  animation: intro-end 1ms linear 1.1s forwards;
 }
 
 :global(html.intro.intro-skip) .overlay {
@@ -57,13 +58,13 @@
 .top {
   top: 0;
   height: 58%;
-  animation: lift 0.5s var(--ease-join) 1.1s forwards;
+  animation: lift 0.4s var(--ease-join) 0.7s forwards;
 }
 
 .bottom {
   top: 58%;
   bottom: 0;
-  animation: drop 0.5s var(--ease-join) 1.1s forwards;
+  animation: drop 0.4s var(--ease-join) 0.7s forwards;
 }
 
 @keyframes lift {
@@ -99,7 +100,7 @@
 .ch {
   display: inline-block;
   transform: translateY(150%);
-  animation: rise 0.45s var(--ease-arrive) calc(0.1s + var(--i) * 0.05s) forwards;
+  animation: rise 0.35s var(--ease-arrive) calc(0.04s + var(--i) * 0.03s) forwards;
 }
 
 .swap {
@@ -115,14 +116,14 @@
 
 .ing {
   display: inline-flex;
-  animation: drop-out 0.2s var(--ease-exit) 0.85s forwards;
+  animation: drop-out 0.15s var(--ease-exit) 0.5s forwards;
 }
 
 .ed {
   display: inline-block;
   font-style: italic;
   transform: translateY(150%);
-  animation: rise 0.3s var(--ease-arrive) 0.98s forwards;
+  animation: rise 0.25s var(--ease-arrive) 0.58s forwards;
 }
 
 @keyframes rise {
@@ -154,7 +155,7 @@
 /* Discrete content steps; browsers that do not animate `content` simply show 100. */
 .count::after {
   content: "100";
-  animation: count 0.9s linear 0.1s both;
+  animation: count 0.6s linear 0.04s both;
 }
 
 @keyframes count {
@@ -194,8 +195,8 @@
   transform-origin: left center;
   background-color: var(--control);
   animation:
-    draw 1s var(--ease-settle) 0s forwards,
-    line-out 0.2s var(--ease-exit) 1.3s forwards;
+    draw 0.65s var(--ease-settle) 0s forwards,
+    line-out 0.15s var(--ease-exit) 0.85s forwards;
 }
 
 /* At the split the line becomes the gold light the WebGL seam will run along. */
@@ -205,7 +206,7 @@
   inset: 0;
   background-image: var(--gold-light);
   opacity: 0;
-  animation: glint 0.1s var(--ease-ui) 1.08s forwards;
+  animation: glint 0.08s var(--ease-ui) 0.68s forwards;
 }
 
 @keyframes draw {
